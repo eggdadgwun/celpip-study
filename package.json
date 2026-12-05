@@ -1,0 +1,9 @@
+{
+  "name": "celpip-study",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}

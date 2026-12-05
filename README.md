@@ -1,0 +1,50 @@
+# CELPIP Study — Listening
+
+매일 아침 Part 1~6 (38문제)의 대본·문제·음성을 Gemini API로 새로 만들고, 웹에서 풉니다.
+
+## 설치 (GitHub, 한 번만)
+1. https://aistudio.google.com 에서 API 키를 발급합니다.
+2. GitHub에 새 저장소를 만들고 이 폴더의 **모든 파일**을 `main` 브랜치에 올립니다. 숨김 폴더 `.github`도 포함해야 합니다.
+   (무료 계정의 GitHub Pages는 공개(Public) 저장소에서 됩니다.)
+3. Settings → Secrets and variables → Actions → New repository secret: 이름 `GEMINI_API_KEY`
+4. Settings → Pages → Source: **GitHub Actions**
+5. Actions 탭 → Daily CELPIP Listening → **Run workflow** (첫 생성, 몇 분 이상 걸림)
+6. Settings → Pages에 표시되는 주소를 휴대폰/PC에서 즐겨찾기합니다.
+
+API 키는 `.env`나 Secret에만 두고 코드에 적지 마세요.
+
+## 내 컴퓨터에서 실행
+Node 22 이상과 ffmpeg가 필요합니다.
+
+    cp .env.example .env    # 키 입력
+    npm run generate
+    npm start               # http://localhost:8080
+
+## 자동 생성 시간
+토론토 시간 5:30에 생성하고 6:30에 빠진 부분을 보충합니다. `.github/workflows/daily.yml`에서 바꿀 수 있습니다.
+GitHub 예약 실행은 지연될 수 있고, 저장소 활동이 60일간 없으면 꺼질 수 있습니다.
+
+## 대본 기능
+- 재생 중인 화자와 단어가 표시됩니다.
+- 단어를 누르면 재생이 멈추고, 발음과 한국어 뜻이 나옵니다. Play from here, Save(단어장)를 쓸 수 있습니다.
+- mp3의 단어 위치는 무음 구간과 단어 길이로 **추정**하므로 몇 단어 어긋날 수 있습니다.
+- 단어 발음은 브라우저(기기) 음성을 씁니다. 뜻은 매일 생성할 때 함께 저장됩니다(`DICT_MODELS`).
+
+## Part 4~6
+문장·질문 옆의 드롭다운에서 답을 고르고 Answers Key를 누릅니다. 제한 시간은 Part 4 3분, Part 5 4분, Part 6 5분입니다. 음성은 앞 화면에서 듣습니다.
+
+## 결과 화면
+Part를 끝내면 점수, Recording별 다시 듣기와 대본, 문제별 해설(선택지별 이유, 근거 부분 듣기)이 나옵니다. Retry와 Next question으로 이어서 풉니다.
+
+## 탐색
+- 왼쪽 위 메뉴에서 Part를 고르면 그동안 쌓인 문제가 번호순으로 나옵니다. (Reading/Writing/Speaking은 준비 중)
+- Prev/Next question, 주제 필터, "안 푼 것만", 날짜별 보기를 쓸 수 있습니다.
+
+## 알아둘 점
+- 문제는 AI가 만든 연습용이며 공식 문제가 아닙니다. 정답이 이상하면 대본으로 확인하세요.
+- Part 5는 실제 시험에서는 비디오지만 여기서는 음성입니다.
+- Part 1~3의 질문 음성은 API 한도를 아끼려고 브라우저 음성을 씁니다.
+- 본문 음성 생성이 실패하면(무료 한도 등) 그 부분은 브라우저 음성으로 재생됩니다.
+- 모델 이름과 무료 한도는 바뀔 수 있습니다. `TEXT_MODELS`, `TTS_MODELS` 환경변수로 바꿉니다.
+- 최근 50일치(Part마다 50개, `KEEP_LESSONS`)만 `data` 브랜치에 보관합니다. 새 문제가 생기면 가장 오래된 문제와 음성이 지워지고 번호가 다시 매겨집니다. 저장한 단어는 남습니다.
+- 점수·완료 표시·단어장은 사용하는 브라우저에만 저장됩니다.
