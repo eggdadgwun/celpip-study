@@ -1,4 +1,4 @@
-name: Daily CELPIP Listening
+name: Daily CELPIP Listening and Reading
 on:
   schedule:
     # 오전 6시에 볼 수 있도록 5:30에 생성, 6:30에 빠진 음성 보충
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -44,6 +44,12 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate.mjs
+      - name: Generate today's reading
+        id: genr
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/generate-reading.mjs
       - name: Save lessons to data branch
         run: |
           tmp=$(mktemp -d)
@@ -61,5 +67,5 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
       - name: Report generation failure
-        if: steps.gen.outcome == 'failure'
+        if: steps.gen.outcome == 'failure' || steps.genr.outcome == 'failure'
         run: exit 1
