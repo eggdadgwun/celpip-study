@@ -5,7 +5,7 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
-let index = [], lesson, run, players = [], clock;
+let index = [], readingIndex = [], lesson, readLesson, listenLesson, run, players = [], clock;
 let exam = store.get('exam', false);
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -18,30 +18,35 @@ function stop() { closePop(); players.forEach((p) => p.destroy()); players = [];
 
 const SKILLS = [
   { key: 'L', name: 'Listening', icon: '👂', parts: ['Problem Solving', 'Daily Life Conversation', 'Information', 'News Item', 'Discussion', 'Viewpoints'], ready: true },
-  { key: 'R', name: 'Reading', icon: '📖', parts: ['Correspondence', 'Apply a Diagram', 'Information', 'Viewpoints'] },
+  { key: 'R', name: 'Reading', icon: '📖', parts: ['Correspondence', 'Apply a Diagram', 'Information', 'Viewpoints'], ready: true },
   { key: 'W', name: 'Writing', icon: '✏️', parts: ['Writing an Email', 'Survey Questions'] },
   { key: 'S', name: 'Speaking', icon: '🎙️', parts: ['Giving Advice', 'Personal Experience', 'Describing a Scene', 'Making Predictions', 'Comparing and Persuading', 'Difficult Situation', 'Expressing Opinions', 'Unusual Situation'] },
 ];
-const nav = { part: store.get('part', 1), date: null, topic: 'All topics', todo: false, menu: false };
-const scoreOf = (date, part) => store.get('scores', {})[`${date}:${part}`];
+const nav = { skill: store.get('skill', 'L'), part: store.get('part', 1), date: null, topic: 'All topics', todo: false, menu: false };
+const catalog = () => (nav.skill === 'R' ? readingIndex : index);
+const scoreKey = (skill, date, part) => (skill === 'R' ? `R:${date}:${part}` : `${date}:${part}`);
+const scoreOf = (date, part, skill = nav.skill) => store.get('scores', {})[scoreKey(skill, date, part)];
 // 선택한 Part의 누적 문제. 번호는 오래된 것부터 1번
-const allOf = (part) => [...index].reverse().flatMap((d) => d.parts.filter((p) => p.part === part).map((p) => ({ ...p, date: d.date }))).map((x, i) => ({ ...x, no: i + 1 }));
+const allOf = (part) => [...catalog()].reverse().flatMap((d) => d.parts.filter((p) => p.part === part).map((p) => ({ ...p, date: d.date }))).map((x, i) => ({ ...x, no: i + 1 }));
 const shownOf = () => allOf(nav.part).filter((x) => (nav.topic === 'All topics' || x.topic === nav.topic) && (!nav.todo || !scoreOf(x.date, x.part) || x.date === nav.date));
 
 function goto(hash) { toggleSide(false); if (location.hash === `#${hash}`) route(); else location.hash = hash; }
 function toggleSide(on) { root.classList.toggle('side-open', on); }
 
 function drawPicker() {
+  const skill = SKILLS.find((k) => k.key === nav.skill) || SKILLS[0];
   const q = $s('#picker');
-  q.innerHTML = `<button class="current" aria-expanded="${nav.menu}"><span class="ico L">👂</span><span><small>Listening · Part ${nav.part}</small><b>${SKILLS[0].parts[nav.part - 1]}</b></span><i>${nav.menu ? '▴' : '▾'}</i></button>
+  q.innerHTML = `<button class="current" aria-expanded="${nav.menu}"><span class="ico ${skill.key}">${skill.icon}</span><span><small>${skill.name} · Part ${nav.part}</small><b>${skill.parts[nav.part - 1] || ''}</b></span><i>${nav.menu ? '▴' : '▾'}</i></button>
   ${nav.menu ? `<div class="mega">${SKILLS.map((k) => `<div class="col ${k.key}"><h3><span class="ico ${k.key}">${k.icon}</span>${k.name}${k.ready ? '' : '<em>준비 중</em>'}</h3>
-    ${k.parts.map((p, i) => `<button data-p="${i + 1}" ${k.ready ? '' : 'disabled'} class="${k.ready && nav.part === i + 1 ? 'sel' : ''}"><span class="tag">${k.key}${i + 1}</span>${p}</button>`).join('')}</div>`).join('')}</div>` : ''}`;
+    ${k.parts.map((p, i) => `<button data-skill="${k.key}" data-p="${i + 1}" ${k.ready ? '' : 'disabled'} class="${k.ready && nav.skill === k.key && nav.part === i + 1 ? 'sel' : ''}"><span class="tag">${k.key}${i + 1}</span>${p}</button>`).join('')}</div>`).join('')}</div>` : ''}`;
   q.querySelector('.current').onclick = () => { nav.menu = !nav.menu; drawPicker(); };
   q.querySelectorAll('[data-p]').forEach((b) => (b.onclick = () => {
-    nav.part = +b.dataset.p; nav.menu = false; nav.topic = 'All topics';
-    store.set('part', nav.part);
+    if (b.disabled) return;
+    nav.skill = b.dataset.skill; nav.part = +b.dataset.p; nav.menu = false; nav.topic = 'All topics';
+    store.set('part', nav.part); store.set('skill', nav.skill);
     const last = allOf(nav.part).at(-1);
-    if (last) { goto(`L${nav.part}/${last.date}`); toggleSide(true); } else { nav.date = null; drawNav(); }
+    if (last) { goto(`${nav.skill}${nav.part}/${last.date}`); toggleSide(true); }
+    else { nav.date = null; drawNav(); app.innerHTML = '<div class="center">이 Part 문제가 아직 없습니다.</div>'; }
   }));
 }
 
@@ -52,23 +57,24 @@ function drawList() {
   const prev = at > 0 ? list[at - 1] : null;
   const next = at >= 0 ? list[at + 1] : list[0];
   const topics = ['All topics', ...new Set(all.map((x) => x.topic).filter(Boolean))];
+  const newest = catalog()[0]?.date;
   const keep = q.querySelector('.qs')?.scrollTop;
   q.innerHTML = `<div class="qhead"><span>QUESTIONS</span><b>${done} / ${all.length} done</b></div>
   <div class="pn"><button class="btn" id="prevq" ${prev ? '' : 'disabled'}>← Prev question</button><button class="btn" id="nextq" ${next ? '' : 'disabled'}>Next question →</button></div>
   <div class="filters"><span>TOPIC</span><select id="topic">${topics.map((t) => `<option ${t === nav.topic ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select><button class="chip ${nav.todo ? 'on' : ''}" id="todo">안 푼 것만</button></div>
   <div class="qs">${list.map((x) => {
     const s = scoreOf(x.date, x.part);
-    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(x.date)}${s ? ` · ${s}` : ''}</small></span>${x.date === index[0].date ? '<span class="new">NEW</span>' : ''}</button>`;
+    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(x.date)}${s ? ` · ${s}` : ''}</small></span>${x.date === newest ? '<span class="new">NEW</span>' : ''}</button>`;
   }).join('') || '<p class="empty">해당하는 문제가 없습니다.</p>'}</div>
   <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button></div>`;
-  const open = (x) => goto(`L${x.part}/${x.date}`);
+  const open = (x) => goto(`${nav.skill}${x.part}/${x.date}`);
   if (prev) q.querySelector('#prevq').onclick = () => open(prev);
   if (next) q.querySelector('#nextq').onclick = () => open(next);
   q.querySelector('#topic').onchange = (e) => { nav.topic = e.target.value; drawList(); };
   q.querySelector('#todo').onclick = () => { nav.todo = !nav.todo; drawList(); };
   q.querySelector('#today').onclick = () => goto(`day/${lesson.date}`);
   q.querySelector('#vocab').onclick = () => goto('vocab');
-  q.querySelectorAll('.q').forEach((b) => (b.onclick = () => goto(`L${nav.part}/${b.dataset.d}`)));
+  q.querySelectorAll('.q').forEach((b) => (b.onclick = () => goto(`${nav.skill}${nav.part}/${b.dataset.d}`)));
   const box = q.querySelector('.qs'), sel = box.querySelector('.sel');
   box.scrollTop = keep ?? 0;
   if (sel && (sel.offsetTop < box.scrollTop || sel.offsetTop > box.scrollTop + box.clientHeight - 60)) box.scrollTop = sel.offsetTop - 60;
@@ -77,29 +83,69 @@ function drawNav() { drawPicker(); drawList(); }
 
 // 주소: #L1/2026-12-04, #day/2026-12-04, #vocab  (새로고침·뒤로 가기 가능)
 let ticket = 0;
+async function loadLesson(skill, date) {
+  const cat = skill === 'R' ? readingIndex : index;
+  if (!date || !cat.some((d) => d.date === date)) return null;
+  return getJson(skill === 'R' ? `data/reading/${date}/lesson.json` : `data/${date}/lesson.json`);
+}
+
+async function showDay(date, my) {
+  const [l, r] = await Promise.all([
+    listenLesson?.date === date ? listenLesson : loadLesson('L', date),
+    readLesson?.date === date ? readLesson : loadLesson('R', date),
+  ]);
+  if (my !== ticket) return;
+  if (l) listenLesson = l;
+  if (r) readLesson = r;
+  lesson = (listenLesson?.date === date && listenLesson) || (readLesson?.date === date && readLesson) || null;
+  nav.date = null;
+  if (!lesson) { app.innerHTML = '<div class="center">이 날짜의 문제가 없습니다.</div>'; return; }
+  home();
+}
+
 async function route() {
   const my = ++ticket;
   const [view, date] = location.hash.slice(1).split('/');
-  const m = /^L([1-6])$/.exec(view);
+  const m = /^([LR])([1-8])$/.exec(view || '');
   try {
-    const known = index.some((d) => d.date === date);
-    const loaded = await getJson(`data/${known ? date : lesson?.date || index[0].date}/lesson.json`);
-    if (my !== ticket) return;
+    if (!index.length && !readingIndex.length) throw new Error('empty');
+    if (m) {
+      nav.skill = m[1]; nav.part = +m[2];
+      if (nav.skill === 'R' && nav.part > 4) nav.part = 1;
+      store.set('skill', nav.skill); store.set('part', nav.part);
+    }
+    if (view === 'vocab') {
+      if (!lesson) lesson = (await loadLesson('L', index[0]?.date)) || (await loadLesson('R', readingIndex[0]?.date));
+      if (my !== ticket) return;
+      nav.date = null; vocab(); drawNav(); return;
+    }
+    if (view === 'day' && date) { await showDay(date, my); if (my === ticket) drawNav(); return; }
+    const cat = catalog();
+    const known = !!(m && date && cat.some((d) => d.date === date));
+    const useDate = known ? date : cat[0]?.date;
+    if (!useDate) {
+      app.innerHTML = `<div class="center">${nav.skill === 'R' ? 'Reading' : 'Listening'} 문제가 아직 없습니다.</div>`;
+      drawNav(); return;
+    }
+    const loaded = await loadLesson(nav.skill, useDate);
+    if (my !== ticket || !loaded) return;
     lesson = loaded;
-    if (view === 'vocab') { nav.date = null; vocab(); }
-    else if (m || !view) {
-      if (m) nav.part = +m[1];
-      const target = (known && m) ? lesson.parts.find((p) => p.part === nav.part) : null;
-      if (target) { nav.date = lesson.date; store.set('part', nav.part); start(target); }
-      else { nav.date = null; home(); }
-    } else { nav.date = null; home(); }
-    drawNav();
+    if (nav.skill === 'R') readLesson = loaded; else listenLesson = loaded;
+    if (known) {
+      const target = lesson.parts.find((p) => p.part === nav.part);
+      if (target) { nav.date = lesson.date; start(target); }
+      else await showDay(useDate, my);
+    } else await showDay(useDate, my);
+    if (my === ticket) drawNav();
   } catch { app.innerHTML = '<div class="center">문제를 불러오지 못했습니다.</div>'; }
 }
 
 async function boot() {
-  try { index = await getJson('data/index.json'); await route(); }
-  catch { app.innerHTML = '<div class="center">문제를 불러오지 못했습니다. 생성 스크립트를 먼저 실행하세요.</div>'; }
+  try {
+    index = await getJson('data/index.json');
+    try { readingIndex = await getJson('data/reading/index.json'); } catch { readingIndex = []; }
+    await route();
+  } catch { app.innerHTML = '<div class="center">문제를 불러오지 못했습니다. 생성 스크립트를 먼저 실행하세요.</div>'; }
 }
 window.addEventListener('hashchange', route);
 document.addEventListener('click', (e) => { if (nav.menu && !e.composedPath().some((n) => n.id === 'picker')) { nav.menu = false; drawPicker(); } });
@@ -107,17 +153,139 @@ document.addEventListener('click', (e) => { if (nav.menu && !e.composedPath().so
 function home() {
   stop();
   run = null;
-  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>CELPIP Listening</h1><div class="sub">${esc(lesson.date)} · Part 1~6</div></div></header><div class="bar"></div>
-  <div class="center"><div class="opts"><select id="date">${index.map((d) => `<option ${d.date === lesson.date ? 'selected' : ''}>${esc(d.date)}</option>`).join('')}</select>
-  <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (1회 재생, 대본·정답 숨김)</label></div>
-  <div class="list">${lesson.parts.map((p) => `<button class="item" data-p="${p.part}"><span><b>Part ${p.part}. ${esc(p.title)}</b><small>${esc(p.name)} · ${p.sections.reduce((n, x) => n + x.questions.length, 0)}문제</small></span><span class="score">${scoreOf(lesson.date, p.part) ?? ''}</span></button>`).join('')}</div></div>`;
+  const shown = lesson.date;
+  const dates = [...new Set([...index.map((d) => d.date), ...readingIndex.map((d) => d.date)])]
+    .sort((a, b) => (a === 'sample') - (b === 'sample') || (a < b ? 1 : a > b ? -1 : 0));
+  const lParts = listenLesson?.date === shown ? listenLesson.parts : [];
+  const rParts = readLesson?.date === shown ? readLesson.parts : [];
+  const count = (p) => p.items?.length || p.sections.reduce((n, x) => n + x.questions.length, 0);
+  const block = (skill, parts) => parts.map((p) => `<button class="item" data-skill="${skill}" data-p="${p.part}"><span><b>Part ${p.part}. ${esc(p.title)}</b><small>${esc(p.name)} · ${count(p)}문제</small></span><span class="score">${scoreOf(shown, p.part, skill) ?? ''}</span></button>`).join('') || '<p class="empty">아직 없습니다.</p>';
+  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>CELPIP Study</h1><div class="sub">${esc(shown)} · Listening · Reading</div></div></header><div class="bar"></div>
+  <div class="center"><div class="opts"><select id="date">${dates.map((d) => `<option ${d === shown ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select>
+  <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (제한 시간, 듣기 1회·대본 숨김)</label></div>
+  <h2 class="skillhead"><span class="ico L">👂</span> Listening</h2><div class="list">${block('L', lParts)}</div>
+  <h2 class="skillhead"><span class="ico R">📖</span> Reading</h2><div class="list">${block('R', rParts)}</div></div>`;
   $('.burger').onclick = () => toggleSide(true);
   $('#date').onchange = (e) => goto(`day/${e.target.value}`);
   $('#exam').onchange = (e) => { exam = e.target.checked; store.set('exam', exam); };
-  app.querySelectorAll('.item').forEach((b) => (b.onclick = () => goto(`L${b.dataset.p}/${lesson.date}`)));
+  app.querySelectorAll('.item').forEach((b) => (b.onclick = () => goto(`${b.dataset.skill}${b.dataset.p}/${shown}`)));
+}
+
+const READ_COPY = {
+  correspondence: {
+    q: 'Read the message. Complete each statement from the drop-down menu.',
+    reply: 'Here is a response to the message. Complete the response by filling in the blanks. Select the best choice for each blank.',
+  },
+  diagram: {
+    reply: 'Read the diagram and the email. Fill in each blank from the diagram.',
+    q: 'Choose the best option.',
+  },
+  information: {
+    left: 'Read the following passage.',
+    q: 'Decide which paragraph, (A) to (D), has the information given in each statement below. Select (E) if the information is not given in any of the paragraphs.',
+  },
+  viewpoints: {
+    q: 'Using the drop-down menu, choose the best way to answer each question.',
+    reply: 'The following is a comment by a reader. Complete the comment by choosing the best option to fill in each blank.',
+  },
+};
+
+function wordify(text) {
+  return String(text).split(/(\s+)/).map((w) => (/\s/.test(w) || !w ? esc(w) : `<span class="w" tabindex="0">${esc(w)}</span>`)).join('');
+}
+function segmentsHtml(segments, plain = false) {
+  return (segments || []).map((s) => (s.blank
+    ? (plain ? '<span class="blank">______</span>' : `<button class="dd" data-n="${s.blank}" aria-haspopup="listbox" aria-label="Blank ${s.blank}"></button>`)
+    : wordify(s.text))).join('');
+}
+function parasHtml(paragraphs) {
+  return `<div class="doc">${(paragraphs || []).map((p) => (typeof p === 'string'
+    ? `<p>${wordify(p)}</p>`
+    : `<p><b class="plabel">${esc(p.label)}.</b> ${wordify(p.text)}</p>`)).join('')}</div>`;
+}
+function diagramHtml(d) {
+  return `<article class="flyer"><h2>${esc(d.title)}</h2>${d.subtitle ? `<p class="tagline">${esc(d.subtitle)}</p>` : ''}
+    ${(d.blocks || []).map((b) => `<section class="biz"><h3>${esc(b.title)}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}
+    ${d.note ? `<p class="fine">${wordify(d.note)}</p>` : ''}</article>`;
+}
+function stmtHtml(q) {
+  return `<div class="stmt"><b>${q.n}.</b> <span>${esc(q.question)}</span> <button class="dd" data-n="${q.n}" aria-haspopup="listbox" aria-label="Answer ${q.n}"></button></div>`;
+}
+function leftHtml(p, review) {
+  if (p.layout === 'diagram') return `<div class="left">${diagramHtml(p.passage.diagram)}${review ? `<div class="doc mail">${segmentsHtml(p.passage.segments, true)}</div>` : ''}</div>`;
+  const head = p.layout === 'information'
+    ? `<h2 class="info">${esc(READ_COPY.information.left)}</h2>`
+    : (p.passage.heading ? `<h2 class="dochead">${esc(p.passage.heading)}</h2>` : '');
+  return `<div class="left">${head}${parasHtml(p.passage.paragraphs)}</div>`;
+}
+function rightHtml(p) {
+  const c = READ_COPY[p.layout];
+  if (p.layout === 'information') {
+    return `<h2 class="info">${esc(c.q)}</h2>${p.items.map((q) => `<div class="stmt paraq"><b>${q.n}.</b> <button class="dd" data-n="${q.n}" aria-haspopup="listbox" aria-label="Paragraph for ${q.n}"></button><span>${esc(q.question)}</span></div>`).join('')}`;
+  }
+  const qs = p.items.filter((i) => i.role === 'q').map(stmtHtml).join('');
+  const reply = p.passage.segments?.length ? `<div class="replybox"><h2 class="info">${esc(c.reply)}</h2><p class="reply">${segmentsHtml(p.passage.segments)}</p></div>` : '';
+  return p.layout === 'diagram' ? `${reply}<h2 class="info">${esc(c.q)}</h2>${qs}` : `<h2 class="info">${esc(c.q)}</h2>${qs}${reply}`;
+}
+function renderReading() {
+  const p = run.part;
+  shell(`<div class="split read">${leftHtml(p)}<div class="right">${rightHtml(p)}</div></div>`, true);
+  p.items.forEach((q) => bindDrop({ q, n: q.n }));
+  app.querySelectorAll('.doc, .reply, .flyer').forEach((el) => bindWords(el));
+  countdown((p.minutes || 10) * 60);
+  const past = store.get('answers', {})[`R:${lesson.date}:${p.part}`];
+  if (past) {
+    $('.right').insertAdjacentHTML('afterbegin', '<button class="chip past">📊 지난 결과 보기</button>');
+    $('.past').onclick = () => { run.answers = { ...past }; run.review = true; run.i = run.steps.length - 1; render(); };
+  }
+}
+function highlightQuote(quote) {
+  const keys = splitWords(quote).map(wordKey).filter(Boolean);
+  if (!keys.length) return;
+  const nodes = [...app.querySelectorAll('.left .w')];
+  const got = nodes.map((n) => wordKey(n.textContent));
+  nodes.forEach((n) => n.classList.remove('ev'));
+  for (let i = 0; i <= got.length - keys.length; i++) {
+    if (!keys.every((k, j) => got[i + j] === k)) continue;
+    for (let j = 0; j < keys.length; j++) nodes[i + j].classList.add('ev');
+    nodes[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+}
+function resultReading() {
+  const part = run.part, key = `R:${lesson.date}:${part.part}`;
+  const items = part.items.map((q) => ({ q, n: q.n }));
+  const right = items.filter((x) => run.answers[x.n] === x.q.answerIndex).length;
+  const scores = store.get('scores', {});
+  if (!run.review) {
+    run.before = scores[key]; run.review = true;
+    scores[key] = `${right}/${run.total}`; store.set('scores', scores);
+    store.set('answers', { ...store.get('answers', {}), [key]: run.answers });
+  }
+  const missing = items.filter((x) => run.answers[x.n] === undefined).length;
+  shell(`<div class="split review read">${leftHtml(part, true)}
+    <div class="right"><div class="scorecard"><div class="big">${right}<small>/${run.total}</small></div><div><b>${right} of ${run.total} correct</b> <span>(${Math.round((right / run.total) * 100)}%)</span>
+      <p>${missing ? `${missing} unanswered` : 'Every question answered'}${run.before ? ` · 이전 기록 ${esc(run.before)}` : ''}</p></div>
+      <div class="segs">${items.map((x) => `<button class="${run.answers[x.n] === x.q.answerIndex ? 'ok' : 'no'}" data-go="${x.n}" aria-label="Question ${x.n}"></button>`).join('')}</div></div>
+    ${items.map(reviewCard).join('')}</div></div>`);
+  app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => $(`.rq[data-n="${b.dataset.go}"]`).scrollIntoView({ behavior: 'smooth', block: 'start' })));
+  items.forEach((x) => {
+    const card = $(`.rq[data-n="${x.n}"]`), more = card.querySelector('.more');
+    if (more) more.onclick = () => { const open = card.classList.toggle('all'); more.textContent = open ? 'Hide the other options ▴' : `Show the other ${card.querySelectorAll('.ans.hide').length} options ▾`; };
+    card.querySelector('.explain-btn').onclick = () => { const w = card.querySelector('.why'); w.hidden = !w.hidden; };
+    const ev = card.querySelector('.show-ev');
+    if (ev) ev.onclick = (e) => { e.stopPropagation(); highlightQuote(x.q.evidence); };
+  });
+  app.querySelectorAll('.doc, .flyer').forEach((el) => bindWords(el));
+  drawList();
 }
 
 function start(part) {
+  if (nav.skill === 'R') {
+    run = { skill: 'R', part, steps: [{ type: 'read' }, { type: 'result' }], i: 0, total: part.items.length, answers: {} };
+    render();
+    return;
+  }
   const steps = [];
   let n = 0;
   const total = part.sections.reduce((a, s) => a + s.questions.length, 0);
@@ -136,10 +304,11 @@ function go(d) { run.i = Math.max(0, Math.min(run.steps.length - 1, run.i + d));
 
 function shell(body, timed) {
   const { part, steps, i } = run;
+  const keyStep = steps[i].type === 'all' || steps[i].type === 'read';
   app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Part ${part.part} · ${esc(part.name)} · ${esc(lesson.date)}</div></div>
   ${timed ? '<div class="timer">Time remaining: <b id="time"></b></div>' : ''}
   ${i < steps.length - 1
-    ? `<button class="btn" id="back" aria-label="Back" ${exam ? 'hidden' : ''}>←</button>${steps[i].type === 'all' ? '' : '<button class="btn" id="menu" aria-label="Today">🏠</button>'}${steps[i].type === 'all' ? '<button class="btn green" id="next">☑ Answers Key</button>' : '<button class="btn primary" id="next">Next →</button>'}`
+    ? `<button class="btn" id="back" aria-label="Back" ${exam ? 'hidden' : ''}>←</button>${keyStep ? '' : '<button class="btn" id="menu" aria-label="Today">🏠</button>'}${keyStep ? '<button class="btn green" id="next">☑ Answers Key</button>' : '<button class="btn primary" id="next">Next →</button>'}`
     : `<button class="btn" id="menu" aria-label="Today">🏠</button><button class="btn" id="retry">↺ Retry</button><button class="btn green" id="nextq2">${nextTarget().label} →</button>`}</header>
   <div class="bar"><i style="width:${((i + 1) / steps.length) * 100}%"></i></div>${body}`;
   const day = () => goto(`day/${lesson.date}`);
@@ -399,6 +568,7 @@ function render() {
   stop();
   window.scrollTo(0, 0);
   const st = run.steps[run.i], p = run.part;
+  if (run.skill === 'R') { st.type === 'result' ? result() : renderReading(); return; }
   const url = st.s?.audio ? `data/${lesson.date}/${st.s.audio}` : null;
   if (st.type === 'audio') {
     const label = p.sections.length > 1 ? ` (Section ${st.si + 1} of ${p.sections.length})` : '';
@@ -428,10 +598,11 @@ function render() {
 
 // 다음 문제: 같은 Part의 다음 번호, 마지막이면 같은 날짜의 다음 Part
 function nextTarget() {
+  const pre = run.skill === 'R' ? 'R' : 'L';
   const list = allOf(run.part.part), n = list.findIndex((x) => x.date === lesson.date);
-  if (list[n + 1]) return { label: 'Next question', hash: `L${run.part.part}/${list[n + 1].date}` };
+  if (list[n + 1]) return { label: 'Next question', hash: `${pre}${run.part.part}/${list[n + 1].date}` };
   const p = lesson.parts.find((x) => x.part > run.part.part);
-  return p ? { label: `Next: Part ${p.part}`, hash: `L${p.part}/${lesson.date}` } : { label: '목록으로', hash: `day/${lesson.date}` };
+  return p ? { label: `Next: Part ${p.part}`, hash: `${pre}${p.part}/${lesson.date}` } : { label: '목록으로', hash: `day/${lesson.date}` };
 }
 
 // 해설의 근거 문장이 대본 어디에 있는지 찾는다.
@@ -461,15 +632,15 @@ function reviewCard(x) {
     const good = i === q.answerIndex, picked = i === mine;
     const note = q.optionNotesKo?.[i] || (good ? q.explanationKo : '');
     return `<div class="ans ${good ? 'good' : picked ? 'bad' : 'other'} ${extra}"><span class="mark">${good ? '✓' : picked ? '✕' : ''}</span><div>
-      <b><span class="letter">${'ABCD'[i]}</span>${esc(q.options[i])}</b>${picked ? '<em>Your answer</em>' : ''}${note ? `<p>${esc(note)}</p>` : ''}</div></div>`;
+      <b><span class="letter">${'ABCDE'[i] || ''}</span>${esc(q.options[i])}</b>${picked ? '<em>Your answer</em>' : ''}${note ? `<p>${esc(note)}</p>` : ''}</div></div>`;
   };
   const main = [...new Set([mine, q.answerIndex].filter((i) => i !== undefined))];
-  const others = [0, 1, 2, 3].filter((i) => !main.includes(i));
+  const others = q.options.map((_, i) => i).filter((i) => !main.includes(i));
   return `<details class="rq ${ok ? 'ok' : 'no'}" open data-n="${n}"><summary><span class="num">${n}</span><span>${esc(q.question)}</span></summary>
     <div class="rbody">${main.map((i) => row(i)).join('')}${others.map((i) => row(i, 'hide')).join('')}
-    <button class="chip more">Show the other ${others.length} options ▾</button></div>
+    ${others.length ? `<button class="chip more">Show the other ${others.length} options ▾</button>` : ''}</div>
     <div class="rfoot"><button class="mini explain-btn">💡 Explain this to me</button>${mine === undefined ? '<span>답하지 않음</span>' : ''}</div>
-    <div class="why" hidden><p>${esc(q.explanationKo)}</p>${x.at ? `<blockquote>“${esc(q.evidence)}”</blockquote><button class="chip hear">▶ 근거 부분 듣기 (Recording ${x.at.si + 1})</button>` : ''}</div></details>`;
+    <div class="why" hidden><p>${esc(q.explanationKo)}</p>${x.at ? `<blockquote>“${esc(q.evidence)}”</blockquote><button class="chip hear">▶ 근거 부분 듣기 (Recording ${x.at.si + 1})</button>` : (run.skill === 'R' && q.evidence ? `<blockquote>“${esc(q.evidence)}”</blockquote><button class="chip show-ev">근거 문장 보기</button>` : '')}</div></details>`;
 }
 
 function bindDrop(item) {
@@ -501,6 +672,7 @@ function bindDrop(item) {
 }
 
 function result() {
+  if (run.skill === 'R') { resultReading(); return; }
   const part = run.part, key = `${lesson.date}:${part.part}`;
   const items = [], groups = [];
   let n = 0;
