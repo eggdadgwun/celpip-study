@@ -1,14 +1,11 @@
 name: Daily CELPIP Listening, Reading and Speaking
 on:
   schedule:
-    # Speaking은 4:26에 생성
-    - cron: '26 4 * * *'
-      timezone: 'America/Toronto'
-    # 오전 6시에 볼 수 있도록 5:30에 생성, 6:30에 빠진 음성 보충
-    - cron: '17 5 * * *'
-      timezone: 'America/Toronto'
-    - cron: '23 6 * * *'
-      timezone: 'America/Toronto'
+    # Speaking은 4:26 EST (UTC 09:26)에 생성
+    - cron: '26 9 * * *'
+    # 오전 6시에 볼 수 있도록 5:17 EST (UTC 10:17) 생성, 6:23 EST (UTC 11:23) 보충
+    - cron: '17 10 * * *'
+    - cron: '23 11 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -49,14 +46,14 @@ jobs:
         run: node scripts/generate-speaking.mjs
       - name: Generate today's lesson
         id: gen
-        if: github.event.schedule != '26 4 * * *'
+        if: github.event.schedule != '26 9 * * *'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate.mjs
       - name: Generate today's reading
         id: genr
-        if: github.event.schedule != '26 4 * * *'
+        if: github.event.schedule != '26 9 * * *'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
