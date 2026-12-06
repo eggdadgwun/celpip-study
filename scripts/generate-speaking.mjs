@@ -1,0 +1,268 @@
+// 매일 CELPIP Speaking Task 1~8 (문제 + 샘플 답안 + 그림)을 Gemini API로 생성한다.
+// 같은 날짜로 다시 실행하면 이미 만든 Task는 건너뛰고 빠진 것만 채운다.
+// 그림은 유료 이미지 모델 대신 텍스트 모델이 그리는 SVG를 쓴다. Task 3과 4는 같은 그림.
+import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
+import path from 'node:path';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import '../site/words.js';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+try { process.loadEnvFile(path.join(ROOT, '.env')); } catch {}
+
+const env = process.env;
+const KEY = env.GEMINI_API_KEY;
+const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta';
+const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.8-flash,gemini-3.5-flash-lite').split(',');
+const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
+const TZ = env.APP_TIMEZONE || 'America/Toronto';
+const LEVEL = env.TARGET_LEVEL || 'CELPIP level 7-9';
+const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
+const DATA = path.join(env.DATA_DIR || path.join(ROOT, 'site', 'data'), 'speaking');
+
+export const SPEAK_TASKS = [
+  { part: 1, name: 'Giving Advice', prep: 30, speak: 90,
+    brief: 'Someone the test-taker knows faces a decision or a new situation. Ask the test-taker to give them advice.' },
+  { part: 2, name: 'Talking about a Personal Experience', prep: 30, speak: 60,
+    brief: 'Ask the test-taker to talk about a past experience. Suggest two or three possibilities, then ask what happened and how they felt.' },
+  { part: 3, name: 'Describing a Scene', prep: 30, speak: 60, scene: 'shared' },
+  { part: 4, name: 'Making Predictions', prep: 30, speak: 60, scene: 'shared' },
+  { part: 5, name: 'Comparing and Persuading', prep: 60, speak: 60, choose: 60,
+    brief: 'The test-taker must choose between two options (for a purchase, venue, plan or service). Later a family member, friend or coworker prefers a third option, and the test-taker persuades that person that their own choice is better.' },
+  { part: 6, name: 'Dealing with a Difficult Situation', prep: 60, speak: 60,
+    brief: 'A dilemma involving two people. The test-taker chooses ONE of two people to talk to and explains the situation tactfully.' },
+  { part: 7, name: 'Expressing Opinions', prep: 30, speak: 90,
+    brief: 'A yes/no opinion question on an everyday social, school, work or community issue. Ask for the opinion with reasons and details.' },
+  { part: 8, name: 'Describing an Unusual Situation', prep: 30, speak: 60, scene: 'unusual',
+    brief: 'The test-taker sees one very unusual object and phones a specific person to describe it in detail, for a stated reason, ending with a request or question.' },
+];
+
+const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch { return d; } };
+const str = { type: 'STRING' };
+const arr = (items) => ({ type: 'ARRAY', items });
+const obj = (properties) => ({ type: 'OBJECT', properties, required: Object.keys(properties) });
+const option = obj({ title: str, icon: str, points: arr(str) });
+const base = {
+  title: str,
+  topic: { type: 'STRING', enum: TOPICS },
+  prompt: str,
+  samples: obj({ weak: str, normal: str, top: str }),
+  keywords: arr(obj({ phrase: str, meaningKo: str })),
+  tipsKo: arr(str),
+};
+const task = (extra = {}) => obj({ ...base, ...extra });
+
+function schemaOf(spec) {
+  if (spec.scene === 'shared') return obj({ sceneDescription: str, svg: str, describe: task(), predict: task() });
+  if (spec.scene === 'unusual') return task({ sceneDescription: str, svg: str });
+  if (spec.part === 5) return task({ options: arr(option), rival: option, followUp: str });
+  if (spec.part === 6) return task({ choices: arr(str) });
+  return task();
+}
+
+function prompt(spec, recent) {
+  const common = `You write original practice for the CELPIP-General Speaking test (Canadian English). Never copy official or published test content. Use fictional people, businesses and places.
+Target level: ${LEVEL}.
+title: a short English title, different from: ${recent.join('; ') || '(none)'}. topic: the closest category.
+samples: three spoken answers to the same prompt. weak is about CELPIP level 5, with simple language and a few natural learner mistakes. normal is about level 7-8. top is about level 10-11. Each must be speakable within the time limit (about 2 words per second). Plain text, paragraphs separated by \\n.
+keywords: 6-8 useful words or phrases that appear in the top sample, each with a short Korean meaning.
+tipsKo: 3 short Korean tips on how to organize an answer to this prompt.`;
+  const svgRules = `svg: ONE self-contained SVG drawing of the scene: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">. Flat colourful cartoon style. Draw a full background, then large, clearly separated people and objects made of basic shapes and paths, each recognizable without any labels. People have heads, bodies, arms, legs and faces, and poses that show the action. No text elements, scripts, styles, external links, images or foreignObject. Escape nothing as HTML entities. Keep it under 40000 characters.
+sceneDescription: an accurate English inventory of everything drawn and where it is (used to check the test-taker's answer).`;
+  if (spec.scene === 'shared') return `${common}
+Create one picture used for both Task 3 (Describing a Scene, 60 seconds) and Task 4 (Making Predictions, 60 seconds).
+The scene is a busy everyday Canadian place with 4 to 6 people doing different things, at least two of which are clearly about to cause something to happen.
+${svgRules}
+describe.prompt: ask the test-taker to describe what is happening to someone who cannot see the picture.
+predict.prompt: ask what will most probably happen next in this picture.
+Samples for each task must match the drawing.`;
+  const head = `${common}
+Create Task ${spec.part}: ${spec.name}. Preparation ${spec.prep} seconds, speaking ${spec.speak} seconds.
+${spec.brief}`;
+  if (spec.scene === 'unusual') return `${head}
+${svgRules}
+The unusual object must be large and central. prompt: the situation, who to call, and what to ask. Do not describe the object's appearance in the prompt.`;
+  if (spec.part === 5) return `${head}
+prompt: the situation and the instruction to choose one of two options. options: exactly 2, each with a title, one emoji in icon, and 4 short bullet points including a price or practical fact. rival: a third option in the same format, preferred by the other person. followUp: 1-2 sentences saying who prefers the third option and asking the test-taker to persuade them that the chosen option is better.
+Samples: assume the test-taker chose the first option.`;
+  if (spec.part === 6) return `${head}
+prompt: the dilemma only, without the choices. choices: exactly 2, each an instruction beginning "Talk to". Samples answer the first choice.`;
+  return `${head}\nprompt: the full instruction shown to the test-taker.`;
+}
+
+// 화면에서는 <img>로만 보여 주므로 스크립트는 실행되지 않지만, 깨진 그림과 외부 참조는 여기서 거른다.
+export function cleanSvg(raw) {
+  let s = String(raw || '').replace(/```(?:svg|xml)?/g, '').replace(/<\?xml[\s\S]*?\?>|<!--[\s\S]*?-->/g, '').trim();
+  const fail = (m) => { throw new Error(`svg: ${m}`); };
+  if (!s.startsWith('<svg') || !s.endsWith('</svg>')) fail('not an svg');
+  if (s.length > 80000) fail('too large');
+  if (/<(script|foreignObject|image|iframe|text|!DOCTYPE|!ENTITY)\b|\son\w+\s*=|(href|src)\s*=\s*["'](?!#)|url\(\s*["']?(?!#)|@import/i.test(s)) fail('forbidden content');
+  if (/&(?!(amp|lt|gt|quot|apos|#\d+|#x[\da-f]+);)/i.test(s)) fail('bad entity');
+  const open = s.slice(0, s.indexOf('>') + 1);
+  if (!/viewBox\s*=/.test(open)) fail('no viewBox');
+  if (!/xmlns\s*=/.test(open)) s = s.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+  const stack = [];
+  const rest = s.replace(/<(\/?)([A-Za-z][\w:.-]*)((?:\s+[\w:.-]+\s*=\s*(?:"[^"<]*"|'[^'<]*'))*)\s*(\/?)>/g, (_, close, name, __, self) => {
+    if (close) { if (stack.pop() !== name) fail(`unbalanced ${name}`); } else if (!self) stack.push(name);
+    return '';
+  });
+  if (stack.length || rest.includes('<')) fail('malformed');
+  if ((s.match(/<(rect|circle|ellipse|path|polygon|line|polyline)\b/g) || []).length < 15) fail('too simple');
+  return s;
+}
+
+function common(spec, raw) {
+  const fail = (m) => { throw new Error(`Task ${spec.part}: ${m}`); };
+  if (!raw?.title?.trim() || !raw.prompt?.trim()) fail('title/prompt');
+  if (!['weak', 'normal', 'top'].every((k) => raw.samples?.[k]?.trim())) fail('samples');
+  return {
+    part: spec.part, name: spec.name, title: raw.title, topic: TOPICS.includes(raw.topic) ? raw.topic : 'Other',
+    prep: spec.prep, speak: spec.speak, ...(spec.choose ? { choose: spec.choose } : {}),
+    prompt: raw.prompt, samples: raw.samples, keywords: (raw.keywords || []).slice(0, 10), tipsKo: (raw.tipsKo || []).slice(0, 5),
+  };
+}
+
+export function packTask(spec, raw) {
+  const p = common(spec, raw);
+  if (spec.part === 5) {
+    const ok = (o) => o?.title?.trim() && o.points?.length >= 2;
+    if (raw.options?.length !== 2 || !raw.options.every(ok) || !ok(raw.rival) || !raw.followUp?.trim()) throw new Error('Task 5: options');
+    return { ...p, options: raw.options, rival: raw.rival, followUp: raw.followUp };
+  }
+  if (spec.part === 6) {
+    if (raw.choices?.length !== 2 || raw.choices.some((c) => !c?.trim())) throw new Error('Task 6: choices');
+    return { ...p, choices: raw.choices };
+  }
+  if (spec.scene === 'unusual') {
+    if (!raw.sceneDescription?.trim()) throw new Error('Task 8: sceneDescription');
+    return { ...p, sceneDescription: raw.sceneDescription, svg: cleanSvg(raw.svg) };
+  }
+  return p;
+}
+
+export function packScene(raw) {
+  if (!raw?.sceneDescription?.trim()) throw new Error('Task 3/4: sceneDescription');
+  const svg = cleanSvg(raw.svg);
+  return [[3, raw.describe], [4, raw.predict]].map(([n, t]) => ({ ...common(SPEAK_TASKS[n - 1], t), sceneDescription: raw.sceneDescription, svg }));
+}
+
+async function callGemini(models, body) {
+  let last;
+  for (const model of models) {
+    for (let i = 0; i < 3; i++) {
+      let res;
+      try {
+        res = await fetch(`${API}/models/${model.trim()}:generateContent`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY },
+          body: JSON.stringify(body),
+          signal: AbortSignal.timeout(240000),
+        });
+      } catch (e) { last = e; await sleep(5000); continue; }
+      if (res.ok) return res.json();
+      const text = await res.text();
+      last = new Error(`${model} HTTP ${res.status}: ${text.slice(0, 300)}`);
+      console.warn(last.message);
+      if (res.status !== 429 && res.status < 500) break;
+      if (/PerDay/i.test(text)) break;
+      if (i < 2) await sleep(Number(env.RETRY_MS ?? 35000));
+    }
+  }
+  throw last;
+}
+
+const textOf = (res) => res.candidates[0].content.parts.map((x) => x.text || '').join('');
+
+async function write(spec, recent) {
+  let last;
+  for (let i = 0; i < 3; i++) {
+    const res = await callGemini(TEXT_MODELS, {
+      contents: [{ role: 'user', parts: [{ text: prompt(spec, recent) }] }],
+      generationConfig: { responseMimeType: 'application/json', responseSchema: schemaOf(spec) },
+    });
+    try {
+      const raw = JSON.parse(textOf(res));
+      return spec.scene === 'shared' ? packScene(raw) : [packTask(spec, raw)];
+    } catch (e) { last = e; console.warn(`Task ${spec.part} 재시도: ${e.message}`); }
+  }
+  throw last;
+}
+
+const DICT_SCHEMA = obj({ entries: arr(obj({ word: str, meanings: arr(str) })) });
+
+export function taskTexts(p) {
+  return [p.prompt, p.followUp, ...(p.choices || []), ...[...(p.options || []), p.rival].filter(Boolean).flatMap((o) => [o.title, ...o.points]), ...Object.values(p.samples)].filter(Boolean);
+}
+
+async function addGlossary(p, save) {
+  p.glossary ||= {};
+  const context = taskTexts(p).join('\n').slice(0, 6000);
+  const keys = [...new Set(taskTexts(p).flatMap(splitWords).map(wordKey).filter((w) => /[a-z]/.test(w)))];
+  for (let round = 0; round < 2; round++) {
+    const missing = keys.filter((w) => !Object.hasOwn(p.glossary, w));
+    if (!missing.length) break;
+    for (let i = 0; i < missing.length; i += 150) {
+      const batch = missing.slice(i, i + 150);
+      const res = await callGemini(DICT_MODELS, {
+        contents: [{ role: 'user', parts: [{ text: `You are an English-Korean dictionary for a Korean learner. For EVERY word in the list, give 1-3 short Korean meanings, with the meaning used in the context first. Return "word" exactly as listed. For names, say they are names in Korean.\n\nWords: ${JSON.stringify(batch)}\n\nContext:\n${context}` }] }],
+        generationConfig: { responseMimeType: 'application/json', responseSchema: DICT_SCHEMA },
+      });
+      for (const e of JSON.parse(textOf(res)).entries) {
+        const k = wordKey(e.word);
+        if (batch.includes(k) && e.meanings?.length) p.glossary[k] = e.meanings.slice(0, 3);
+      }
+      await save();
+    }
+  }
+}
+
+async function main() {
+  if (!KEY) { console.error('GEMINI_API_KEY 가 없습니다. .env 파일 또는 GitHub Secret에 설정하세요.'); process.exit(1); }
+  const date = env.LESSON_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
+  const dir = path.join(DATA, date);
+  await mkdir(dir, { recursive: true });
+  const file = path.join(dir, 'lesson.json');
+  const lesson = await readJson(file, { date, parts: [] });
+  const index = await readJson(path.join(DATA, 'index.json'), []);
+  const recent = index.flatMap((d) => (d.parts || []).map((p) => p.title)).slice(0, 60);
+  const save = () => writeFile(file, JSON.stringify(lesson, null, 1));
+  const errors = [];
+  const has = (n) => lesson.parts.some((p) => p.part === n);
+
+  for (const spec of SPEAK_TASKS) {
+    if (spec.part === 4) continue; // Task 3과 함께 만든다
+    if (has(spec.part) && (spec.part !== 3 || has(4))) continue;
+    const label = spec.part === 3 ? '3·4' : spec.part;
+    console.log(`[${date}] Speaking Task ${label} 작성 중...`);
+    try {
+      const made = await write(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
+      lesson.parts = [...lesson.parts.filter((p) => !made.some((m) => m.part === p.part)), ...made].sort((a, b) => a.part - b.part);
+      await save();
+    } catch (e) { errors.push(`Task ${label}: ${e.message}`); }
+  }
+  if (!lesson.parts.length) throw new Error(errors.join('\n'));
+
+  for (const p of lesson.parts) {
+    console.log(`[${date}] Speaking Task ${p.part} 단어 뜻 생성 중...`);
+    try { await addGlossary(p, save); } catch (e) { errors.push(`Task ${p.part} 단어 뜻: ${e.message}`); }
+  }
+
+  const days = (await readdir(DATA)).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse();
+  const next = [];
+  for (const d of days) {
+    const l = await readJson(path.join(DATA, d, 'lesson.json'));
+    if (!l?.parts?.length) continue;
+    if (next.length >= KEEP_LESSONS) { await rm(path.join(DATA, d), { recursive: true, force: true }); continue; }
+    next.push({ date: d, parts: l.parts.map((p) => ({ part: p.part, title: p.title, topic: p.topic || 'Other' })) });
+  }
+  const sample = index.find((d) => d.date === 'sample');
+  if (sample && !next.length) next.push(sample);
+  await writeFile(path.join(DATA, 'index.json'), JSON.stringify(next, null, 1));
+
+  console.log(`Speaking 완료: ${lesson.parts.length}/8 Task`);
+  if (errors.length) { console.warn('일부 실패:\n' + errors.join('\n')); if (lesson.parts.length < 8) process.exitCode = 1; }
+}
+
+const invoked = process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
+if (invoked) main().catch((e) => { console.error(e.message); process.exit(1); });

@@ -1,6 +1,9 @@
-name: Daily CELPIP Listening and Reading
+name: Daily CELPIP Listening, Reading and Speaking
 on:
   schedule:
+    # Speaking은 4:26에 생성
+    - cron: '26 4 * * *'
+      timezone: 'America/Toronto'
     # 오전 6시에 볼 수 있도록 5:30에 생성, 6:30에 빠진 음성 보충
     - cron: '17 5 * * *'
       timezone: 'America/Toronto'
@@ -38,14 +41,22 @@ jobs:
             git fetch --depth=1 origin data
             git archive FETCH_HEAD | tar -x -C site/data
           fi
+      - name: Generate today's speaking
+        id: gens
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/generate-speaking.mjs
       - name: Generate today's lesson
         id: gen
+        if: github.event.schedule != '26 4 * * *'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate.mjs
       - name: Generate today's reading
         id: genr
+        if: github.event.schedule != '26 4 * * *'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -67,5 +78,5 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
       - name: Report generation failure
-        if: steps.gen.outcome == 'failure' || steps.genr.outcome == 'failure'
+        if: steps.gens.outcome == 'failure' || steps.gen.outcome == 'failure' || steps.genr.outcome == 'failure'
         run: exit 1
