@@ -1,0 +1,91 @@
+{
+ "date": "sample",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Help with a Moving Day",
+   "topic": "Home",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "You are moving to a new apartment next month. Your friend Daniel has a pickup truck and has helped other friends move before.",
+   "samples": {
+    "weak": "Hi Daniel,\nI move to new apartment on Saturday, January 11. My old apartment is too small and rent is expensive. I want ask you to help me.\nCan you bring your truck? I have a sofa, a bed and many boxes. I need two person to carry the sofa. We start at 9 in the morning.\nI will buy you lunch and pizza after we finish. Please tell me if you can come. Thank you.\nMike",
+    "normal": "Hi Daniel,\nI hope you are doing well. I am writing because I am moving into a new apartment on Saturday, January 11. My current place has become too small, and the rent keeps going up, so I found a cheaper one closer to work.\nSince you have a pickup truck, I was wondering if you could help me. I need to move a sofa, a bed frame and about twenty boxes. If we start at 9:00 a.m., I think we can finish by lunchtime.\nTo thank you, I would like to treat you to lunch and pay for the gas. Please let me know if you are free.\nThanks a lot,\nMike",
+    "top": "Hi Daniel,\nHope your week is going well! I wanted to ask you a favour. I am moving into a new apartment on Saturday, January 11, because my current place has become cramped and the rent keeps creeping up. The new building is only ten minutes from my office, so it should make my commute much easier.\nSince you have a pickup truck, would you be able to give me a hand that morning? The big items are a sofa, a bed frame and a dresser, plus roughly twenty boxes. If we start at 9:00 a.m., we should be done before lunch. I will have a friend there for the heavy lifting, but the truck would save me from renting a van.\nTo say thanks, lunch is on me, and I will cover the gas as well. If you are free, just text me and I will send over the addresses. I really appreciate it!\nTake care,\nMike"
+   },
+   "keywords": [
+    {
+     "phrase": "give me a hand",
+     "meaningKo": "도와주다"
+    },
+    {
+     "phrase": "creeping up",
+     "meaningKo": "서서히 오르다"
+    },
+    {
+     "phrase": "cramped",
+     "meaningKo": "비좁은"
+    },
+    {
+     "phrase": "lunch is on me",
+     "meaningKo": "점심은 내가 살게"
+    }
+   ],
+   "tipsKo": [
+    "첫 문단에서 쓰는 이유와 요청을 바로 밝히세요.",
+    "요구 사항 세 가지를 문단 하나씩 나누어 쓰세요.",
+    "마지막에 감사와 맺음말을 한 줄로 쓰세요."
+   ],
+   "recipient": "friend Daniel",
+   "instructions": [
+    "Explain why you are moving and when you need help.",
+    "Describe what you will need him to do on that day.",
+    "Offer to do something in return for his help."
+   ]
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Library Opening Hours",
+   "topic": "Community",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "Your city library is surveying residents about its opening hours. The budget allows only one change, and the librarians would like to hear what library users prefer.",
+   "samples": {
+    "weak": "I choose Option A. Library open until 9 pm is good for me. I work until 5 so I can not go to library before. After work I can read books and use computer. Also students can study in the evening because house is noisy. Sunday also good but many people go to church or travel. So I think weekday evening is better. I hope library do this.",
+    "normal": "I prefer Option A, extending weekday hours until 9:00 p.m. Most people work or study during the day, so the library is already closed when they are finally free. If it stayed open in the evening, I could stop by after work to borrow books or use the computers.\nIn addition, many students need a quiet place to study after school, and their homes can be noisy. Sunday hours would be useful too, but families often have other plans that day. Another benefit is that the library already has staff and programs during the day, so adding a few evening hours would be easy to organize. Parents could bring their children after dinner for story time, and seniors could join the computer classes without worrying about transportation in the dark.\nFor these reasons, I believe longer weekday hours would help more people than a Sunday opening.",
+    "top": "I would strongly favour Option A, keeping the library open until 9:00 p.m. on weekdays. The main reason is access. Most residents work until five, so by the time they are free the doors are already closed. An evening schedule would let people borrow books, print documents or attend programs without rushing.\nFurthermore, students benefit the most. Many of them live in crowded apartments and need a quiet place to study after school, and an extra three hours on weekdays would give them that, five days a week. Opening on Sundays would certainly help some families, but it adds only one day, and many people reserve Sundays for family time or travel.\nFinally, the library already runs its programs and staffing during the week, so a few extra evening hours would be far easier to organize than a brand-new weekend shift. Parents could bring their children for story time after dinner, and seniors could join computer classes without travelling in the dark.\nOverall, longer weekday hours would serve a wider group of residents, which is why I support Option A."
+   },
+   "keywords": [
+    {
+     "phrase": "stop by",
+     "meaningKo": "잠깐 들르다"
+    },
+    {
+     "phrase": "favour",
+     "meaningKo": "찬성하다"
+    },
+    {
+     "phrase": "access",
+     "meaningKo": "이용 가능성"
+    },
+    {
+     "phrase": "reserve",
+     "meaningKo": "따로 잡아두다"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 선택을 밝히세요.",
+    "이유 두 개를 구체적인 예와 함께 쓰세요.",
+    "다른 선택지를 한 문장으로 인정한 뒤 결론을 쓰세요."
+   ],
+   "options": [
+    "The library should stay open until 9:00 p.m. on weekdays.",
+    "The library should open on Sundays from 10:00 a.m. to 4:00 p.m."
+   ]
+  }
+ ]
+}

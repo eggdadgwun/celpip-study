@@ -5,6 +5,7 @@
   "scripts": {
     "generate": "node scripts/generate.mjs",
     "generate:speaking": "node scripts/generate-speaking.mjs",
+    "generate:writing": "node scripts/generate-writing.mjs",
     "start": "node scripts/serve.mjs"
   }
 }

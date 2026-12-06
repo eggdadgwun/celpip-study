@@ -1,4 +1,4 @@
-# CELPIP Study — Listening · Reading · Speaking
+# CELPIP Study — Listening · Reading · Speaking · Writing
 
 매일 아침 Listening Part 1~6과 Reading Part 1~4를 Gemini API로 새로 만들고, 웹에서 풉니다. 토론토 시간 5:17에 생성하고 6:23에 빠진 Part를 보충해서, 아침 6시쯤 올라옵니다.
 
@@ -12,6 +12,17 @@
 - Task 3·4·8의 그림은 무료 텍스트 모델이 그리는 SVG이고, Task 5는 이모지 카드입니다. 그림이 어색할 수 있습니다.
 - 점수는 AI 추정치이며 공식 CELPIP 점수가 아닙니다.
 - 직접 생성: `npm run generate:speaking`
+
+## Writing
+매일 Task 1(이메일, 27분)과 Task 2(설문 응답, 26분)를 1문제씩 만듭니다. Speaking과 같은 4:26 EST 실행에서 함께 생성하고, 이후 실행에서 빠진 Task를 보충합니다.
+
+- 150~200단어를 직접 입력합니다. 글자 수와 남은 시간이 표시되고, 첫 글자를 입력하면 타이머가 시작됩니다. 시간이 끝나도 입력은 막히지 않습니다.
+- 쓰던 글은 자동으로 임시 저장됩니다.
+- **Score my answer**를 누르면 AI가 Coherence·Vocabulary·Readability·Fulfillment 점수(1~12), 고칠 점, 교정 표시, 한 단계 높은 답안을 만듭니다.
+- 분석에는 Speaking과 같은 **본인 Gemini API 키**(🔑 API 키)를 씁니다. 키는 그 브라우저에만 저장됩니다.
+- 답안과 점수는 사용하는 브라우저에만 저장됩니다(문제당 최근 20개, 전체 300개). 점수는 AI 추정치입니다.
+- Task 2의 샘플 답안은 모두 Option A를 고른 글입니다.
+- 직접 생성: `npm run generate:writing`
 
 ## Reading
 Reading은 Part마다 1개입니다.
@@ -42,7 +53,7 @@ Node 22 이상과 ffmpeg가 필요합니다.
     npm start               # http://localhost:8080
 
 ## 자동 생성 시간
-토론토 시간 4:26에 Speaking, 5:17에 Listening·Reading을 생성하고 6:23에 빠진 부분을 보충합니다. `.github/workflows/daily.yml`에서 바꿀 수 있습니다.
+EST 기준 4:26에 Speaking·Writing, 5:17에 Listening·Reading을 생성하고 6:23에 빠진 부분을 보충합니다. 예약 시각은 UTC(09:26, 10:17, 11:23)로 고정이라 서머타임(EDT)에는 한 시간 늦어집니다. `.github/workflows/daily.yml`에서 바꿀 수 있습니다.
 GitHub 예약 실행은 지연될 수 있고, 저장소 활동이 60일간 없으면 꺼질 수 있습니다.
 
 ## 대본 기능
@@ -58,7 +69,7 @@ GitHub 예약 실행은 지연될 수 있고, 저장소 활동이 60일간 없�
 Part를 끝내면 점수, Recording별 다시 듣기와 대본, 문제별 해설(선택지별 이유, 근거 부분 듣기)이 나옵니다. Retry와 Next question으로 이어서 풉니다.
 
 ## 탐색
-- 왼쪽 위 메뉴에서 Listening, Reading Part 또는 Speaking Task를 고르면 그동안 쌓인 문제가 번호순으로 나옵니다. (Writing은 준비 중)
+- 왼쪽 위 메뉴에서 Listening, Reading Part 또는 Speaking·Writing Task를 고르면 그동안 쌓인 문제가 번호순으로 나옵니다. 
 - Prev/Next question, 주제 필터, "안 푼 것만", 날짜별 보기를 쓸 수 있습니다.
 
 ## 알아둘 점

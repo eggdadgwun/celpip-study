@@ -190,3 +190,19 @@ dialog.key{border:0;border-radius:20px;padding:24px;width:min(460px,calc(100vw -
 dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;border:1px solid #ccc;border-radius:10px;font:inherit;margin-bottom:16px}
 @media(max-width:1150px){.stage.choose,.stage.prep,.stage.rec,.stage.beep,.stage.saving{position:fixed;left:8px;right:8px;bottom:8px;z-index:3;margin:0;padding:10px;box-shadow:0 8px 30px #0004}.stage p{margin:4px 0}.stage .count{font-size:32px}.stage .meter{margin-bottom:8px}.speak .right{padding-bottom:200px}}
 @media(min-width:801px) and (max-width:1150px){.stage.choose,.stage.prep,.stage.rec,.stage.beep,.stage.saving{left:338px}}
+/* Writing */
+.col.W{background:#fff7ed}
+.write .left{background:#f4f4f5}.write .right{background:#eff8f9}
+.situation{font-size:20px;line-height:1.7;margin:0 0 28px}
+.wins{padding-left:22px;font-size:19px;line-height:1.7;color:#374151}.wins li{margin-bottom:8px}
+.wopt{display:flex;gap:14px;align-items:flex-start;padding:12px 4px;font-size:18px;line-height:1.6;cursor:pointer}.wopt input{width:20px;height:20px;margin:5px 0 0;flex:none}
+.composer{margin-top:22px}
+.cbar{display:flex;gap:16px;align-items:center;padding:14px 20px;border-bottom:1px solid #e5e7eb}.cbar b{white-space:nowrap;color:#374151}
+.wbar{flex:1;height:8px;background:#eee;border-radius:8px;overflow:hidden}.wbar i{display:block;height:100%;width:0;background:#9ca3af;border-radius:8px}.wbar i.ok{background:#10b981}.wbar i.over{background:#f43f5e}
+#wtext{display:block;width:100%;min-height:380px;border:0;padding:20px;font:inherit;font-size:18px;line-height:1.7;resize:vertical;outline:none}
+.cfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;background:#fafafa;border-top:1px solid #e5e7eb}
+.timer.over b{color:#be123c}
+.tips{padding-left:20px;line-height:1.8;color:#374151}
+.write .chip small{color:#6b7280}
+.mine .text,.fb .text{white-space:pre-wrap}
+.sample p{margin:0 0 12px}
