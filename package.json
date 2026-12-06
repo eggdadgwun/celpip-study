@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "generate": "node scripts/generate.mjs",
+    "generate:speaking": "node scripts/generate-speaking.mjs",
     "start": "node scripts/serve.mjs"
   }
 }

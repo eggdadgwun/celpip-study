@@ -1,0 +1,47 @@
+[
+ {
+  "date": "sample",
+  "parts": [
+   {
+    "part": 1,
+    "title": "A New Gym Membership",
+    "topic": "Health"
+   },
+   {
+    "part": 2,
+    "title": "A Memorable Meal",
+    "topic": "Leisure"
+   },
+   {
+    "part": 3,
+    "title": "Sunny Afternoon in the Park",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "What Happens in the Park",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Choosing a Family Bicycle",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 6,
+    "title": "The Borrowed Camera",
+    "topic": "Home"
+   },
+   {
+    "part": 7,
+    "title": "Phones in the Classroom",
+    "topic": "Education"
+   },
+   {
+    "part": 8,
+    "title": "The Teapot House",
+    "topic": "Home"
+   }
+  ]
+ }
+]
