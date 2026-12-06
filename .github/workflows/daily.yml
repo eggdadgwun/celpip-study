@@ -1,7 +1,7 @@
-name: Daily CELPIP Listening, Reading and Speaking
+name: Daily CELPIP Listening, Reading, Speaking and Writing
 on:
   schedule:
-    # Speaking은 4:26 EST (UTC 09:26)에 생성
+    # Speaking과 Writing은 4:26 EST (UTC 09:26)에 생성
     - cron: '26 9 * * *'
     # 오전 6시에 볼 수 있도록 5:17 EST (UTC 10:17) 생성, 6:23 EST (UTC 11:23) 보충
     - cron: '17 10 * * *'
@@ -44,6 +44,12 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate-speaking.mjs
+      - name: Generate today's writing
+        id: genw
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/generate-writing.mjs
       - name: Generate today's lesson
         id: gen
         if: github.event.schedule != '26 9 * * *'
@@ -75,5 +81,5 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
       - name: Report generation failure
-        if: steps.gens.outcome == 'failure' || steps.gen.outcome == 'failure' || steps.genr.outcome == 'failure'
+        if: steps.gens.outcome == 'failure' || steps.genw.outcome == 'failure' || steps.gen.outcome == 'failure' || steps.genr.outcome == 'failure'
         run: exit 1

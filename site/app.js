@@ -5,7 +5,7 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
-let index = [], readingIndex = [], speakingIndex = [], lesson, readLesson, listenLesson, speakLesson, run, players = [], clock;
+let index = [], readingIndex = [], speakingIndex = [], writingIndex = [], lesson, readLesson, listenLesson, speakLesson, writeLesson, run, players = [], clock;
 let exam = store.get('exam', false);
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -14,18 +14,18 @@ const getJson = async (u) => { const r = await fetch(u, { cache: 'no-store' }); 
 const $ = (s) => app.querySelector(s);
 const $s = (s) => root.querySelector(s);
 
-function stop() { speakStop(); closePop(); players.forEach((p) => p.destroy()); players = []; clearInterval(clock); window.speechSynthesis?.cancel(); }
+function stop() { speakStop(); writeStop(); closePop(); players.forEach((p) => p.destroy()); players = []; clearInterval(clock); window.speechSynthesis?.cancel(); }
 
 const SKILLS = [
   { key: 'L', name: 'Listening', icon: '👂', parts: ['Problem Solving', 'Daily Life Conversation', 'Information', 'News Item', 'Discussion', 'Viewpoints'], ready: true },
   { key: 'R', name: 'Reading', icon: '📖', parts: ['Correspondence', 'Apply a Diagram', 'Information', 'Viewpoints'], ready: true },
-  { key: 'W', name: 'Writing', icon: '✏️', parts: ['Writing an Email', 'Survey Questions'] },
+  { key: 'W', name: 'Writing', icon: '✏️', parts: ['Writing an Email', 'Survey Questions'], ready: true },
   { key: 'S', name: 'Speaking', icon: '🎙️', parts: ['Giving Advice', 'Personal Experience', 'Describing a Scene', 'Making Predictions', 'Comparing and Persuading', 'Difficult Situation', 'Expressing Opinions', 'Unusual Situation'], ready: true },
 ];
 const nav = { skill: store.get('skill', 'L'), part: store.get('part', 1), date: null, topic: 'All topics', todo: false, menu: false };
-const catalogOf = (skill) => ({ R: readingIndex, S: speakingIndex }[skill] || index);
+const catalogOf = (skill) => ({ R: readingIndex, S: speakingIndex, W: writingIndex }[skill] || index);
 const catalog = () => catalogOf(nav.skill);
-const dataDir = (skill) => ({ R: 'data/reading', S: 'data/speaking' }[skill] || 'data');
+const dataDir = (skill) => ({ R: 'data/reading', S: 'data/speaking', W: 'data/writing' }[skill] || 'data');
 const skillName = (skill) => SKILLS.find((k) => k.key === skill).name;
 const scoreKey = (skill, date, part) => (skill === 'L' ? `${date}:${part}` : `${skill}:${date}:${part}`);
 const scoreOf = (date, part, skill = nav.skill) => store.get('scores', {})[scoreKey(skill, date, part)];
@@ -39,7 +39,7 @@ function toggleSide(on) { root.classList.toggle('side-open', on); }
 function drawPicker() {
   const skill = SKILLS.find((k) => k.key === nav.skill) || SKILLS[0];
   const q = $s('#picker');
-  q.innerHTML = `<button class="current" aria-expanded="${nav.menu}"><span class="ico ${skill.key}">${skill.icon}</span><span><small>${skill.name} · ${skill.key === 'S' ? 'Task' : 'Part'} ${nav.part}</small><b>${skill.parts[nav.part - 1] || ''}</b></span><i>${nav.menu ? '▴' : '▾'}</i></button>
+  q.innerHTML = `<button class="current" aria-expanded="${nav.menu}"><span class="ico ${skill.key}">${skill.icon}</span><span><small>${skill.name} · ${'SW'.includes(skill.key) ? 'Task' : 'Part'} ${nav.part}</small><b>${skill.parts[nav.part - 1] || ''}</b></span><i>${nav.menu ? '▴' : '▾'}</i></button>
   ${nav.menu ? `<div class="mega">${SKILLS.map((k) => `<div class="col ${k.key}"><h3><span class="ico ${k.key}">${k.icon}</span>${k.name}${k.ready ? '' : '<em>준비 중</em>'}</h3>
     ${k.parts.map((p, i) => `<button data-skill="${k.key}" data-p="${i + 1}" ${k.ready ? '' : 'disabled'} class="${k.ready && nav.skill === k.key && nav.part === i + 1 ? 'sel' : ''}"><span class="tag">${k.key}${i + 1}</span>${p}</button>`).join('')}</div>`).join('')}</div>` : ''}`;
   q.querySelector('.current').onclick = () => { nav.menu = !nav.menu; drawPicker(); };
@@ -92,16 +92,18 @@ async function loadLesson(skill, date) {
 }
 
 async function showDay(date, my) {
-  const [l, r, s] = await Promise.all([
+  const [l, r, s, w] = await Promise.all([
     listenLesson?.date === date ? listenLesson : loadLesson('L', date),
     readLesson?.date === date ? readLesson : loadLesson('R', date),
     speakLesson?.date === date ? speakLesson : loadLesson('S', date),
+    writeLesson?.date === date ? writeLesson : loadLesson('W', date),
   ]);
   if (my !== ticket) return;
   if (l) listenLesson = l;
   if (r) readLesson = r;
   if (s) speakLesson = s;
-  lesson = [listenLesson, readLesson, speakLesson].find((x) => x?.date === date) || null;
+  if (w) writeLesson = w;
+  lesson = [listenLesson, readLesson, speakLesson, writeLesson].find((x) => x?.date === date) || null;
   nav.date = null;
   if (!lesson) { app.innerHTML = '<div class="center">이 날짜의 문제가 없습니다.</div>'; return; }
   home();
@@ -110,16 +112,16 @@ async function showDay(date, my) {
 async function route() {
   const my = ++ticket;
   const [view, date] = location.hash.slice(1).split('/');
-  const m = /^([LRS])([1-8])$/.exec(view || '');
+  const m = /^([LRSW])([1-8])$/.exec(view || '');
   try {
-    if (!index.length && !readingIndex.length && !speakingIndex.length) throw new Error('empty');
+    if (!index.length && !readingIndex.length && !speakingIndex.length && !writingIndex.length) throw new Error('empty');
     if (m) {
       nav.skill = m[1]; nav.part = +m[2];
       if (nav.skill === 'R' && nav.part > 4) nav.part = 1;
       store.set('skill', nav.skill); store.set('part', nav.part);
     }
     if (view === 'vocab') {
-      if (!lesson) lesson = (await loadLesson('L', index[0]?.date)) || (await loadLesson('R', readingIndex[0]?.date)) || (await loadLesson('S', speakingIndex[0]?.date));
+      if (!lesson) lesson = (await loadLesson('L', index[0]?.date)) || (await loadLesson('R', readingIndex[0]?.date)) || (await loadLesson('S', speakingIndex[0]?.date)) || (await loadLesson('W', writingIndex[0]?.date));
       if (my !== ticket) return;
       nav.date = null; vocab(); drawNav(); return;
     }
@@ -134,7 +136,7 @@ async function route() {
     const loaded = await loadLesson(nav.skill, useDate);
     if (my !== ticket || !loaded) return;
     lesson = loaded;
-    if (nav.skill === 'R') readLesson = loaded; else if (nav.skill === 'S') speakLesson = loaded; else listenLesson = loaded;
+    if (nav.skill === 'R') readLesson = loaded; else if (nav.skill === 'S') speakLesson = loaded; else if (nav.skill === 'W') writeLesson = loaded; else listenLesson = loaded;
     if (known) {
       const target = lesson.parts.find((p) => p.part === nav.part);
       if (target) { nav.date = lesson.date; start(target); }
@@ -149,6 +151,7 @@ async function boot() {
     index = await getJson('data/index.json');
     try { readingIndex = await getJson('data/reading/index.json'); } catch { readingIndex = []; }
     try { speakingIndex = await getJson('data/speaking/index.json'); } catch { speakingIndex = []; }
+    try { writingIndex = await getJson('data/writing/index.json'); } catch { writingIndex = []; }
     await route();
   } catch { app.innerHTML = '<div class="center">문제를 불러오지 못했습니다. 생성 스크립트를 먼저 실행하세요.</div>'; }
 }
@@ -159,19 +162,21 @@ function home() {
   stop();
   run = null;
   const shown = lesson.date;
-  const dates = [...new Set([...index, ...readingIndex, ...speakingIndex].map((d) => d.date))]
+  const dates = [...new Set([...index, ...readingIndex, ...speakingIndex, ...writingIndex].map((d) => d.date))]
     .sort((a, b) => (a === 'sample') - (b === 'sample') || (a < b ? 1 : a > b ? -1 : 0));
   const lParts = listenLesson?.date === shown ? listenLesson.parts : [];
   const rParts = readLesson?.date === shown ? readLesson.parts : [];
   const sParts = speakLesson?.date === shown ? speakLesson.parts : [];
-  const count = (p) => (p.speak ? `말하기 ${p.speak}초` : `${p.items?.length || p.sections.reduce((n, x) => n + x.questions.length, 0)}문제`);
-  const block = (skill, parts) => parts.map((p) => `<button class="item" data-skill="${skill}" data-p="${p.part}"><span><b>${skill === 'S' ? 'Task' : 'Part'} ${p.part}. ${esc(p.title)}</b><small>${esc(p.name)} · ${count(p)}</small></span><span class="score">${scoreOf(shown, p.part, skill) ?? ''}</span></button>`).join('') || '<p class="empty">아직 없습니다.</p>';
-  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>CELPIP Study</h1><div class="sub">${esc(shown)} · Listening · Reading · Speaking</div></div></header><div class="bar"></div>
+  const wParts = writeLesson?.date === shown ? writeLesson.parts : [];
+  const count = (p) => (p.speak ? `말하기 ${p.speak}초` : p.situation ? `${p.minutes}분 · ${p.minWords}–${p.maxWords} 단어` : `${p.items?.length || p.sections.reduce((n, x) => n + x.questions.length, 0)}문제`);
+  const block = (skill, parts) => parts.map((p) => `<button class="item" data-skill="${skill}" data-p="${p.part}"><span><b>${'SW'.includes(skill) ? 'Task' : 'Part'} ${p.part}. ${esc(p.title)}</b><small>${esc(p.name)} · ${count(p)}</small></span><span class="score">${scoreOf(shown, p.part, skill) ?? ''}</span></button>`).join('') || '<p class="empty">아직 없습니다.</p>';
+  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>CELPIP Study</h1><div class="sub">${esc(shown)} · Listening · Reading · Speaking · Writing</div></div></header><div class="bar"></div>
   <div class="center"><div class="opts"><select id="date">${dates.map((d) => `<option ${d === shown ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select>
   <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (제한 시간, 듣기 1회·대본 숨김)</label></div>
   <h2 class="skillhead"><span class="ico L">👂</span> Listening</h2><div class="list">${block('L', lParts)}</div>
   <h2 class="skillhead"><span class="ico R">📖</span> Reading</h2><div class="list">${block('R', rParts)}</div>
-  <h2 class="skillhead"><span class="ico S">🎙️</span> Speaking</h2><div class="list">${block('S', sParts)}</div></div>`;
+  <h2 class="skillhead"><span class="ico S">🎙️</span> Speaking</h2><div class="list">${block('S', sParts)}</div>
+  <h2 class="skillhead"><span class="ico W">✏️</span> Writing</h2><div class="list">${block('W', wParts)}</div></div>`;
   $('.burger').onclick = () => toggleSide(true);
   $('#date').onchange = (e) => goto(`day/${e.target.value}`);
   $('#exam').onchange = (e) => { exam = e.target.checked; store.set('exam', exam); };
@@ -289,6 +294,7 @@ function resultReading() {
 
 function start(part) {
   if (nav.skill === 'S') { speakStart(part); return; }
+  if (nav.skill === 'W') { writeStart(part); return; }
   if (nav.skill === 'R') {
     run = { skill: 'R', part, steps: [{ type: 'read' }, { type: 'result' }], i: 0, total: part.items.length, answers: {} };
     render();
