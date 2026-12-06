@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2026-12-05",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Repairing a Broken Suitcase Handle",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 2,
+    "title": "Borrowing Camping Gear for Algonquin",
+    "topic": "Leisure"
+   },
+   {
+    "part": 3,
+    "title": "Joining the Community Kitchen Incubator Program",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Winter Sidewalk Clearing Pilot in Mapleton",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Revising Core Collaboration Hours",
+    "topic": "Work"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Wood-Burning Stoves in Northport",
+    "topic": "Health"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Community Centre Room Booking",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Neighborhood Garage Sale",
+    "topic": "Home"
+   },
+   {
+    "part": 3,
+    "title": "Inquiring About the Rain Barrel Rebate Program",
+    "topic": "Home"
+   },
+   {
+    "part": 4,
+    "title": "Blackwood Township's On-Demand Shuttle Pilot",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 5,
+    "title": "Upgrading the Inspection Fleet",
+    "topic": "Work"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Synthetic Turf in Oakridge",
+    "topic": "Community"
+   }
+  ]
+ }
+]
