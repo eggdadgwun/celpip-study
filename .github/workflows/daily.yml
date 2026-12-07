@@ -1,11 +1,5 @@
 name: Daily CELPIP Listening, Reading, Speaking and Writing
 on:
-  schedule:
-    # Speaking과 Writing은 4:26 EST (UTC 09:26)에 생성
-    - cron: '26 9 * * *'
-    # 오전 6시에 볼 수 있도록 5:17 EST (UTC 10:17) 생성, 6:23 EST (UTC 11:23) 보충
-    - cron: '17 10 * * *'
-    - cron: '23 11 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -52,14 +46,12 @@ jobs:
         run: node scripts/generate-writing.mjs
       - name: Generate today's lesson
         id: gen
-        if: github.event.schedule != '26 9 * * *'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate.mjs
       - name: Generate today's reading
         id: genr
-        if: github.event.schedule != '26 9 * * *'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
