@@ -1,7 +1,7 @@
 // Speaking: 준비·말하기 타이머, 녹음, 본인 Gemini 키로 AI 분석, 시도 기록.
 // app.js의 공용 함수(store, esc, wordify 등)를 실행 시점에 사용한다.
 const SP_API = 'https://generativelanguage.googleapis.com/v1beta';
-const SP_MODELS = ['gemini-3.8-flash', 'gemini-3.5-flash-lite'];
+const SP_MODELS = ['gemini-3.5-flash-lite'];
 const CRITERIA = [['coherence', 'Coherence'], ['vocabulary', 'Vocabulary'], ['listenability', 'Listenability'], ['fulfillment', 'Fulfillment']];
 const spBusy = new Set();
 let sp = null;

@@ -11,8 +11,8 @@ try { process.loadEnvFile(path.join(ROOT, '.env')); } catch {}
 const env = process.env;
 const KEY = env.GEMINI_API_KEY;
 const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta';
-const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.8-flash,gemini-3.5-flash-lite').split(',');
-const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
+const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite').split(',');
+const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 const LEVEL = env.TARGET_LEVEL || 'CELPIP level 7-9';
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
@@ -255,7 +255,7 @@ export function packPart(spec, raw) {
 async function callGemini(models, body) {
   let last;
   for (const model of models) {
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < 4; i++) {
       let res;
       try {
         res = await fetch(`${API}/models/${model.trim()}:generateContent`, {
@@ -271,7 +271,7 @@ async function callGemini(models, body) {
       console.warn(last.message);
       if (res.status !== 429 && res.status < 500) break;
       if (/PerDay/i.test(text)) break;
-      if (i < 2) await sleep(Number(env.RETRY_MS ?? 35000));
+      if (i < 3) await sleep(Number(env.RETRY_MS ?? 35000));
     }
   }
   throw last;
