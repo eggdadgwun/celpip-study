@@ -44,6 +44,7 @@ function writeAttempts(k, list) {
 
 // ---- 화면
 const svgUrl = (svg) => `data:image/svg+xml;charset=utf-8,${encodeURIComponent(/<svg[^>]*\swidth=/.test(svg) ? svg : svg.replace('<svg', '<svg width="800" height="600"'))}`;
+const sceneImgUrl = (img, date) => (/^(https?:|data:|blob:)/.test(img) ? img : `data/speaking/${date}/${img}`);
 const paras = (t) => String(t).split(/\n+/).filter(Boolean).map((x) => `<p>${wordify(x)}</p>`).join('');
 const optionCard = (o, label, i) => `<${i === undefined ? 'div' : 'button'} class="sopt" ${i === undefined ? '' : `data-pick="${i}"`}>${o.img ? `<img class="oimg" alt="" src="${esc(o.img)}">` : `<span class="emo">${esc(o.icon || '•')}</span>`}<small>${esc(label)}</small><b>${esc(o.title)}</b><ul>${o.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></${i === undefined ? 'div' : 'button'}>`;
 
@@ -85,8 +86,8 @@ function drawTask() {
   const p = sp.part, box = $('#task');
   const comparing = p.options && sp.pick !== null && sp.phase !== 'choose';
   let extra = '';
-  if (p.svg) extra = `<img class="scene" alt="Scene picture" src="${esc(svgUrl(p.svg))}">`;
-  else if (p.image) extra = `<img class="scene" alt="Scene picture" src="${esc(p.image)}">`;
+  if (p.image) extra = `<img class="scene" alt="Scene picture" src="${esc(sceneImgUrl(p.image, sp.date))}">`;
+  else if (p.svg) extra = `<img class="scene" alt="Scene picture" src="${esc(svgUrl(p.svg))}">`;
   if (p.options) {
     extra = comparing
       ? `<p class="prompt">${wordify(p.followUp)}</p><div class="sopts">${optionCard(p.options[sp.pick], 'Your choice')}${optionCard(p.rival, 'The other idea')}</div>`
@@ -357,6 +358,15 @@ function scenePng(svg) {
   });
 }
 
+async function sceneImageBase64(img, date) {
+  if (img.startsWith('data:')) return img.split(',')[1] || null;
+  try {
+    const res = await fetch(sceneImgUrl(img, date));
+    if (!res.ok) return null;
+    return await toBase64(await res.blob());
+  } catch { return null; }
+}
+
 const sStr = { type: 'STRING' }, sInt = { type: 'INTEGER' };
 const sObj = (p) => ({ type: 'OBJECT', properties: p, required: Object.keys(p) });
 const FEEDBACK_SCHEMA = sObj({
@@ -416,7 +426,7 @@ async function analyze(id) {
     let audio;
     try { audio = await toWav(blob); } catch { throw new Error('녹음 파일을 변환하지 못했습니다.'); }
     if (audio.peak < 0.01) throw new Error('소리가 거의 녹음되지 않았습니다. 마이크를 확인하고 다시 녹음하세요.');
-    const png = p.image ? p.image.split(',')[1] : p.svg ? await scenePng(p.svg) : null;
+    const png = p.image ? await sceneImageBase64(p.image, s.date) : p.svg ? await scenePng(p.svg) : null;
     const r = await gemini({
       contents: [{ role: 'user', parts: [{ text: gradingPrompt(p, a) }, ...(png ? [{ inlineData: { mimeType: p.image ? 'image/jpeg' : 'image/png', data: png } }] : []), { inlineData: { mimeType: 'audio/wav', data: await toBase64(audio.wav) } }] }],
       generationConfig: { responseMimeType: 'application/json', responseSchema: FEEDBACK_SCHEMA },
