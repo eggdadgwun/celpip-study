@@ -18,7 +18,7 @@ const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite').split(',');
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite').split(',');
 const TTS_MODELS = (env.TTS_MODELS || 'gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
-const LEVEL = env.TARGET_LEVEL || 'CELPIP level 7-9';
+const LEVEL = env.TARGET_LEVEL || 'CELPIP level 10-12';
 // 최근 50일치만 보관 (Part마다 최대 50개). 넘치면 가장 오래된 것부터 삭제
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const TTS_GAP = Number(env.TTS_GAP_MS ?? 21000); // 무료 등급 분당 요청 제한 대비
