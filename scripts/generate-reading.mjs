@@ -105,46 +105,49 @@ function dayKind(date) {
 
 function prompt(spec, recent, date) {
   const avoid = recent.join('; ') || '(none)';
-  const common = `You write original practice for the CELPIP-General Reading test (Canadian English). Never copy official, published, or previously seen test content. Use fictional people, businesses and places.
-Difficulty: ${LEVEL}. Write so a strong intermediate reader can finish, with a few harder inference items.
+  const common = `You write authentic, challenging practice for the CELPIP-General Reading test (Canadian English). Never copy official, published, or previously seen test content. Use fictional people, businesses and places.
+Difficulty: ${LEVEL} (real exam upper-band difficulty, CLB 10-12). Use natural, sophisticated Canadian English with nuanced vocabulary, idiomatic expressions, and complex sentence structures.
+CRITICAL QUESTION DESIGN RULES:
+1. Heavy Paraphrasing: NEVER copy key content words from the passage directly into the correct option. Express the correct answer using synonyms, conceptual rephrasing, or logical inference.
+2. Plausible Distractors: Do NOT write obviously absurd wrong options. At least 2 wrong options per question must reuse real words or details from the passage, but subtly distort the subject, tense, condition, cause-and-effect, or scope (too extreme, reversed, or true for a different person/time).
+3. Every question has exactly 4 options and one unambiguously correct answer (answerIndex 0-3) unless stated otherwise. Options in one question must be distinct and similar in length and grammar.
 topic: the closest category. title: a short English title, different from: ${avoid}.
-Every question has exactly 4 options and one correct answer (answerIndex 0-3) unless stated otherwise.
 explanationKo: 1-2 Korean sentences. Quote the key English phrase. Do not call options A/B/C/D.
 optionNotesKo: one Korean sentence per option, same order as options, saying why it is right or wrong.
-evidence: a short phrase copied EXACTLY from the passage (same words, same order). It must prove the answer.
-Options in one question must be distinct and similar in length and grammar.`;
+evidence: a short phrase copied EXACTLY from the passage (same words, same order). It must prove the answer.`;
   if (spec.layout === 'correspondence') return `${common}
 Create Part 1, Reading Correspondence.
 ${spec.brief}
-paragraphs: 4 to 6 paragraphs, together 260-380 words, the email or letter itself. Include names, dates, amounts and a clear request or problem.
-questions: exactly 6. Each "question" is an INCOMPLETE statement the option finishes, with no question mark and no blank symbol. Example stem: "Nora is writing mainly to".
-reply: the other person's answer, 90-140 words, with the markers {7} {8} {9} {10} {11} each used once, written exactly like {7} with no spaces inside the braces. A marker stands where a short phrase (1-8 words) is missing. The reply must read naturally once the correct phrases are inserted.
-blanks: exactly 5, in order for markers 7 through 11. Each blank is answered from facts in the original message, not from new information. "question" is the reply sentence with ______ where the marker was.`;
+paragraphs: 4 to 6 paragraphs, together 300-420 words, the email or letter itself. Include specific names, dates, amounts, subtle tone/attitude, and an underlying request or problem.
+questions: exactly 6. Each "question" is an INCOMPLETE statement the option finishes, with no question mark and no blank symbol. Example stem: "Nora is writing mainly to". At least 3 of the 6 questions must test inference, writer's tone/attitude, or implied relationship rather than simple surface facts.
+reply: the other person's answer, 100-150 words, with the markers {7} {8} {9} {10} {11} each used once, written exactly like {7} with no spaces inside the braces. A marker stands where a short phrase (1-8 words) is missing. The reply must read naturally once the correct phrases are inserted.
+blanks: exactly 5, in order for markers 7 through 11. Each blank must require synthesizing or inferring from the original message (not simple word-matching). "question" is the reply sentence with ______ where the marker was.`;
   if (spec.layout === 'diagram') {
     const kind = dayKind(date);
     return `${common}
 Create Part 2, Reading to Apply a Diagram.
 Diagram type for today: ${kind.hint}
-blocks: exactly 4. Each has a short title and 4 to 7 short lines (price, time, rule, address or contact). note: one fine-print warning.
-email: 120-180 words from one person to another, with markers {1} {2} {3} {4} {5} each once, written exactly like {1} with no spaces inside the braces. Every marker must be answerable ONLY from a specific fact in the diagram (a name, price, time or rule). Do not repeat that fact in the email except through the marker.
+blocks: exactly 4. Each has a short title and 5 to 7 dense lines (prices, overlapping hours, conditional discounts, restrictions, exceptions, or locations). note: one important fine-print exception or condition that affects at least one question.
+email: 130-190 words from one person to another, with markers {1} {2} {3} {4} {5} each once, written exactly like {1} with no spaces inside the braces. Every marker must be answerable ONLY by carefully cross-referencing the email's constraints with specific facts/conditions in the diagram. Do not repeat that fact in the email except through the marker.
 blanks: exactly 5, for markers 1 through 5. "question" shows the email sentence with ______.
-questions: exactly 3 direct questions (with a question mark) about the writer's purpose or a fact that links the email to the diagram.`;
+questions: exactly 3 direct questions (with a question mark) requiring inference about the writer's purpose, tone, or a non-obvious link between the email and the diagram's restrictions/fine print.`;
   }
   if (spec.layout === 'information') return `${common}
 Create Part 3, Reading for Information.
 ${spec.brief}
-paragraphs: exactly 4, labels A, B, C, D in that order. Together 380-520 words. One continuous factual account (an event, a service, or a process). Do not mention that this is a test.
+paragraphs: exactly 4, labels A, B, C, D in that order. Together 450-580 words. One continuous, information-dense factual account (an event, policy, scientific/historical topic, or community initiative) written in educated journalistic Canadian English. Do not mention that this is a test.
 statements: exactly 9. "question" is a statement, not a question. answer is the paragraph letter, or E when that idea is not stated anywhere.
-Use each of A, B, C and D at least once, and use E at least twice. Paraphrase; do not copy a whole sentence into the statement.
+Use each of A, B, C and D at least once, and use E at least twice.
+Heavily paraphrase every statement using different vocabulary and sentence structure so keyword-scanning fails. For E (not given) statements, create clever traps that mention real entities or concepts from the passage but assert a comparison, cause, or detail that is never actually stated.
 optionNotesKo: exactly 5 notes, in order A, B, C, D, E.
 evidence: an EXACT quote from the matching paragraph. For E, use an empty string.
 Do not produce answerIndex.`;
   return `${common}
 Create Part 4, Reading for Viewpoints.
 ${spec.brief}
-paragraphs: 4 to 6 paragraphs, together 420-560 words. Name the two speakers and give each a distinct position with reasons. No personal attack.
-questions: exactly 5 direct questions about the article (main idea, one person's view, a point of disagreement, tone or inference).
-comment: 110-160 words, a third person's comment, with markers {6} {7} {8} {9} {10} each once, written exactly like {6} with no spaces inside the braces. Each marker is a short phrase (1-10 words) inferred from the article.
+paragraphs: 4 to 6 paragraphs, together 480-620 words. Write in an editorial/column style with nuanced Canadian English. Name the two speakers and give each a sophisticated, well-reasoned position including subtle concessions or trade-offs. No personal attack.
+questions: exactly 5 direct questions about the article testing subtle points of disagreement, underlying assumptions, tone/attitude, or how one speaker would likely respond to the other's argument.
+comment: 120-170 words, a third person's nuanced comment, with markers {6} {7} {8} {9} {10} each once, written exactly like {6} with no spaces inside the braces. Each marker is a short phrase (1-10 words) requiring careful inference and paraphrasing from the article.
 blanks: exactly 5, for markers 6 through 10. "question" shows the comment sentence with ______.
 evidence for every item must be copied from the article, not from the comment.`;
 }
