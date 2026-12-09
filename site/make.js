@@ -28,13 +28,22 @@ async function mkOp(stores, mode, fn) {
 }
 const mkReq = (r) => new Promise((ok, no) => { r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
 const isCustom = (date) => String(date || '').startsWith('my-');
-const entryOf = (it) => ({ date: it.date, custom: true, created: it.created, parts: [{ part: it.lesson.part, title: it.lesson.title, name: it.lesson.name, topic: it.lesson.topic }] });
+const metaOf = (it) => ({ id: it.id, skill: it.skill, created: it.created, part: it.lesson.part, title: it.lesson.title, name: it.lesson.name, topic: it.lesson.topic, n: it.lesson.sections?.length || 0 });
+let remoteIdx = [], localItems = [];
+const entryOf = (x, local, remote) => ({ date: `my-${x.id}`, id: x.id, skill: x.skill, local, remote, created: x.created, n: x.n || 0, parts: [{ part: x.part, title: x.title, name: x.name, topic: x.topic }] });
+const customEntry = (date) => Object.values(customIdx).flat().find((e) => e.date === date);
+const customTag = (date) => (customEntry(date)?.local === false ? 'GEN' : 'MY');
 
-async function mergeCustom() {
-  try {
-    const items = await mkOp(['items'], 'readonly', (s) => mkReq(s.getAll()));
-    for (const k of Object.keys(customIdx)) customIdx[k] = items.filter((x) => x.skill === k).sort((a, b) => b.created - a.created).map(entryOf);
-  } catch { /* IndexedDB를 못 쓰면 내 문제 없이 진행 */ }
+async function mergeCustom(withRemote = true) {
+  try { localItems = await mkOp(['items'], 'readonly', (s) => mkReq(s.getAll())); } catch { localItems = []; }
+  if (withRemote) {
+    try { const r = await fetch('data/custom/index.json', { cache: 'no-store' }); remoteIdx = r.ok ? await r.json() : []; } catch { remoteIdx = []; }
+    if (!Array.isArray(remoteIdx)) remoteIdx = [];
+  }
+  const all = new Map();
+  for (const r of remoteIdx) all.set(r.id, entryOf(r, false, true));
+  for (const it of localItems) all.set(it.id, entryOf(metaOf(it), true, remoteIdx.some((r) => r.id === it.id)));
+  for (const k of Object.keys(customIdx)) customIdx[k] = [...all.values()].filter((e) => e.skill === k).sort((a, b) => b.created - a.created);
 }
 async function saveCustom(skill, part, lesson, audio) {
   const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
@@ -44,18 +53,26 @@ async function saveCustom(skill, part, lesson, audio) {
     items.put(item);
     (audio || []).forEach((b, i) => { if (b) au.put(b, `${id}:${i}`); });
   });
-  await mergeCustom();
+  await mergeCustom(false);
   return date;
 }
 async function loadCustom(skill, date) {
-  const it = await mkOp(['items'], 'readonly', (s) => mkReq(s.get(date.slice(3))));
-  if (!it) return null;
-  const part = structuredClone(it.lesson);
-  if (skill === 'L') {
-    for (const [i, s] of part.sections.entries()) {
-      const blob = await mkOp(['audio'], 'readonly', (a) => mkReq(a.get(`${it.id}:${i}`)));
-      s.audio = blob ? URL.createObjectURL(blob) : null;
+  const id = date.slice(3);
+  const it = await mkOp(['items'], 'readonly', (s) => mkReq(s.get(id)));
+  let part;
+  if (it) {
+    part = structuredClone(it.lesson);
+    if (skill === 'L') {
+      for (const [i, s] of part.sections.entries()) {
+        const blob = await mkOp(['audio'], 'readonly', (a) => mkReq(a.get(`${id}:${i}`)));
+        s.audio = blob ? URL.createObjectURL(blob) : null;
+      }
     }
+  } else {
+    const r = await fetch(`data/custom/${id}/lesson.json`, { cache: 'no-store' });
+    if (!r.ok) return null;
+    part = await r.json();
+    if (skill === 'L') part.sections.forEach((s, i) => { s.audio = `data/custom/${id}/s${i}.wav`; });
   }
   return { date, custom: true, parts: [part] };
 }
@@ -66,12 +83,13 @@ async function deleteCustom(date) {
     const keys = await mkReq(au.getAllKeys());
     keys.filter((k) => String(k).startsWith(`${id}:`)).forEach((k) => au.delete(k));
   });
+  const remote = remoteIdx.some((r) => r.id === id);
   const sc = store.get('scores', {}), an = store.get('answers', {});
-  for (const o of [sc, an]) for (const k of Object.keys(o)) if (k.includes(date)) delete o[k];
+  if (!remote) for (const o of [sc, an]) for (const k of Object.keys(o)) if (k.includes(date)) delete o[k];
   store.set('scores', sc); store.set('answers', an);
-  await mergeCustom();
+  await mergeCustom(false);
 }
-const audioSrc = (date, name) => (!name ? null : /^blob:/.test(name) ? name : `data/${date}/${name}`);
+const audioSrc = (date, name) => (!name ? null : /^(blob:|data\/)/.test(name) ? name : `data/${date}/${name}`);
 
 // ---- Gemini 호출
 async function mkCall(models, body, timeout = 240000) {
@@ -141,11 +159,11 @@ function pcmOf(buf) {
   for (let i = 0; i < n; i++) f[i] = v.getInt16(i * 2, true) / 32768;
   return f;
 }
-function wavOf(f) {
+function wavOf(f, sr = SR) {
   const v = new DataView(new ArrayBuffer(44 + f.length * 2));
   const t = (at, s) => [...s].forEach((c, i) => v.setUint8(at + i, c.charCodeAt(0)));
   t(0, 'RIFF'); v.setUint32(4, 36 + f.length * 2, true); t(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
-  v.setUint32(24, SR, true); v.setUint32(28, SR * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); t(36, 'data'); v.setUint32(40, f.length * 2, true);
+  v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); t(36, 'data'); v.setUint32(40, f.length * 2, true);
   for (let i = 0; i < f.length; i++) v.setInt16(44 + i * 2, Math.max(-1, Math.min(1, f[i])) * 32767, true);
   return new Blob([v], { type: 'audio/wav' });
 }
@@ -233,6 +251,97 @@ async function makeOne(skill, part, mat, note) {
   return saveCustom(skill, part, packed, audio);
 }
 
+// ---- 서버에 올리기 (GitHub data 브랜치에 커밋 → 배포 실행)
+// 공개 문제는 data 브랜치에 있다(매일 생성 때 site/data로 복원). 사용자 문제는 그 안의 custom/ 폴더에 둔다.
+const GH_BRANCH = 'data';
+const ghRepo = () => store.get('ghRepo', '') || (/^([^.]+)\.github\.io$/.test(location.hostname) ? `${RegExp.$1}/${location.pathname.split('/')[1] || ''}` : '');
+async function gh(path, opt = {}) {
+  const res = await fetch(`https://api.github.com/repos/${ghRepo()}/${path}`, { ...opt, headers: { Authorization: `Bearer ${store.get('ghToken', '')}`, Accept: opt.raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opt.body ? { 'content-type': 'application/json' } : {}) }, body: opt.body ? JSON.stringify(opt.body) : undefined });
+  if (res.status === 401) throw new Error('GitHub 토큰이 올바르지 않거나 만료되었습니다. 🔑 GitHub에서 다시 입력하세요.');
+  if (res.status === 403 || res.status === 404) { if (opt.soft404 && res.status === 404) return null; throw new Error(`GitHub에서 거절했습니다 (HTTP ${res.status}). 저장소 이름과 토큰 권한(Contents, Actions 쓰기)을 확인하세요.`); }
+  if (!res.ok) throw new Error(`GitHub 요청 실패 (HTTP ${res.status}).`);
+  return opt.raw ? res.text() : res.status === 204 ? {} : res.json();
+}
+function askGh(then) {
+  document.querySelector('dialog.key')?.remove();
+  const d = document.createElement('dialog');
+  d.className = 'key';
+  d.innerHTML = `<form method="dialog"><h3>GitHub 연결 (서버에 올리기)</h3><p>만든 문제를 이 사이트의 저장소(<code>data</code> 브랜치)에 올려 모든 기기·방문자가 볼 수 있게 합니다. 본인 저장소 한 곳에만 쓰기 권한을 준 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained 토큰</a>(Contents: Read and write, Actions: Read and write)을 입력하세요. 토큰은 이 브라우저에만 저장됩니다. 공용 컴퓨터에서는 쓰지 마세요. 올린 문제는 공개됩니다.</p>
+    <input id="ghr" type="text" autocomplete="off" placeholder="owner/repo" aria-label="repository"><input id="ght" type="password" autocomplete="off" placeholder="github_pat_..." aria-label="GitHub token">
+    <div class="tabs"><button class="btn primary" value="save">저장</button><button class="btn" value="cancel">닫기</button><button class="mini" value="forget">토큰 삭제</button></div></form>`;
+  document.body.append(d);
+  d.querySelector('#ghr').value = ghRepo(); d.querySelector('#ght').value = store.get('ghToken', '');
+  d.onclose = () => {
+    if (d.returnValue === 'forget') store.set('ghToken', '');
+    if (d.returnValue === 'save') { const r = d.querySelector('#ghr').value.trim(), t = d.querySelector('#ght').value.trim(); if (/^[\w.-]+\/[\w.-]+$/.test(r)) store.set('ghRepo', r); store.set('ghToken', t); if (t && ghRepo()) then?.(); }
+    d.remove();
+  };
+  d.showModal();
+}
+const ghReady = (then) => { if (store.get('ghToken', '') && ghRepo()) return true; askGh(then); return false; };
+const utf8b64 = (s) => b64(new TextEncoder().encode(s));
+// 서버 용량을 아끼려고 올릴 때는 16kHz로 낮춘다. (24kHz 대비 1/3 작음)
+async function lowWav(blob) {
+  const f = pcmOf(await blob.arrayBuffer()), k = 16000 / SR, n = Math.floor(f.length * k), o = new Float32Array(n);
+  for (let i = 0; i < n; i++) { const x = i / k, a = Math.floor(x), t = x - a; o[i] = f[a] * (1 - t) + (f[a + 1] ?? f[a]) * t; }
+  return wavOf(o, 16000);
+}
+async function commitFiles(files, message, note) {
+  note('서버 상태 확인 중');
+  const ref = await gh(`git/ref/heads/${GH_BRANCH}`, { soft404: true });
+  let baseTree = null, parent = null;
+  if (ref) { parent = ref.object.sha; baseTree = (await gh(`git/commits/${parent}`)).tree.sha; }
+  const idxText = ref ? await gh(`contents/custom/index.json?ref=${GH_BRANCH}`, { raw: true, soft404: true }) : null;
+  let index; try { index = JSON.parse(idxText || '[]'); } catch { index = []; }
+  const tree = [];
+  let done = 0;
+  const plan = files(index);
+  for (const f of plan.entries) {
+    note(`올리는 중 ${++done}/${plan.entries.length}`);
+    if (f.remove) tree.push({ path: f.path, mode: '100644', type: 'blob', sha: null });
+    else tree.push({ path: f.path, mode: '100644', type: 'blob', sha: (await gh('git/blobs', { method: 'POST', body: { content: f.base64, encoding: 'base64' } })).sha });
+  }
+  tree.push({ path: 'custom/index.json', mode: '100644', type: 'blob', sha: (await gh('git/blobs', { method: 'POST', body: { content: utf8b64(JSON.stringify(plan.index)), encoding: 'base64' } })).sha });
+  note('커밋 만드는 중');
+  const t = await gh('git/trees', { method: 'POST', body: { ...(baseTree ? { base_tree: baseTree } : {}), tree } });
+  const c = await gh('git/commits', { method: 'POST', body: { message, tree: t.sha, parents: parent ? [parent] : [] } });
+  if (ref) await gh(`git/refs/heads/${GH_BRANCH}`, { method: 'PATCH', body: { sha: c.sha } });
+  else await gh('git/refs', { method: 'POST', body: { ref: `refs/heads/${GH_BRANCH}`, sha: c.sha } });
+  remoteIdx = plan.index;
+  let deployed = true;
+  note('사이트 배포 요청 중');
+  try { await gh('actions/workflows/deploy-site.yml/dispatches', { method: 'POST', body: { ref: 'main' } }); } catch { deployed = false; }
+  return deployed;
+}
+async function publishCustom(date, note) {
+  const id = date.slice(3);
+  const it = await mkOp(['items'], 'readonly', (s) => mkReq(s.get(id)));
+  if (!it) throw new Error('이 브라우저에 원본이 없습니다.');
+  const lesson = structuredClone(it.lesson), entries = [];
+  if (it.skill === 'L') {
+    for (const [i, s] of lesson.sections.entries()) {
+      const blob = await mkOp(['audio'], 'readonly', (a) => mkReq(a.get(`${id}:${i}`)));
+      if (!blob) throw new Error(`Section ${i + 1} 음성이 없습니다.`);
+      note(`음성 변환 중 ${i + 1}/${lesson.sections.length}`);
+      entries.push({ path: `custom/${id}/s${i}.wav`, base64: b64(new Uint8Array(await (await lowWav(blob)).arrayBuffer())) });
+      s.audio = null;
+    }
+  }
+  entries.push({ path: `custom/${id}/lesson.json`, base64: utf8b64(JSON.stringify(lesson)) });
+  const deployed = await commitFiles((index) => ({ entries, index: [metaOf(it), ...index.filter((x) => x.id !== id)] }), `custom: add ${it.skill}${lesson.part} ${id}`, note);
+  await mergeCustom(false);
+  return deployed;
+}
+async function unpublishCustom(date, note) {
+  const id = date.slice(3), meta = remoteIdx.find((r) => r.id === id);
+  const deployed = await commitFiles((index) => {
+    const m = index.find((x) => x.id === id) || meta || {};
+    return { entries: [{ path: `custom/${id}/lesson.json`, remove: true }, ...[...Array(m.n || 0)].map((_, i) => ({ path: `custom/${id}/s${i}.wav`, remove: true }))], index: index.filter((x) => x.id !== id) };
+  }, `custom: remove ${id}`, note);
+  await mergeCustom(false);
+  return deployed;
+}
+
 // ---- 화면
 const mkRole = () => Kit.imageRole(mkState.skill, mkState.part);
 const mkHelp = () => ({
@@ -246,7 +355,7 @@ function genView() {
   const s = mkState, skill = SKILLS.find((k) => k.key === s.skill), unit = 'SW'.includes(s.skill) ? 'Task' : 'Part';
   const mine = customIdx[s.skill].filter((d) => d.parts[0].part === s.part);
   const needImg = mkRole() === 'scene';
-  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>✨ Generation</h1><div class="sub">${skill.name} · ${unit} ${s.part} · ${esc(skill.parts[s.part - 1])}</div></div><button class="btn" id="key">🔑 API 키</button></header><div class="bar"></div>
+  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>✨ Generation</h1><div class="sub">${skill.name} · ${unit} ${s.part} · ${esc(skill.parts[s.part - 1])}</div></div><button class="btn" id="ghkey">☁ GitHub</button><button class="btn" id="key">🔑 API 키</button></header><div class="bar"></div>
   <div class="center gen"><p class="hint">${mkHelp()}<br>만든 문제는 <b>이 브라우저에만</b> 저장되고, 자료와 요청 내용은 Google(Gemini)에만 보냅니다.</p>
   <div id="drop" class="drop" tabindex="0"><b>여기에 그림·글을 끌어다 놓거나, 클릭 후 붙여넣기 (Ctrl+V)</b><span>또는 <button class="chip" id="pick">파일 선택</button></span>
     <input type="file" id="file" accept="image/*,.txt,.md,.csv" multiple hidden></div>
@@ -257,9 +366,10 @@ function genView() {
     <button class="btn primary" id="go" ${s.busy ? 'disabled' : ''}>${s.busy ? '생성 중…' : '문제 생성'}</button>${s.skill === 'L' ? '<small>듣기는 음성 때문에 한 개에 몇 분 걸립니다. 창을 닫지 마세요.</small>' : ''}</div>
   ${s.error ? `<div class="err">${esc(s.error)}</div>` : ''}${s.log.length ? `<ul class="glog">${s.log.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
   <h2 class="skillhead">내가 만든 문제 (${mine.length})</h2>
-  <div class="list">${mine.map((d) => `<div class="item mine"><button class="open" data-d="${esc(d.date)}"><b>${esc(d.parts[0].title)}</b><small>${new Date(d.created).toLocaleString()}</small></button><button class="mini" data-del="${esc(d.date)}">삭제</button></div>`).join('') || '<p class="empty">아직 없습니다.</p>'}</div></div>`;
+  <div class="list">${mine.map((d) => `<div class="item mine"><button class="open" data-d="${esc(d.date)}"><b>${esc(d.parts[0].title)}</b><small>${new Date(d.created).toLocaleString()} · ${d.remote ? (d.local ? '☁ 서버에 있음 · 이 브라우저에도 있음' : '☁ 서버에 있음') : '이 브라우저에만'}</small></button>${d.local && !d.remote ? `<button class="mini" data-pub="${esc(d.date)}">서버에 올리기</button>` : ''}${d.remote ? `<button class="mini" data-unpub="${esc(d.date)}">서버에서 내리기</button>` : ''}${d.local ? `<button class="mini" data-del="${esc(d.date)}">삭제</button>` : ''}</div>`).join('') || '<p class="empty">아직 없습니다.</p>'}</div>${s.pubMsg ? `<p class="hint">${esc(s.pubMsg)}</p>` : ''}</div>`;
   $('.burger').onclick = () => toggleSide(true);
   $('#key').onclick = () => askKey();
+  $('#ghkey').onclick = () => askGh();
   const drop = $('#drop');
   const keep = () => { s.text = $('#gtext').value; s.extra = $('#gextra').value; s.count = +$('#gcount').value; };
   const take = async (files, text, urls) => { keep(); await takeItems(files, text, urls); genView(); };
@@ -287,6 +397,17 @@ function genView() {
   };
   app.querySelectorAll('[data-rm]').forEach((b) => (b.onclick = () => { keep(); s.images.splice(+b.dataset.rm, 1); genView(); }));
   app.querySelectorAll('[data-del]').forEach((b) => (b.onclick = async () => { if (confirm('이 문제를 삭제할까요?')) { await deleteCustom(b.dataset.del); genView(); drawList(); } }));
+  const pubDo = (attr, fn, ok) => app.querySelectorAll(`[${attr}]`).forEach((b) => (b.onclick = async () => {
+    const date = b.getAttribute(attr);
+    if (attr === 'data-unpub' && !confirm('서버에서 내릴까요? 다른 기기에서는 더 이상 보이지 않습니다.')) return;
+    if (attr === 'data-pub' && !confirm('이 문제를 저장소에 올려 공개할까요?')) return;
+    if (!ghReady(() => b.click())) return;
+    b.disabled = true; s.error = ''; s.pubMsg = '';
+    try { const deployed = await fn(date, (m) => { b.textContent = m; }); s.pubMsg = `${ok} ${deployed ? '사이트 배포가 시작되었습니다. 1~2분 뒤 반영됩니다.' : '배포 요청은 실패했으니 다음 자동 실행 때 반영됩니다.'}`; }
+    catch (e) { s.error = e.message; }
+    drawList(); if (location.hash.startsWith('#gen')) genView();
+  }));
+  pubDo('data-pub', publishCustom, '올렸습니다.'); pubDo('data-unpub', unpublishCustom, '내렸습니다.');
   app.querySelectorAll('.open').forEach((b) => (b.onclick = () => goto(`${s.skill}${s.part}/${b.dataset.d}`)));
   $('#go').onclick = async () => {
     keep();
