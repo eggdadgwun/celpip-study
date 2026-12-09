@@ -22,8 +22,12 @@ const SKILLS = [
   { key: 'W', name: 'Writing', icon: '✏️', parts: ['Writing an Email', 'Survey Questions'], ready: true },
   { key: 'S', name: 'Speaking', icon: '🎙️', parts: ['Giving Advice', 'Personal Experience', 'Describing a Scene', 'Making Predictions', 'Comparing and Persuading', 'Difficult Situation', 'Expressing Opinions', 'Unusual Situation'], ready: true },
 ];
-const nav = { skill: store.get('skill', 'L'), part: store.get('part', 1), date: null, topic: 'All topics', todo: false, menu: false };
-const catalogOf = (skill) => ({ R: readingIndex, S: speakingIndex, W: writingIndex }[skill] || index);
+const nav = { skill: store.get('skill', 'L'), part: store.get('part', 1), date: null, topic: 'All topics', todo: false, menu: false, gen: false };
+const pubOf = (skill) => ({ R: readingIndex, S: speakingIndex, W: writingIndex }[skill] || index);
+// 내가 만든 문제(Generation)는 공개 문제 뒤에 이어 붙는다. 번호는 공개 문제가 그대로 앞선다.
+const catalogOf = (skill) => [...(customIdx[skill] || []), ...pubOf(skill)];
+const dlabel = (date) => (isCustom(date) ? 'MY' : date);
+const dayHash = () => `day/${isCustom(lesson?.date) ? ([...index, ...readingIndex, ...speakingIndex, ...writingIndex].map((d) => d.date).sort().reverse()[0] || '') : lesson.date}`;
 const catalog = () => catalogOf(nav.skill);
 const dataDir = (skill) => ({ R: 'data/reading', S: 'data/speaking', W: 'data/writing' }[skill] || 'data');
 const skillName = (skill) => SKILLS.find((k) => k.key === skill).name;
@@ -47,7 +51,8 @@ function drawPicker() {
     if (b.disabled) return;
     nav.skill = b.dataset.skill; nav.part = +b.dataset.p; nav.menu = false; nav.topic = 'All topics';
     store.set('part', nav.part); store.set('skill', nav.skill);
-    const last = allOf(nav.part).at(-1);
+    if (nav.gen) { goto(`gen/${nav.skill}${nav.part}`); return; }
+    const last = allOf(nav.part).filter((x) => !isCustom(x.date)).at(-1) || allOf(nav.part).at(-1);
     if (last) { goto(`${nav.skill}${nav.part}/${last.date}`); toggleSide(true); }
     else { nav.date = null; drawNav(); app.innerHTML = '<div class="center">이 Part 문제가 아직 없습니다.</div>'; }
   }));
@@ -60,14 +65,15 @@ function drawList() {
   const prev = at > 0 ? list[at - 1] : null;
   const next = at >= 0 ? list[at + 1] : list[0];
   const topics = ['All topics', ...new Set(all.map((x) => x.topic).filter(Boolean))];
-  const newest = catalog()[0]?.date;
+  const newest = pubOf(nav.skill)[0]?.date;
   const keep = q.querySelector('.qs')?.scrollTop;
-  q.innerHTML = `<div class="qhead"><span>QUESTIONS</span><b>${done} / ${all.length} done</b></div>
+  q.innerHTML = `<div class="gtabs"><button class="${nav.gen ? '' : 'on'}" id="tabq">문제</button><button class="${nav.gen ? 'on' : ''}" id="tabg">✨ Generation</button></div>
+  <div class="qhead"><span>QUESTIONS</span><b>${done} / ${all.length} done</b></div>
   <div class="pn"><button class="btn" id="prevq" ${prev ? '' : 'disabled'}>← Prev question</button><button class="btn" id="nextq" ${next ? '' : 'disabled'}>Next question →</button></div>
   <div class="filters"><span>TOPIC</span><select id="topic">${topics.map((t) => `<option ${t === nav.topic ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select><button class="chip ${nav.todo ? 'on' : ''}" id="todo">안 푼 것만</button></div>
   <div class="qs">${list.map((x) => {
     const s = scoreOf(x.date, x.part);
-    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(x.date)}${s ? ` · ${s}` : ''}</small></span>${x.date === newest ? '<span class="new">NEW</span>' : ''}</button>`;
+    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? '<span class="new my">MY</span>' : x.date === newest ? '<span class="new">NEW</span>' : ''}</button>`;
   }).join('') || '<p class="empty">해당하는 문제가 없습니다.</p>'}</div>
   <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button></div>`;
   const open = (x) => goto(`${nav.skill}${x.part}/${x.date}`);
@@ -75,7 +81,9 @@ function drawList() {
   if (next) q.querySelector('#nextq').onclick = () => open(next);
   q.querySelector('#topic').onchange = (e) => { nav.topic = e.target.value; drawList(); };
   q.querySelector('#todo').onclick = () => { nav.todo = !nav.todo; drawList(); };
-  q.querySelector('#today').onclick = () => goto(`day/${lesson.date}`);
+  q.querySelector('#tabq').onclick = () => { const last = allOf(nav.part).filter((x) => !isCustom(x.date)).at(-1) || allOf(nav.part).at(-1); if (last) goto(`${nav.skill}${nav.part}/${last.date}`); };
+  q.querySelector('#tabg').onclick = () => goto(`gen/${nav.skill}${nav.part}`);
+  q.querySelector('#today').onclick = () => goto(dayHash());
   q.querySelector('#vocab').onclick = () => goto('vocab');
   q.querySelectorAll('.q').forEach((b) => (b.onclick = () => goto(`${nav.skill}${nav.part}/${b.dataset.d}`)));
   const box = q.querySelector('.qs'), sel = box.querySelector('.sel');
@@ -88,6 +96,7 @@ function drawNav() { drawPicker(); drawList(); }
 let ticket = 0;
 async function loadLesson(skill, date) {
   if (!date || !catalogOf(skill).some((d) => d.date === date)) return null;
+  if (isCustom(date)) return loadCustom(skill, date);
   return getJson(`${dataDir(skill)}/${date}/lesson.json`);
 }
 
@@ -113,12 +122,20 @@ async function route() {
   const my = ++ticket;
   const [view, date] = location.hash.slice(1).split('/');
   const m = /^([LRSW])([1-8])$/.exec(view || '');
+  const g = view === 'gen' && /^([LRSW])([1-8])$/.exec(date || '');
+  nav.gen = !!g;
   try {
     if (!index.length && !readingIndex.length && !speakingIndex.length && !writingIndex.length) throw new Error('empty');
     if (m) {
       nav.skill = m[1]; nav.part = +m[2];
       if (nav.skill === 'R' && nav.part > 4) nav.part = 1;
       store.set('skill', nav.skill); store.set('part', nav.part);
+    }
+    if (g) {
+      nav.skill = g[1]; nav.part = Math.min(+g[2], SKILLS.find((k) => k.key === g[1]).parts.length);
+      store.set('skill', nav.skill); store.set('part', nav.part);
+      Object.assign(mkState, { skill: nav.skill, part: nav.part }); if (mkState.images.length && mkState.part !== nav.part) mkState.images = [];
+      nav.date = null; genView(); drawNav(); return;
     }
     if (view === 'vocab') {
       if (!lesson) lesson = (await loadLesson('L', index[0]?.date)) || (await loadLesson('R', readingIndex[0]?.date)) || (await loadLesson('S', speakingIndex[0]?.date)) || (await loadLesson('W', writingIndex[0]?.date));
@@ -128,7 +145,7 @@ async function route() {
     if (view === 'day' && date) { await showDay(date, my); if (my === ticket) drawNav(); return; }
     const cat = catalog();
     const known = !!(m && date && cat.some((d) => d.date === date));
-    const useDate = known ? date : cat[0]?.date;
+    const useDate = known ? date : pubOf(nav.skill)[0]?.date || cat[0]?.date;
     if (!useDate) {
       stop(); app.innerHTML = `<div class="center">${skillName(nav.skill)} 문제가 아직 없습니다.</div>`;
       drawNav(); return;
@@ -152,6 +169,7 @@ async function boot() {
     try { readingIndex = await getJson('data/reading/index.json'); } catch { readingIndex = []; }
     try { speakingIndex = await getJson('data/speaking/index.json'); } catch { speakingIndex = []; }
     try { writingIndex = await getJson('data/writing/index.json'); } catch { writingIndex = []; }
+    await mergeCustom();
     await route();
   } catch { app.innerHTML = '<div class="center">문제를 불러오지 못했습니다. 생성 스크립트를 먼저 실행하세요.</div>'; }
 }
@@ -319,13 +337,13 @@ function go(d) { run.i = Math.max(0, Math.min(run.steps.length - 1, run.i + d));
 function shell(body, timed) {
   const { part, steps, i } = run;
   const keyStep = steps[i].type === 'all' || steps[i].type === 'read';
-  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Part ${part.part} · ${esc(part.name)} · ${esc(lesson.date)}</div></div>
+  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Part ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}</div></div>
   ${timed ? '<div class="timer">Time remaining: <b id="time"></b></div>' : ''}
   ${i < steps.length - 1
     ? `<button class="btn" id="back" aria-label="Back" ${exam ? 'hidden' : ''}>←</button>${keyStep ? '' : '<button class="btn" id="menu" aria-label="Today">🏠</button>'}${keyStep ? '<button class="btn green" id="next">☑ Answers Key</button>' : '<button class="btn primary" id="next">Next →</button>'}`
     : `<button class="btn" id="menu" aria-label="Today">🏠</button><button class="btn" id="retry">↺ Retry</button><button class="btn green" id="nextq2">${nextTarget().label} →</button>`}</header>
   <div class="bar"><i style="width:${((i + 1) / steps.length) * 100}%"></i></div>${body}`;
-  const day = () => goto(`day/${lesson.date}`);
+  const day = () => goto(dayHash());
   if ($('#back')) $('#back').onclick = () => (run.i ? go(-1) : day());
   if ($('#retry')) $('#retry').onclick = () => start(run.part);
   if ($('#nextq2')) $('#nextq2').onclick = () => goto(nextTarget().hash);
@@ -550,7 +568,7 @@ function vocab() {
   const list = Object.entries(saved()).sort((a, b) => a[0].localeCompare(b[0]));
   app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
     <div class="center"><div class="list">${list.map(([k, m]) => `<div class="item"><span><b>${esc(k)}</b><small>${esc(m.join(', ') || '저장된 뜻 없음')}</small></span><span><button class="mini" data-say="${esc(k)}">▷ 발음</button><button class="mini" data-del="${esc(k)}">삭제</button></span></div>`).join('') || '대본에서 단어를 누르고 Save 하면 여기에 모입니다.'}</div></div>`;
-  $('#home').onclick = () => goto(`day/${lesson.date}`);
+  $('#home').onclick = () => goto(dayHash());
   $('.burger').onclick = () => toggleSide(true);
   app.querySelectorAll('[data-say]').forEach((b) => (b.onclick = () => say(b.dataset.say)));
   app.querySelectorAll('[data-del]').forEach((b) => (b.onclick = () => { const v = saved(); delete v[b.dataset.del]; store.set('vocab', v); vocab(); drawList(); }));
@@ -583,7 +601,7 @@ function render() {
   window.scrollTo(0, 0);
   const st = run.steps[run.i], p = run.part;
   if (run.skill === 'R') { st.type === 'result' ? result() : renderReading(); return; }
-  const url = st.s?.audio ? `data/${lesson.date}/${st.s.audio}` : null;
+  const url = audioSrc(lesson.date, st.s?.audio);
   if (st.type === 'audio') {
     const label = p.sections.length > 1 ? ` (Section ${st.si + 1} of ${p.sections.length})` : '';
     shell(`<div class="center"><h2 class="info">Listen to the ${p.speakers.length > 1 ? 'conversation' : 'report'}.${label}</h2>${playerHtml('Transcript', transcript(st.s.turns, p.speakers))}</div>`);
@@ -616,7 +634,8 @@ function nextTarget() {
   const list = allOf(run.part.part), n = list.findIndex((x) => x.date === lesson.date);
   if (list[n + 1]) return { label: 'Next question', hash: `${pre}${run.part.part}/${list[n + 1].date}` };
   const p = lesson.parts.find((x) => x.part > run.part.part);
-  return p ? { label: `Next: Part ${p.part}`, hash: `${pre}${p.part}/${lesson.date}` } : { label: '목록으로', hash: `day/${lesson.date}` };
+  if (isCustom(lesson.date)) return { label: 'Generation으로', hash: `gen/${pre}${run.part.part}` };
+  return p ? { label: `Next: Part ${p.part}`, hash: `${pre}${p.part}/${lesson.date}` } : { label: '목록으로', hash: dayHash() };
 }
 
 // 해설의 근거 문장이 대본 어디에 있는지 찾는다.
@@ -712,7 +731,7 @@ function result() {
     ${items.map(reviewCard).join('')}</div></div>`);
   const recs = groups.map((g, i) => {
     const box = $(`[data-r="${i}"]`);
-    return { box, api: makePlayer(g.s.audio ? `data/${lesson.date}/${g.s.audio}` : null, g.s, part.speakers, null, box, false) };
+    return { box, api: makePlayer(audioSrc(lesson.date, g.s.audio), g.s, part.speakers, null, box, false) };
   });
   app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => $(`.rq[data-n="${b.dataset.go}"]`).scrollIntoView({ behavior: 'smooth', block: 'start' })));
   items.forEach((x) => {

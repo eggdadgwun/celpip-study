@@ -1,6 +1,13 @@
 name: Daily CELPIP Listening, Reading, Speaking and Writing
 on:
+  # 예약은 cron-job.org가 workflow_dispatch API로 호출한다. 무엇을 만들지는 아래 plan 단계가 토론토 요일로 정한다.
   workflow_dispatch:
+    inputs:
+      groups:
+        description: '생성할 묶음 (auto = 오늘 요일에 맞게)'
+        type: choice
+        default: auto
+        options: [auto, listening-speaking, reading-writing, all]
   push:
     branches: [main]
 
@@ -32,26 +39,49 @@ jobs:
             git fetch --depth=1 origin data
             git archive FETCH_HEAD | tar -x -C site/data
           fi
+      - name: Decide what to generate today
+        id: plan
+        run: |
+          # 월·수·금 = Listening + Speaking, 화·목·토 = Reading + Writing, 일 = 쉼
+          dow=$(TZ=America/Toronto date +%u)
+          case "${{ inputs.groups }}" in
+            listening-speaking) ls=true; rw=false ;;
+            reading-writing) ls=false; rw=true ;;
+            all) ls=true; rw=true ;;
+            *)
+              case "$dow" in
+                1|3|5) ls=true; rw=false ;;
+                2|4|6) ls=false; rw=true ;;
+                *) ls=false; rw=false ;;
+              esac ;;
+          esac
+          echo "ls=$ls" >> "$GITHUB_OUTPUT"
+          echo "rw=$rw" >> "$GITHUB_OUTPUT"
+          echo "weekday=$dow listening+speaking=$ls reading+writing=$rw"
       - name: Generate today's speaking
         id: gens
+        if: steps.plan.outputs.ls == 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate-speaking.mjs
       - name: Generate today's writing
         id: genw
+        if: steps.plan.outputs.rw == 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate-writing.mjs
       - name: Generate today's lesson
         id: gen
+        if: steps.plan.outputs.ls == 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/generate.mjs
       - name: Generate today's reading
         id: genr
+        if: steps.plan.outputs.rw == 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
