@@ -362,7 +362,7 @@ function countdown(sec) {
   clock = setInterval(() => { sec--; show(); if (sec <= 0) { clearInterval(clock); if (exam) go(1); } }, 1000);
 }
 
-const playerHtml = (label, body, strict = exam, open = store.get('open', true)) => `<div class="card"><div class="player"><button class="play" aria-label="Play">▶</button><div class="ctl"><div class="track"><i></i></div>
+const playerHtml = (label, body, strict = exam, open = false) => `<div class="card"><div class="player"><button class="play" aria-label="Play">▶</button><div class="ctl"><div class="track"><i></i></div>
   <div class="row"><span class="cur">0:00</span><span ${strict ? 'hidden' : ''}><button class="mini rw">↺10</button><button class="mini ff">10↻</button> <button class="speed">1x</button></span><span class="dur">0:00</span></div></div></div>
   ${strict ? '' : `<details class="script" ${open ? 'open' : ''}><summary>📜 ${label}</summary><div class="lines">${body}</div></details>`}</div>
   ${open === false ? '' : '<div class="note">In the official test, you can\'t rewind or replay the audio, and there\'s no transcript.</div>'}`;
