@@ -49,6 +49,9 @@ Generation 화면 아래 "내가 만든 문제"에서 **서버에 올리기**를
 - 올린 문제는 **공개**됩니다(저장소가 Public). 올릴 때 음성은 16kHz로 줄이며, Listening 한 개가 약 5~10MB 늘 수 있어 `data` 브랜치 용량에 유의하세요.
 - 배포는 `deploy-site.yml`(생성 없이 배포만, `data` 브랜치 복원 포함)을 실행합니다. 매일 생성(daily.yml)이 도는 동안 올리면 `data` 브랜치를 서로 덮어쓸 수 있으니 실행이 끝난 뒤 올리세요.
 
+## 결과 화면 Summary
+Listening·Reading 결과 화면(점수 아래)에 **📚 Summary** 카드가 있습니다. "Summary 만들기"를 누르면 그 Part의 핵심 단어·표현 8개를 발음, 핵심 뉘앙스, 지문 속 의미, 쓰임(collocation), IT 실무·캐나다 일상 예문으로 정리합니다. 틀린 문제의 근거 문장에 나온 표현을 우선 고릅니다. 본인 Gemini 키로 브라우저에서 만들고, 결과는 이 브라우저에 저장됩니다(`다시 만들기` 가능). 코드는 `site/summary.js`입니다.
+
 ## 설치 (GitHub, 한 번만)
 1. https://aistudio.google.com 에서 API 키를 발급합니다.
 2. GitHub에 새 저장소를 만들고 이 폴더의 **모든 파일**을 `main` 브랜치에 올립니다. 숨김 폴더 `.github`도 포함해야 합니다.

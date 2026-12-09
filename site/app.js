@@ -298,7 +298,9 @@ function resultReading() {
     <div class="right"><div class="scorecard"><div class="big">${right}<small>/${run.total}</small></div><div><b>${right} of ${run.total} correct</b> <span>(${Math.round((right / run.total) * 100)}%)</span>
       <p>${missing ? `${missing} unanswered` : 'Every question answered'}${run.before ? ` · 이전 기록 ${esc(run.before)}` : ''}</p></div>
       <div class="segs">${items.map((x) => `<button class="${run.answers[x.n] === x.q.answerIndex ? 'ok' : 'no'}" data-go="${x.n}" aria-label="Question ${x.n}"></button>`).join('')}</div></div>
+    ${summaryCardHtml()}
     ${items.map(reviewCard).join('')}</div></div>`);
+  bindSummary();
   app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => $(`.rq[data-n="${b.dataset.go}"]`).scrollIntoView({ behavior: 'smooth', block: 'start' })));
   items.forEach((x) => {
     const card = $(`.rq[data-n="${x.n}"]`), more = card.querySelector('.more');
@@ -729,11 +731,13 @@ function result() {
     <div class="right"><div class="scorecard"><div class="big">${right}<small>/${run.total}</small></div><div><b>${right} of ${run.total} correct</b> <span>(${Math.round((right / run.total) * 100)}%)</span>
       <p>${missing ? `${missing} unanswered` : 'Every question answered'}${run.before ? ` · 이전 기록 ${esc(run.before)}` : ''}</p></div>
       <div class="segs">${items.map((x) => `<button class="${run.answers[x.n] === x.q.answerIndex ? 'ok' : 'no'}" data-go="${x.n}" aria-label="Question ${x.n}"></button>`).join('')}</div></div>
+    ${summaryCardHtml()}
     ${items.map(reviewCard).join('')}</div></div>`);
   const recs = groups.map((g, i) => {
     const box = $(`[data-r="${i}"]`);
     return { box, api: makePlayer(audioSrc(lesson.date, g.s.audio), g.s, part.speakers, null, box, false) };
   });
+  bindSummary();
   app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => $(`.rq[data-n="${b.dataset.go}"]`).scrollIntoView({ behavior: 'smooth', block: 'start' })));
   items.forEach((x) => {
     const card = $(`.rq[data-n="${x.n}"]`), more = card.querySelector('.more');
