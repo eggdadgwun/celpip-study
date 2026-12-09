@@ -1,6 +1,6 @@
-// 매일 CELPIP Speaking Task 1~8 (문제 + 샘플 답안 + 그림)을 Gemini API로 생성한다.
+// 매일 CELPIP Speaking Task 1~8 (문제 + 샘플 답안 + 그림)을 Gemini API + Cloudflare Workers AI로 생성한다.
 // 같은 날짜로 다시 실행하면 이미 만든 Task는 건너뛰고 빠진 것만 채운다.
-// 그림은 유료 이미지 모델 대신 텍스트 모델이 그리는 SVG를 쓴다. Task 3과 4는 같은 그림.
+// 그림은 Cloudflare Workers AI(flux-1-schnell)로 생성해 JPEG로 저장한다. Task 3과 4는 같은 그림.
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
@@ -11,6 +11,8 @@ try { process.loadEnvFile(path.join(ROOT, '.env')); } catch {}
 
 const env = process.env;
 const KEY = env.GEMINI_API_KEY;
+const CF_ACCOUNT_ID = env.CF_ACCOUNT_ID;
+const CF_API_TOKEN = env.CF_API_TOKEN;
 const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta';
 const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite').split(',');
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite').split(',');
@@ -54,8 +56,8 @@ const base = {
 const task = (extra = {}) => obj({ ...base, ...extra });
 
 function schemaOf(spec) {
-  if (spec.scene === 'shared') return obj({ sceneDescription: str, svg: str, describe: task(), predict: task() });
-  if (spec.scene === 'unusual') return task({ sceneDescription: str, svg: str });
+  if (spec.scene === 'shared') return obj({ sceneDescription: str, imagePrompt: str, describe: task(), predict: task() });
+  if (spec.scene === 'unusual') return task({ sceneDescription: str, imagePrompt: str });
   if (spec.part === 5) return task({ options: arr(option), rival: option, followUp: str });
   if (spec.part === 6) return task({ choices: arr(str) });
   return task();
@@ -68,12 +70,12 @@ title: a short English title, different from: ${recent.join('; ') || '(none)'}. 
 samples: three spoken answers to the same prompt. weak is about CELPIP level 5, with simple language and a few natural learner mistakes. normal is about level 7-8. top is about level 10-11. Each must be speakable within the time limit (about 2 words per second). Plain text, paragraphs separated by \\n.
 keywords: 6-8 useful words or phrases that appear in the top sample, each with a short Korean meaning.
 tipsKo: 3 short Korean tips on how to organize an answer to this prompt.`;
-  const svgRules = `svg: ONE self-contained SVG drawing of the scene: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">. Flat colourful cartoon style. Draw a full background, then large, clearly separated people and objects made of basic shapes and paths, each recognizable without any labels. People have heads, bodies, arms, legs and faces, and poses that show the action. No text elements, scripts, styles, external links, images or foreignObject. Escape nothing as HTML entities. Keep it under 40000 characters.
-sceneDescription: an accurate English inventory of everything drawn and where it is (used to check the test-taker's answer).`;
+  const imgRules = `imagePrompt: a detailed English prompt (2-3 sentences) for an AI image generator to draw the scene in a clear, realistic everyday illustration style with natural lighting, no text, no labels, and no watermarks. Clearly describe the setting, each person's appearance/action/position, and key objects.
+sceneDescription: an accurate English inventory of everything in the image and where it is (used to check the test-taker's answer).`;
   if (spec.scene === 'shared') return `${common}
 Create one picture used for both Task 3 (Describing a Scene, 60 seconds) and Task 4 (Making Predictions, 60 seconds).
 The scene is a busy everyday Canadian place with 4 to 6 people doing different things, at least two of which are clearly about to cause something to happen.
-${svgRules}
+${imgRules}
 describe.prompt: ask the test-taker to describe what is happening to someone who cannot see the picture.
 predict.prompt: ask what will most probably happen next in this picture.
 Samples for each task must match the drawing.`;
@@ -81,7 +83,7 @@ Samples for each task must match the drawing.`;
 Create Task ${spec.part}: ${spec.name}. Preparation ${spec.prep} seconds, speaking ${spec.speak} seconds.
 ${spec.brief}`;
   if (spec.scene === 'unusual') return `${head}
-${svgRules}
+${imgRules}
 The unusual object must be large and central. prompt: the situation, who to call, and what to ask. Do not describe the object's appearance in the prompt.`;
   if (spec.part === 5) return `${head}
 prompt: the situation and the instruction to choose one of two options. options: exactly 2, each with a title, one emoji in icon, and 4 short bullet points including a price or practical fact. rival: a third option in the same format, preferred by the other person. followUp: 1-2 sentences saying who prefers the third option and asking the test-taker to persuade them that the chosen option is better.
@@ -91,7 +93,7 @@ prompt: the dilemma only, without the choices. choices: exactly 2, each an instr
   return `${head}\nprompt: the full instruction shown to the test-taker.`;
 }
 
-// 화면에서는 <img>로만 보여 주므로 스크립트는 실행되지 않지만, 깨진 그림과 외부 참조는 여기서 거른다.
+// 기존 SVG 호환용 유지
 export function cleanSvg(raw) {
   let s = String(raw || '').replace(/```(?:svg|xml)?/g, '').replace(/<\?xml[\s\S]*?\?>|<!--[\s\S]*?-->/g, '').trim();
   const fail = (m) => { throw new Error(`svg: ${m}`); };
@@ -101,7 +103,7 @@ export function cleanSvg(raw) {
   if (/&(?!(amp|lt|gt|quot|apos|#\d+|#x[\da-f]+);)/i.test(s)) fail('bad entity');
   const open = s.slice(0, s.indexOf('>') + 1);
   if (!/viewBox\s*=/.test(open)) fail('no viewBox');
-  if (!/xmlns\s*=/.test(open)) s = s.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+  if (!/xmlns\s*=/.test(open)) s = s.replace('<svg', '<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)"');
   const stack = [];
   const rest = s.replace(/<(\/?)([A-Za-z][\w:.-]*)((?:\s+[\w:.-]+\s*=\s*(?:"[^"<]*"|'[^'<]*'))*)\s*(\/?)>/g, (_, close, name, __, self) => {
     if (close) { if (stack.pop() !== name) fail(`unbalanced ${name}`); } else if (!self) stack.push(name);
@@ -135,16 +137,19 @@ export function packTask(spec, raw) {
     return { ...p, choices: raw.choices };
   }
   if (spec.scene === 'unusual') {
-    if (!raw.sceneDescription?.trim()) throw new Error('Task 8: sceneDescription');
-    return { ...p, sceneDescription: raw.sceneDescription, svg: cleanSvg(raw.svg) };
+    if (!raw.sceneDescription?.trim() || !raw.imagePrompt?.trim()) throw new Error('Task 8: sceneDescription/imagePrompt');
+    return { ...p, sceneDescription: raw.sceneDescription, imagePrompt: raw.imagePrompt };
   }
   return p;
 }
 
 export function packScene(raw) {
-  if (!raw?.sceneDescription?.trim()) throw new Error('Task 3/4: sceneDescription');
-  const svg = cleanSvg(raw.svg);
-  return [[3, raw.describe], [4, raw.predict]].map(([n, t]) => ({ ...common(SPEAK_TASKS[n - 1], t), sceneDescription: raw.sceneDescription, svg }));
+  if (!raw?.sceneDescription?.trim() || !raw?.imagePrompt?.trim()) throw new Error('Task 3/4: sceneDescription/imagePrompt');
+  return [[3, raw.describe], [4, raw.predict]].map(([n, t]) => ({
+    ...common(SPEAK_TASKS[n - 1], t),
+    sceneDescription: raw.sceneDescription,
+    imagePrompt: raw.imagePrompt,
+  }));
 }
 
 async function callGemini(models, body) {
@@ -167,6 +172,36 @@ async function callGemini(models, body) {
       if (res.status !== 429 && res.status < 500) break;
       if (/PerDay/i.test(text)) break;
       if (i < 3) await sleep(Number(env.RETRY_MS ?? 35000));
+    }
+  }
+  throw last;
+}
+
+async function generateImageCF(promptText, outPath) {
+  if (!CF_ACCOUNT_ID || !CF_API_TOKEN) throw new Error('CF_ACCOUNT_ID 또는 CF_API_TOKEN이 없습니다.');
+  const url = `[https://api.cloudflare.com/client/v4/accounts/$](https://api.cloudflare.com/client/v4/accounts/$){CF_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Authorization': `Bearer ${CF_API_TOKEN}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          prompt: `${promptText}, realistic everyday illustration style, clear details, natural lighting, no text, no watermark, no labels`,
+          steps: 4,
+        }),
+        signal: AbortSignal.timeout(120000),
+      });
+      if (!res.ok) throw new Error(`Cloudflare AI HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+      const data = await res.json();
+      const base64 = data?.result?.image;
+      if (!base64) throw new Error('Cloudflare AI: empty image');
+      await writeFile(outPath, Buffer.from(base64, 'base64'));
+      return;
+    } catch (e) {
+      last = e;
+      console.warn(`Cloudflare 이미지 생성 재시도 (${i + 1}/3): ${e.message}`);
+      if (i < 2) await sleep(5000);
     }
   }
   throw last;
@@ -237,6 +272,15 @@ async function main() {
     console.log(`[${date}] Speaking Task ${label} 작성 중...`);
     try {
       const made = await write(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
+      if (spec.scene === 'shared' || spec.scene === 'unusual') {
+        const imgName = spec.scene === 'shared' ? 'task34.jpg' : 'task8.jpg';
+        console.log(`[${date}] Speaking Task ${label} 그림 생성 중...`);
+        await generateImageCF(made[0].imagePrompt, path.join(dir, imgName));
+        for (const m of made) {
+          m.image = imgName;
+          delete m.imagePrompt;
+        }
+      }
       lesson.parts = [...lesson.parts.filter((p) => !made.some((m) => m.part === p.part)), ...made].sort((a, b) => a.part - b.part);
       await save();
     } catch (e) { errors.push(`Task ${label}: ${e.message}`); }
