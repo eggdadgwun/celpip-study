@@ -14,7 +14,7 @@ const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1
 const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite').split(',');
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
-const LEVEL = env.TARGET_LEVEL || 'CELPIP level 7-9';
+const LEVEL = env.TARGET_LEVEL || 'CELPIP level 10-12';
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const DATA = path.join(env.DATA_DIR || path.join(ROOT, 'site', 'data'), 'writing');
 
