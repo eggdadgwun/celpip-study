@@ -8,8 +8,6 @@ on:
         type: choice
         default: auto
         options: [auto, listening-speaking, reading-writing, all]
-  push:
-    branches: [main]
 
 permissions:
   contents: write
