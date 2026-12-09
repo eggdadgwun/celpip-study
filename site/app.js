@@ -26,7 +26,7 @@ const nav = { skill: store.get('skill', 'L'), part: store.get('part', 1), date: 
 const pubOf = (skill) => ({ R: readingIndex, S: speakingIndex, W: writingIndex }[skill] || index);
 // 내가 만든 문제(Generation)는 공개 문제 뒤에 이어 붙는다. 번호는 공개 문제가 그대로 앞선다.
 const catalogOf = (skill) => [...(customIdx[skill] || []), ...pubOf(skill)];
-const dlabel = (date) => (isCustom(date) ? 'MY' : date);
+const dlabel = (date) => (isCustom(date) ? customTag(date) : date);
 const dayHash = () => `day/${isCustom(lesson?.date) ? ([...index, ...readingIndex, ...speakingIndex, ...writingIndex].map((d) => d.date).sort().reverse()[0] || '') : lesson.date}`;
 const catalog = () => catalogOf(nav.skill);
 const dataDir = (skill) => ({ R: 'data/reading', S: 'data/speaking', W: 'data/writing' }[skill] || 'data');
@@ -73,7 +73,7 @@ function drawList() {
   <div class="filters"><span>TOPIC</span><select id="topic">${topics.map((t) => `<option ${t === nav.topic ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select><button class="chip ${nav.todo ? 'on' : ''}" id="todo">안 푼 것만</button></div>
   <div class="qs">${list.map((x) => {
     const s = scoreOf(x.date, x.part);
-    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? '<span class="new my">MY</span>' : x.date === newest ? '<span class="new">NEW</span>' : ''}</button>`;
+    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? `<span class="new my">${customTag(x.date)}</span>` : x.date === newest ? '<span class="new">NEW</span>' : ''}</button>`;
   }).join('') || '<p class="empty">해당하는 문제가 없습니다.</p>'}</div>
   <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button></div>`;
   const open = (x) => goto(`${nav.skill}${x.part}/${x.date}`);
