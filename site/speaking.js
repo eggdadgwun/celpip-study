@@ -45,7 +45,7 @@ function writeAttempts(k, list) {
 // ---- 화면
 const svgUrl = (svg) => `data:image/svg+xml;charset=utf-8,${encodeURIComponent(/<svg[^>]*\swidth=/.test(svg) ? svg : svg.replace('<svg', '<svg width="800" height="600"'))}`;
 const paras = (t) => String(t).split(/\n+/).filter(Boolean).map((x) => `<p>${wordify(x)}</p>`).join('');
-const optionCard = (o, label, i) => `<${i === undefined ? 'div' : 'button'} class="sopt" ${i === undefined ? '' : `data-pick="${i}"`}><span class="emo">${esc(o.icon || '•')}</span><small>${esc(label)}</small><b>${esc(o.title)}</b><ul>${o.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></${i === undefined ? 'div' : 'button'}>`;
+const optionCard = (o, label, i) => `<${i === undefined ? 'div' : 'button'} class="sopt" ${i === undefined ? '' : `data-pick="${i}"`}>${o.img ? `<img class="oimg" alt="" src="${esc(o.img)}">` : `<span class="emo">${esc(o.icon || '•')}</span>`}<small>${esc(label)}</small><b>${esc(o.title)}</b><ul>${o.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></${i === undefined ? 'div' : 'button'}>`;
 
 function speakStop() {
   if (!sp) return;
@@ -62,12 +62,12 @@ function speakStart(part) {
   sp = { part, date: lesson.date, phase: 'idle', pick: null, open: null, urls: [] };
   const list = allOf(part.part), n = list.findIndex((x) => x.date === lesson.date);
   const next = list[n + 1];
-  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Task ${part.part} · ${esc(part.name)} · ${esc(lesson.date)}</div></div>
+  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Task ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}</div></div>
     <button class="btn" id="keybtn">🔑 API 키</button><button class="btn" id="menu" aria-label="Today">🏠</button><button class="btn green" id="nextq2">${next ? 'Next question' : '목록으로'} →</button></header><div class="bar"></div>
     <div class="split speak"><div class="left" id="task"></div><div class="right"><div id="stage"></div><div id="history"></div><div id="detail"></div></div></div>`;
   $('.burger').onclick = () => toggleSide(true);
-  $('#menu').onclick = () => goto(`day/${lesson.date}`);
-  $('#nextq2').onclick = () => goto(next ? `S${part.part}/${next.date}` : `day/${lesson.date}`);
+  $('#menu').onclick = () => goto(dayHash());
+  $('#nextq2').onclick = () => goto(next ? `S${part.part}/${next.date}` : isCustom(lesson.date) ? `gen/S${part.part}` : dayHash());
   $('#keybtn').onclick = () => askKey();
   drawTask(); drawStage(); drawHistory();
   const latest = attemptsOf(spKey(sp))[0];
@@ -86,6 +86,7 @@ function drawTask() {
   const comparing = p.options && sp.pick !== null && sp.phase !== 'choose';
   let extra = '';
   if (p.svg) extra = `<img class="scene" alt="Scene picture" src="${esc(svgUrl(p.svg))}">`;
+  else if (p.image) extra = `<img class="scene" alt="Scene picture" src="${esc(p.image)}">`;
   if (p.options) {
     extra = comparing
       ? `<p class="prompt">${wordify(p.followUp)}</p><div class="sopts">${optionCard(p.options[sp.pick], 'Your choice')}${optionCard(p.rival, 'The other idea')}</div>`
@@ -415,9 +416,9 @@ async function analyze(id) {
     let audio;
     try { audio = await toWav(blob); } catch { throw new Error('녹음 파일을 변환하지 못했습니다.'); }
     if (audio.peak < 0.01) throw new Error('소리가 거의 녹음되지 않았습니다. 마이크를 확인하고 다시 녹음하세요.');
-    const png = p.svg ? await scenePng(p.svg) : null;
+    const png = p.image ? p.image.split(',')[1] : p.svg ? await scenePng(p.svg) : null;
     const r = await gemini({
-      contents: [{ role: 'user', parts: [{ text: gradingPrompt(p, a) }, ...(png ? [{ inlineData: { mimeType: 'image/png', data: png } }] : []), { inlineData: { mimeType: 'audio/wav', data: await toBase64(audio.wav) } }] }],
+      contents: [{ role: 'user', parts: [{ text: gradingPrompt(p, a) }, ...(png ? [{ inlineData: { mimeType: p.image ? 'image/jpeg' : 'image/png', data: png } }] : []), { inlineData: { mimeType: 'audio/wav', data: await toBase64(audio.wav) } }] }],
       generationConfig: { responseMimeType: 'application/json', responseSchema: FEEDBACK_SCHEMA },
     });
     if (!r.heard || !r.transcript?.trim()) throw new Error('알아들을 수 있는 영어 음성이 없었습니다. 다시 녹음해 주세요.');

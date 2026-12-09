@@ -1,9 +1,9 @@
 # CELPIP Study — Listening · Reading · Speaking · Writing
 
-매일 아침 Listening Part 1~6과 Reading Part 1~4를 Gemini API로 새로 만들고, 웹에서 풉니다. 토론토 시간 5:17에 생성하고 6:23에 빠진 Part를 보충해서, 아침 6시쯤 올라옵니다.
+Listening Part 1~6, Speaking Task 1~8, Reading Part 1~4, Writing Task 1~2를 Gemini API로 새로 만들고, 웹에서 풉니다. 월·수·금에는 Listening과 Speaking, 화·목·토에는 Reading과 Writing을 만들고 일요일은 쉽니다. 토론토 시간 4:26에 생성하고 6:23에 빠진 부분을 보충합니다.
 
 ## Speaking
-매일 토론토 시간 4:26에 Task 1~8을 1문제씩 만듭니다. 5:17과 6:23 실행에서 빠진 Task를 보충합니다.
+월·수·금 토론토 시간 4:26에 Task 1~8을 1문제씩 만듭니다. 6:23 실행에서 빠진 Task를 보충합니다.
 
 - 시작을 누르면 마이크 권한을 받은 뒤 준비 시간 → 자동 녹음 순서로 진행합니다. Task 5는 선택 60초가 먼저 있습니다.
 - 녹음이 끝나면 AI가 받아쓰기, Coherence·Vocabulary·Listenability·Fulfillment 점수(1~12), 고칠 점, 교정 표시, 한 단계 높은 답안을 만듭니다.
@@ -14,7 +14,7 @@
 - 직접 생성: `npm run generate:speaking`
 
 ## Writing
-매일 Task 1(이메일, 27분)과 Task 2(설문 응답, 26분)를 1문제씩 만듭니다. Speaking과 같은 4:26 EST 실행에서 함께 생성하고, 이후 실행에서 빠진 Task를 보충합니다.
+화·목·토 4:26 EST에 Task 1(이메일, 27분)과 Task 2(설문 응답, 26분)를 1문제씩 만들고, 6:23 실행에서 빠진 Task를 보충합니다.
 
 - 150~200단어를 직접 입력합니다. 글자 수와 남은 시간이 표시되고, 첫 글자를 입력하면 타이머가 시작됩니다. 시간이 끝나도 입력은 막히지 않습니다.
 - 쓰던 글은 자동으로 임시 저장됩니다.
@@ -33,6 +33,15 @@ Reading은 Part마다 1개입니다.
 - Part 4 Viewpoints: 글과 독자 댓글 빈칸
 
 Answers Key를 누르면 맞은 것, 내 답, 나머지 선택지, 해설이 나옵니다. 지문의 단어를 누르면 한국어 뜻을 볼 수 있습니다.
+
+## Generation 탭 (내가 직접 문제 만들기)
+왼쪽 목록 위의 **✨ Generation** 탭에서 Part(Task)마다 문제를 직접 만들 수 있습니다. 주소는 `#gen/S3` 형태입니다.
+- 다른 곳의 그림·문제 캡처를 **끌어다 놓기 / 붙여넣기(Ctrl+V) / 파일 선택**으로 올리고, 참고할 글은 아래 칸에 붙여넣습니다. 아무것도 없으면 AI가 알아서 만듭니다.
+- Speaking Task 3·4·8은 **올린 그림 그대로** 문제가 됩니다(그림 필수). Task 5는 그림 2장을 Option 1·2로 쓸 수 있습니다. 나머지는 자료의 형식·수준을 참고해 **새로운 문제**를 만듭니다(원문 복사 금지로 지시).
+- Listening은 브라우저에서 Gemini TTS로 음성까지 만들고(무료 한도 때문에 한 개에 몇 분), 화자별 시간도 계산합니다. 단어 뜻도 함께 붙습니다.
+- 본인 Gemini 키로 브라우저에서 직접 호출합니다. 만든 문제와 음성은 **이 브라우저(IndexedDB)에만** 저장되며 저장소에는 올라가지 않습니다. 브라우저 데이터를 지우면 사라집니다.
+- 만든 문제는 목록에서 `MY` 표시로 공개 문제 뒤에 붙고, 점수·녹음·답안도 그대로 기록됩니다. Generation 탭 아래 "내가 만든 문제"에서 삭제할 수 있습니다.
+- 문제 규격은 `site/kit.js`에 있고 `scripts/generate*.mjs`와 같은 규격입니다. 한쪽을 고치면 다른 쪽도 맞춰 주세요.
 
 ## 설치 (GitHub, 한 번만)
 1. https://aistudio.google.com 에서 API 키를 발급합니다.
@@ -53,8 +62,22 @@ Node 22 이상과 ffmpeg가 필요합니다.
     npm start               # http://localhost:8080
 
 ## 자동 생성 시간
-EST 기준 4:26에 Speaking·Writing, 5:17에 Listening·Reading을 생성하고 6:23에 빠진 부분을 보충합니다. 예약 시각은 UTC(09:26, 10:17, 11:23)로 고정이라 서머타임(EDT)에는 한 시간 늦어집니다. `.github/workflows/daily.yml`에서 바꿀 수 있습니다.
-GitHub 예약 실행은 지연될 수 있고, 저장소 활동이 60일간 없으면 꺼질 수 있습니다.
+예약 실행은 GitHub가 아니라 **cron-job.org**가 합니다. cron-job.org가 Actions를 호출하면, 워크플로가 토론토 날짜의 요일을 보고 만들 묶음을 정합니다.
+
+| 요일 | 생성 |
+|---|---|
+| 월·수·금 | Listening, Speaking |
+| 화·목·토 | Reading, Writing |
+| 일 | 쉼 |
+
+cron-job.org 설정:
+- 주소: `https://api.github.com/repos/eggdadgwun/celpip-study/actions/workflows/daily.yml/dispatches`, 방식 POST
+- 헤더: `Authorization: Bearer <토큰>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
+- 본문: `{"ref":"main"}` (성공하면 204)
+- 토큰: Fine-grained token, 이 저장소만 선택, **Actions: Read and write** 권한
+- 시각: 월~토 4:26 (생성)과 6:23 (보충), cron-job.org의 시간대를 America/Toronto로 두면 서머타임이 자동으로 맞춰집니다. 일요일은 호출하지 않아도 워크플로가 쉽니다.
+
+수동 실행(Actions → Run workflow)에서는 `groups`로 묶음을 직접 고를 수 있고, 코드를 push하면 오늘 요일에 맞는 묶음이 실행됩니다. `.github/workflows/daily.yml`에서 바꿀 수 있습니다.
 
 ## 대본 기능
 - 재생 중인 화자와 단어가 표시됩니다.
