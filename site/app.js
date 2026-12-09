@@ -395,6 +395,21 @@ function follow(root) {
   };
 }
 
+
+// 오디오를 한 번 디코딩해 쉼(무음) 구간을 찾는다. (단어 표시 위치를 맞추는 데 쓴다)
+const audioInfos = new Map();
+function audioInfo(url) {
+  if (!audioInfos.has(url)) {
+    audioInfos.set(url, (async () => {
+      const buf = await (await fetch(url)).arrayBuffer();
+      const ctx = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 1, 44100);
+      const dec = await new Promise((ok, no) => { const p = ctx.decodeAudioData(buf, ok, no); p?.then?.(ok, no); });
+      return findSilences(dec.getChannelData(0), dec.sampleRate);
+    })().catch((e) => { audioInfos.delete(url); throw e; }));
+  }
+  return audioInfos.get(url);
+}
+
 // mp3가 있으면 그대로 재생, 없으면 브라우저 음성(speechSynthesis)으로 읽는다.
 function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
   const { turns } = section;
@@ -415,10 +430,16 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
     const a = new Audio(url);
     let times = section.times, raf;
     const getTimes = () => times || (a.duration ? (times = alignTurns(turns, a.duration)) : null);
-    // 단어 시작 시간은 화자 구간 안에서 단어 길이에 비례해 추정
+    // 단어 시작 시간: 화자 구간 안에서 단어 길이에 비례해 추정하되, 문장부호 자리의 실제 쉼(무음)을 찾아 맞춘다.
+    let info = null, starts = [];
+    audioInfo(url).then((r) => { info = r; starts = []; }).catch(() => {});
     const wordStart = (t, w) => {
-      const [s, e] = getTimes()[t], ws = words[t].map(wordWeight);
-      return s + ((e - s) * ws.slice(0, w).reduce((x, y) => x + y, 0)) / ws.reduce((x, y) => x + y, 0);
+      if (!starts[t]) {
+        const [s, e0] = getTimes()[t], last = t === times.length - 1;
+        const e = last && info ? Math.max(s + 0.5, Math.min(e0, info.lastSound + 0.05)) : e0;
+        starts[t] = alignWords(words[t], s, e, info ? info.sil.filter((x) => x[0] >= s - 0.05 && x[1] <= e + 0.05) : []);
+      }
+      return starts[t][w];
     };
     const up = () => {
       paint(a.currentTime, a.duration || 0, !a.paused);
