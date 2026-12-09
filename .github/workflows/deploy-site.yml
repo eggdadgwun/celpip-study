@@ -30,6 +30,13 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      - name: Restore previous lessons
+        run: |
+          if git ls-remote --exit-code --heads origin data; then
+            git fetch --depth=1 origin data
+            git archive FETCH_HEAD | tar -x -C site/data
+          fi
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
