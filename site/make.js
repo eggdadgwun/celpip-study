@@ -281,7 +281,7 @@ function genView() {
     take(files, text, urls);
   };
   document.onpaste = (e) => {
-    if (!document.getElementById('drop') || e.target.id === 'gtext' || e.target.id === 'gextra') return;
+    if (!document.getElementById('drop') || e.target.closest('input, textarea')) return;
     const files = [...(e.clipboardData?.files || [])], text = files.length ? '' : e.clipboardData?.getData('text/plain') || '';
     if (files.length || text) { e.preventDefault(); take(files, text, []); }
   };
