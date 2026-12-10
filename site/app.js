@@ -236,7 +236,7 @@ function parasHtml(paragraphs) {
 function diagramHtml(d) {
   const kind = d.kind ? ` kind-${esc(d.kind)}` : '';
   return `<article class="flyer${kind}"><h2>${esc(d.title)}</h2>${d.subtitle ? `<p class="tagline">${esc(d.subtitle)}</p>` : ''}
-    <div class="flyer-grid">${(d.blocks || []).map((b) => `<section class="biz">${b.badge ? `<span class="badge">${esc(b.badge)}</span>` : ''}<h3>${esc(b.title)}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}</div>
+    <div class="flyer-grid">${(d.blocks || []).map((b) => `<section class="biz">${b.img ? `<img class="bimg" alt="" loading="lazy" src="data/reading/${esc(lesson.date)}/${esc(b.img)}">` : ''}${b.badge ? `<span class="badge">${esc(b.badge)}</span>` : ''}<h3>${esc(b.title)}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}</div>
     ${d.note ? `<p class="fine">${wordify(d.note)}</p>` : ''}</article>`;
 }
 function stmtHtml(q) {

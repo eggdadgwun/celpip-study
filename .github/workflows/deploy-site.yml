@@ -18,11 +18,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
+    outputs:
+      artifact: ${{ steps.meta.outputs.artifact }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -37,11 +36,26 @@ jobs:
             git archive FETCH_HEAD | tar -x -C site/data
           fi
 
+      # 'Re-run jobs'로 다시 돌리면 같은 이름의 아티팩트가 2개가 되어 배포가 실패하므로, 실행 시도마다 이름을 다르게 한다.
+      - id: meta
+        run: echo "artifact=github-pages-${{ github.run_id }}-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ steps.meta.outputs.artifact }}
           path: "./site"
 
+  # 업로드와 배포를 다른 job으로 나눠 아티팩트를 못 찾는 문제를 피한다.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact }}
