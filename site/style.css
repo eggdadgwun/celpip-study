@@ -232,3 +232,17 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 .sword summary small{color:#6b7280;font-size:14px}.sword .mean{margin-left:8px;color:#1d4ed8;font-size:15px}
 .sbody{padding:4px 2px 8px;line-height:1.6}.sbody h4{margin:14px 0 4px}.sbody p{margin:4px 0}.sbody ul{margin:4px 0;padding-left:20px}
 .sbody li span{color:#6b7280}.sbody code{background:#f3f4f6;border-radius:6px;padding:1px 6px}.slab{font-weight:700;color:#4b5563}
+
+/* Reading Part 2 광고·안내문 */
+.flyer{--ac:#16a34a;--ac2:#dcfce7;position:relative;overflow:hidden}
+.flyer.kind-comparison{--ac:#2563eb;--ac2:#dbeafe}.flyer.kind-advertisement{--ac:#e11d48;--ac2:#ffe4e6}
+.flyer.kind-schedule{--ac:#7c3aed;--ac2:#ede9fe}.flyer.kind-notice{--ac:#d97706;--ac2:#fef3c7}.flyer.kind-diagram{--ac:#0d9488;--ac2:#ccfbf1}
+.flyer{border:2px solid var(--ac);background:linear-gradient(180deg,var(--ac2) 0,#fff 90px)}
+.flyer>h2{color:var(--ac);font-size:24px;text-transform:uppercase}
+.flyer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.flyer .biz{position:relative;background:#fff;border:1px solid #e5e7eb;border-top:4px solid var(--ac);border-radius:12px;padding:0 12px 10px;margin:0;overflow:hidden}
+.flyer .biz h3{background:var(--ac);margin-top:10px}
+.bimg{display:block;width:calc(100% + 24px);margin:0 -12px 8px;aspect-ratio:16/9;object-fit:cover;background:var(--ac2)}
+.badge{position:absolute;top:8px;right:8px;background:var(--ac);color:#fff;font-weight:800;font-size:12px;letter-spacing:.04em;border-radius:999px;padding:4px 10px;box-shadow:0 1px 4px #0004}
+.flyer .biz:not(:has(.bimg)) .badge{position:static;display:inline-block;margin:10px 6px 0 0}
+@media(max-width:700px){.flyer-grid{grid-template-columns:1fr}}

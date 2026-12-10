@@ -16,6 +16,9 @@ const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 const LEVEL = env.TARGET_LEVEL || 'CELPIP level 10-12';
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
+const CF_ACCOUNT_ID = env.CF_ACCOUNT_ID;
+const CF_API_TOKEN = env.CF_API_TOKEN;
+const CF_API = env.CF_API_BASE || 'https://api.cloudflare.com/client/v4';
 const DATA = path.join(env.DATA_DIR || path.join(ROOT, 'site', 'data'), 'reading');
 
 export const READ_PARTS = [
@@ -69,7 +72,7 @@ const SCHEMAS = {
     topic: { type: 'STRING', enum: TOPICS },
     diagramTitle: str,
     diagramSubtitle: str,
-    blocks: arr(obj({ title: str, badge: str, lines: arr(str) })),
+    blocks: arr(obj({ title: str, badge: str, lines: arr(str), imagePrompt: str })),
     note: str,
     email: str,
     blanks: arr(q4),
@@ -128,6 +131,7 @@ blanks: exactly 5, in order for markers 7 through 11. Each blank must require sy
 Create Part 2, Reading to Apply a Diagram.
 Diagram type for today (${kind.kind}): ${kind.hint}
 blocks: exactly 4. Each has a short title, a short eye-catching badge (1-3 words fitting the diagram type, such as "BEST VALUE", "20% OFF", "MON-FRI", "ZONE A", "$45/MO", or "IMPORTANT"), and 5 to 7 dense lines (prices, overlapping hours, conditional discounts, restrictions, exceptions, or locations). note: one important fine-print exception or condition that affects at least one question.
+imagePrompt (inside every block): one English sentence describing a concrete, attractive photo that illustrates that block's business, offer, place or service (for example a cozy cafe interior or a bus at a stop). Describe only what is visible. No text, signs, logos, prices or numbers in the picture.
 email: 130-190 words from one person to another, with markers {1} {2} {3} {4} {5} each once, written exactly like {1} with no spaces inside the braces. Every marker must be answerable ONLY by carefully cross-referencing the email's constraints with specific facts/conditions in the diagram. Do not repeat that fact in the email except through the marker.
 blanks: exactly 5, for markers 1 through 5. "question" shows the email sentence with ______.
 questions: exactly 3 direct questions (with a question mark) requiring inference about the writer's purpose, tone, or a non-obvious link between the email and the diagram's restrictions/fine print.`;
@@ -219,7 +223,7 @@ export function packPart(spec, raw, date = '') {
   if (spec.layout === 'diagram') {
     if (raw.blocks?.length !== 4 || raw.blocks.some((b) => !b.title || b.lines?.length < 3)) throw new Error('blocks');
     if (raw.blanks?.length !== 5 || raw.questions?.length !== 3) throw new Error('counts');
-    const blocks = raw.blocks.map((b) => ({ title: b.title, badge: String(b.badge || '').trim(), lines: b.lines }));
+    const blocks = raw.blocks.map((b) => ({ title: b.title, badge: String(b.badge || '').trim(), lines: b.lines, imagePrompt: String(b.imagePrompt || '').trim() }));
     const diagram = { kind: dayKind(date).kind, title: raw.diagramTitle, subtitle: raw.diagramSubtitle, blocks, note: raw.note || '' };
     const hay = [diagram.title, diagram.subtitle, diagram.note, ...diagram.blocks.flatMap((b) => [b.title, b.badge, ...b.lines]), raw.email].join('\n');
     raw.blanks.forEach((q, i) => { checkQ(q, `b${i}`); expectQuote(hay, q, `b${i}`); });
@@ -279,6 +283,47 @@ async function callGemini(models, body) {
     }
   }
   throw last;
+}
+
+
+async function generateImageCF(promptText, outPath) {
+  if (!CF_ACCOUNT_ID || !CF_API_TOKEN) throw new Error('CF_ACCOUNT_ID 또는 CF_API_TOKEN이 없습니다.');
+  const url = `${CF_API}/accounts/${CF_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${CF_API_TOKEN}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ prompt: `${promptText}, professional advertising photograph, bright natural lighting, clean composition, no text, no letters, no logos, no watermark`, steps: 4 }),
+        signal: AbortSignal.timeout(120000),
+      });
+      if (!res.ok) throw new Error(`Cloudflare AI HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+      const base64 = (await res.json())?.result?.image;
+      if (!base64) throw new Error('Cloudflare AI: empty image');
+      await writeFile(outPath, Buffer.from(base64, 'base64'));
+      return;
+    } catch (e) {
+      last = e;
+      console.warn(`Cloudflare 이미지 생성 재시도 (${i + 1}/3): ${e.message}`);
+      if (i < 2) await sleep(5000);
+    }
+  }
+  throw last;
+}
+
+// Part 2 광고·안내문의 각 칸에 어울리는 사진을 붙인다. 글자는 AI 그림이 정확히 못 쓰므로 사진에는 넣지 않고, 사실 정보는 화면의 글로 보여준다.
+// 사진을 못 만들어도 문제는 그대로 쓸 수 있으니 실패해도 이어간다.
+async function addDiagramImages(p, dir, errors) {
+  const blocks = p.passage?.diagram?.blocks || [];
+  for (const [i, b] of blocks.entries()) {
+    const prompt = b.imagePrompt;
+    delete b.imagePrompt;
+    if (!prompt) continue;
+    const name = `r2-b${i + 1}.jpg`;
+    try { await generateImageCF(prompt, path.join(dir, name)); b.img = name; }
+    catch (e) { errors.push(`Part ${p.part} 그림 ${i + 1}: ${e.message}`); }
+  }
 }
 
 async function writePart(spec, recent, date) {
@@ -347,6 +392,7 @@ async function main() {
     console.log(`[${date}] Reading Part ${spec.part} 작성 중...`);
     try {
       const p = await writePart(spec, [...recent, ...lesson.parts.map((x) => x.title)], date);
+      if (spec.layout === 'diagram') { console.log(`[${date}] Reading Part ${spec.part} 그림 생성 중...`); await addDiagramImages(p, dir, errors); }
       lesson.parts.push(p);
       lesson.parts.sort((a, b) => a.part - b.part);
       await save();

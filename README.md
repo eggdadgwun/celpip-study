@@ -52,6 +52,9 @@ Generation 화면 아래 "내가 만든 문제"에서 **서버에 올리기**를
 ## 결과 화면 Summary
 Listening·Reading 결과 화면(점수 아래)에 **📚 Summary** 카드가 있습니다. "Summary 만들기"를 누르면 그 Part의 핵심 단어·표현 8개를 발음, 핵심 뉘앙스, 지문 속 의미, 쓰임(collocation), IT 실무·캐나다 일상 예문으로 정리합니다. 틀린 문제의 근거 문장에 나온 표현을 우선 고릅니다. 본인 Gemini 키로 브라우저에서 만들고, 결과는 이 브라우저에 저장됩니다(`다시 만들기` 가능). 코드는 `site/summary.js`입니다.
 
+## Reading Part 2 그림
+Part 2(Diagram)는 광고지·안내문 모양으로 보여 주고, 각 칸(4개)에 어울리는 사진을 Cloudflare FLUX(`CF_ACCOUNT_ID`, `CF_API_TOKEN`, Speaking 그림과 같은 비밀값)로 만들어 붙입니다. AI 그림은 글자를 정확히 쓰지 못해 사진에는 글자를 넣지 않고, 가격·시간 같은 사실 정보는 기존처럼 화면의 글로 보여 줍니다(단어 클릭·해설 유지). 사진 생성이 실패해도 문제는 그대로 나옵니다.
+
 ## 설치 (GitHub, 한 번만)
 1. https://aistudio.google.com 에서 API 키를 발급합니다.
 2. GitHub에 새 저장소를 만들고 이 폴더의 **모든 파일**을 `main` 브랜치에 올립니다. 숨김 폴더 `.github`도 포함해야 합니다.
