@@ -457,6 +457,7 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
     api = {
       toggle: () => (a.paused ? a.play().catch(() => {}) : a.pause()),
       seek: (d) => (a.currentTime = Math.max(0, a.currentTime + d)),
+      seekTo: (f) => { if (a.duration) a.currentTime = f * a.duration; },
       rate: (r) => (a.playbackRate = r),
       pause: () => a.pause(),
       from: (t, w) => { const go = () => { a.currentTime = wordStart(t, w); a.play().catch(() => {}); }; a.duration ? go() : a.addEventListener('loadedmetadata', go, { once: true }); },
@@ -498,6 +499,7 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
     api = {
       toggle: () => { if (!synth) return; if (playing) { halt(); up(); } else speak(); },
       seek: (d) => { const was = playing; halt(); w = 0; i = Math.max(0, Math.min(turns.length - 1, i + Math.sign(d))); was ? speak() : up(); },
+      seekTo: (f) => { const was = playing; halt(); let acc = 0, n = 0; while (n < turns.length - 1 && acc + lens[n] <= f * total) acc += lens[n++]; i = n; w = 0; was ? speak() : up(); },
       rate: (r) => { rate = r; if (playing) { halt(); speak(); } },
       pause: () => { if (playing) { halt(); up(); } },
       from: (t, n) => { if (!synth) return; halt(); i = t; w = n; speak(); },
@@ -509,6 +511,15 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
   // 화면에 플레이어가 여러 개면 하나만 재생
   const solo = () => players.forEach((p) => p !== api && p.pause());
   btn.onclick = () => { solo(); api.toggle(); };
+  // 진행 막대를 누르거나 끌어서 원하는 위치로 이동 (실제 시험 모드에서는 막음)
+  const track = $('.track');
+  if (track && !strict) {
+    const at = (e) => { const r = track.getBoundingClientRect(); return Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)); };
+    track.setAttribute('role', 'slider'); track.tabIndex = 0; track.setAttribute('aria-label', 'Audio position');
+    track.onpointerdown = (e) => { e.preventDefault(); solo?.(); track.setPointerCapture(e.pointerId); api.seekTo(at(e)); track.onpointermove = (ev) => api.seekTo(at(ev)); };
+    track.onpointerup = track.onpointercancel = () => { track.onpointermove = null; };
+    track.onkeydown = (e) => { if (e.key === 'ArrowLeft') { api.seek(-5); e.preventDefault(); } else if (e.key === 'ArrowRight') { api.seek(5); e.preventDefault(); } };
+  }
   $('.rw').onclick = () => api.seek(-10);
   $('.ff').onclick = () => api.seek(10);
   $('.speed').onclick = (e) => { rate = { 1: 1.25, 1.25: 0.75, 0.75: 1 }[rate]; e.target.textContent = `${rate}x`; api.rate(rate); };
