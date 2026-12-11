@@ -14,8 +14,8 @@ const KEY = env.GEMINI_API_KEY;
 const CF_ACCOUNT_ID = env.CF_ACCOUNT_ID;
 const CF_API_TOKEN = env.CF_API_TOKEN;
 const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta';
-const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite').split(',');
-const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite').split(',');
+const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
+const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 const LEVEL = env.TARGET_LEVEL || 'CELPIP level 10-12';
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
@@ -152,10 +152,12 @@ export function packScene(raw) {
   }));
 }
 
+const down = new Set();
 async function callGemini(models, body) {
   let last;
   for (const model of models) {
-    for (let i = 0; i < 4; i++) {
+    if (down.has(model.trim()) && models.length > 1) continue; // 이번 실행에서 계속 503이던 모델은 건너뛴다
+    for (let i = 0; i < 5; i++) {
       let res;
       try {
         res = await fetch(`${API}/models/${model.trim()}:generateContent`, {
@@ -171,8 +173,11 @@ async function callGemini(models, body) {
       console.warn(last.message);
       if (res.status !== 429 && res.status < 500) break;
       if (/PerDay/i.test(text)) break;
-      if (i < 3) await sleep(Number(env.RETRY_MS ?? 35000));
+      // 429는 한도 문제라 4번까지만, 서버 혼잡(503 등)은 기다리는 시간을 두 배씩 늘려 5번까지 시도한다.
+      if (res.status === 429 && i >= 3) break;
+      if (i < 4) await sleep(Math.min(300000, Number(env.RETRY_MS ?? 35000) * (res.status === 429 ? 1 : 2 ** i)));
     }
+    if (/HTTP 5\d\d/.test(String(last?.message))) down.add(model.trim());
   }
   throw last;
 }

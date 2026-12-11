@@ -14,14 +14,17 @@ try { process.loadEnvFile(path.join(ROOT, '.env')); } catch {}
 const env = process.env;
 const KEY = env.GEMINI_API_KEY;
 const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta';
-const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite').split(',');
-const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite').split(',');
+const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
+const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const TTS_MODELS = (env.TTS_MODELS || 'gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 const LEVEL = env.TARGET_LEVEL || 'CELPIP level 10-12';
 // 최근 50일치만 보관 (Part마다 최대 50개). 넘치면 가장 오래된 것부터 삭제
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const TTS_GAP = Number(env.TTS_GAP_MS ?? 21000); // 무료 등급 분당 요청 제한 대비
+const CF_ACCOUNT_ID = env.CF_ACCOUNT_ID;
+const CF_API_TOKEN = env.CF_API_TOKEN;
+const CF_API = env.CF_API_BASE || 'https://api.cloudflare.com/client/v4';
 const DATA = env.DATA_DIR || path.join(ROOT, 'site', 'data');
 const VOICES = { female: ['Kore', 'Aoede'], male: ['Puck', 'Charon'] };
 
@@ -32,10 +35,12 @@ const exists = (p) => access(p).then(() => true, () => false);
 const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch { return d; } };
 
 // 모델 목록을 순서대로 시도. 429/5xx는 대기 후 재시도, 그래도 안 되면 다음 모델.
+const down = new Set();
 async function callGemini(models, body) {
   let last;
   for (const model of models) {
-    for (let i = 0; i < 4; i++) {
+    if (down.has(model.trim()) && models.length > 1) continue; // 이번 실행에서 계속 503이던 모델은 건너뛴다
+    for (let i = 0; i < 5; i++) {
       let res;
       try {
         res = await fetch(`${API}/models/${model.trim()}:generateContent`, {
@@ -51,8 +56,11 @@ async function callGemini(models, body) {
       console.warn(last.message);
       if (res.status !== 429 && res.status < 500) break;
       if (/PerDay/i.test(text)) break; // 일일 한도 소진
-      if (i < 3) await sleep(Number(env.RETRY_MS ?? 35000));
+      // 429는 한도 문제라 4번까지만, 서버 혼잡(503 등)은 기다리는 시간을 두 배씩 늘려 5번까지 시도한다.
+      if (res.status === 429 && i >= 3) break;
+      if (i < 4) await sleep(Math.min(300000, Number(env.RETRY_MS ?? 35000) * (res.status === 429 ? 1 : 2 ** i)));
     }
+    if (/HTTP 5\d\d/.test(String(last?.message))) down.add(model.trim());
   }
   throw last;
 }
@@ -72,6 +80,11 @@ const SCHEMA = obj({
   })),
 });
 
+// Part 5(세 사람 토론)는 화면에 보여 줄 사진의 배경 설명(sceneEn)도 받는다.
+const schemaFor = (spec) => (spec.speakers === 3
+  ? { ...SCHEMA, properties: { ...SCHEMA.properties, sceneEn: str }, required: [...SCHEMA.required, 'sceneEn'] }
+  : SCHEMA);
+
 function prompt(spec, recent) {
   return `You write original practice material for the CELPIP-General Listening test (Canadian English). Never copy official or published test content.
 Create Part ${spec.part}: ${spec.name}.
@@ -86,6 +99,7 @@ optionNotesKo: exactly 4 strings in the same order as options. For each, one or 
 evidence: one sentence or phrase copied EXACTLY from a single turn of the script that proves the answer.
 instructions: 1-2 English sentences shown to the test-taker, in the style "You will hear a conversation between ... ". Say who the speakers are and the setting without revealing any answers.
 topic: the closest category. title: a short English title. speaker values in turns must exactly match speakers[].name. Turns contain only spoken words.
+${spec.speakers === 3 ? 'sceneEn: one English sentence describing the room where the three people are sitting around a table (for example "a bright office meeting room with a whiteboard" or "a community centre meeting room"), matching the discussion. No text or signs.\nSpeaker names must be short, common first names (one word each).\n' : ''}
 Pick a fresh topic, different from these recent titles: ${recent.join('; ') || '(none)'}.`;
 }
 
@@ -119,17 +133,19 @@ async function writePart(spec, recent) {
   for (let i = 0; i < 3; i++) {
     const res = await callGemini(TEXT_MODELS, {
       contents: [{ role: 'user', parts: [{ text: prompt(spec, recent) }] }],
-      generationConfig: { responseMimeType: 'application/json', responseSchema: SCHEMA },
+      generationConfig: { responseMimeType: 'application/json', responseSchema: schemaFor(spec) },
     });
     try {
       const text = res.candidates[0].content.parts.map((x) => x.text || '').join('');
       const p = JSON.parse(text);
       validate(p, spec);
+      if (spec.speakers === 3 && !p.sceneEn?.trim()) throw new Error('sceneEn');
       const used = { male: 0, female: 0 };
       return {
         part: spec.part, name: spec.name, title: p.title, instructions: p.instructions, topic: TOPICS.includes(p.topic) ? p.topic : 'Other',
         speakers: p.speakers.map((s) => ({ ...s, voice: VOICES[s.gender][used[s.gender]++ % 2] })),
         sections: p.sections.map((s) => ({ turns: s.turns, questions: s.questions.map(shuffle), audio: null })),
+        ...(spec.speakers === 3 ? { sceneEn: p.sceneEn.trim() } : {}),
       };
     } catch (e) { last = e; console.warn(e.message); }
   }
@@ -226,6 +242,59 @@ async function addGlossary(p, save) {
   }
 }
 
+async function generateImageCF(promptText, outPath) {
+  if (!CF_ACCOUNT_ID || !CF_API_TOKEN) throw new Error('CF_ACCOUNT_ID 또는 CF_API_TOKEN이 없습니다.');
+  const url = `${CF_API}/accounts/${CF_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${CF_API_TOKEN}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ prompt: `${promptText}, realistic professional photograph, natural lighting, no text, no letters, no logos, no watermark`, steps: 4 }),
+        signal: AbortSignal.timeout(120000),
+      });
+      if (!res.ok) throw new Error(`Cloudflare AI HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+      const base64 = (await res.json())?.result?.image;
+      if (!base64) throw new Error('Cloudflare AI: empty image');
+      await writeFile(outPath, Buffer.from(base64, 'base64'));
+      return;
+    } catch (e) {
+      last = e;
+      console.warn(`Cloudflare 이미지 생성 재시도 (${i + 1}/3): ${e.message}`);
+      if (i < 2) await sleep(5000);
+    }
+  }
+  throw last;
+}
+
+// Part 5: 세 사람이 탁자에 앉은 사진을 만들고, 사진 속 얼굴 위치를 찾아 화면의 이름표 위치로 쓴다.
+const PEOPLE_SCHEMA = obj({ people: arr(obj({ x: { type: 'NUMBER' }, y: { type: 'NUMBER' }, gender: { type: 'STRING', enum: ['male', 'female'] } })) });
+async function addStage(p, dir, save) {
+  const g = p.speakers.map((s) => (s.gender === 'male' ? 'a man' : 'a woman'));
+  const name = 'part5.jpg', file = path.join(dir, name);
+  await generateImageCF(`Three colleagues sitting side by side at a meeting table, facing slightly toward each other in a discussion, seated from left to right: ${g.join(', ')}, evenly spaced, all three faces clearly visible, medium shot, ${p.sceneEn}`, file);
+  const data = (await readFile(file)).toString('base64');
+  let people = null;
+  try {
+    const res = await callGemini(TEXT_MODELS, {
+      contents: [{ role: 'user', parts: [{ text: 'This photo shows three people. From left to right, give each person: x = horizontal centre of the face as a fraction 0-1 of the image width, y = vertical position of the top of the head as a fraction 0-1 of the image height, and gender.' }, { inlineData: { mimeType: 'image/jpeg', data } }] }],
+      generationConfig: { responseMimeType: 'application/json', responseSchema: PEOPLE_SCHEMA },
+    });
+    const found = JSON.parse(res.candidates[0].content.parts.map((x) => x.text || '').join('')).people;
+    const ok = Array.isArray(found) && found.length === 3 && found.every((f) => f.x > 0.02 && f.x < 0.98 && f.y >= 0 && f.y < 0.9);
+    if (ok) people = [...found].sort((a, b) => a.x - b.x);
+  } catch (e) { console.warn(`얼굴 위치 찾기 실패, 기본 위치 사용: ${e.message}`); }
+  if (!people) people = [{ x: 0.17, y: 0.2, gender: null }, { x: 0.5, y: 0.2, gender: null }, { x: 0.83, y: 0.2, gender: null }];
+  // 목소리 성별이 같은 사람에게 말하는 사람을 맞춘다. 맞는 사람이 없으면 왼쪽부터 순서대로.
+  const free = people.map((_, i) => i), place = new Array(3);
+  p.speakers.forEach((s, i) => { const k = free.find((j) => people[j].gender === s.gender); if (k !== undefined) { place[i] = k; free.splice(free.indexOf(k), 1); } });
+  p.speakers.forEach((s, i) => { if (place[i] === undefined) place[i] = free.shift(); });
+  p.stage = { image: name, people: p.speakers.map((s, i) => ({ speaker: s.name, x: +people[place[i]].x.toFixed(3), y: +Math.max(0.05, people[place[i]].y - 0.02).toFixed(3) })) };
+  delete p.sceneEn;
+  await save();
+}
+
 async function main() {
   const date = env.LESSON_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(new Date());
   const dir = path.join(DATA, date);
@@ -249,6 +318,13 @@ async function main() {
     } catch (e) { errors.push(`Part ${spec.part} 대본: ${e.message}`); }
   }
   if (!lesson.parts.length) throw new Error(errors.join('\n'));
+
+  // 1-2) Part 5 사진 (실패해도 사진만 빠지고 문제는 그대로)
+  for (const p of lesson.parts) {
+    if (p.sceneEn === undefined) continue;
+    console.log(`[${date}] Part ${p.part} 사진 생성 중...`);
+    try { await addStage(p, dir, save); } catch (e) { errors.push(`Part ${p.part} 사진: ${e.message}`); }
+  }
 
   // 2) 음성 (실패해도 앱은 브라우저 음성으로 대체한다)
   for (const p of lesson.parts) {

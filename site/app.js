@@ -370,6 +370,8 @@ const playerHtml = (label, body, strict = exam, open = false) => `<div class="ca
   ${open === false ? '' : '<div class="note">In the official test, you can\'t rewind or replay the audio, and there\'s no transcript.</div>'}`;
 
 const COLORS = ['#8b5cf6', '#d97706', '#0d9488'];
+// 세 사람 토론(Part 5)의 사진: 사람마다 이름표를 붙이고, 말하는 사람의 이름표에는 소리 막대가 움직인다.
+const stageHtml = (p) => (p.stage ? `<div class="stage5"><img alt="Three people at a meeting table" src="data/${esc(lesson.date)}/${esc(p.stage.image)}">${p.stage.people.map((x) => `<div class="tag" data-sp="${esc(x.speaker)}" style="left:${x.x * 100}%;top:${x.y * 100}%"><i class="dot"></i><b>${esc(x.speaker)}</b><span class="bars"><i></i><i></i><i></i></span></div>`).join('')}</div>` : '');
 // 단어마다 버튼처럼 누를 수 있는 대본
 const transcript = (turns, speakers) => turns.map((t, ti) => {
   const k = Math.max(0, speakers.findIndex((s) => s.name === t.speaker));
@@ -415,11 +417,15 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
   const { turns } = section;
   const $ = (s) => box.querySelector(s);
   const btn = $('.play'), fill = $('.track i'), lines = $('.lines');
-  const mark = follow(lines);
+  const mark0 = follow(lines), stage = $('.stage5');
+  let curSpeaker = null, speaking = false;
+  const showTags = () => stage?.querySelectorAll('.tag').forEach((el) => el.classList.toggle('on', speaking && el.dataset.sp === curSpeaker));
+  const mark = (t, w) => { mark0(t, w); const sp = turns[t]?.speaker; if (sp !== curSpeaker) { curSpeaker = sp; showTags(); } };
   const words = turns.map((t) => splitWords(t.text));
   let rate = 1, used = false, dead = false;
   const paint = (cur, dur, playing) => {
     if (dead) return;
+    if (speaking !== playing) { speaking = playing; showTags(); }
     fill.style.width = `${dur ? Math.min(100, (cur / dur) * 100) : 0}%`;
     $('.cur').textContent = fmt(cur); $('.dur').textContent = fmt(dur || 0);
     btn.textContent = playing ? '❚❚' : '▶';
@@ -639,7 +645,7 @@ function render() {
   const url = audioSrc(lesson.date, st.s?.audio);
   if (st.type === 'audio') {
     const label = p.sections.length > 1 ? ` (Section ${st.si + 1} of ${p.sections.length})` : '';
-    shell(`<div class="center"><h2 class="info">Listen to the ${p.speakers.length > 1 ? 'conversation' : 'report'}.${label}</h2>${playerHtml('Transcript', transcript(st.s.turns, p.speakers))}</div>`);
+    shell(`<div class="center"><h2 class="info">Listen to the ${p.speakers.length > 1 ? 'conversation' : 'report'}.${label}</h2>${stageHtml(p)}${playerHtml('Transcript', transcript(st.s.turns, p.speakers))}</div>`);
     makePlayer(url, st.s, p.speakers);
     const past = store.get('answers', {})[`${lesson.date}:${p.part}`];
     if (past && run.i === 0) {
