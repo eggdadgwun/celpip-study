@@ -1,0 +1,370 @@
+{
+ "date": "sample",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Listening to Problem Solving",
+   "title": "Weekend Bike Rental",
+   "speakers": [
+    {
+     "name": "Clerk",
+     "gender": "male"
+    },
+    {
+     "name": "Maya",
+     "gender": "female"
+    }
+   ],
+   "sections": [
+    {
+     "audio": null,
+     "turns": [
+      {
+       "speaker": "Clerk",
+       "text": "Good morning! How can I help you today?"
+      },
+      {
+       "speaker": "Maya",
+       "text": "Hi. I'd like to rent a bike for the weekend. My cousin is visiting, and we want to explore the river trail."
+      },
+      {
+       "speaker": "Clerk",
+       "text": "Sure. Is the trail paved the whole way?"
+      },
+      {
+       "speaker": "Maya",
+       "text": "Mostly, but there is a gravel section near the park. I was thinking about a mountain bike."
+      },
+      {
+       "speaker": "Clerk",
+       "text": "A mountain bike would be slow on the pavement. For a mix like that, I'd suggest a hybrid."
+      },
+      {
+       "speaker": "Maya",
+       "text": "That makes sense. All right, I'll take a hybrid. How much is it?"
+      },
+      {
+       "speaker": "Clerk",
+       "text": "It's thirty-five dollars a day, or sixty for the whole weekend, and a helmet is included."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What kind of bike does the woman decide to rent?",
+       "options": [
+        "A mountain bike",
+        "A comfort cruiser",
+        "A hybrid bike",
+        "A racing bike"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "\"I'll take a hybrid\"라고 결정합니다. 산악 자전거는 처음 생각일 뿐입니다.",
+       "optionNotesKo": [
+        "여자는 처음에 산악 자전거를 생각했지만, 점원이 포장도로에서는 느리다고 말해 바꿉니다.",
+        "크루저는 대화에 나오지 않습니다.",
+        "여자가 \"I'll take a hybrid\"라고 결정합니다.",
+        "경주용 자전거는 대화에 나오지 않습니다."
+       ],
+       "evidence": "All right, I'll take a hybrid."
+      },
+      {
+       "question": "Why does the woman want to rent a bike?",
+       "options": [
+        "To commute to work",
+        "To explore a trail with a relative",
+        "To train for a race",
+        "To replace a stolen bike"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "\"My cousin is visiting, and we want to explore the river trail.\"",
+       "optionNotesKo": [
+        "출퇴근 이야기는 없습니다.",
+        "방문 중인 사촌과 강변 산책로를 둘러보려고 합니다.",
+        "경주 훈련 이야기는 없습니다.",
+        "도난당한 자전거 이야기는 없습니다."
+       ],
+       "evidence": "My cousin is visiting, and we want to explore the river trail."
+      },
+      {
+       "question": "How much does the weekend rental cost?",
+       "options": [
+        "Thirty-five dollars",
+        "Fifty dollars",
+        "Sixty dollars",
+        "Seventy dollars"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "\"sixty for the whole weekend\"",
+       "optionNotesKo": [
+        "35달러는 하루 요금입니다.",
+        "50달러는 언급되지 않습니다.",
+        "주말 전체 요금은 60달러입니다.",
+        "70달러는 하루 요금의 두 배일 뿐이고, 주말 요금이 아닙니다."
+       ],
+       "evidence": "sixty for the whole weekend"
+      }
+     ]
+    }
+   ],
+   "glossary": {
+    "good": [
+     "좋은"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "i": [
+     "나"
+    ],
+    "help": [
+     "돕다"
+    ],
+    "you": [
+     "당신"
+    ],
+    "today": [
+     "오늘"
+    ],
+    "hi": [
+     "안녕하세요"
+    ],
+    "i'd": [
+     "I would의 줄임, ~하고 싶다"
+    ],
+    "like": [
+     "원하다",
+     "좋아하다"
+    ],
+    "to": [
+     "~하기 위해",
+     "~로"
+    ],
+    "rent": [
+     "빌리다",
+     "임대하다"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "bike": [
+     "자전거"
+    ],
+    "for": [
+     "~를 위해",
+     "~동안"
+    ],
+    "the": [
+     "그"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "my": [
+     "나의"
+    ],
+    "cousin": [
+     "사촌"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "visiting": [
+     "방문 중인"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "we": [
+     "우리"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "explore": [
+     "탐험하다",
+     "둘러보다"
+    ],
+    "river": [
+     "강"
+    ],
+    "trail": [
+     "산책로",
+     "오솔길"
+    ],
+    "sure": [
+     "물론",
+     "그럼요"
+    ],
+    "paved": [
+     "포장된"
+    ],
+    "whole": [
+     "전체의"
+    ],
+    "way": [
+     "길",
+     "구간"
+    ],
+    "mostly": [
+     "대부분"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "there": [
+     "거기",
+     "~이 있다"
+    ],
+    "gravel": [
+     "자갈"
+    ],
+    "section": [
+     "구간",
+     "부분"
+    ],
+    "near": [
+     "~근처에"
+    ],
+    "park": [
+     "공원"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "thinking": [
+     "생각하는"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "mountain": [
+     "산"
+    ],
+    "would": [
+     "~일 것이다"
+    ],
+    "be": [
+     "~이다",
+     "되다"
+    ],
+    "slow": [
+     "느린"
+    ],
+    "on": [
+     "~위에서"
+    ],
+    "pavement": [
+     "포장도로"
+    ],
+    "mix": [
+     "혼합"
+    ],
+    "that": [
+     "그것",
+     "저런"
+    ],
+    "suggest": [
+     "제안하다",
+     "추천하다"
+    ],
+    "hybrid": [
+     "하이브리드(자전거)",
+     "혼합형"
+    ],
+    "makes": [
+     "만들다",
+     "(make sense) 말이 되다"
+    ],
+    "sense": [
+     "의미",
+     "이치"
+    ],
+    "all": [
+     "모두",
+     "(all right) 좋아요"
+    ],
+    "right": [
+     "옳은",
+     "(all right) 좋아요"
+    ],
+    "i'll": [
+     "I will의 줄임, ~할게요"
+    ],
+    "take": [
+     "선택하다",
+     "가져가다"
+    ],
+    "much": [
+     "많은",
+     "(how much) 얼마"
+    ],
+    "it": [
+     "그것"
+    ],
+    "it's": [
+     "It is의 줄임"
+    ],
+    "thirty-five": [
+     "35"
+    ],
+    "dollars": [
+     "달러"
+    ],
+    "day": [
+     "하루"
+    ],
+    "or": [
+     "또는"
+    ],
+    "sixty": [
+     "60"
+    ],
+    "helmet": [
+     "헬멧",
+     "안전모"
+    ],
+    "included": [
+     "포함된"
+    ],
+    "what": [
+     "무엇",
+     "어떤"
+    ],
+    "kind": [
+     "종류"
+    ],
+    "of": [
+     "~의"
+    ],
+    "does": [
+     "(의문문 조동사)"
+    ],
+    "woman": [
+     "여자"
+    ],
+    "decide": [
+     "결정하다"
+    ],
+    "why": [
+     "왜"
+    ],
+    "cost": [
+     "비용이 들다",
+     "비용"
+    ],
+    "rental": [
+     "대여",
+     "임대"
+    ]
+   },
+   "topic": "Shopping & Services",
+   "instructions": "You will hear a conversation between a man and a woman at a bike rental shop. The man works at the shop, and the woman is a customer who wants to rent a bike."
+  }
+ ]
+}

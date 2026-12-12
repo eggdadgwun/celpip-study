@@ -1,0 +1,3295 @@
+{
+ "date": "2026-12-08",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Reading Correspondence",
+   "title": "Inquiry Regarding Autumn Craft Fair Booth Rental",
+   "topic": "Community",
+   "minutes": 11,
+   "layout": "correspondence",
+   "passage": {
+    "heading": "message.",
+    "paragraphs": [
+     "Dear Maple Valley Community Association, My name is Brenda Vance, and I am writing to you on behalf of the Northern Pines Artisan Guild. We are currently organizing our members' upcoming projects for the autumn season and are very interested in securing booth space at your annual Maple Valley Harvest Festival, which is scheduled to take place on Saturday, October 14th.",
+     "Our guild typically requires a double booth space because we showcase larger wooden sculptures alongside our standard handmade pottery and woven textiles. Last year, we attended a similar event in a neighboring town, but we found your festival's attendance numbers and community atmosphere much more appealing for our local artisans.",
+     "According to the vendor information packet on your website, a standard single outdoor booth costs $120, while a commercial food truck space is priced at $200. However, I could not find specific pricing details for double non-food craft booths, nor could I determine if electricity hookups are available for displays that require gentle indoor lighting. Could you please clarify the total rental fee for a double craft booth including electricity?",
+     "Additionally, we would like to know the exact setup times for vendors on the morning of the event. Our members prefer to arrive early to arrange their fragile pottery safely before the general public enters the grounds at 9:00 AM. In previous years, rushing the setup has unfortunately led to minor damages to our delicate display items.",
+     "Finally, please let me know the deadline for submitting our official application form and full payment. We want to ensure our paperwork is completed correctly so we do not lose our preferred spot near the main entrance. Thank you for your time and assistance with these inquiries.",
+     "Sincerely, Brenda Vance, Coordinator, Northern Pines Artisan Guild"
+    ],
+    "segments": [
+     {
+      "text": "Dear Brenda, Thank you for contacting the Maple Valley Community Association regarding our upcoming harvest festival. We are delighted that the Northern Pines Artisan Guild wants to participate this year. Regarding your request for a ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": ", the total cost is $220, which includes the electricity hookup fee. Vendors may begin arriving for ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": " starting at 7:00 AM on the morning of the event. This should give your members plenty of time to arrange your pottery safely before the ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": " at 9:00 AM. Please note that the final deadline for ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": " is Friday, September 22nd. You can submit your documents through our online portal along with your ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 11
+     },
+     {
+      "text": ". We look forward to seeing your wonderful wooden sculptures and textiles at the festival.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "Brenda Vance is writing this message primarily to",
+     "options": [
+      "request specific details about booth rental",
+      "complain about vendor fees at the festival",
+      "apply for a commercial food truck space",
+      "reserve a double craft booth immediately"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "브렌다는 가을 축제 부스 임대와 관련된 구체적인 정보를 문의하기 위해 편지를 쓰고 있습니다. \"secure booth space at your annual Maple Valley Harvest Festival\" 및 세부 사항 문의를 통해 알 수 있습니다.",
+     "optionNotesKo": [
+      "부스 임대와 관련된 구체적인 세부 사항을 묻고 있습니다.",
+      "요금에 대한 불만이 아니라 정보 문의가 목적입니다.",
+      "음식점 트럭 공간이 아니라 공예품 부스를 문의하고 있습니다.",
+      "즉시 예약을 완료하는 것이 아니라 정보를 먼저 확인하는 중입니다."
+     ],
+     "evidence": "securing booth space at your annual Maple Valley Harvest Festival"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "The Northern Pines Artisan Guild specifically wants to exhibit",
+     "options": [
+      "large wooden sculptures and pottery",
+      "fresh organic produce and baked goods",
+      "only imported goods from other provinces",
+      "digital photography and printed books"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "조합은 대형 목공예 조각품과 수공예 도자기 등을 전시할 계획입니다. \"larger wooden sculptures alongside our standard handmade pottery\"에서 근거를 찾을 수 있습니다.",
+     "optionNotesKo": [
+      "목공예 조각과 도자기 등을 전시한다고 명시되어 있습니다.",
+      "신선한 농산물이나 베이커리에 대한 내용은 없습니다.",
+      "다른 주의 수입품에 대한 언급은 없습니다.",
+      "사진이나 책에 대한 언급은 전혀 없습니다."
+     ],
+     "evidence": "larger wooden sculptures alongside our standard handmade pottery and woven textiles"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "The missing pricing information in the online packet concerns",
+     "options": [
+      "standard single outdoor spots",
+      "double non-food craft booths",
+      "indoor community centre rooms",
+      "commercial food truck spaces"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "웹사이트의 안내서에서 누락된 가격 정보는 비식품 이중 공예 부스에 관한 것입니다. \"specific pricing details for double non-food craft booths\"에서 확인할 수 있습니다.",
+     "optionNotesKo": [
+      "표준 단일 야외 부스 가격은 이미 명시되어 있습니다.",
+      "이중 공예 부스에 대한 가격 세부 정보가 누락되었습니다.",
+      "실내 커뮤니티 센터 방에 대해서는 언급되지 않았습니다.",
+      "푸드트럭 가격은 본문에 명시되어 있습니다."
+     ],
+     "evidence": "specific pricing details for double non-food craft booths"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "Brenda asks about electricity hookups in order to",
+     "options": [
+      "power gentle lighting for displays",
+      "charge electronic payment devices",
+      "operate heavy woodworking machinery",
+      "keep food warm throughout the day"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "브렌다는 부스 진열에 부드러운 실내 조명이 필요하여 전기가 연결되는지 묻고 있습니다. \"require gentle indoor lighting\"이라는 표현이 이를 증명합니다.",
+     "optionNotesKo": [
+      "전시는 부드러운 실내 조명을 위한 것입니다.",
+      "전자 결제 기기 충전에 대한 언급은 없습니다.",
+      "무거운 목공 기계를 작동하기 위한 것이 아닙니다.",
+      "음식을 따뜻하게 유지하기 위한 목적이 아닙니다."
+     ],
+     "evidence": "require gentle indoor lighting"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "The guild requests information about setup times primarily to",
+     "options": [
+      "avoid damaging delicate display items",
+      "inspect the main entrance security",
+      "help organizers arrange festival chairs",
+      "finish setting up before other vendors arrive"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "서두르면 섬세한 전시품이 손상될 수 있으므로 정확한 설치 시간을 알고 싶어 합니다. \"rushing the setup has unfortunately led to minor damages\"에서 명확히 드러납니다.",
+     "optionNotesKo": [
+      "서두르다가 섬세한 전시품이 손상되는 것을 막기 위함입니다.",
+      "보안 검사와는 관련이 없습니다.",
+      "의자 정리에 도움을 주기 위한 것이 아닙니다.",
+      "다른 상인들보다 먼저 끝내려는 것이 주된 이유는 아닙니다."
+     ],
+     "evidence": "rushing the setup has unfortunately led to minor damages to our delicate display items"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "The general public is scheduled to enter the festival grounds at",
+     "options": [
+      "9:00 AM",
+      "11:00 AM",
+      "8:00 AM",
+      "10:00 AM"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "일반 대중은 오전 9시에 축제장에 입장합니다. 본문에서 \"enters the grounds at 9:00 AM\"이라고 언급하고 있습니다.",
+     "optionNotesKo": [
+      "일반 방문객은 오전 9시에 입장합니다.",
+      "오전 11시는 본문에 언급되지 않았습니다.",
+      "오전 8시는 올바른 시간이 아닙니다.",
+      "오전 10시는 잘못된 시간입니다."
+     ],
+     "evidence": "enters the grounds at 9:00 AM"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "Regarding your request for a ______, the total cost is $220, which includes the electricity hookup fee.",
+     "options": [
+      "single indoor wooden craft table",
+      "standard single outdoor display space",
+      "double craft booth including electricity",
+      "commercial food truck spot with power"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "조합은 전기가 포함된 이중 공예 부스 임대를 요청했습니다. \"double craft booth including electricity\"가 정답입니다.",
+     "optionNotesKo": [
+      "실내 목공예 테이블에 대한 언급은 없습니다.",
+      "단일 야외 공간에 대한 요청이 아닙니다.",
+      "전기를 포함한 이중 공예 부스 요청에 대한 답변입니다.",
+      "푸드트럭 자리가 아닙니다."
+     ],
+     "evidence": "total rental fee for a double craft booth including electricity"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "Vendors may begin arriving for ______ starting at 7:00 AM on the morning of the event.",
+     "options": [
+      "evening parking clearance",
+      "vendor setup times",
+      "afternoon guild meetings",
+      "general public admission"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "상인들은 아침에 부스 설치를 위해 도착할 수 있습니다. \"setup times for vendors\"에서 유래했습니다.",
+     "optionNotesKo": [
+      "저녁 주차 정산이 아닙니다.",
+      "아침에 이루어지는 상인들의 설치 시간입니다.",
+      "오후 길드 모임이 아닙니다.",
+      "일반 대중 입장이 아니라 상인 도착 시간입니다."
+     ],
+     "evidence": "exact setup times for vendors"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "This should give your members plenty of time to arrange your pottery safely before the ______ at 9:00 AM.",
+     "options": [
+      "artisans pack up their displays",
+      "local food trucks stop serving lunch",
+      "festival gates close for the evening",
+      "general public enters the grounds"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "일반 대중이 행사장에 입장하기 전에 안전하게 도자기를 정리할 수 있습니다. \"general public enters the grounds\"에서 알 수 있습니다.",
+     "optionNotesKo": [
+      "물건을 정리하는 시간이 아니라 배치하는 시간입니다.",
+      "푸드트럭 점심 마감 시간이 아닙니다.",
+      "저녁에 문을 닫는 시간이 아닙니다.",
+      "일반 방문객이 행사장에 들어오는 시간입니다."
+     ],
+     "evidence": "general public enters the grounds"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "Please note that the final deadline for ______ is Friday, September 22nd.",
+     "options": [
+      "canceling your vendor registration",
+      "submitting our official application form",
+      "requesting additional tables and chairs",
+      "paying the electrical inspection fee"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "공식 신청서 제출 마감일은 9월 22일 금요일입니다. \"submitting our official application form\"에서 확인할 수 있습니다.",
+     "optionNotesKo": [
+      "등록 취소 마감일이 아닙니다.",
+      "공식 신청서를 제출하는 마감일입니다.",
+      "추가 테이블 요청에 대한 내용이 아닙니다.",
+      "전기 검사비 납부 마감일이 아닙니다."
+     ],
+     "evidence": "deadline for submitting our official application form"
+    },
+    {
+     "n": 11,
+     "role": "blank",
+     "question": "You can submit your documents through our online portal along with your ______.",
+     "options": [
+      "written complaint",
+      "insurance policy",
+      "membership roster",
+      "full payment"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "온라인 포털을 통해 전액 결제와 함께 서류를 제출할 수 있습니다. \"full payment\"라는 원문 표현과 일치합니다.",
+     "optionNotesKo": [
+      "불만 제기 서류가 아닙니다.",
+      "보험 증권에 대한 언급은 없습니다.",
+      "회원 명단 제출에 대한 내용이 아닙니다.",
+      "신청서와 함께 전액 결제를 제출해야 합니다."
+     ],
+     "evidence": "full payment"
+    }
+   ],
+   "glossary": {}
+  },
+  {
+   "part": 2,
+   "name": "Reading to Apply a Diagram",
+   "title": "Westvale Aquatic Centre Weekly Schedule",
+   "topic": "Leisure",
+   "minutes": 9,
+   "layout": "diagram",
+   "passage": {
+    "diagram": {
+     "title": "Westvale Aquatic Centre Programme Timetable",
+     "subtitle": "Weekly Schedule and Facility Guidelines",
+     "blocks": [
+      {
+       "title": "Lane Swim & Fitness",
+       "lines": [
+        "Monday to Friday: 06:00 - 09:00",
+        "Saturday: 07:00 - 10:00",
+        "Pool: Main Lap Pool (8 lanes)",
+        "Fee: $6.50 per drop-in session",
+        "Rule: Adults only during early morning hours",
+        "Instructor: Lead Coach Marcus Vance"
+       ]
+      },
+      {
+       "title": "Aquafit Classes",
+       "lines": [
+        "Tuesday & Thursday: 10:00 - 11:00",
+        "Friday: 14:00 - 15:00",
+        "Pool: Heated Therapy Pool",
+        "Fee: $9.00 per class",
+        "Rule: Pre-registration required online",
+        "Instructor: Coordinator Sarah Lin"
+       ]
+      },
+      {
+       "title": "Parent and Tot Swim",
+       "lines": [
+        "Wednesday & Saturday: 11:30 - 13:00",
+        "Pool: Leisure Splash Pool",
+        "Fee: $5.00 per adult (children under 3 free)",
+        "Rule: Swim diapers mandatory for toddlers",
+        "Contact: Front desk staff"
+       ]
+      },
+      {
+       "title": "Weekend Splash Party",
+       "lines": [
+        "Sunday: 13:00 - 16:00",
+        "Pool: Wave Pool and Waterslide",
+        "Fee: $12.00 per family pass",
+        "Rule: Children under 8 must wear a lifejacket",
+        "Host: Lifeguard Team Alpha"
+       ]
+      }
+     ],
+     "note": "All schedules are subject to change on statutory holidays. Proper swim attire is required in all pool areas."
+    },
+    "segments": [
+     {
+      "text": "Dear Westvale Recreation team, I am organizing our family activities for the upcoming week and had a few specific questions regarding the timetable. Could you please confirm the exact drop-in fee for the morning adult lap swim? I believe it is ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 1
+     },
+     {
+      "text": ". Additionally, I wanted to check the timing for the Friday water fitness session, which I noted is scheduled for ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 2
+     },
+     {
+      "text": ". For my toddler, I need to know which pool area is designated for the Wednesday morning parent and tot session, and the schedule indicates it is the ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 3
+     },
+     {
+      "text": ". My sister wants to join us on the weekend for the family event, and I see the fee for that is ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 4
+     },
+     {
+      "text": ". Finally, my nephew is seven years old, so I want to ensure I follow the safety rule stating that children under eight ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 5
+     },
+     {
+      "text": ". Thank you for your assistance. Best regards, Clara",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "blank",
+     "question": "Could you please confirm the exact drop-in fee for the morning adult lap swim? I believe it is ______.",
+     "options": [
+      "$12.00 per family pass",
+      "$9.00 per class",
+      "$5.00 per adult",
+      "$6.50 per drop-in session"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "레인 수영 세션의 요금은 \"$6.50 per drop-in session\"으로 명시되어 있습니다.",
+     "optionNotesKo": [
+      "이는 주말 스플래시 파티 요금입니다.",
+      "이는 아쿠아핏 수업 요금입니다.",
+      "이는 영유아 수영 요금에 해당합니다.",
+      "본문에서 레인 수영의 1회 이용 요금으로 정확히 언급되었습니다."
+     ],
+     "evidence": "Fee: $6.50 per drop-in session"
+    },
+    {
+     "n": 2,
+     "role": "blank",
+     "question": "I wanted to check the timing for the Friday water fitness session, which I noted is scheduled for ______.",
+     "options": [
+      "11:30 - 13:00",
+      "14:00 - 15:00",
+      "13:00 - 16:00",
+      "06:00 - 09:00"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "금요일 아쿠아핏 수업 시간은 \"14:00 - 15:00\"입니다.",
+     "optionNotesKo": [
+      "이는 부모와 유아 수영 시간입니다.",
+      "본문에서 금요일 아쿠아핏 수업 시간으로 정확히 기재되어 있습니다.",
+      "이는 일요일 주말 파티 시간입니다.",
+      "이는 평일 아침 레인 수영 시간입니다."
+     ],
+     "evidence": "Friday: 14:00 - 15:00"
+    },
+    {
+     "n": 3,
+     "role": "blank",
+     "question": "For my toddler, I need to know which pool area is designated for the Wednesday morning parent and tot session, and the schedule indicates it is the ______.",
+     "options": [
+      "Wave Pool and Waterslide",
+      "Main Lap Pool (8 lanes)",
+      "Leisure Splash Pool",
+      "Heated Therapy Pool"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "부모와 유아 세션이 열리는 장소는 \"Leisure Splash Pool\"입니다.",
+     "optionNotesKo": [
+      "이는 주말 스플래시 파티 장소입니다.",
+      "이는 레인 수영이 진행되는 풀입니다.",
+      "본문에서 부모와 유아 세션 장소로 정확히 안내되어 있습니다.",
+      "이는 아쿠아핏 수업이 진행되는 풀입니다."
+     ],
+     "evidence": "Pool: Leisure Splash Pool"
+    },
+    {
+     "n": 4,
+     "role": "blank",
+     "question": "My sister wants to join us on the weekend for the family event, and I see the fee for that is ______.",
+     "options": [
+      "$12.00 per family pass",
+      "$9.00 per class",
+      "$5.00 per adult",
+      "$6.50 per drop-in session"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "가족 행사의 요금은 \"$12.00 per family pass\"로 안내되어 있습니다.",
+     "optionNotesKo": [
+      "본문에서 주말 가족 이벤트 요금으로 정확히 명시되어 있습니다.",
+      "이는 아쿠아핏 수업 요금입니다.",
+      "이는 부모와 유아 수영 어른 요금입니다.",
+      "이는 일반 레인 수영 요금입니다."
+     ],
+     "evidence": "Fee: $12.00 per family pass"
+    },
+    {
+     "n": 5,
+     "role": "blank",
+     "question": "Finally, my nephew is seven years old, so I want to ensure I follow the safety rule stating that children under eight ______.",
+     "options": [
+      "must take a swimming test",
+      "must be accompanied by an instructor",
+      "are not allowed in the facility",
+      "must wear a lifejacket"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "8세 미만의 아동에 대한 안전 규정은 \"must wear a lifejacket\"입니다.",
+     "optionNotesKo": [
+      "본문의 규정에 언급되지 않은 내용입니다.",
+      "강사의 동행 규정은 본문에 없습니다.",
+      "본문에 아동의 입장이 금지된다는 내용은 없습니다.",
+      "본문에서 8세 미만 아동의 안전 수칙으로 정확히 언급되었습니다."
+     ],
+     "evidence": "Rule: Children under 8 must wear a lifejacket"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "What is Clara's main purpose for writing this email?",
+     "options": [
+      "To request a private rental of the wave pool for a birthday",
+      "To confirm specific schedule and policy details for her upcoming family visits",
+      "To apply for a lifeguard position at the aquatic centre",
+      "To complain about the rising drop-in fees for the pool"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "클라라는 가족 활동을 조직하기 위해 일정과 규칙을 확인하려고 이메일을 썼습니다.",
+     "optionNotesKo": [
+      "생일파티 대관 요청이 아닙니다.",
+      "본문에서 가족 활동을 위해 시간표의 구체적인 세부 사항을 확인하려는 목적과 일치합니다.",
+      "구직에 관한 내용이 아닙니다.",
+      "요금 인상에 대한 불만이 아닙니다."
+     ],
+     "evidence": "I am organizing our family activities for the upcoming week and had a few specific questions regarding the timetable."
+    },
+    {
+     "n": 7,
+     "role": "q",
+     "question": "Which activity requires online pre-registration according to the schedule?",
+     "options": [
+      "Weekend Splash Party",
+      "Lane Swim & Fitness",
+      "Parent and Tot Swim",
+      "Aquafit Classes"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "사전 등록이 필요한 프로그램은 \"Aquafit Classes\"입니다.",
+     "optionNotesKo": [
+      "주말 파티에는 사전 등록 규정이 없습니다.",
+      "레인 수영에는 사전 등록 규정이 없습니다.",
+      "부모와 유아 수영에는 사전 등록 규정이 없습니다.",
+      "아쿠아핏 수업 규칙에 사전 등록이 필요하다고 명시되어 있습니다."
+     ],
+     "evidence": "Rule: Pre-registration required online"
+    },
+    {
+     "n": 8,
+     "role": "q",
+     "question": "Which pool area is utilized for the weekday morning adult fitness sessions?",
+     "options": [
+      "Wave Pool and Waterslide",
+      "Heated Therapy Pool",
+      "Leisure Splash Pool",
+      "Main Lap Pool (8 lanes)"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "아침 성인 운동 세션이 진행되는 곳은 \"Main Lap Pool (8 lanes)\"입니다.",
+     "optionNotesKo": [
+      "이는 주말 파티가 열리는 풀입니다.",
+      "이는 아쿠아핏 수업이 열리는 풀입니다.",
+      "이는 부모와 유아 세션이 열리는 풀입니다.",
+      "아침 레인 수영과 피트니스가 진행되는 풀로 정확히 명시되어 있습니다."
+     ],
+     "evidence": "Pool: Main Lap Pool (8 lanes)"
+    }
+   ],
+   "glossary": {
+    "westvale": [
+     "지명이름"
+    ],
+    "aquatic": [
+     "수중의",
+     "물의"
+    ],
+    "centre": [
+     "센터",
+     "시설"
+    ],
+    "programme": [
+     "프로그램",
+     "일정표"
+    ],
+    "timetable": [
+     "시간표"
+    ],
+    "weekly": [
+     "매주의",
+     "주간의"
+    ],
+    "schedule": [
+     "일정",
+     "스케줄"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "facility": [
+     "시설"
+    ],
+    "guidelines": [
+     "지침",
+     "안내"
+    ],
+    "all": [
+     "모든"
+    ],
+    "schedules": [
+     "일정들"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "subject": [
+     "~될 수 있는",
+     "대상인"
+    ],
+    "to": [
+     "~에"
+    ],
+    "change": [
+     "변경",
+     "바뀌다"
+    ],
+    "on": [
+     "~에"
+    ],
+    "statutory": [
+     "법정의"
+    ],
+    "holidays": [
+     "휴일",
+     "공휴일"
+    ],
+    "proper": [
+     "적절한"
+    ],
+    "swim": [
+     "수영"
+    ],
+    "attire": [
+     "복장"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "required": [
+     "필요한",
+     "요구되는"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "pool": [
+     "수영장"
+    ],
+    "areas": [
+     "구역들"
+    ],
+    "lane": [
+     "레인",
+     "수영 라인"
+    ],
+    "fitness": [
+     "피트니스",
+     "운동"
+    ],
+    "monday": [
+     "월요일"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "saturday": [
+     "토요일"
+    ],
+    "main": [
+     "메인의",
+     "주요한"
+    ],
+    "lap": [
+     "랩",
+     "왕복 코스"
+    ],
+    "lanes": [
+     "레인들"
+    ],
+    "fee": [
+     "요금"
+    ],
+    "per": [
+     "~당",
+     "~마다"
+    ],
+    "drop-in": [
+     "예약 없는 이용",
+     "수시 방문"
+    ],
+    "session": [
+     "시간대",
+     "세션"
+    ],
+    "rule": [
+     "규칙"
+    ],
+    "adults": [
+     "성인들"
+    ],
+    "only": [
+     "전용의",
+     "오직"
+    ],
+    "during": [
+     "~동안"
+    ],
+    "early": [
+     "이른"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "hours": [
+     "시간대"
+    ],
+    "instructor": [
+     "강사"
+    ],
+    "lead": [
+     "수석의",
+     "이끄는"
+    ],
+    "coach": [
+     "코치"
+    ],
+    "marcus": [
+     "인명"
+    ],
+    "vance": [
+     "인명"
+    ],
+    "aquafit": [
+     "아쿠아핏"
+    ],
+    "classes": [
+     "수업들"
+    ],
+    "tuesday": [
+     "화요일"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "heated": [
+     "온수의",
+     "가열된"
+    ],
+    "therapy": [
+     "치료의"
+    ],
+    "class": [
+     "수업"
+    ],
+    "pre-registration": [
+     "사전 등록"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "coordinator": [
+     "코디네이터",
+     "담당자"
+    ],
+    "sarah": [
+     "인명"
+    ],
+    "lin": [
+     "인명"
+    ],
+    "parent": [
+     "부모"
+    ],
+    "tot": [
+     "유아"
+    ],
+    "wednesday": [
+     "수요일"
+    ],
+    "leisure": [
+     "레저의",
+     "여유"
+    ],
+    "splash": [
+     "스플래시",
+     "물놀이"
+    ],
+    "adult": [
+     "성인"
+    ],
+    "children": [
+     "어린이들"
+    ],
+    "under": [
+     "~미만의"
+    ],
+    "free": [
+     "무료의"
+    ],
+    "diapers": [
+     "기저귀들"
+    ],
+    "mandatory": [
+     "의무적인"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "toddlers": [
+     "걸음마 유아들"
+    ],
+    "contact": [
+     "연락하다",
+     "문의처"
+    ],
+    "front": [
+     "앞쪽의",
+     "프론트"
+    ],
+    "desk": [
+     "데스크",
+     "안내 데스크"
+    ],
+    "staff": [
+     "직원들"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "party": [
+     "파티",
+     "행사"
+    ],
+    "sunday": [
+     "일요일"
+    ],
+    "wave": [
+     "파도"
+    ],
+    "waterslide": [
+     "워터슬라이드"
+    ],
+    "family": [
+     "가족"
+    ],
+    "pass": [
+     "이용권",
+     "패스"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "wear": [
+     "착용하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "lifejacket": [
+     "구명조끼"
+    ],
+    "host": [
+     "주관",
+     "담당 팀"
+    ],
+    "lifeguard": [
+     "인명 구조원"
+    ],
+    "team": [
+     "팀"
+    ],
+    "alpha": [
+     "알파"
+    ],
+    "dear": [
+     "~에게",
+     "친애하는"
+    ],
+    "recreation": [
+     "레크리에이션",
+     "여가"
+    ],
+    "i": [
+     "나는"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "organizing": [
+     "준비하고 있는",
+     "조직하는"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "activities": [
+     "활동들"
+    ],
+    "the": [
+     "그"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "week": [
+     "주",
+     "한 주"
+    ],
+    "had": [
+     "가지고 있다",
+     "~였다"
+    ],
+    "few": [
+     "몇 가지의"
+    ],
+    "specific": [
+     "구체적인"
+    ],
+    "questions": [
+     "질문들"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "could": [
+     "~할 수 있다",
+     "~해주시겠어요?"
+    ],
+    "you": [
+     "당신"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "confirm": [
+     "확인해주다"
+    ],
+    "exact": [
+     "정확한"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "wanted": [
+     "원했다"
+    ],
+    "check": [
+     "확인하다"
+    ],
+    "timing": [
+     "시기",
+     "시간ing"
+    ],
+    "water": [
+     "물",
+     "수중"
+    ],
+    "which": [
+     "어느",
+     "어떤"
+    ],
+    "noted": [
+     "주목했다",
+     "적어두었다"
+    ],
+    "scheduled": [
+     "예정된",
+     "일정이 잡힌"
+    ],
+    "my": [
+     "나의"
+    ],
+    "toddler": [
+     "유아",
+     "아기"
+    ],
+    "need": [
+     "필요하다",
+     "~해야 한다"
+    ],
+    "know": [
+     "알다"
+    ],
+    "area": [
+     "구역",
+     "지역"
+    ],
+    "designated": [
+     "지정된"
+    ],
+    "indicates": [
+     "나타낸다",
+     "가리킨다"
+    ],
+    "sister": [
+     "자매",
+     "여동생/언니/누나"
+    ],
+    "wants": [
+     "원하다"
+    ],
+    "join": [
+     "함께하다",
+     "참가하다"
+    ],
+    "us": [
+     "우리",
+     "우리를"
+    ],
+    "event": [
+     "행사",
+     "이벤트"
+    ],
+    "see": [
+     "보다",
+     "알다"
+    ],
+    "that": [
+     "~라는 것",
+     "저",
+     "그"
+    ],
+    "finally": [
+     "마지막으로",
+     "결국"
+    ],
+    "nephew": [
+     "조카"
+    ],
+    "seven": [
+     "일곱",
+     "7"
+    ],
+    "years": [
+     "년",
+     "살"
+    ],
+    "old": [
+     "~살의",
+     "나이가 든"
+    ],
+    "so": [
+     "그래서",
+     "너무"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "ensure": [
+     "반드시 ~하게 하다",
+     "보장하다"
+    ],
+    "follow": [
+     "따르다",
+     "지키다"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "stating": [
+     "명시하는",
+     "말하는"
+    ],
+    "eight": [
+     "여덟",
+     "8"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "assistance": [
+     "도움",
+     "지원"
+    ],
+    "best": [
+     "최고의",
+     "가장 잘"
+    ],
+    "regards": [
+     "안부",
+     "인사"
+    ],
+    "clara": [
+     "클라라 (사람 이름)"
+    ],
+    "take": [
+     "받다",
+     "치르다"
+    ],
+    "swimming": [
+     "수영"
+    ],
+    "test": [
+     "테스트",
+     "시험"
+    ],
+    "be": [
+     "~이다",
+     "있다"
+    ],
+    "accompanied": [
+     "동반되는",
+     "동반하여"
+    ],
+    "by": [
+     "~에 의해",
+     "~와 함께"
+    ],
+    "an": [
+     "하나의 (모음 앞)"
+    ],
+    "not": [
+     "~아니다",
+     "않다"
+    ],
+    "allowed": [
+     "허용된"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "clara's": [
+     "클라라의"
+    ],
+    "purpose": [
+     "목적"
+    ],
+    "writing": [
+     "작성",
+     "쓰기"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "request": [
+     "요청하다"
+    ],
+    "private": [
+     "사적인",
+     "전용의"
+    ],
+    "rental": [
+     "대여",
+     "임대"
+    ],
+    "of": [
+     "~의"
+    ],
+    "birthday": [
+     "생일"
+    ],
+    "policy": [
+     "정책",
+     "방침"
+    ],
+    "details": [
+     "세부 사항"
+    ],
+    "her": [
+     "그녀의",
+     "그녀를"
+    ],
+    "visits": [
+     "방문"
+    ],
+    "apply": [
+     "지원하다",
+     "적용하다"
+    ],
+    "position": [
+     "직위",
+     "자리"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "complain": [
+     "불평하다"
+    ],
+    "about": [
+     "~에 관하여",
+     "대해서"
+    ],
+    "rising": [
+     "오르는",
+     "상승하는"
+    ],
+    "fees": [
+     "요금"
+    ],
+    "activity": [
+     "활동"
+    ],
+    "requires": [
+     "요구하다",
+     "필요로 하다"
+    ],
+    "according": [
+     "~에 따라"
+    ],
+    "utilized": [
+     "이용되는",
+     "활용되는"
+    ],
+    "weekday": [
+     "평일"
+    ],
+    "sessions": [
+     "시간대",
+     "세션",
+     "강습 시간"
+    ]
+   }
+  },
+  {
+   "part": 3,
+   "name": "Reading for Information",
+   "title": "Clearwater Valley Eco-Tours Wildlife Tracking Expedition",
+   "topic": "Leisure",
+   "minutes": 10,
+   "layout": "information",
+   "passage": {
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "The Clearwater Valley Eco-Tours Wildlife Tracking Expedition offers participants a unique opportunity to learn professional field techniques in the rugged wilderness of the northern mountains. Led by experienced naturalists and wildlife biologists, the four-day program focuses on identifying tracks, scat, and other signs left behind by native mammals such as wolves, lynx, and black bears. Participants arrive at the base camp on Thursday evening for an introductory orientation session, where they receive specialized tracking equipment, field journals, and high-resolution topographic maps of the protected valley."
+     },
+     {
+      "label": "B",
+      "text": "Daily excursions begin at dawn, requiring moderate to strenuous hiking across varied terrain, including steep ridgelines, dense pine forests, and rocky riverbeds. Attendees are taught how to measure stride lengths, analyze claw impressions, and determine the approximate age of various tracks. Throughout the journey, the guides emphasize minimal-impact wilderness ethics, ensuring that participants understand how to observe wildlife safely without disrupting natural behaviors or damaging fragile alpine ecosystems. Midday breaks often include discussions on local conservation initiatives and the seasonal migration patterns of regional herbivores."
+     },
+     {
+      "label": "C",
+      "text": "Evening schedules at the base camp feature interactive workshops and collaborative mapping exercises where groups compile their daily findings into a centralized database utilized by regional researchers. Meals are prepared communally using locally sourced ingredients, accommodating various dietary preferences provided they are requested in advance during the registration process. Accommodations consist of heated canvas tents equipped with comfortable cots, sleeping bags, and battery-powered lanterns, offering a rustic yet comfortable retreat after a long day of outdoor exploration."
+     },
+     {
+      "label": "D",
+      "text": "Registration for the expedition opens annually on the first of March and is strictly limited to twelve participants per session to ensure personalized instruction and minimize human footprint in the habitat. The all-inclusive fee covers professional guide services, specialized gear rentals, accommodations, and all meals during the four-day excursion. Participants must be at least eighteen years of age and possess a moderate level of physical fitness, as the daily hikes frequently exceed ten kilometers in challenging mountain conditions."
+     }
+    ],
+    "segments": []
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "statement",
+     "question": "The expedition program includes learning how to identify animal droppings.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "본문에서 프로그램이 늑대, 스라소니 등의 배설물(scat)을 식별하는 법을 배운다고 언급합니다. 'focuses on identifying tracks, scat, and other signs'",
+     "optionNotesKo": [
+      "배설물 식별에 초점을 맞춘다는 내용이 본문 A단락에 정확히 나타나므로 정답입니다.",
+      "B단락은 아침 산행과 지형에 관한 내용입니다.",
+      "C단락은 저녁 워크숍과 식사에 관한 내용입니다.",
+      "D단락은 등록 기간과 참가 자격에 관한 내용입니다.",
+      "이 내용은 본문에 명시되어 있습니다."
+     ],
+     "evidence": "focuses on identifying tracks, scat, and other signs"
+    },
+    {
+     "n": 2,
+     "role": "statement",
+     "question": "Guides teach attendees how to measure the stride lengths of animals.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "참가자들은 보폭을 측정하는 방법을 배운다고 설명합니다. 'Attendees are taught how to measure stride lengths'",
+     "optionNotesKo": [
+      "A단락은 장비 지급과 베이즈 캠프 도착에 관한 내용입니다.",
+      "보폭 측정법을 가르친다는 내용이 B단락에 있으므로 정답입니다.",
+      "C단락은 저녁 활동과 숙소에 관한 내용입니다.",
+      "D단락은 참가 비용과 제한 인원에 관한 내용입니다.",
+      "이 내용은 본문에 명시되어 있습니다."
+     ],
+     "evidence": "Attendees are taught how to measure stride lengths"
+    },
+    {
+     "n": 3,
+     "role": "statement",
+     "question": "Participants sleep in heated canvas tents with cots and lanterns.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "숙소는 침대와 랜턴이 갖춰진 난방 텐트로 구성되어 있습니다. 'Accommodations consist of heated canvas tents equipped with comfortable cots, sleeping bags, and battery-powered lanterns'",
+     "optionNotesKo": [
+      "A단락은 오리엔테이션과 장비 배부에 관한 내용입니다.",
+      "B단락은 일일 등산 일정과 자연 보호 윤리에 관한 내용입니다.",
+      "난방 텐트와 침대 시설에 대한 설명이 C단락에 나오므로 정답입니다.",
+      "D단락은 등록 조건과 비용에 관한 내용입니다.",
+      "이 내용은 본문에 명시되어 있습니다."
+     ],
+     "evidence": "Accommodations consist of heated canvas tents equipped with comfortable cots, sleeping bags, and battery-powered lanterns"
+    },
+    {
+     "n": 4,
+     "role": "statement",
+     "question": "Each session restricts registration to a maximum of twelve people.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "개인화된 지도를 위해 세션당 참가 인원이 12명으로 엄격히 제한됩니다. 'strictly limited to twelve participants per session'",
+     "optionNotesKo": [
+      "A단락은 첫날 일정과 장비 지급을 다룹니다.",
+      "B단락은 현장 학습과 하이킹 지형을 다룹니다.",
+      "C단락은 저녁 숙소와 식사 준비를 다룹니다.",
+      "인원 제한에 대한 내용이 D단락에 명시되어 있으므로 정답입니다.",
+      "이 내용은 본문에 명시되어 있습니다."
+     ],
+     "evidence": "strictly limited to twelve participants per session"
+    },
+    {
+     "n": 5,
+     "role": "statement",
+     "question": "Participants receive a professional wildlife photography camera upon arrival.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "전문 사진 카메라 지급에 대한 언급은 본문의 어디에도 없습니다.",
+     "optionNotesKo": [
+      "A단락에는 추적 장비와 지도가 언급되나 카메라는 없습니다.",
+      "B단락에는 카메라 지급 내용이 없습니다.",
+      "C단락에는 장비 관련 언급이 없습니다.",
+      "D단락에는 장비 대여가 포함된다고만 되어 있고 카메라는 없습니다.",
+      "본문 전체에 카메라 제공에 대한 정보가 없으므로 정답입니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 6,
+     "role": "statement",
+     "question": "Expedition graduates are awarded a formal certificate in wildlife biology.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "수료증 수여에 대한 내용은 본문에 존재하지 않습니다.",
+     "optionNotesKo": [
+      "A단락에는 수료증 관련 내용이 없습니다.",
+      "B단락에는 생태계 보존 토론만 언급됩니다.",
+      "C단락에는 연구 데이터베이스에 대한 내용만 있습니다.",
+      "D단락에는 자격 요건과 포함 내역이 있으나 수료증은 없습니다.",
+      "수료증 수여에 대한 언급이 없으므로 정답입니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 7,
+     "role": "statement",
+     "question": "Participants are required to bring their own camping gear and sleeping bags.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "개인 캠핑 장비를 가져와야 한다는 내용은 사실과 다르며 본문에 없습니다.",
+     "optionNotesKo": [
+      "A단락에서 장비와 지도를 제공한다고 합니다.",
+      "B단락은 하이킹에 집중합니다.",
+      "C단락은 숙소 내 침낭이 구비되어 있음을 보여줍니다.",
+      "D단락은 장비 대여가 포함된다고 명시합니다.",
+      "개인 장비를 지참해야 한다는 내용은 없으므로 정답입니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 8,
+     "role": "statement",
+     "question": "Daily hikes can feature distances longer than ten kilometers.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "일일 하이킹 거리가 10킬로미터를 초과한다고 언급합니다. 'the daily hikes frequently exceed ten kilometers'",
+     "optionNotesKo": [
+      "A단락은 캠프 도착과 오리엔테이션에 관한 내용입니다.",
+      "B단락은 지형과 야생동물 흔적 분석을 다룹니다.",
+      "C단락은 저녁 식사와 베이스캠프 시설을 다룹니다.",
+      "하이크 거리가 10km를 넘는다는 내용이 D단락에 있으므로 정답입니다.",
+      "이 내용은 본문에 명시되어 있습니다."
+     ],
+     "evidence": "the daily hikes frequently exceed ten kilometers"
+    },
+    {
+     "n": 9,
+     "role": "statement",
+     "question": "Naturalists teach attendees how to safely observe wildlife without disturbing them.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "가이드들은 자연스러운 행동을 방해하지 않고 야생동물을 안전하게 관찰하는 법을 가르칩니다. 'understand how to observe wildlife safely without disrupting natural behaviors'",
+     "optionNotesKo": [
+      "A단락은 목요일 저녁 베이스캠프 도착을 다룹니다.",
+      "야생동물 관찰 윤리에 대한 내용이 B단락에 있으므로 정답입니다.",
+      "C단락은 저녁 워크숍과 데이터베이스 구축을 다룹니다.",
+      "D단락은 연례 등록 일정과 참가 비용을 다룹니다.",
+      "이 내용은 본문에 명시되어 있습니다."
+     ],
+     "evidence": "understand how to observe wildlife safely without disrupting natural behaviors"
+    }
+   ],
+   "glossary": {}
+  },
+  {
+   "part": 4,
+   "name": "Reading for Viewpoints",
+   "title": "Debating Smart Streetlights in Maple Valley",
+   "topic": "Community",
+   "minutes": 13,
+   "layout": "viewpoints",
+   "passage": {
+    "paragraphs": [
+     "The Maple Valley Town Council recently proposed the installation of a new network of smart streetlights across residential and commercial districts. This modernization project involves replacing traditional sodium-vapor lamps with energy-efficient LED fixtures equipped with environmental sensors, security cameras, and adaptive dimming controls. While proponents argue that the upgrade is essential for municipal progress, the initiative has sparked a lively debate among residents regarding public safety, financial prudence, and technological overreach.",
+     "Councillor Arthur Vance strongly supports the smart streetlight transition, emphasizing its long-term economic and environmental benefits. Vance points out that the adaptive dimming feature will reduce municipal electricity consumption by nearly forty percent, leading to substantial savings for taxpayers. Furthermore, he highlights that the integrated sensors can monitor air quality and traffic flow in real time, providing valuable data for urban planners. According to Vance, embracing this technology is a vital step toward creating a sustainable and secure community.",
+     "Conversely, civil liberties advocate Elena Rostova voices serious concerns about the widespread deployment of surveillance equipment embedded in the new fixtures. Rostova argues that the continuous video recording and motion tracking infringe upon the privacy of ordinary citizens without adequate legal safeguards. She contends that the town should prioritize basic infrastructure repairs, such as pothole remediation and water main updates, rather than investing heavily in high-tech gadgets. In her view, the proposed system opens the door to unwarranted monitoring under the guise of modernization.",
+     "Local business owner Marcus Chen offers a nuanced perspective, noting both the potential advantages and drawbacks of the proposal. Chen acknowledges that brighter and more reliable illumination could attract evening shoppers and improve foot traffic for downtown merchants. However, he remains worried about the steep upfront capital required and whether small local contractors will benefit from the installation contracts. Chen suggests a phased pilot program in a limited commercial zone before committing the entire municipal budget to the rollout.",
+     "As the public consultation period draws to a close, the Town Council faces a complex decision that balances fiscal responsibility with technological advancement. Residents are divided between the promise of enhanced efficiency and the fear of eroded personal privacy. The upcoming town hall meeting is expected to draw a record crowd as community members voice their final opinions on the future of Maple Valley's street lighting."
+    ],
+    "segments": [
+     {
+      "text": "The debate over Maple Valley's proposed smart streetlights highlights a classic tension between modern municipal efficiency and individual civil liberties. On one hand, supporters argue that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 6
+     },
+     {
+      "text": " by utilizing adaptive dimming technology and integrated environmental sensors. This economic and data-driven benefit ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": " for a town looking to modernize sustainably. However, critics correctly point out that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": " through continuous video recording and motion tracking equipment. Instead of rushing into expensive tech upgrades, the town should heed advice to ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": " in order to test potential drawbacks carefully. Ultimately, Maple Valley ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": " as it navigates the delicate balance between public safety and personal privacy.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "What is the primary topic of the passage?",
+     "options": [
+      "A debate over a proposal to install smart streetlights in Maple Valley",
+      "A financial dispute between local merchants and the town council",
+      "A community campaign to repair potholes and water mains",
+      "A legal challenge against municipal environmental regulations"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "이 글의 주된 주제는 메이플 밸리에서의 스마트 가로등 설치 제안을 둘러싼 논쟁입니다. \"the initiative has sparked a lively debate among residents regarding public safety, financial prudence, and technological overreach.\"라는 구절이 이를 뒷받침합니다.",
+     "optionNotesKo": [
+      "스마트 가로등 설치 제안에 대한 논쟁을 다루므로 정답입니다.",
+      "상인들과 시의회 간의 재정적 분쟁이 주된 내용이 아닙니다.",
+      "도로 보수가 주요 논점이기는 하나 기사의 핵심 주제는 아닙니다.",
+      "환경 규제에 대한 법적 소송은 언급된 적이 없습니다."
+     ],
+     "evidence": "the initiative has sparked a lively debate among residents regarding public safety, financial prudence, and technological overreach"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "What is Arthur Vance's main argument in favor of the smart streetlights?",
+     "options": [
+      "They will generate free commercial advertising for local shops.",
+      "They will reduce electricity consumption and provide useful urban data.",
+      "They will replace outdated security guards across the town.",
+      "They will eliminate all municipal debt within two years."
+     ],
+     "answerIndex": 1,
+     "explanationKo": "아서 밴스는 전력 소비 감소와 실시간 도시 데이터 제공을 주요 이점으로 꼽았습니다. \"adaptive dimming feature will reduce municipal electricity consumption by nearly forty percent\"와 \"integrated sensors can monitor air quality and traffic flow\"가 근거입니다.",
+     "optionNotesKo": [
+      "상업 광고 생성에 대한 내용은 언급되지 않았습니다.",
+      "전력 소비 감소와 유용한 도시 데이터를 제공한다는 설명과 일치하므로 정답입니다.",
+      "보안 경비원을 대체한다는 내용은 없습니다.",
+      "지방 부채를 완전히 없앤다는 내용은 언급되지 않았습니다."
+     ],
+     "evidence": "adaptive dimming feature will reduce municipal electricity consumption by nearly forty percent"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "Which of the following best describes Elena Rostova's primary objection?",
+     "options": [
+      "Infringement on citizen privacy through surveillance",
+      "High electricity costs for small businesses",
+      "Increased traffic congestion in residential areas",
+      "Loss of traditional manufacturing jobs"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "엘레나 로스토바는 감시 장비로 인한 시민의 사생활 침해를 우려합니다. \"continuous video recording and motion tracking infringe upon the privacy of ordinary citizens\"라는 구절에서 확인할 수 있습니다.",
+     "optionNotesKo": [
+      "감시를 통한 시민의 사생활 침해를 우려하므로 정답입니다.",
+      "소상공인의 높은 전기 요금은 로스토바가 아닌 다른 인물의 관점과 관련이 있습니다.",
+      "교통 체증 증가 역시 본문 내용과 다릅니다.",
+      "제조업 일자리 감소는 본문에 나오지 않습니다."
+     ],
+     "evidence": "continuous video recording and motion tracking infringe upon the privacy of ordinary citizens"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "What is Marcus Chen's suggested approach to the project?",
+     "options": [
+      "Implement a phased pilot program in a limited commercial zone",
+      "Hand over the installation entirely to large multinational firms",
+      "Cancel the project indefinitely to save taxpayer funds",
+      "Delay the decision until the next general municipal election"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "마커스 첸은 제한된 상업 지구에서의 단계적 시범 프로그램을 제안했습니다. \"suggests a phased pilot program in a limited commercial zone\"라는 구절이 이를 증명합니다.",
+     "optionNotesKo": [
+      "제한된 구역에서의 단계적 시범 프로그램을 제안했으므로 정답입니다.",
+      "다국적 기업에 전적으로 맡겨야 한다고 말한 적이 없습니다.",
+      "프로젝트를 무기한 취소하라고 제안하지 않았습니다.",
+      "지방선거까지 결정을 연기하자는 내용은 없습니다."
+     ],
+     "evidence": "suggests a phased pilot program in a limited commercial zone"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "What can be inferred about the community's overall sentiment regarding the proposal?",
+     "options": [
+      "Local business owners unanimously reject any form of municipal spending.",
+      "Citizens are uniformly enthusiastic about the technological upgrade.",
+      "The community is deeply divided between efficiency benefits and privacy concerns.",
+      "Most residents are completely unaware that the project has been proposed."
+     ],
+     "answerIndex": 2,
+     "explanationKo": "주민들은 효율성의 이점과 사생활 우려 사이에서 의견이 크게 갈려 있습니다. \"Residents are divided between the promise of enhanced efficiency and the fear of eroded personal privacy.\"가 이를 보여줍니다.",
+     "optionNotesKo": [
+      "상인들이 시 예산 지출을 만장일치로 거부한다는 내용은 없습니다.",
+      "모든 주민이 열광하고 있다는 설명은 사실과 다릅니다.",
+      "효율성 증대와 사생활 침해 우려 사이에서 주민들이 나뉘어 있으므로 정답입니다.",
+      "주민들이 제안에 대해 전혀 모르고 있다는 내용은 틀렸습니다."
+     ],
+     "evidence": "Residents are divided between the promise of enhanced efficiency and the fear of eroded personal privacy"
+    },
+    {
+     "n": 6,
+     "role": "blank",
+     "question": "On one hand, supporters argue that ______ by utilizing adaptive dimming technology and integrated environmental sensors.",
+     "options": [
+      "local taxes will double immediately to fund the equipment",
+      "electricity consumption and municipal costs can be significantly reduced",
+      "traffic congestion will increase dramatically across all districts",
+      "all traditional streetlights must remain operational without sensors"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "지지자들은 어댑티브 디밍 기술을 통해 전력 소비와 시 예산이 대폭 감소할 수 있다고 주장합니다. \"reduce municipal electricity consumption by nearly forty percent, leading to substantial savings for taxpayers\"라는 구절이 근거입니다.",
+     "optionNotesKo": [
+      "지방세가 즉시 두 배가 된다는 언급은 없습니다.",
+      "전력 소비와 시 예산이 대폭 감소할 수 있다는 내용이므로 정답입니다.",
+      "교통 체증이 급증한다는 내용은 지지자의 주장이 아닙니다.",
+      "전통 가로등이 센서 없이 유지되어야 한다는 내용은 틀렸습니다."
+     ],
+     "evidence": "reduce municipal electricity consumption by nearly forty percent, leading to substantial savings for taxpayers"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "This economic and data-driven benefit ______ for a town looking to modernize sustainably.",
+     "options": [
+      "creates widespread outrage among business owners",
+      "causes an immediate shortage of clean water",
+      "presents a compelling financial case",
+      "violates fundamental federal environmental laws"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "이러한 경제적 및 데이터 기반 이점은 지속 가능한 현대화를 추구하는 도시에 설득력 있는 재정적 근거를 제시합니다. \"substantial savings for taxpayers\"와 \"valuable data for urban planners\"에서 유추할 수 있습니다.",
+     "optionNotesKo": [
+      "상인들 사이에서 분노를 유발한다는 내용은 잘못되었습니다.",
+      "깨끗한 물의 부족을 야기한다는 내용은 본문에 없습니다.",
+      "설득력 있는 재정적 근거를 제시한다는 내용이므로 정답입니다.",
+      "연방 환경법을 위반한다는 내용은 언급되지 않았습니다."
+     ],
+     "evidence": "leading to substantial savings for taxpayers"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "However, critics correctly point out that ______ through continuous video recording and motion tracking equipment.",
+     "options": [
+      "commercial lighting will become completely ineffective",
+      "tax rates will decrease across all residential sectors",
+      "personal privacy may be compromised",
+      "pothole repairs will be finished ahead of schedule"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "비평가들은 지속적인 영상 녹화와 모션 추적 장비를 통해 개인의 사생활이 침해될 수 있다고 지적합니다. \"infringe upon the privacy of ordinary citizens without adequate legal safeguards\"가 이를 뒷받침합니다.",
+     "optionNotesKo": [
+      "상업용 조명이 완전히 효과가 없어진다는 내용은 사실이 아닙니다.",
+      "세율이 감소한다는 내용은 밴스의 주장 일부이나 문맥에 맞지 않습니다.",
+      "개인의 사생활이 침해될 수 있다는 내용이므로 정답입니다.",
+      "포트홀 보수가 앞당겨진다는 내용은 로스토바의 주장에 맞지 않습니다."
+     ],
+     "evidence": "infringe upon the privacy of ordinary citizens without adequate legal safeguards"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "Instead of rushing into expensive tech upgrades, the town should heed advice to ______ in order to test potential drawbacks carefully.",
+     "options": [
+      "launch a phased pilot program in a limited zone",
+      "replace the entire town council immediately",
+      "install security cameras on every private residential home",
+      "ban all commercial vehicles from downtown streets"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "도시가 서둘러 기술 업그레이드를 진행하기보다는 제한된 구역에서 단계적 시범 프로그램을 시작해야 한다는 조언에 귀를 기울여야 합니다. \"suggests a phased pilot program in a limited commercial zone\"라는 구절이 근거입니다.",
+     "optionNotesKo": [
+      "제한된 구역에서 단계적 시범 프로그램을 시작한다는 내용이므로 정답입니다.",
+      "시의회를 즉시 교체하라는 제안은 언급된 적이 없습니다.",
+      "모든 개인 주택에 카메라를 설치하라는 내용은 없습니다.",
+      "시내 상업용 차량을 금지하라는 내용은 없습니다."
+     ],
+     "evidence": "suggests a phased pilot program in a limited commercial zone"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "Ultimately, Maple Valley ______ as it navigates the delicate balance between public safety and personal privacy.",
+     "options": [
+      "faces a complex and critical decision",
+      "has already cancelled the project permanently",
+      "chosen to prioritize pothole repairs over lighting",
+      "resolved all community disputes unanimously"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "결국 메이플 밸리는 공공 안전과 개인 사생활 사이의 미묘한 균형을 유지하면서 복잡하고 중대한 결정에 직면해 있습니다. \"the Town Council faces a complex decision that balances fiscal responsibility with technological advancement\"에서 유추할 수 있습니다.",
+     "optionNotesKo": [
+      "복잡하고 중대한 결정에 직면해 있다는 내용이므로 정답입니다.",
+      "프로젝트를 영구적으로 취소했다는 내용은 사실이 아닙니다.",
+      "조명보다 포트홀 수리를 우선시하기로 최종 결정된 바 없습니다.",
+      "모든 지역 분쟁이 만장일치로 해결되지 않았습니다."
+     ],
+     "evidence": "the Town Council faces a complex decision that balances fiscal responsibility with technological advancement"
+    }
+   ],
+   "glossary": {
+    "the": [
+     "그",
+     "저"
+    ],
+    "maple": [
+     "단풍나무"
+    ],
+    "valley": [
+     "계곡",
+     "골짜기"
+    ],
+    "town": [
+     "마을",
+     "읍"
+    ],
+    "council": [
+     "의회",
+     "협의회"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "proposed": [
+     "제안된",
+     "제안했다"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "of": [
+     "~의"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "network": [
+     "망",
+     "네트워크"
+    ],
+    "smart": [
+     "스마트의",
+     "영리한"
+    ],
+    "streetlights": [
+     "가로등"
+    ],
+    "across": [
+     "~ 전역에",
+     "가로질러"
+    ],
+    "residential": [
+     "주거의"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "commercial": [
+     "상업의"
+    ],
+    "districts": [
+     "지구",
+     "구역"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "modernization": [
+     "현대화"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ],
+    "involves": [
+     "수반하다",
+     "포함하다"
+    ],
+    "replacing": [
+     "교체하는"
+    ],
+    "traditional": [
+     "전통적인"
+    ],
+    "sodium-vapor": [
+     "나트륨 증기의"
+    ],
+    "lamps": [
+     "램프",
+     "등"
+    ],
+    "with": [
+     "~로",
+     "~와 함께"
+    ],
+    "energy-efficient": [
+     "에너지 효율이 좋은"
+    ],
+    "led": [
+     "발광 다이오드",
+     "LED"
+    ],
+    "fixtures": [
+     "설비",
+     "고정물"
+    ],
+    "equipped": [
+     "장착된",
+     "갖춘"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "sensors": [
+     "센서"
+    ],
+    "security": [
+     "보안",
+     "안전"
+    ],
+    "cameras": [
+     "카메라"
+    ],
+    "adaptive": [
+     "적응형의"
+    ],
+    "dimming": [
+     "디밍",
+     "밝기 조절"
+    ],
+    "controls": [
+     "제어 장치",
+     "통제"
+    ],
+    "while": [
+     "반면에",
+     "~하는 동안"
+    ],
+    "proponents": [
+     "지지자"
+    ],
+    "argue": [
+     "주장하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "upgrade": [
+     "업그레이드",
+     "개선"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "essential": [
+     "필수적인"
+    ],
+    "for": [
+     "~를 위한",
+     "~에 대해"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치의"
+    ],
+    "progress": [
+     "진보",
+     "발전"
+    ],
+    "initiative": [
+     "계획",
+     "발상"
+    ],
+    "has": [
+     "가지다",
+     "~에 의해 완료됨"
+    ],
+    "sparked": [
+     "불러일으켰다",
+     "촉발했다"
+    ],
+    "lively": [
+     "활기찬",
+     "열띤"
+    ],
+    "debate": [
+     "토론",
+     "논쟁"
+    ],
+    "among": [
+     "~ 사이에서"
+    ],
+    "residents": [
+     "주민"
+    ],
+    "regarding": [
+     "~에 관한"
+    ],
+    "public": [
+     "공공의"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "financial": [
+     "재정적",
+     "재무의"
+    ],
+    "prudence": [
+     "신중함",
+     "타당성"
+    ],
+    "technological": [
+     "기술적인"
+    ],
+    "overreach": [
+     "지나친 개입",
+     "월권"
+    ],
+    "councillor": [
+     "의원"
+    ],
+    "arthur": [
+     "인명 (아서)"
+    ],
+    "vance": [
+     "성명 (밴스)"
+    ],
+    "strongly": [
+     "강하게",
+     "극히"
+    ],
+    "supports": [
+     "지지한다"
+    ],
+    "streetlight": [
+     "가로등"
+    ],
+    "transition": [
+     "전환"
+    ],
+    "emphasizing": [
+     "강조하면서"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "long-term": [
+     "장기적인"
+    ],
+    "economic": [
+     "경제적"
+    ],
+    "benefits": [
+     "이점",
+     "혜택"
+    ],
+    "points": [
+     "지적하다",
+     "점"
+    ],
+    "out": [
+     "밖으로",
+     "명시하여"
+    ],
+    "feature": [
+     "기능",
+     "특징"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "reduce": [
+     "줄이다",
+     "감소시키다"
+    ],
+    "electricity": [
+     "전기"
+    ],
+    "consumption": [
+     "소비"
+    ],
+    "by": [
+     "~만큼",
+     "~에 의해"
+    ],
+    "nearly": [
+     "거의"
+    ],
+    "forty": [
+     "40의",
+     "마흔의"
+    ],
+    "percent": [
+     "퍼센트"
+    ],
+    "leading": [
+     "이어지는",
+     "선도하는"
+    ],
+    "to": [
+     "~로",
+     "~에게"
+    ],
+    "substantial": [
+     "상당한"
+    ],
+    "savings": [
+     "절약",
+     "저축"
+    ],
+    "taxpayers": [
+     "납세자"
+    ],
+    "furthermore": [
+     "게다가"
+    ],
+    "he": [
+     "그"
+    ],
+    "highlights": [
+     "강조한다",
+     "하이라이트"
+    ],
+    "integrated": [
+     "통합된"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "monitor": [
+     "모니터링하다",
+     "감시하다"
+    ],
+    "air": [
+     "공기"
+    ],
+    "quality": [
+     "질",
+     "품질"
+    ],
+    "traffic": [
+     "교통"
+    ],
+    "flow": [
+     "흐름"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "real": [
+     "실제의"
+    ],
+    "time": [
+     "시간"
+    ],
+    "providing": [
+     "제공하는"
+    ],
+    "valuable": [
+     "가치 있는"
+    ],
+    "data": [
+     "데이터",
+     "자료"
+    ],
+    "urban": [
+     "도시의"
+    ],
+    "planners": [
+     "계획가"
+    ],
+    "according": [
+     "따라"
+    ],
+    "embracing": [
+     "수용하는",
+     " 받아들이는"
+    ],
+    "technology": [
+     "기술"
+    ],
+    "vital": [
+     "필수적인",
+     "중대한"
+    ],
+    "step": [
+     "단계",
+     "걸음"
+    ],
+    "toward": [
+     "~를 향하여"
+    ],
+    "creating": [
+     "만드는"
+    ],
+    "sustainable": [
+     "지속 가능한"
+    ],
+    "secure": [
+     "안전한"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "conversely": [
+     "반대로",
+     "역으로"
+    ],
+    "civil": [
+     "시민의",
+     "민간의"
+    ],
+    "liberties": [
+     "자유",
+     "권리"
+    ],
+    "advocate": [
+     "옹호자",
+     "변호사"
+    ],
+    "elena": [
+     "사람 이름 (엘레나)"
+    ],
+    "rostova": [
+     "성 이름 (로스토바)"
+    ],
+    "voices": [
+     "표명하다",
+     "목소리"
+    ],
+    "serious": [
+     "심각한",
+     "진지한"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "about": [
+     "~에 대하여",
+     "약"
+    ],
+    "widespread": [
+     "광범위한",
+     "널리 퍼진"
+    ],
+    "deployment": [
+     "배치",
+     "전개"
+    ],
+    "surveillance": [
+     "감시"
+    ],
+    "equipment": [
+     "장비",
+     "용품"
+    ],
+    "embedded": [
+     "내장된",
+     "박힌"
+    ],
+    "argues": [
+     "주장하다",
+     "논쟁하다"
+    ],
+    "continuous": [
+     "지속적인",
+     "끊임없는"
+    ],
+    "video": [
+     "비디오",
+     "영상"
+    ],
+    "recording": [
+     "녹화",
+     "기록"
+    ],
+    "motion": [
+     "움직임",
+     "동작"
+    ],
+    "tracking": [
+     "추적"
+    ],
+    "infringe": [
+     "침해하다"
+    ],
+    "upon": [
+     "~에 대하여",
+     "~의 위에"
+    ],
+    "privacy": [
+     "사생활",
+     "프라이버시"
+    ],
+    "ordinary": [
+     "평범한",
+     "보통의"
+    ],
+    "citizens": [
+     "시민들"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "adequate": [
+     "적절한",
+     "충분한"
+    ],
+    "legal": [
+     "법적의",
+     "합법의"
+    ],
+    "safeguards": [
+     "보안장치",
+     "안전장치"
+    ],
+    "she": [
+     "그녀는"
+    ],
+    "contends": [
+     "주장하다",
+     "다투다"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "prioritize": [
+     "우선시하다"
+    ],
+    "basic": [
+     "기본적인"
+    ],
+    "infrastructure": [
+     "기반 시설",
+     "인프라"
+    ],
+    "repairs": [
+     "보수",
+     "수리"
+    ],
+    "such": [
+     "~같은",
+     "그러한"
+    ],
+    "as": [
+     "~와 같은",
+     "~로서"
+    ],
+    "pothole": [
+     "도로 파인 곳"
+    ],
+    "remediation": [
+     "복구",
+     "개선"
+    ],
+    "water": [
+     "물",
+     "상수도"
+    ],
+    "main": [
+     "주요한",
+     "상수도 간선"
+    ],
+    "updates": [
+     "업데이트",
+     "갱신"
+    ],
+    "rather": [
+     "오히려",
+     "차라리"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "investing": [
+     "투자하는 것"
+    ],
+    "heavily": [
+     "많이",
+     "무겁게"
+    ],
+    "high-tech": [
+     "첨단의",
+     "하이테크의"
+    ],
+    "gadgets": [
+     "전자기기",
+     "도구"
+    ],
+    "her": [
+     "그녀의"
+    ],
+    "view": [
+     "견해",
+     "관점"
+    ],
+    "system": [
+     "시스템",
+     "제도"
+    ],
+    "opens": [
+     "열다",
+     "시작하다"
+    ],
+    "door": [
+     "문"
+    ],
+    "unwarranted": [
+     "부당한",
+     "근거 없는"
+    ],
+    "monitoring": [
+     "감시",
+     "모니터링"
+    ],
+    "under": [
+     "~라는 미명 하에",
+     "~ 아래에"
+    ],
+    "guise": [
+     "가장",
+     "탈"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "business": [
+     "사업",
+     "상업"
+    ],
+    "owner": [
+     "소유자",
+     "사장"
+    ],
+    "marcus": [
+     "사람 이름 (마커스)"
+    ],
+    "chen": [
+     "성 이름 (첸)"
+    ],
+    "offers": [
+     "제공하다",
+     "보여주다"
+    ],
+    "nuanced": [
+     "미묘한 차이가 있는"
+    ],
+    "perspective": [
+     "관점",
+     "시각"
+    ],
+    "noting": [
+     "언급하며",
+     "주목하며"
+    ],
+    "both": [
+     "둘 다"
+    ],
+    "potential": [
+     "잠재적인",
+     "가능성"
+    ],
+    "advantages": [
+     "장점",
+     "이점"
+    ],
+    "drawbacks": [
+     "단점",
+     "결점"
+    ],
+    "proposal": [
+     "제안",
+     "안건"
+    ],
+    "acknowledges": [
+     "인정하다"
+    ],
+    "brighter": [
+     "더 밝은"
+    ],
+    "more": [
+     "더 많은",
+     "더"
+    ],
+    "reliable": [
+     "믿을 만한",
+     "신뢰할 수 있는"
+    ],
+    "illumination": [
+     "조명",
+     "밝게 함"
+    ],
+    "could": [
+     "~할 수 있다"
+    ],
+    "attract": [
+     "끌어들이다",
+     "유치하다"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "shoppers": [
+     "쇼핑객들"
+    ],
+    "improve": [
+     "향상시키다",
+     "개선하다"
+    ],
+    "foot": [
+     "보행자",
+     "발"
+    ],
+    "downtown": [
+     "도심의",
+     "번화가"
+    ],
+    "merchants": [
+     "상인들"
+    ],
+    "however": [
+     "하지만",
+     "그러나"
+    ],
+    "remains": [
+     "남아 있다"
+    ],
+    "worried": [
+     "걱정하는"
+    ],
+    "steep": [
+     "가파른",
+     "지나치게 비싼"
+    ],
+    "upfront": [
+     "선불의",
+     "사전의"
+    ],
+    "capital": [
+     "자본금",
+     "수도"
+    ],
+    "required": [
+     "필요한",
+     "요구되는"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "small": [
+     "작은",
+     "소규모의"
+    ],
+    "contractors": [
+     "계약업자들"
+    ],
+    "benefit": [
+     "혜택을 받다",
+     "이익"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "contracts": [
+     "계약",
+     "계약서"
+    ],
+    "suggests": [
+     "제안하다"
+    ],
+    "phased": [
+     "단계적인"
+    ],
+    "pilot": [
+     "시범적인",
+     "조종사"
+    ],
+    "program": [
+     "프로그램",
+     "계획"
+    ],
+    "limited": [
+     "제한된"
+    ],
+    "zone": [
+     "구역",
+     "지대"
+    ],
+    "before": [
+     "~하기 전에"
+    ],
+    "committing": [
+     "약속하다",
+     "전념하다",
+     "예산 등을 투입하다"
+    ],
+    "entire": [
+     "전체의"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "rollout": [
+     "출시",
+     "개시"
+    ],
+    "consultation": [
+     "상담",
+     "협의"
+    ],
+    "period": [
+     "기간"
+    ],
+    "draws": [
+     "다가오다",
+     "끌다"
+    ],
+    "close": [
+     "마감",
+     "가까운"
+    ],
+    "faces": [
+     "직면하다",
+     "얼굴"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "decision": [
+     "결정"
+    ],
+    "balances": [
+     "균형을 잡다",
+     "잔액"
+    ],
+    "fiscal": [
+     "재정의",
+     "회계의"
+    ],
+    "responsibility": [
+     "책임"
+    ],
+    "advancement": [
+     "발전",
+     "진보"
+    ],
+    "are": [
+     "이다",
+     "있다"
+    ],
+    "divided": [
+     "나뉘어진",
+     "분열된"
+    ],
+    "between": [
+     "~ 사이에",
+     "~ 간에"
+    ],
+    "promise": [
+     "약속",
+     "가능성"
+    ],
+    "enhanced": [
+     "향상된",
+     "증대된"
+    ],
+    "efficiency": [
+     "효율성"
+    ],
+    "fear": [
+     "두려움",
+     "걱정"
+    ],
+    "eroded": [
+     "침식된",
+     "훼손된"
+    ],
+    "personal": [
+     "개인의",
+     "사적인"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "hall": [
+     "홀",
+     "회관"
+    ],
+    "meeting": [
+     "회의",
+     "모임"
+    ],
+    "expected": [
+     "예상되는"
+    ],
+    "draw": [
+     "끌어모으다",
+     "끌다"
+    ],
+    "record": [
+     "기록적인",
+     "기록"
+    ],
+    "crowd": [
+     "군중",
+     "사람들"
+    ],
+    "members": [
+     "구성원들",
+     "회원들"
+    ],
+    "voice": [
+     "표명하다",
+     "목소리"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "final": [
+     "최종의"
+    ],
+    "opinions": [
+     "의견들"
+    ],
+    "on": [
+     "~에 대한"
+    ],
+    "future": [
+     "미래"
+    ],
+    "valley's": [
+     "밸리의 (인명 또는 지명 관련 소유격)"
+    ],
+    "street": [
+     "거리",
+     "가로"
+    ],
+    "lighting": [
+     "조명"
+    ],
+    "over": [
+     "~에 대한",
+     "~넘게"
+    ],
+    "classic": [
+     "전형적인",
+     "고전적인"
+    ],
+    "tension": [
+     "긴장",
+     "갈등"
+    ],
+    "modern": [
+     "현대의"
+    ],
+    "individual": [
+     "개인의",
+     "개인"
+    ],
+    "one": [
+     "하나",
+     "일면"
+    ],
+    "hand": [
+     "측",
+     "손"
+    ],
+    "supporters": [
+     "지지자들"
+    ],
+    "utilizing": [
+     "활용하는"
+    ],
+    "data-driven": [
+     "데이터 기반의"
+    ],
+    "looking": [
+     "바라보는",
+     "찾는"
+    ],
+    "modernize": [
+     "현대화하다"
+    ],
+    "sustainably": [
+     "지속 가능하게"
+    ],
+    "critics": [
+     "비평가들",
+     "반대자들"
+    ],
+    "correctly": [
+     "올바르게",
+     "정확하게"
+    ],
+    "point": [
+     "지적하다",
+     "요점"
+    ],
+    "through": [
+     "~를 통해"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "rushing": [
+     "서두르는"
+    ],
+    "into": [
+     "~로"
+    ],
+    "expensive": [
+     "비싼"
+    ],
+    "tech": [
+     "기술의",
+     "테크"
+    ],
+    "upgrades": [
+     "업그레이드",
+     "개선"
+    ],
+    "heed": [
+     "주의를 기울이다",
+     "귀를 기울이다"
+    ],
+    "advice": [
+     "조언"
+    ],
+    "order": [
+     "~하기 위하여",
+     "순서"
+    ],
+    "test": [
+     "시험하다",
+     "테스트하다"
+    ],
+    "carefully": [
+     "신중하게",
+     "조심스럽게"
+    ],
+    "ultimately": [
+     "궁극적으로",
+     "결국"
+    ],
+    "it": [
+     "그것"
+    ],
+    "navigates": [
+     "헤쳐 나가다",
+     "탐색하다"
+    ],
+    "delicate": [
+     "섬세한",
+     "미묘한"
+    ],
+    "balance": [
+     "균형"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "primary": [
+     "주요한",
+     "기본적인"
+    ],
+    "topic": [
+     "주제"
+    ],
+    "passage": [
+     "지문",
+     "단락"
+    ],
+    "install": [
+     "설치하다"
+    ],
+    "dispute": [
+     "분쟁",
+     "논쟁"
+    ],
+    "campaign": [
+     "캠페인",
+     "운동"
+    ],
+    "repair": [
+     "수리하다",
+     "보수하다"
+    ],
+    "potholes": [
+     "도로 파임(포트홀)"
+    ],
+    "mains": [
+     "상수도관",
+     "간선"
+    ],
+    "challenge": [
+     "이의 제기",
+     "도전"
+    ],
+    "against": [
+     "~에 반대하여",
+     "~에 대항하여"
+    ],
+    "regulations": [
+     "규정들"
+    ],
+    "vance's": [
+     "밴스의 (인명 소유격)"
+    ],
+    "argument": [
+     "주장"
+    ],
+    "favor": [
+     "지지",
+     "호의"
+    ],
+    "they": [
+     "그들은",
+     "것들은"
+    ],
+    "generate": [
+     "발생시키다",
+     "창출하다"
+    ],
+    "free": [
+     "무료의",
+     "자유로운"
+    ],
+    "advertising": [
+     "광고"
+    ],
+    "shops": [
+     "상점들"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "useful": [
+     "유용한"
+    ],
+    "replace": [
+     "대체하다",
+     "교체하다"
+    ],
+    "outdated": [
+     "구식의",
+     "시대에 뒤떨어진"
+    ],
+    "guards": [
+     "경비원들",
+     "보안요원"
+    ],
+    "eliminate": [
+     "제거하다",
+     "없애다"
+    ],
+    "all": [
+     "모든"
+    ],
+    "debt": [
+     "부채",
+     "빚"
+    ],
+    "within": [
+     "~ 이내에"
+    ],
+    "two": [
+     "둘의",
+     "2"
+    ],
+    "years": [
+     "년",
+     "해"
+    ],
+    "which": [
+     "어떤",
+     "~것"
+    ],
+    "following": [
+     "다음의"
+    ],
+    "best": [
+     "가장 잘",
+     "최고의"
+    ],
+    "describes": [
+     "설명하다",
+     "묘사하다"
+    ],
+    "rostova's": [
+     "로스토바의 (인명 소유격)"
+    ],
+    "objection": [
+     "반대",
+     "이의"
+    ],
+    "infringement": [
+     "침해"
+    ],
+    "citizen": [
+     "시민"
+    ],
+    "high": [
+     "높은"
+    ],
+    "costs": [
+     "비용들"
+    ],
+    "businesses": [
+     "사업체들",
+     "기업들"
+    ],
+    "increased": [
+     "증가한"
+    ],
+    "congestion": [
+     "혼잡"
+    ],
+    "areas": [
+     "지역들"
+    ],
+    "loss": [
+     "손실"
+    ],
+    "manufacturing": [
+     "제조업의",
+     "제조"
+    ],
+    "jobs": [
+     "일자리들"
+    ],
+    "chen's": [
+     "첸의 (인명 소유격)"
+    ],
+    "suggested": [
+     "제안된"
+    ],
+    "approach": [
+     "접근법",
+     "방식"
+    ],
+    "implement": [
+     "시행하다",
+     "구현하다"
+    ],
+    "entirely": [
+     "전적으로",
+     "완전히"
+    ],
+    "large": [
+     "큰",
+     "대규모의"
+    ],
+    "multinational": [
+     "다국적의"
+    ],
+    "firms": [
+     "기업들",
+     "회사들"
+    ],
+    "cancel": [
+     "취소하다"
+    ],
+    "indefinitely": [
+     "무기한으로"
+    ],
+    "save": [
+     "구하다",
+     "절약하다"
+    ],
+    "taxpayer": [
+     "납세자"
+    ],
+    "funds": [
+     "자금",
+     "기금"
+    ],
+    "delay": [
+     "연기하다",
+     "지연"
+    ],
+    "until": [
+     "~까지"
+    ],
+    "next": [
+     "다음의",
+     "다음에"
+    ],
+    "general": [
+     "일반적인",
+     "종합의"
+    ],
+    "election": [
+     "선거"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "inferred": [
+     "추론되는",
+     "짐작되는"
+    ],
+    "community's": [
+     "지역사회 의"
+    ],
+    "overall": [
+     "전반적인",
+     "종합적인"
+    ],
+    "sentiment": [
+     "정서",
+     "의견",
+     "감정"
+    ],
+    "owners": [
+     "소유자들",
+     "점주들"
+    ],
+    "unanimously": [
+     "만장일치로"
+    ],
+    "reject": [
+     "거부하다",
+     "거절하다"
+    ],
+    "any": [
+     "어떤",
+     "어떠한"
+    ],
+    "form": [
+     "형태",
+     "종류"
+    ],
+    "spending": [
+     "지출",
+     "비용"
+    ],
+    "uniformly": [
+     "획일적으로",
+     "모두 똑같이"
+    ],
+    "enthusiastic": [
+     "열광적인",
+     "열정적인"
+    ],
+    "deeply": [
+     "깊이",
+     "대단히"
+    ],
+    "most": [
+     "대부분의",
+     "가장"
+    ],
+    "completely": [
+     "완전히",
+     "전적으로"
+    ],
+    "unaware": [
+     "알지 못하는",
+     "의식하지 못하는"
+    ],
+    "been": [
+     "~였다",
+     "되어 왔다"
+    ],
+    "taxes": [
+     "세금"
+    ],
+    "double": [
+     "두 배로 되다",
+     "두 배의"
+    ],
+    "immediately": [
+     "즉시",
+     "즉각"
+    ],
+    "fund": [
+     "자금을 대다",
+     "기금"
+    ],
+    "significantly": [
+     "상당히",
+     "크게"
+    ],
+    "reduced": [
+     "감소된",
+     "줄어든"
+    ],
+    "increase": [
+     "증가하다",
+     "인상"
+    ],
+    "dramatically": [
+     "극적으로",
+     "대폭"
+    ],
+    "must": [
+     "~해야 한다",
+     "임에 틀림없다"
+    ],
+    "remain": [
+     "남아 있다",
+     "유지되다"
+    ],
+    "operational": [
+     "가동되는",
+     "작동하는"
+    ],
+    "creates": [
+     "만들어내다",
+     "일으키다"
+    ],
+    "outrage": [
+     "격분",
+     "분노"
+    ],
+    "causes": [
+     "야기하다",
+     "원인이 되다"
+    ],
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "shortage": [
+     "부족",
+     "결핍"
+    ],
+    "clean": [
+     "깨끗한"
+    ],
+    "presents": [
+     "제시하다",
+     "보여주다"
+    ],
+    "compelling": [
+     "설득력 있는",
+     "강력한"
+    ],
+    "case": [
+     "경우",
+     "근거",
+     "사례"
+    ],
+    "violates": [
+     "위반하다"
+    ],
+    "fundamental": [
+     "기본적인",
+     "근본적인"
+    ],
+    "federal": [
+     "연방의"
+    ],
+    "laws": [
+     "법률",
+     "법"
+    ],
+    "become": [
+     "~이 되다"
+    ],
+    "ineffective": [
+     "효과가 없는",
+     "실효성 없는"
+    ],
+    "tax": [
+     "세금"
+    ],
+    "rates": [
+     "비율",
+     "요율"
+    ],
+    "decrease": [
+     "감소하다",
+     "줄어들다"
+    ],
+    "sectors": [
+     "부문",
+     "영역"
+    ],
+    "may": [
+     "~일지도 모른다",
+     "~해도 좋다"
+    ],
+    "compromised": [
+     "손상되다",
+     "타협하다"
+    ],
+    "finished": [
+     "끝난",
+     "완료된"
+    ],
+    "ahead": [
+     "앞서",
+     "전에"
+    ],
+    "schedule": [
+     "일정",
+     "예정"
+    ],
+    "launch": [
+     "출시하다",
+     "시작하다"
+    ],
+    "every": [
+     "모든"
+    ],
+    "private": [
+     "사적인",
+     "민간의"
+    ],
+    "home": [
+     "집",
+     "가정"
+    ],
+    "ban": [
+     "금지",
+     "금지하다"
+    ],
+    "vehicles": [
+     "차량",
+     "탈것"
+    ],
+    "streets": [
+     "거리",
+     "도로"
+    ],
+    "critical": [
+     "중대한",
+     "비판적인"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "cancelled": [
+     "취소된"
+    ],
+    "permanently": [
+     "영구적으로"
+    ],
+    "chosen": [
+     "선택된"
+    ],
+    "resolved": [
+     "해결된"
+    ],
+    "disputes": [
+     "분쟁",
+     "논쟁"
+    ]
+   }
+  }
+ ]
+}

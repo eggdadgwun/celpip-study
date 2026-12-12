@@ -1,0 +1,77 @@
+[
+ {
+  "date": "2026-12-12",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Installation of Speed Bumps on Maple Street",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Downtown Public Library Expansion",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Balcony Garden Safety Compliance Review",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Neighborhood Green Alley Conversion",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Inquiry Regarding Neighborhood Noise Levels",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Community Fitness Center Equipment Upgrade",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Extended Library Study Room Booking",
+    "topic": "Education"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Office Cafeteria Upgrade",
+    "topic": "Work"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request to Adjust In-Office Schedule",
+    "topic": "Work"
+   },
+   {
+    "part": 2,
+    "title": "Community Park Renovation Plans",
+    "topic": "Community"
+   }
+  ]
+ }
+]

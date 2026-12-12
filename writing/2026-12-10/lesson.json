@@ -1,0 +1,1623 @@
+{
+ "date": "2026-12-10",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Request for Balcony Garden Safety Compliance Review",
+   "topic": "Home",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "You recently purchased heavy planters and trellis structures for your apartment balcony to grow vegetables. The strata property manager needs to review safety compliance regarding balcony weight limits and structural alterations.",
+   "samples": {
+    "weak": "Dear Property Manager, I am writing to you because I put some heavy planters and a trellis on my balcony last week. I want to grow vegetables for my family. However, my neighbor told me there might be a rule about weight limits on balconies in our building. I am not sure if my garden is safe or if it breaks any rules. Could you please check this for me? I can move them if they are too heavy. Please let me know what I should do. Thank you, Tom",
+    "normal": "Dear Property Manager, I hope this email finds you well. I recently set up a small balcony garden on my unit, 402, featuring several large planters and a wooden trellis to grow some fresh vegetables. While arranging everything, I started to wonder about the structural regulations and weight limits for balconies in our building. I want to make sure my setup is completely safe and fully complies with strata bylaws. Could you please let me know if a maintenance inspection is required, or provide the official weight restriction guidelines? If anything needs to be adjusted, I am more than happy to modify my garden layout accordingly. Thank you for your time and assistance. Best regards, Tom",
+    "top": "Dear Property Manager, I am writing to inquire about the strata guidelines regarding balcony weight limits and installations. I recently placed several heavy planters and a lightweight wooden trellis on my balcony in unit 402 to establish a small vegetable garden for the upcoming season. While I am eager to begin gardening, I want to ensure my setup strictly adheres to building safety codes and does not exceed structural load capacities. Could you please clarify the specific regulations regarding balcony gardens or arrange for a brief compliance review by our maintenance team? If necessary, I would be more than happy to scale back the project or relocate certain items to maintain complete safety. Thank you for your guidance on this matter. Sincerely, Thomas"
+   },
+   "keywords": [
+    {
+     "phrase": "strata guidelines",
+     "meaningKo": "스트라(건물 관리) 지침"
+    },
+    {
+     "phrase": "weight limits",
+     "meaningKo": "중량 제한"
+    },
+    {
+     "phrase": "structural load capacities",
+     "meaningKo": "구조적 하중 용량"
+    },
+    {
+     "phrase": "compliance review",
+     "meaningKo": "규정 준수 검토"
+    },
+    {
+     "phrase": "adheres to",
+     "meaningKo": "~를 준수하다"
+    },
+    {
+     "phrase": "scale back",
+     "meaningKo": "규모를 줄이다"
+    },
+    {
+     "phrase": "relocate",
+     "meaningKo": "이전하다, 재배치하다"
+    }
+   ],
+   "tipsKo": [
+    "상황에 맞는 적절한 호칭(예: Dear Property Manager)과 정중한 인사말로 시작하세요.",
+    "발코니 정원 설치 사실과 규정 확인의 필요성을 명확하게 설명하세요.",
+    "규정 준수를 위해 조정할 의향이 있음을 밝히고 정중한 마무리로 이메일을 끝맺으세요."
+   ],
+   "recipient": "Property Manager",
+   "instructions": [
+    "Explain why you are writing regarding your balcony garden setup.",
+    "Ask for specific guidelines or a safety review regarding balcony weight limits.",
+    "Offer to make necessary adjustments or relocate the items if required."
+   ],
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "purchased": [
+     "구매한",
+     " 구입한"
+    ],
+    "heavy": [
+     "무거운"
+    ],
+    "planters": [
+     "화분"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "trellis": [
+     "격자무늬 울타리",
+     " 덩굴 지지대"
+    ],
+    "structures": [
+     "구조물"
+    ],
+    "for": [
+     "위해",
+     " ~용"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "balcony": [
+     "발코니",
+     " 베란다"
+    ],
+    "to": [
+     "~하기 위해"
+    ],
+    "grow": [
+     "기르다",
+     " 재배하다"
+    ],
+    "vegetables": [
+     "채소",
+     " 야채"
+    ],
+    "the": [
+     "그"
+    ],
+    "strata": [
+     "건물 관리단",
+     " 층"
+    ],
+    "property": [
+     "건물",
+     " 부동산"
+    ],
+    "manager": [
+     "관리자",
+     " 관리소장"
+    ],
+    "needs": [
+     "필요로 하다"
+    ],
+    "review": [
+     "검토하다",
+     " 확인하다"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "compliance": [
+     "준수"
+    ],
+    "regarding": [
+     "~에 관한"
+    ],
+    "weight": [
+     "무게"
+    ],
+    "limits": [
+     "한계",
+     " 제한"
+    ],
+    "structural": [
+     "구조적인"
+    ],
+    "alterations": [
+     "변경",
+     " 개조"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "why": [
+     "왜"
+    ],
+    "are": [
+     "~이다",
+     " 있다"
+    ],
+    "writing": [
+     "쓰는 중인",
+     " 작성하는"
+    ],
+    "garden": [
+     "정원"
+    ],
+    "setup": [
+     "설치",
+     " 배치"
+    ],
+    "ask": [
+     "요청하다",
+     " 묻다"
+    ],
+    "specific": [
+     "구체적인",
+     " 특정한"
+    ],
+    "guidelines": [
+     "지침",
+     " 안내서"
+    ],
+    "or": [
+     "또는",
+     " 혹은"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "offer": [
+     "제안하다"
+    ],
+    "make": [
+     "만들다",
+     " 하다"
+    ],
+    "necessary": [
+     "필요한"
+    ],
+    "adjustments": [
+     "조정"
+    ],
+    "relocate": [
+     "재배치하다",
+     " 옮기다"
+    ],
+    "items": [
+     "물품",
+     " 물건"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "required": [
+     "요구되는",
+     " 필요한"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "i": [
+     "나는"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "put": [
+     "놓다",
+     " 두다"
+    ],
+    "some": [
+     "약간의",
+     " 몇몇의"
+    ],
+    "on": [
+     "~ 위에"
+    ],
+    "my": [
+     "나의"
+    ],
+    "last": [
+     "지난"
+    ],
+    "week": [
+     "주",
+     " 지난주"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "family": [
+     "가족"
+    ],
+    "however": [
+     "하지만"
+    ],
+    "neighbor": [
+     "이웃"
+    ],
+    "told": [
+     "말해주었다"
+    ],
+    "me": [
+     "나를",
+     " 나에게"
+    ],
+    "there": [
+     "거기에",
+     " ~가 있다"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "be": [
+     "있다",
+     "이다"
+    ],
+    "rule": [
+     "규칙"
+    ],
+    "about": [
+     "~에 대한"
+    ],
+    "balconies": [
+     "발코니들"
+    ],
+    "in": [
+     "~ 안에",
+     " ~에서"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "building": [
+     "건물"
+    ],
+    "not": [
+     "~가 아닌"
+    ],
+    "sure": [
+     "확신하는"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "safe": [
+     "안전한"
+    ],
+    "it": [
+     "그것"
+    ],
+    "breaks": [
+     "어기다",
+     " 깨다"
+    ],
+    "any": [
+     "어떤",
+     "무엇이든"
+    ],
+    "rules": [
+     "규칙들"
+    ],
+    "could": [
+     "~해 주실 수 있나요"
+    ],
+    "please": [
+     "제발",
+     " 부디"
+    ],
+    "check": [
+     "확인하다"
+    ],
+    "this": [
+     "이것"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "move": [
+     "움직이다",
+     " 옮기다"
+    ],
+    "them": [
+     "그들을",
+     " 그것들을"
+    ],
+    "too": [
+     "너무"
+    ],
+    "let": [
+     "~하게 하다"
+    ],
+    "know": [
+     "알다"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "do": [
+     "하다"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "tom": [
+     "사람 이름(톰)"
+    ],
+    "hope": [
+     "바라다"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "finds": [
+     "발견하다",
+     " (~에 도달하다)"
+    ],
+    "well": [
+     "잘"
+    ],
+    "set": [
+     "설치하다",
+     " 세팅하다"
+    ],
+    "up": [
+     "위로",
+     " 세우다"
+    ],
+    "small": [
+     "작은"
+    ],
+    "unit": [
+     "세대",
+     " 유닛"
+    ],
+    "featuring": [
+     "특징으로 하는",
+     " 갖춘"
+    ],
+    "several": [
+     "여러 개의"
+    ],
+    "large": [
+     "큰"
+    ],
+    "wooden": [
+     "나무로 된"
+    ],
+    "fresh": [
+     "신선한"
+    ],
+    "while": [
+     "~하는 동안"
+    ],
+    "arranging": [
+     "배치하는",
+     " 정리하는"
+    ],
+    "everything": [
+     "모든 것"
+    ],
+    "started": [
+     "시작했다"
+    ],
+    "wonder": [
+     "궁금해하다"
+    ],
+    "regulations": [
+     "규정"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "complies": [
+     "준수하다",
+     " 따르다"
+    ],
+    "with": [
+     "~와 함께",
+     " ~을 준수하여"
+    ],
+    "bylaws": [
+     "내규",
+     " 자치 법규"
+    ],
+    "maintenance": [
+     "유지보수",
+     " 관리"
+    ],
+    "inspection": [
+     "점검",
+     " 검사"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "official": [
+     "공식적인"
+    ],
+    "restriction": [
+     "제한"
+    ],
+    "anything": [
+     "무엇인가"
+    ],
+    "adjusted": [
+     "조정된"
+    ],
+    "more": [
+     "더"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "happy": [
+     "기쁜",
+     " 기꺼이 ~하는"
+    ],
+    "modify": [
+     "수정하다"
+    ],
+    "layout": [
+     "배치"
+    ],
+    "accordingly": [
+     "그에 맞춰",
+     " 적절히"
+    ],
+    "time": [
+     "시간"
+    ],
+    "assistance": [
+     "도움"
+    ],
+    "best": [
+     "가장 좋은",
+     " 최고의"
+    ],
+    "regards": [
+     "안부",
+     " 인사"
+    ],
+    "inquire": [
+     "문의하다"
+    ],
+    "installations": [
+     "설치물"
+    ],
+    "placed": [
+     "놓아둔",
+     " 설치한"
+    ],
+    "lightweight": [
+     "가벼운"
+    ],
+    "establish": [
+     "만들다",
+     " 조성하다"
+    ],
+    "vegetable": [
+     "채소",
+     " 야채"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "season": [
+     "시즌",
+     " 계절"
+    ],
+    "eager": [
+     "열심인",
+     " 간절히 바라는"
+    ],
+    "begin": [
+     "시작하다"
+    ],
+    "gardening": [
+     "정원 가꾸기",
+     " 원예"
+    ],
+    "ensure": [
+     "확장하다",
+     " 보장하다"
+    ],
+    "strictly": [
+     "엄격히"
+    ],
+    "adheres": [
+     "준수하다",
+     "고수하다"
+    ],
+    "codes": [
+     "규정",
+     "법규",
+     "코드"
+    ],
+    "does": [
+     "하다",
+     "행하다"
+    ],
+    "exceed": [
+     "초과하다",
+     "넘다"
+    ],
+    "load": [
+     "하중",
+     "부하",
+     "짐"
+    ],
+    "capacities": [
+     "용량",
+     "수용력",
+     "능력"
+    ],
+    "clarify": [
+     "명확히 하다",
+     "해명하다"
+    ],
+    "gardens": [
+     "정원",
+     "뜰"
+    ],
+    "arrange": [
+     "배치하다",
+     "정돈하다",
+     "준비하다"
+    ],
+    "brief": [
+     "간단한",
+     "잠깐의",
+     "보고서"
+    ],
+    "by": [
+     "~에 의해",
+     "~에 곁에",
+     "~까지"
+    ],
+    "team": [
+     "팀",
+     "조"
+    ],
+    "would": [
+     "~하겠다",
+     "~일 것이다"
+    ],
+    "scale": [
+     "규모",
+     "눈금",
+     "축소하다"
+    ],
+    "back": [
+     "뒤",
+     "등",
+     "후퇴하다"
+    ],
+    "project": [
+     "프로젝트",
+     "계획",
+     "과제"
+    ],
+    "certain": [
+     "확실한",
+     "특정한"
+    ],
+    "maintain": [
+     "유지하다",
+     "지키다",
+     "관리하다"
+    ],
+    "complete": [
+     "완전한",
+     "완료하다",
+     "채우다"
+    ],
+    "guidance": [
+     "지침",
+     "안내",
+     "지도"
+    ],
+    "matter": [
+     "문제",
+     "일",
+     "중요하다"
+    ],
+    "sincerely": [
+     "진심으로",
+     "진정으로"
+    ],
+    "thomas": [
+     "토마스 (사람 이름)"
+    ],
+    "they": [
+     "그것들",
+     "그들"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Proposed Neighborhood Green Alley Conversion",
+   "topic": "Community",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "The Maplewood City Planning Department is surveying residents about how to utilize the underused alleyways behind residential blocks. Residents have been asked to vote on whether these spaces should be transformed into pedestrian greenways with gardens and seating, or paved to provide additional secure resident parking stalls.",
+   "samples": {
+    "weak": "I am writing this survey to say about the alley behind my house. I think the city should convert the back alleys into green walking paths. First, it is very nice to have green plants and flowers. Right now, the alley is just dirty cement and people drive too fast there. If we make it a walking path, it will be safe for children to play and for neighbors to walk their dogs. Also, it will look much better than the ugly garbage bins and old walls. Second, parking is not that big of a problem because most houses have a garage. My family never use the alley for parking. We just need more fresh air and nature in our neighborhood. Paved parking will only bring more cars and pollution. Therefore, I strongly support the greenway plan. Thank you for reading my survey response.",
+    "normal": "I am writing to share my feedback regarding the recent survey on our neighborhood alleyways. I firmly believe that the city should convert the back alleys into pedestrian greenways. My primary reason is that our community desperately lacks green spaces for residents to enjoy. Transforming these neglected concrete corridors into vibrant pedestrian pathways with native plants and benches would significantly enhance our neighborhood's aesthetic appeal and environmental quality. Furthermore, converting the alleys into greenways promotes active living and community engagement, giving families a safe area to walk and children a place to connect outdoors away from busy streets. While I acknowledge that some residents have concerns about the loss of potential vehicle storage, most households already possess adequate garage or street parking. Adding more asphalt would only increase urban heat and vehicle congestion rather than improving our daily lives. Therefore, I strongly encourage the planning department to move forward with the greenway transformation.",
+    "top": "I am writing to provide my feedback for the Maplewood City Planning Department regarding the future of our neighborhood alleys. I strongly believe that the city should convert the back alleys into pedestrian greenways. First and foremost, our neighborhood suffers from a distinct lack of communal green spaces. Turning these neglected concrete corridors into vibrant pedestrian pathways lined with native plants and seating would drastically enhance our environmental quality and aesthetic appeal. Moreover, greenways foster a strong sense of community by encouraging residents to walk, socialize, and let their children play safely away from vehicular traffic. Although I understand that some vehicle owners advocate for paved parking to alleviate storage shortages, the reality is that most homes already feature dedicated driveways or garages, rendering additional parking largely redundant. Furthermore, adding more asphalt would only exacerbate urban heat islands and encourage speeding in residential zones. For these compelling reasons, I urge the city to prioritize environmental wellness and community connectivity by implementing the greenway project."
+   },
+   "keywords": [
+    {
+     "phrase": "pedestrian greenways",
+     "meaningKo": "보행자 전용 녹지 공간"
+    },
+    {
+     "phrase": "aesthetic appeal",
+     "meaningKo": "미관상의 매력"
+    },
+    {
+     "phrase": "communal green spaces",
+     "meaningKo": "공동 녹지 공간"
+    },
+    {
+     "phrase": "native plants",
+     "meaningKo": "자생 식물"
+    },
+    {
+     "phrase": "vehicular traffic",
+     "meaningKo": "차량 통행"
+    },
+    {
+     "phrase": "largely redundant",
+     "meaningKo": "대체로 불필요한"
+    },
+    {
+     "phrase": "urban heat islands",
+     "meaningKo": "도시 열섬 현상"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 두 가지 선택지 중 자신의 입장을 명확하게 밝히세요.",
+    "선택한 옵션을 지지하는 구체적인 이유 두 가지를 상세한 설명과 함께 작성하세요.",
+    "최고 등급 답변을 위해 반대편 입장을 짧게 언급하며 자신의 논거를 보완하세요."
+   ],
+   "options": [
+    "The city should convert the back alleys into pedestrian greenways.",
+    "The city should pave the back alleys to provide additional secure resident parking stalls."
+   ],
+   "glossary": {
+    "the": [
+     "그",
+     "저"
+    ],
+    "maplewood": [
+     "메이플우드 (이름)"
+    ],
+    "city": [
+     "도시"
+    ],
+    "planning": [
+     "계획",
+     "기획"
+    ],
+    "department": [
+     "부서",
+     "과"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "surveying": [
+     "조사하는",
+     "설문 조사하는"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "how": [
+     "어떻게",
+     "방법"
+    ],
+    "to": [
+     "~하는",
+     "~하기 위해"
+    ],
+    "utilize": [
+     "활용하다",
+     "이용하다"
+    ],
+    "underused": [
+     "활용도가 낮은",
+     "덜 쓰이는"
+    ],
+    "alleyways": [
+     "골목길들"
+    ],
+    "behind": [
+     "~의 뒤에"
+    ],
+    "residential": [
+     "주거용의",
+     "주택가의"
+    ],
+    "blocks": [
+     "구역",
+     "블록"
+    ],
+    "have": [
+     "가지다",
+     "~해 왔다"
+    ],
+    "been": [
+     "~되어 왔다"
+    ],
+    "asked": [
+     "요청받은",
+     "질문받은"
+    ],
+    "vote": [
+     "투표하다"
+    ],
+    "on": [
+     "~에 대해"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "these": [
+     "이들",
+     "이런"
+    ],
+    "spaces": [
+     "공간들"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "be": [
+     "~이다",
+     "되다"
+    ],
+    "transformed": [
+     "전환된",
+     "변모된"
+    ],
+    "into": [
+     "~로"
+    ],
+    "pedestrian": [
+     "보행자의"
+    ],
+    "greenways": [
+     "녹지대",
+     "녹도"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가진"
+    ],
+    "gardens": [
+     "정원들"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "seating": [
+     "좌석",
+     "휴식 공간"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "paved": [
+     "포장된"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "additional": [
+     "추가적인"
+    ],
+    "secure": [
+     "안전한",
+     "확보된"
+    ],
+    "resident": [
+     "주민의",
+     "거주하는"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "stalls": [
+     "주차 구획",
+     "칸막이 공간"
+    ],
+    "convert": [
+     "전환하다",
+     "개조하다"
+    ],
+    "back": [
+     "뒤쪽의",
+     "뒤로"
+    ],
+    "alleys": [
+     "골목들"
+    ],
+    "pave": [
+     "포장하다"
+    ],
+    "i": [
+     "나"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있는",
+     "작성 중인"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "survey": [
+     "설문 조사"
+    ],
+    "say": [
+     "말하다",
+     "전하다"
+    ],
+    "alley": [
+     "골목"
+    ],
+    "my": [
+     "나의"
+    ],
+    "house": [
+     "집"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "green": [
+     "녹색의",
+     "친환경적인"
+    ],
+    "walking": [
+     "걷는",
+     "산책용의"
+    ],
+    "paths": [
+     "길들",
+     "산책로들"
+    ],
+    "first": [
+     "첫째로",
+     "먼저"
+    ],
+    "it": [
+     "그것"
+    ],
+    "very": [
+     "매우"
+    ],
+    "nice": [
+     "좋은",
+     "멋진"
+    ],
+    "plants": [
+     "식물들"
+    ],
+    "flowers": [
+     "꽃들"
+    ],
+    "right": [
+     "바로",
+     "권리"
+    ],
+    "now": [
+     "지금"
+    ],
+    "just": [
+     "그냥",
+     "단지"
+    ],
+    "dirty": [
+     "더러운"
+    ],
+    "cement": [
+     "시멘트"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "drive": [
+     "운전하다"
+    ],
+    "too": [
+     "너무"
+    ],
+    "fast": [
+     "빠르게",
+     "빨리"
+    ],
+    "there": [
+     "거기에"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "we": [
+     "우리"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "path": [
+     "길",
+     "통로"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "safe": [
+     "안전한"
+    ],
+    "for": [
+     "~를 위한",
+     "~에게"
+    ],
+    "children": [
+     "어린이들",
+     "아이들"
+    ],
+    "play": [
+     "놀다"
+    ],
+    "neighbors": [
+     "이웃들"
+    ],
+    "walk": [
+     "걷다",
+     "산책시키다"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "dogs": [
+     "개들"
+    ],
+    "also": [
+     "또한"
+    ],
+    "look": [
+     "~처럼 보이네",
+     "보이다"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "ugly": [
+     "못생긴",
+     "보기 흉한"
+    ],
+    "garbage": [
+     "쓰레기"
+    ],
+    "bins": [
+     "통들",
+     "쓰레기통들"
+    ],
+    "old": [
+     "오래된",
+     "낡은"
+    ],
+    "walls": [
+     "벽들"
+    ],
+    "second": [
+     "둘째로",
+     "두 번째의"
+    ],
+    "not": [
+     "~가 아닌"
+    ],
+    "that": [
+     "그렇게",
+     "저것"
+    ],
+    "big": [
+     "큰"
+    ],
+    "of": [
+     "~의"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "most": [
+     "대부분의"
+    ],
+    "houses": [
+     "집들"
+    ],
+    "garage": [
+     "차고"
+    ],
+    "family": [
+     "가족"
+    ],
+    "never": [
+     "결코 ~않다"
+    ],
+    "use": [
+     "사용하다"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "more": [
+     "더 많은"
+    ],
+    "fresh": [
+     "신선한"
+    ],
+    "air": [
+     "공기"
+    ],
+    "nature": [
+     "자연"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "neighborhood": [
+     "동네",
+     "이웃"
+    ],
+    "only": [
+     "오직",
+     "단지"
+    ],
+    "bring": [
+     "가져오다"
+    ],
+    "cars": [
+     "자동차들"
+    ],
+    "pollution": [
+     "오염"
+    ],
+    "therefore": [
+     "그러므로"
+    ],
+    "strongly": [
+     "강하게",
+     "극히"
+    ],
+    "support": [
+     "지지하다"
+    ],
+    "greenway": [
+     "녹지대"
+    ],
+    "plan": [
+     "계획"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "you": [
+     "당신"
+    ],
+    "reading": [
+     "읽어 주셔서",
+     "읽기"
+    ],
+    "response": [
+     "응답",
+     "답변"
+    ],
+    "share": [
+     "공유하다",
+     "나누다"
+    ],
+    "feedback": [
+     "의견",
+     "피드백"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "recent": [
+     "최근의"
+    ],
+    "firmly": [
+     "확고히",
+     "단호히"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "primary": [
+     "주된",
+     "가장 중요한"
+    ],
+    "reason": [
+     "이유"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "desperately": [
+     "절실히",
+     "필사적으로"
+    ],
+    "lacks": [
+     "부족하다"
+    ],
+    "enjoy": [
+     "누리다",
+     "즐기다"
+    ],
+    "transforming": [
+     "변모시키는",
+     "바꾸는"
+    ],
+    "neglected": [
+     "방치된",
+     "소홀히 된"
+    ],
+    "concrete": [
+     "콘크리트"
+    ],
+    "corridors": [
+     "통로들",
+     "회랑들"
+    ],
+    "vibrant": [
+     "활기찬",
+     "생동감 넘치는"
+    ],
+    "pathways": [
+     "통로",
+     "길"
+    ],
+    "native": [
+     "자생의",
+     "토종의"
+    ],
+    "benches": [
+     "벤치",
+     "걸상"
+    ],
+    "would": [
+     "~할 것이다",
+     "~하곤 했다"
+    ],
+    "significantly": [
+     "크게",
+     "현저히"
+    ],
+    "enhance": [
+     "향상시키다",
+     "높이다"
+    ],
+    "neighborhood's": [
+     "동네의",
+     "이웃 지역의"
+    ],
+    "aesthetic": [
+     "미적",
+     "미학적"
+    ],
+    "appeal": [
+     "매력",
+     "호소"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "quality": [
+     "질",
+     "품질"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "converting": [
+     "전환하는",
+     "개조하는"
+    ],
+    "promotes": [
+     "증진하다",
+     "촉진하다"
+    ],
+    "active": [
+     "활동적인"
+    ],
+    "living": [
+     "생활",
+     "거주"
+    ],
+    "engagement": [
+     "참여",
+     "관여"
+    ],
+    "giving": [
+     "주는",
+     "제공하는"
+    ],
+    "families": [
+     "가족들"
+    ],
+    "area": [
+     "구역",
+     "지역"
+    ],
+    "place": [
+     "장소",
+     "곳"
+    ],
+    "connect": [
+     "교류하다",
+     "연결하다"
+    ],
+    "outdoors": [
+     "야외에서"
+    ],
+    "away": [
+     "떨어져"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "busy": [
+     "번잡한",
+     "바쁜"
+    ],
+    "streets": [
+     "거리",
+     "도로"
+    ],
+    "while": [
+     "~인 반면에",
+     "~하는 동안"
+    ],
+    "acknowledge": [
+     "인정하다"
+    ],
+    "some": [
+     "일부의",
+     "어떤"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "loss": [
+     "상실",
+     "손실"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "vehicle": [
+     "차량"
+    ],
+    "storage": [
+     "보관",
+     "저장"
+    ],
+    "households": [
+     "가구",
+     "세대"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "possess": [
+     "가지다",
+     "소유하다"
+    ],
+    "adequate": [
+     "충분한",
+     "적절한"
+    ],
+    "street": [
+     "거리의",
+     "도로의"
+    ],
+    "adding": [
+     "추가하는"
+    ],
+    "asphalt": [
+     "아스팔트"
+    ],
+    "increase": [
+     "증가시키다",
+     "높이다"
+    ],
+    "urban": [
+     "도시의"
+    ],
+    "heat": [
+     "열",
+     "더위"
+    ],
+    "congestion": [
+     "혼잡"
+    ],
+    "rather": [
+     "~라기보다는",
+     "오히려"
+    ],
+    "improving": [
+     "향상시키는",
+     "개선하는"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "lives": [
+     "삶",
+     "생활"
+    ],
+    "encourage": [
+     "장려하다",
+     "권장하다"
+    ],
+    "move": [
+     "나아가다",
+     "움직이다"
+    ],
+    "forward": [
+     "앞으로"
+    ],
+    "transformation": [
+     "변환",
+     "변모"
+    ],
+    "future": [
+     "미래"
+    ],
+    "foremost": [
+     "무엇보다도",
+     "가장 중요한"
+    ],
+    "suffers": [
+     "겪다",
+     "시달리다"
+    ],
+    "distinct": [
+     "뚜렷한",
+     "확실한"
+    ],
+    "lack": [
+     "부족"
+    ],
+    "communal": [
+     "공동의",
+     "공용의"
+    ],
+    "turning": [
+     "바꾸는",
+     "전환하는"
+    ],
+    "lined": [
+     "~가 늘선",
+     "~로 줄지은"
+    ],
+    "drastically": [
+     "대폭",
+     "극적으로"
+    ],
+    "moreover": [
+     "게다가",
+     "뿐만 아니라"
+    ],
+    "foster": [
+     "조성하다",
+     "발전시키다"
+    ],
+    "strong": [
+     "강한",
+     "강력한"
+    ],
+    "sense": [
+     "의식",
+     "느낌"
+    ],
+    "by": [
+     "~함으로써"
+    ],
+    "encouraging": [
+     "장려하는",
+     "권장하는"
+    ],
+    "socialize": [
+     "어울리다",
+     "교류하다"
+    ],
+    "let": [
+     "~하게 하다"
+    ],
+    "safely": [
+     "안전하게"
+    ],
+    "vehicular": [
+     "차량의"
+    ],
+    "traffic": [
+     "교통(량)"
+    ],
+    "although": [
+     "비록 ~이지만"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "owners": [
+     "소유자들",
+     "차주들"
+    ],
+    "advocate": [
+     "지지하다",
+     "주장하다"
+    ],
+    "alleviate": [
+     "완화하다",
+     "줄이다"
+    ],
+    "shortages": [
+     "부족"
+    ],
+    "reality": [
+     "실상",
+     "현실"
+    ],
+    "homes": [
+     "주택들",
+     "집들"
+    ],
+    "feature": [
+     "갖추고 있다",
+     "특징으로 하다"
+    ],
+    "dedicated": [
+     "전용의",
+     "지정된"
+    ],
+    "driveways": [
+     "진입로",
+     "차고 앞 공터"
+    ],
+    "garages": [
+     "차고"
+    ],
+    "rendering": [
+     "만들다",
+     "~하게 하다"
+    ],
+    "largely": [
+     "대체로",
+     "크게"
+    ],
+    "redundant": [
+     "불필요한",
+     "여분의"
+    ],
+    "exacerbate": [
+     "악화시키다"
+    ],
+    "islands": [
+     "섬"
+    ],
+    "speeding": [
+     "과속"
+    ],
+    "zones": [
+     "구역"
+    ],
+    "compelling": [
+     "설득력 있는",
+     "강력한"
+    ],
+    "reasons": [
+     "이유"
+    ],
+    "urge": [
+     "촉구하다",
+     " 강력히 권고하다"
+    ],
+    "prioritize": [
+     "우선시하다"
+    ],
+    "wellness": [
+     "건강"
+    ],
+    "connectivity": [
+     "연결성"
+    ],
+    "implementing": [
+     "시행하는",
+     "실행하는"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ]
+   }
+  }
+ ]
+}

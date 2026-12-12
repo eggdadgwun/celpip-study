@@ -1,0 +1,1905 @@
+{
+ "date": "2026-12-06",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Request to Adjust In-Office Schedule",
+   "topic": "Work",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "Your employer has established a hybrid work schedule requiring team members to be at the office on specific weekdays. Major transit construction along your commuter route has started causing persistent delays and schedule conflicts on your assigned office days. You need to request an adjustment to which days of the week you work on-site.",
+   "samples": {
+    "weak": "Dear Mr. Henderson,\nI am writing this email because I have problem with my commute. The city started a big transit construction near my house on Elm Street. Because of this, bus is always late and I cannot come to office on time on Mondays and Wednesdays.\nCan I please change my office days? I want to come on Tuesdays and Thursdays instead. On those days, traffic is better for me, and I can take the other bus route easily.\nDon't worry about my tasks. I will finish all reports and attend online meetings. My team members can call me anytime. I hope you can accept this change soon.\nThank you for understanding.\nBest regards,\nDaniel",
+    "normal": "Dear Mr. Henderson,\nI am writing to respectfully request a slight adjustment to my current hybrid work schedule. As you know, the city recently launched the LRT expansion project along Main Street, which has caused substantial delays on my daily transit route. Over the past two weeks, my usual morning commute has doubled, making it difficult to reach the downtown office reliably by 9:00 a.m. on our mandatory days.\nTo resolve this issue, I would like to propose working in the office on Tuesdays, Thursdays, and Fridays instead of Mondays through Wednesdays. The local express bus service operates on a faster detour route during those specific days, allowing me to arrive promptly and avoid peak congestion.\nPlease be assured that this shift will not impact my work performance. I will remain fully reachable via Teams throughout regular business hours and will continue to attend all scheduled team scrums. Thank you very much for considering my request, and I look forward to your response.\nSincerely,\nDaniel Kim",
+    "top": "Dear Mr. Henderson,\nI am writing to formally request a temporary modification to my designated in-office schedule under our department's hybrid work policy. Extensive infrastructure repairs on the SkyTrain line have recently commenced near my residential neighbourhood in Burnaby. Consequently, severe transit bottlenecks and unpredictable service reductions have caused my morning commute to routinely exceed two hours each way, creating substantial difficulty in arriving promptly.\nTo circumvent these logistical hurdles while still fulfilling our required three-day on-site quota, I would like to propose shifting my office days from Monday through Wednesday to Tuesday through Thursday. Transit schedule data and newly introduced express shuttles indicate that travel times along this specific route are considerably more reliable on those alternate days, which would allow me to maintain punctual attendance consistently.\nRest assured that this schedule adjustment will not compromise my daily project deliverables or team communication. I will remain completely accessible via our shared communication channels and attend every scheduled client check-in without disruption. Thank you for considering my request, and I would appreciate discussing this further at your convenience.\nWarm regards,\nDaniel Kim"
+   },
+   "keywords": [
+    {
+     "phrase": "temporary modification",
+     "meaningKo": "임시적인 변경 및 조정"
+    },
+    {
+     "phrase": "transit bottlenecks",
+     "meaningKo": "대중교통 병목 현상"
+    },
+    {
+     "phrase": "circumvent logistical hurdles",
+     "meaningKo": "실질적/이동상의 난관을 해결하다(우회하다)"
+    },
+    {
+     "phrase": "on-site quota",
+     "meaningKo": "현장 근무 의무 일수"
+    },
+    {
+     "phrase": "punctual attendance",
+     "meaningKo": "시간을 엄수한 출근"
+    },
+    {
+     "phrase": "rest assured that",
+     "meaningKo": "~에 대해 안심하셔도 좋습니다"
+    },
+    {
+     "phrase": "project deliverables",
+     "meaningKo": "프로젝트 산출물(업무 성과물)"
+    }
+   ],
+   "tipsKo": [
+    "첫 단락에서 요청 목적(하이브리드 근무 일정 변경)과 주된 이유(공사로 인한 통근 지연)를 정중하고 명확하게 기술하세요.",
+    "둘째 단락에서는 회사의 출근 요건(예: 주 3회)을 충족하면서 이동 문제를 피할 수 있는 구체적인 대체 요일을 논리적으로 제시하세요.",
+    "마지막 단락에서는 업무 마감일 준수와 팀 커뮤니케이션에 차질이 없음을 보장하여 관리자의 우려를 사전에 해소하세요."
+   ],
+   "recipient": "department manager",
+   "instructions": [
+    "Explain the commuting challenges you are currently experiencing.",
+    "Propose an alternative in-office schedule that fits your role.",
+    "Reassure your manager that your work quality and team collaboration will remain unaffected."
+   ],
+   "glossary": {
+    "your": [
+     "당신의"
+    ],
+    "employer": [
+     "고용주"
+    ],
+    "has": [
+     "가지다",
+     "~하였다"
+    ],
+    "established": [
+     "설립하다",
+     "수립하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "hybrid": [
+     "하이브리드의",
+     "혼성의"
+    ],
+    "work": [
+     "근무",
+     "일"
+    ],
+    "schedule": [
+     "일정",
+     "스케줄"
+    ],
+    "requiring": [
+     "필요로 하는",
+     "요구하는"
+    ],
+    "team": [
+     "팀"
+    ],
+    "members": [
+     "구성원들",
+     "팀원들"
+    ],
+    "to": [
+     "~에",
+     "~하기 위해"
+    ],
+    "be": [
+     "있다",
+     "이다"
+    ],
+    "at": [
+     "~에"
+    ],
+    "the": [
+     "그"
+    ],
+    "office": [
+     "사무실"
+    ],
+    "on": [
+     "~에",
+     "~의 날에"
+    ],
+    "specific": [
+     "특정한"
+    ],
+    "weekdays": [
+     "평일"
+    ],
+    "major": [
+     "주요한",
+     "큰"
+    ],
+    "transit": [
+     "대중교통",
+     "교통"
+    ],
+    "construction": [
+     "공사",
+     "건설"
+    ],
+    "along": [
+     "~를 따라"
+    ],
+    "commuter": [
+     "통근자",
+     "통근의"
+    ],
+    "route": [
+     "경로",
+     "노선"
+    ],
+    "started": [
+     "시작되었다",
+     "시작한"
+    ],
+    "causing": [
+     "야기하는",
+     "일으키는"
+    ],
+    "persistent": [
+     "지속적인",
+     "끊임없는"
+    ],
+    "delays": [
+     "지연"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "conflicts": [
+     "충돌",
+     "갈등"
+    ],
+    "assigned": [
+     "배정된",
+     "지정된"
+    ],
+    "days": [
+     "날들",
+     "요일들"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "need": [
+     "필요가 있다",
+     "요구하다"
+    ],
+    "request": [
+     "요청하다",
+     "신청하다"
+    ],
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "adjustment": [
+     "조정",
+     "변경"
+    ],
+    "which": [
+     "어느",
+     "어떤"
+    ],
+    "of": [
+     "~의"
+    ],
+    "week": [
+     "주"
+    ],
+    "on-site": [
+     "현장의",
+     "사무실 출근의"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "commuting": [
+     "통근"
+    ],
+    "challenges": [
+     "어려움",
+     "난관"
+    ],
+    "are": [
+     "~이다",
+     "~에 있다"
+    ],
+    "currently": [
+     "현재"
+    ],
+    "experiencing": [
+     "경험하고 있는"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "alternative": [
+     "대안의",
+     "대체하는"
+    ],
+    "in-office": [
+     "사무실 근무의"
+    ],
+    "that": [
+     "~하는",
+     "그것"
+    ],
+    "fits": [
+     "맞다",
+     "적합하다"
+    ],
+    "role": [
+     "역할"
+    ],
+    "reassure": [
+     "안심시키다"
+    ],
+    "manager": [
+     "매니저",
+     "관리자"
+    ],
+    "quality": [
+     "질",
+     "품질"
+    ],
+    "collaboration": [
+     "협업"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "remain": [
+     "유지되다",
+     "남다"
+    ],
+    "unaffected": [
+     "영향을 받지 않는"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "mr": [
+     "~씨 (남성 경칭)"
+    ],
+    "henderson": [
+     "사람 이름 (헨더슨)"
+    ],
+    "i": [
+     "나"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있는",
+     "작성 중인"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "have": [
+     "가지다",
+     "있다"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "with": [
+     "~와 함께",
+     "~에 문제가 있는"
+    ],
+    "my": [
+     "나의"
+    ],
+    "commute": [
+     "통근"
+    ],
+    "city": [
+     "도시"
+    ],
+    "big": [
+     "큰"
+    ],
+    "near": [
+     "~ 근처에"
+    ],
+    "house": [
+     "집"
+    ],
+    "elm": [
+     "느릅나무",
+     "거리 이름의 일부"
+    ],
+    "street": [
+     "거리",
+     "도로"
+    ],
+    "bus": [
+     "버스"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "always": [
+     "항상",
+     "늘"
+    ],
+    "late": [
+     "늦은",
+     "지각하는"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "come": [
+     "오다"
+    ],
+    "time": [
+     "시간",
+     "제시간에"
+    ],
+    "mondays": [
+     "월요일마다"
+    ],
+    "wednesdays": [
+     "수요일마다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "change": [
+     "변경하다",
+     "바꾸다"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "tuesdays": [
+     "화요일마다"
+    ],
+    "thursdays": [
+     "목요일마다"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "those": [
+     "저것들",
+     "그것들"
+    ],
+    "traffic": [
+     "교통",
+     "교통량"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "for": [
+     "~를 위해",
+     "~에게"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "take": [
+     "타다",
+     "이용하다"
+    ],
+    "other": [
+     "다른"
+    ],
+    "easily": [
+     "쉽게"
+    ],
+    "don't": [
+     "~하지 마라"
+    ],
+    "worry": [
+     "걱정하다"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "tasks": [
+     "업무",
+     "과제"
+    ],
+    "finish": [
+     "끝내다",
+     "완료하다"
+    ],
+    "all": [
+     "모든"
+    ],
+    "reports": [
+     "보고서"
+    ],
+    "attend": [
+     "참석하다"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "meetings": [
+     "회의"
+    ],
+    "call": [
+     "전화하다",
+     "연락하다"
+    ],
+    "anytime": [
+     "언제든지"
+    ],
+    "hope": [
+     "희망하다",
+     "바라다"
+    ],
+    "accept": [
+     "수락하다",
+     "받아들이다"
+    ],
+    "soon": [
+     "곧"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "understanding": [
+     "이해"
+    ],
+    "best": [
+     "가장 좋은",
+     "최고의"
+    ],
+    "regards": [
+     "안부",
+     "인사"
+    ],
+    "daniel": [
+     "사람 이름 (다니엘)"
+    ],
+    "respectfully": [
+     "공손히",
+     "정중히"
+    ],
+    "slight": [
+     "약간의",
+     "소소한"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "as": [
+     "~처럼",
+     "~로서",
+     "~하듯이"
+    ],
+    "know": [
+     "알다"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "launched": [
+     "출시한",
+     "시작한"
+    ],
+    "lrt": [
+     "경전철 시스템 이름"
+    ],
+    "expansion": [
+     "확장"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ],
+    "main": [
+     "주요한",
+     "메인"
+    ],
+    "caused": [
+     "야기했다",
+     "일으켰다"
+    ],
+    "substantial": [
+     "상당한",
+     "많은"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "over": [
+     "~동안",
+     "~걸쳐"
+    ],
+    "past": [
+     "지난"
+    ],
+    "two": [
+     "둘",
+     "2"
+    ],
+    "weeks": [
+     "주 (복수형)"
+    ],
+    "usual": [
+     "평소의",
+     "보통의"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "doubled": [
+     "두 배가 되었다"
+    ],
+    "making": [
+     "만드는"
+    ],
+    "it": [
+     "그것"
+    ],
+    "difficult": [
+     "어려운"
+    ],
+    "reach": [
+     "도달하다",
+     " 도착하다"
+    ],
+    "downtown": [
+     "도심",
+     "시내"
+    ],
+    "reliably": [
+     "신뢰할 수 있게",
+     "안정적으로"
+    ],
+    "by": [
+     "~까지",
+     "~에 의해"
+    ],
+    "a.m": [
+     "오전"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "mandatory": [
+     "의무적인"
+    ],
+    "resolve": [
+     "해결하다"
+    ],
+    "issue": [
+     "문제"
+    ],
+    "would": [
+     "~하고 싶다",
+     "~할 것이다"
+    ],
+    "like": [
+     "~처럼",
+     "좋아하다"
+    ],
+    "working": [
+     "근무",
+     "일하는"
+    ],
+    "in": [
+     "~ 안에",
+     "~에서"
+    ],
+    "fridays": [
+     "금요일들"
+    ],
+    "through": [
+     "~를 통해",
+     "~까지"
+    ],
+    "local": [
+     "지역의",
+     "완행의"
+    ],
+    "express": [
+     "급행의",
+     "급행"
+    ],
+    "service": [
+     "서비스",
+     "운행"
+    ],
+    "operates": [
+     "운행하다",
+     "작동하다"
+    ],
+    "faster": [
+     "더 빠른"
+    ],
+    "detour": [
+     "우회로",
+     "우회"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "allowing": [
+     "허용하는",
+     "~할 수 있게 하는"
+    ],
+    "arrive": [
+     "도착하다"
+    ],
+    "promptly": [
+     "시간에 맞춰",
+     "즉시"
+    ],
+    "avoid": [
+     "피하다"
+    ],
+    "peak": [
+     "최고조의",
+     "혼잡 시간대"
+    ],
+    "congestion": [
+     "혼잡"
+    ],
+    "assured": [
+     "확신하는",
+     "보장된"
+    ],
+    "shift": [
+     "변경",
+     "근무 교대"
+    ],
+    "not": [
+     "~가 아닌",
+     "아니다"
+    ],
+    "impact": [
+     "영향을 주다",
+     "영향"
+    ],
+    "performance": [
+     "성과",
+     "실적"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "reachable": [
+     "연락이 닿는",
+     "도달할 수 있는"
+    ],
+    "via": [
+     "~을 통해",
+     "~ 경유로"
+    ],
+    "teams": [
+     "팀즈 (메신저 프로그램)"
+    ],
+    "throughout": [
+     "~ 내내",
+     "도처에"
+    ],
+    "regular": [
+     "정규의",
+     "일반적인"
+    ],
+    "business": [
+     "업무",
+     "사업"
+    ],
+    "hours": [
+     "시간",
+     "근무 시간"
+    ],
+    "continue": [
+     "계속하다"
+    ],
+    "scheduled": [
+     "예정된"
+    ],
+    "scrums": [
+     "스크럼 (애자일 회의)"
+    ],
+    "very": [
+     "매우"
+    ],
+    "much": [
+     "많이"
+    ],
+    "considering": [
+     "고려하여",
+     "~을 감안할 때"
+    ],
+    "look": [
+     "기대하다",
+     "보다"
+    ],
+    "forward": [
+     "앞으로",
+     "기대하여"
+    ],
+    "response": [
+     "답변",
+     "응답"
+    ],
+    "sincerely": [
+     "진심으로"
+    ],
+    "kim": [
+     "김 (성씨)"
+    ],
+    "formally": [
+     "공식적으로"
+    ],
+    "temporary": [
+     "임시의"
+    ],
+    "modification": [
+     "변경",
+     "수정"
+    ],
+    "designated": [
+     "지정된"
+    ],
+    "under": [
+     "~에 따라",
+     "~ 하에서"
+    ],
+    "department's": [
+     "부서의"
+    ],
+    "policy": [
+     "정책"
+    ],
+    "extensive": [
+     "대규모의",
+     "광범위한"
+    ],
+    "infrastructure": [
+     "기반 시설"
+    ],
+    "repairs": [
+     "보수",
+     "수리"
+    ],
+    "skytrain": [
+     "스카이트레인 (교통수단 이름)"
+    ],
+    "line": [
+     "노선"
+    ],
+    "commenced": [
+     "시작된",
+     "시작하다"
+    ],
+    "residential": [
+     "주거지의"
+    ],
+    "neighbourhood": [
+     "동네",
+     "주거 지역"
+    ],
+    "burnaby": [
+     "버나비 (지명)"
+    ],
+    "consequently": [
+     "그 결과",
+     "따라서"
+    ],
+    "severe": [
+     "심각한"
+    ],
+    "bottlenecks": [
+     "병목 현상",
+     "정체 구간"
+    ],
+    "unpredictable": [
+     "예측할 수 없는"
+    ],
+    "reductions": [
+     "감축",
+     "축소"
+    ],
+    "routinely": [
+     "습관적으로",
+     "일상적으로"
+    ],
+    "exceed": [
+     "초과하다"
+    ],
+    "each": [
+     "각각의"
+    ],
+    "way": [
+     "방향",
+     "길"
+    ],
+    "creating": [
+     "만들어내는"
+    ],
+    "difficulty": [
+     "어려움"
+    ],
+    "arriving": [
+     "도착하는"
+    ],
+    "circumvent": [
+     "우회하다",
+     "피하다"
+    ],
+    "these": [
+     "이러한"
+    ],
+    "logistical": [
+     "물류의",
+     "진행상의"
+    ],
+    "hurdles": [
+     "장애물"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "still": [
+     "여전히"
+    ],
+    "fulfilling": [
+     "이행하는",
+     "충족하는"
+    ],
+    "three-day": [
+     "3일간의"
+    ],
+    "quota": [
+     "할당량"
+    ],
+    "shifting": [
+     "옮기는",
+     "변경하는"
+    ],
+    "from": [
+     "~로부터",
+     "~부터"
+    ],
+    "monday": [
+     "월요일"
+    ],
+    "wednesday": [
+     "수요일"
+    ],
+    "tuesday": [
+     "화요일"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "data": [
+     "데이터",
+     "자료"
+    ],
+    "newly": [
+     "새롭게"
+    ],
+    "introduced": [
+     "도입된"
+    ],
+    "shuttles": [
+     "셔틀버스"
+    ],
+    "indicate": [
+     "나타내다",
+     "보여주다"
+    ],
+    "travel": [
+     "이동",
+     "여행"
+    ],
+    "times": [
+     "시간",
+     "횟수"
+    ],
+    "considerably": [
+     "상당히"
+    ],
+    "more": [
+     "더"
+    ],
+    "reliable": [
+     "신뢰할 수 있는"
+    ],
+    "alternate": [
+     "대체의",
+     "번갈아 하는"
+    ],
+    "allow": [
+     "허용하다",
+     "~할 수 있게 하다"
+    ],
+    "maintain": [
+     "유지하다"
+    ],
+    "punctual": [
+     "시간을 지키는"
+    ],
+    "attendance": [
+     "출석",
+     "근태"
+    ],
+    "consistently": [
+     "일관되게",
+     "변함없이"
+    ],
+    "rest": [
+     "휴식",
+     "나머지"
+    ],
+    "compromise": [
+     "손상시키다",
+     "타협하다"
+    ],
+    "deliverables": [
+     "결과물"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "communication": [
+     "소통",
+     "연락"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "accessible": [
+     "접속할 수 있는",
+     "연락이 되는"
+    ],
+    "shared": [
+     "공유되는"
+    ],
+    "channels": [
+     "채널",
+     "소통 채널"
+    ],
+    "every": [
+     "모든"
+    ],
+    "client": [
+     "고객"
+    ],
+    "check-in": [
+     "점검",
+     "체크인"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "disruption": [
+     "차질",
+     "중단"
+    ],
+    "appreciate": [
+     "감사하다",
+     "고맙게 여기다"
+    ],
+    "discussing": [
+     "논의하는"
+    ],
+    "further": [
+     "추가로",
+     "더"
+    ],
+    "convenience": [
+     "편의",
+     "편한 때"
+    ],
+    "warm": [
+     "따뜻한"
+    ],
+    "required": [
+     "필요한",
+     "요청된",
+     "의무적인"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Community Park Renovation Plans",
+   "topic": "Community",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "The Oakridge Community Board is planning to upgrade the main neighborhood park. Residents are asked to provide their preference on whether the space should be converted into a multi-sport athletic complex or a natural botanical garden with walking paths.",
+   "samples": {
+    "weak": "Dear Board Members, I am writing to tell you about the park renovation. I think you should choose Option A, which is building the multi-sport athletic complex. This is very good for our neighborhood because we need more places to play sports. Many teenagers and kids in Oakridge have nowhere to play soccer or basketball after school. If we have a new sports complex, they can exercise outside and stay healthy. Also, local sports clubs can use the field for weekend games. I know some people want the botanical garden for quiet walking, but sports are more important for young people. Thank you for reading my email. Sincerely, Mark Davis",
+    "normal": "Dear Board Members, I am writing to share my opinion regarding the upcoming Oakridge Community Park renovation. I strongly believe that we should choose Option A and build the multi-sport athletic complex. Our neighborhood has experienced a massive population growth of families with children recently, yet recreational facilities remain extremely limited. Building soccer fields and basketball courts will give local youths a safe, designated place to practice sports and stay active after school. Furthermore, hosting weekend leagues at this facility could foster a stronger sense of community and attract visitors from nearby areas. While I understand that some residents prefer the quiet atmosphere of a botanical garden, active recreational spaces are far more urgent for our growing demographic. Thank you for considering my viewpoint on this important matter. Sincerely, Mark Davis",
+    "top": "Dear Board Members, I am writing to express my strong support for Option A regarding the Oakridge Community Park renovation project. Specifically, the neighborhood should develop the multi-sport athletic complex to better serve our growing population. Over the past few years, our area has welcomed numerous young families, yet local children and teenagers lack adequate outdoor spaces for physical education and team sports. Constructing modern soccer fields and basketball courts will provide a safe, accessible venue for youth programs and after-school activities, promoting both physical health and social engagement. Although a botanical garden, as proposed in Option B, would undoubtedly offer a serene environment for leisurely strolls, active recreational facilities address a much more critical shortage in our community infrastructure. Additionally, the athletic complex could host weekend tournaments that benefit local businesses through increased neighborhood foot traffic. Thank you for your time and dedication to improving our community. Sincerely, Mark Davis"
+   },
+   "keywords": [
+    {
+     "phrase": "multi-sport athletic complex",
+     "meaningKo": "다목적 스포츠 운동시설"
+    },
+    {
+     "phrase": "growing population",
+     "meaningKo": "증가하는 인구"
+    },
+    {
+     "phrase": "recreational facilities",
+     "meaningKo": "여가 시설"
+    },
+    {
+     "phrase": "social engagement",
+     "meaningKo": "사회적 참여"
+    },
+    {
+     "phrase": "serene environment",
+     "meaningKo": "고요한 환경"
+    },
+    {
+     "phrase": "critical shortage",
+     "meaningKo": "심각한 부족"
+    },
+    {
+     "phrase": "weekend tournaments",
+     "meaningKo": "주말 토너먼트"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 두 가지 옵션 중 하나를 명확하게 선택하여 밝히세요.",
+    "선택한 옵션을 뒷받침하는 구체적인 이유와 세부 사항을 최소 두 가지 이상 제시하세요.",
+    "상대 옵션의 장점을 간략히 언급하면서 자신의 선택이 왜 더 시급하거나 유용한지 논리적으로 비교하세요."
+   ],
+   "options": [
+    "The neighborhood should develop the multi-sport athletic complex.",
+    "The neighborhood should build a natural botanical garden with walking paths."
+   ],
+   "glossary": {
+    "the": [
+     "그",
+     "저"
+    ],
+    "oakridge": [
+     "오크리지 (고유명사)"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "board": [
+     "위원회",
+     "이사회"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "planning": [
+     "계획하다",
+     "설계"
+    ],
+    "to": [
+     "~하는 것",
+     "~에"
+    ],
+    "upgrade": [
+     "개선하다",
+     "업그레이드하다"
+    ],
+    "main": [
+     "주요한",
+     "메인"
+    ],
+    "neighborhood": [
+     "동네",
+     "지역"
+    ],
+    "park": [
+     "공원"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "asked": [
+     "요청받다",
+     "질문받다"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "preference": [
+     "선호도",
+     "선호"
+    ],
+    "on": [
+     "~에 대해",
+     "~위에"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "space": [
+     "공간"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "be": [
+     "되다",
+     "이다"
+    ],
+    "converted": [
+     "전환된",
+     "개조된"
+    ],
+    "into": [
+     "~로"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "multi-sport": [
+     "종합 스포츠의",
+     "다목적 스포츠의"
+    ],
+    "athletic": [
+     "운동의",
+     "체육의"
+    ],
+    "complex": [
+     "단지",
+     "복합건물"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "natural": [
+     "자연의",
+     "천연의"
+    ],
+    "botanical": [
+     "식물학의",
+     "식물의"
+    ],
+    "garden": [
+     "정원",
+     "식물원"
+    ],
+    "with": [
+     "~가 있는",
+     "~와 함께"
+    ],
+    "walking": [
+     "걷는",
+     "산책용의"
+    ],
+    "paths": [
+     "산책로",
+     "길"
+    ],
+    "develop": [
+     "개발하다",
+     "발전시키다"
+    ],
+    "build": [
+     "짓다",
+     "건설하다"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "members": [
+     "위원들",
+     "회원들"
+    ],
+    "i": [
+     "나는"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있다",
+     "작성 중이다"
+    ],
+    "tell": [
+     "말하다",
+     "이야기하다"
+    ],
+    "you": [
+     "당신에게",
+     "너를"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "renovation": [
+     "보수 공사",
+     "개조"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "choose": [
+     "선택하다"
+    ],
+    "option": [
+     "선택지",
+     "옵션"
+    ],
+    "which": [
+     "~하는 것",
+     "어떤"
+    ],
+    "building": [
+     "건설하는 것",
+     "건물"
+    ],
+    "this": [
+     "이것",
+     "이"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "for": [
+     "~에게",
+     "~을 위해"
+    ],
+    "our": [
+     "우리들의"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "need": [
+     "필요로 하다"
+    ],
+    "more": [
+     "더 많은"
+    ],
+    "places": [
+     "장소들"
+    ],
+    "play": [
+     "하다",
+     "놀다"
+    ],
+    "sports": [
+     "스포츠",
+     "운동"
+    ],
+    "many": [
+     "많은"
+    ],
+    "teenagers": [
+     "십대들",
+     "청소년들"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "kids": [
+     "아이들"
+    ],
+    "in": [
+     "~에",
+     "~안에"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "nowhere": [
+     "할 곳이 없는",
+     "아무데도"
+    ],
+    "soccer": [
+     "축구"
+    ],
+    "basketball": [
+     "농구"
+    ],
+    "after": [
+     "~ 후에"
+    ],
+    "school": [
+     "방과 후",
+     "학교"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "they": [
+     "그들은"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "exercise": [
+     "운동하다"
+    ],
+    "outside": [
+     "밖에서",
+     "외부에서"
+    ],
+    "stay": [
+     "유지하다",
+     "머무르다"
+    ],
+    "healthy": [
+     "건강한"
+    ],
+    "also": [
+     "또한"
+    ],
+    "local": [
+     "지역의"
+    ],
+    "clubs": [
+     "동호회",
+     "클럽"
+    ],
+    "use": [
+     "사용하다"
+    ],
+    "field": [
+     "경기장",
+     "들판"
+    ],
+    "weekend": [
+     "주말의",
+     "주말"
+    ],
+    "games": [
+     "경기",
+     "게임"
+    ],
+    "know": [
+     "알다"
+    ],
+    "some": [
+     "일부의",
+     "어떤"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "quiet": [
+     "조용한"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "young": [
+     "젊은",
+     "나이 어린"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "reading": [
+     "읽어 주셔서",
+     "독서"
+    ],
+    "my": [
+     "나의"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "sincerely": [
+     "진심으로"
+    ],
+    "mark": [
+     "마크 (고유명사)"
+    ],
+    "davis": [
+     "데이비스 (고유명사)"
+    ],
+    "share": [
+     "공유하다",
+     "나누다"
+    ],
+    "opinion": [
+     "의견"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "strongly": [
+     "강하게",
+     "극도로"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "that": [
+     "~라는 것을",
+     "저"
+    ],
+    "has": [
+     "가지고 있다",
+     "~해 왔다"
+    ],
+    "experienced": [
+     "경험한",
+     "겪은"
+    ],
+    "massive": [
+     "대규모의",
+     "막대한"
+    ],
+    "population": [
+     "인구"
+    ],
+    "growth": [
+     "증가",
+     "성장"
+    ],
+    "of": [
+     "~의"
+    ],
+    "families": [
+     "가정들",
+     "가족들"
+    ],
+    "children": [
+     "아이들"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "yet": [
+     "그럼에도 불구하고",
+     "아직"
+    ],
+    "recreational": [
+     "여가의",
+     "휴양의"
+    ],
+    "facilities": [
+     "시설들"
+    ],
+    "remain": [
+     "남아 있다",
+     "여전히 ~이다"
+    ],
+    "extremely": [
+     "극도로",
+     "매우"
+    ],
+    "limited": [
+     "제한된"
+    ],
+    "fields": [
+     "경기장들",
+     "들판들"
+    ],
+    "courts": [
+     "코트들"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "give": [
+     "제공하다",
+     "주다"
+    ],
+    "youths": [
+     "청소년들"
+    ],
+    "safe": [
+     "안전한"
+    ],
+    "designated": [
+     "지정된"
+    ],
+    "place": [
+     "장소"
+    ],
+    "practice": [
+     "연습하다"
+    ],
+    "active": [
+     "활동적인"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "hosting": [
+     "개최하는 것",
+     "주최하는 것"
+    ],
+    "leagues": [
+     "리그들"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "facility": [
+     "시설"
+    ],
+    "could": [
+     "~할 수 있다",
+     "~할 수도 있다"
+    ],
+    "foster": [
+     "조성하다",
+     "발전시키다"
+    ],
+    "stronger": [
+     "더 강한"
+    ],
+    "sense": [
+     "의식",
+     "느낌"
+    ],
+    "attract": [
+     "끌어들이다",
+     "유치하다"
+    ],
+    "visitors": [
+     "방문객들"
+    ],
+    "from": [
+     "~로부터의",
+     "~에서"
+    ],
+    "nearby": [
+     "인근의",
+     "근처의"
+    ],
+    "areas": [
+     "지역들"
+    ],
+    "while": [
+     "반면에",
+     "동안"
+    ],
+    "understand": [
+     "이해하다",
+     "알다"
+    ],
+    "prefer": [
+     "선호하다"
+    ],
+    "atmosphere": [
+     "분위기",
+     "공기"
+    ],
+    "spaces": [
+     "공간"
+    ],
+    "far": [
+     "훨씬",
+     "멀리"
+    ],
+    "urgent": [
+     "시급한",
+     "긴급한"
+    ],
+    "growing": [
+     "증가하는",
+     "자라는"
+    ],
+    "demographic": [
+     "인구 집단",
+     "인구 통계의"
+    ],
+    "considering": [
+     "고려하여",
+     "감안하면"
+    ],
+    "viewpoint": [
+     "관점",
+     "견해"
+    ],
+    "matter": [
+     "문제",
+     "중요하다"
+    ],
+    "express": [
+     "표명하다",
+     "나타내다"
+    ],
+    "strong": [
+     "강한",
+     "확고한"
+    ],
+    "support": [
+     "지지",
+     "지원하다"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ],
+    "specifically": [
+     "구체적으로",
+     "특히"
+    ],
+    "better": [
+     "더 잘",
+     "더 나은"
+    ],
+    "serve": [
+     "충족시키다",
+     "제공하다"
+    ],
+    "over": [
+     "지난",
+     "동안"
+    ],
+    "past": [
+     "지난",
+     "과거"
+    ],
+    "few": [
+     "몇",
+     "적은"
+    ],
+    "years": [
+     "년",
+     "해"
+    ],
+    "area": [
+     "지역",
+     "구역"
+    ],
+    "welcomed": [
+     "맞이했다",
+     "환영했다"
+    ],
+    "numerous": [
+     "수많은",
+     "많은"
+    ],
+    "lack": [
+     "부족하다",
+     "결핍"
+    ],
+    "adequate": [
+     "적절한",
+     "충분한"
+    ],
+    "outdoor": [
+     "야외의"
+    ],
+    "physical": [
+     "신체적인",
+     "물리적인"
+    ],
+    "education": [
+     "교육"
+    ],
+    "team": [
+     "팀",
+     "단체"
+    ],
+    "constructing": [
+     "건설하는",
+     "짓는"
+    ],
+    "modern": [
+     "현대의",
+     "현대적인"
+    ],
+    "accessible": [
+     "이용하기 쉬운",
+     "접근 가능한"
+    ],
+    "venue": [
+     "장소"
+    ],
+    "youth": [
+     "청소년",
+     "젊음"
+    ],
+    "programs": [
+     "프로그램",
+     "활동"
+    ],
+    "after-school": [
+     "방과 후의"
+    ],
+    "activities": [
+     "활동"
+    ],
+    "promoting": [
+     "증진하는",
+     "촉진하는"
+    ],
+    "both": [
+     "둘 다",
+     "양쪽의"
+    ],
+    "health": [
+     "건강"
+    ],
+    "social": [
+     "사회적인",
+     "사교의"
+    ],
+    "engagement": [
+     "참여",
+     "약속"
+    ],
+    "although": [
+     "비록 ~이지만"
+    ],
+    "as": [
+     "~와 같이",
+     "~로서"
+    ],
+    "proposed": [
+     "제안된"
+    ],
+    "b": [
+     "옵션 B"
+    ],
+    "would": [
+     "~할 것이다",
+     "~이겠다"
+    ],
+    "undoubtedly": [
+     "틀림없이",
+     "의심할 여지없이"
+    ],
+    "offer": [
+     "제공하다"
+    ],
+    "serene": [
+     "잔잔한",
+     "고요한"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "leisurely": [
+     "한적한",
+     "여유로운"
+    ],
+    "strolls": [
+     "산책"
+    ],
+    "address": [
+     "해결하다",
+     "다루다"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "critical": [
+     "심각한",
+     "중대한"
+    ],
+    "shortage": [
+     "부족"
+    ],
+    "infrastructure": [
+     "기반 시설"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "host": [
+     "개최하다",
+     "주최하다"
+    ],
+    "tournaments": [
+     "토너먼트",
+     "대회"
+    ],
+    "benefit": [
+     "이익을 주다",
+     "혜택"
+    ],
+    "businesses": [
+     "상점들",
+     "사업체"
+    ],
+    "through": [
+     "통해"
+    ],
+    "increased": [
+     "증가한"
+    ],
+    "foot": [
+     "도보의",
+     "발"
+    ],
+    "traffic": [
+     "통행량",
+     "교통"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "time": [
+     "시간"
+    ],
+    "dedication": [
+     "헌신"
+    ],
+    "improving": [
+     "개선하는",
+     "향상시키는"
+    ]
+   }
+  }
+ ]
+}
