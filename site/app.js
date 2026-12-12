@@ -121,6 +121,7 @@ async function showDay(date, my) {
 async function route() {
   const my = ++ticket;
   const [view, date] = location.hash.slice(1).split('/');
+  if (view !== 'vocab') lastNonVocab = location.hash;
   const m = /^([LRSW])([1-8])$/.exec(view || '');
   const g = view === 'gen' && /^([LRSW])([1-8])$/.exec(date || '');
   nav.gen = !!g;
@@ -138,6 +139,8 @@ async function route() {
       nav.date = null; genView(); drawNav(); return;
     }
     if (view === 'vocab') {
+      // 풀던 화면(Listening/Reading)의 진행 상태를 기억해 두었다가 돌아가면 그대로 이어 간다.
+      if (run && (run.skill === 'R' || run.steps) && lesson) resume = { date: lesson.date, skill: run.skill === 'R' ? 'R' : 'L', part: run.part.part, run };
       if (!lesson) lesson = (await loadLesson('L', index[0]?.date)) || (await loadLesson('R', readingIndex[0]?.date)) || (await loadLesson('S', speakingIndex[0]?.date)) || (await loadLesson('W', writingIndex[0]?.date));
       if (my !== ticket) return;
       nav.date = null; vocab(); drawNav(); return;
@@ -161,6 +164,7 @@ async function route() {
     } else await showDay(useDate, my);
     if (my === ticket) drawNav();
   } catch { app.innerHTML = '<div class="center">문제를 불러오지 못했습니다.</div>'; }
+  finally { if (view !== 'vocab' && my === ticket) resume = null; }
 }
 
 async function boot() {
@@ -220,6 +224,7 @@ const READ_COPY = {
   },
 };
 
+const rdBtn = (t) => `<button class="rd" data-rd="${esc(t)}" aria-label="Read aloud" title="소리 내어 읽기">▷</button>`;
 function wordify(text) {
   return String(text).split(/(\s+)/).map((w) => (/\s/.test(w) || !w ? esc(w) : `<span class="w" tabindex="0">${esc(w)}</span>`)).join('');
 }
@@ -230,13 +235,13 @@ function segmentsHtml(segments, plain = false) {
 }
 function parasHtml(paragraphs) {
   return `<div class="doc">${(paragraphs || []).map((p) => (typeof p === 'string'
-    ? `<p>${wordify(p)}</p>`
-    : `<p><b class="plabel">${esc(p.label)}.</b> ${wordify(p.text)}</p>`)).join('')}</div>`;
+    ? `<p>${rdBtn(p)}${wordify(p)}</p>`
+    : `<p>${rdBtn(p.text)}<b class="plabel">${esc(p.label)}.</b> ${wordify(p.text)}</p>`)).join('')}</div>`;
 }
 function diagramHtml(d) {
   const kind = d.kind ? ` kind-${esc(d.kind)}` : '';
   return `<article class="flyer${kind}"><h2>${esc(d.title)}</h2>${d.subtitle ? `<p class="tagline">${esc(d.subtitle)}</p>` : ''}
-    <div class="flyer-grid">${(d.blocks || []).map((b) => `<section class="biz">${b.img ? `<img class="bimg" alt="" loading="lazy" src="data/reading/${esc(lesson.date)}/${esc(b.img)}">` : ''}${b.badge ? `<span class="badge">${esc(b.badge)}</span>` : ''}<h3>${esc(b.title)}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}</div>
+    <div class="flyer-grid">${(d.blocks || []).map((b) => `<section class="biz">${b.img ? `<img class="bimg" alt="" loading="lazy" src="data/reading/${esc(lesson.date)}/${esc(b.img)}">` : ''}${b.badge ? `<span class="badge">${esc(b.badge)}</span>` : ''}<h3>${esc(b.title)}${rdBtn([b.title, ...(b.lines || [])].join('. '))}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}</div>
     ${d.note ? `<p class="fine">${wordify(d.note)}</p>` : ''}</article>`;
 }
 function stmtHtml(q) {
@@ -316,6 +321,8 @@ function resultReading() {
 function start(part) {
   if (nav.skill === 'S') { speakStart(part); return; }
   if (nav.skill === 'W') { writeStart(part); return; }
+  const back = resume; resume = null;
+  if (back && back.date === lesson.date && back.skill === (nav.skill === 'R' ? 'R' : 'L') && back.part === part.part) { run = back.run; render(); return; }
   if (nav.skill === 'R') {
     run = { skill: 'R', part, steps: [{ type: 'read' }, { type: 'result' }], i: 0, total: part.items.length, answers: {} };
     render();
@@ -539,6 +546,43 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
 
 // ---- 단어 팝업, 발음, 단어장
 const saved = () => store.get('vocab', {});
+// 단어장 항목: 예전에는 뜻 배열이었고, 지금은 { m: 뜻, ctx: 나온 문장, ex: 예문, pos, note }. 둘 다 읽는다.
+const vEntry = (v) => (Array.isArray(v) ? { m: v, ex: [], ctx: '', pos: '', note: '' } : { m: v?.m || [], ex: v?.ex || [], ctx: v?.ctx || '', pos: v?.pos || '', note: v?.note || '' });
+function sentenceOf(el, key) {
+  const box = el.closest('.turn') || el.closest('p, li') || el.parentElement;
+  const text = (box?.textContent || '').replace(/▷/g, '').replace(/\s+/g, ' ').trim();
+  const sents = text.split(/(?<=[.?!])\s+/);
+  return sents.find((s) => wordKey(s).includes(key) || splitWords(s).map(wordKey).includes(key)) || '';
+}
+const vSchema = { type: 'OBJECT', properties: { entries: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
+  word: { type: 'STRING' }, pos: { type: 'STRING' }, noteKo: { type: 'STRING' },
+  examples: { type: 'ARRAY', items: { type: 'OBJECT', properties: { en: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['en', 'ko'] } },
+}, required: ['word', 'pos', 'noteKo', 'examples'] } } }, required: ['entries'] };
+const vPrompt = (batch) => `당신은 한국인 CELPIP 수험생(캐나다 거주 IT 엔지니어)을 가르치는 영어 선생님입니다. 아래 단어마다 아주 유용한 예문을 만들어 주세요.
+- pos: 품사를 한국어로(명사, 동사, 형용사, 부사, 구동사, 표현 등).
+- examples: 정확히 3개. 자연스러운 캐나다 영어 한 문장씩, 서로 다른 상황으로: ① 캐나다 일상(이웃, 마트, 병원, 교통 등) ② 직장·IT 실무 ③ CELPIP 말하기·쓰기에서 쓸 만한 문장(이메일, 의견 말하기 등). 단어는 주어진 형태 또는 흔한 변화형으로 쓰고, 문장은 8~20단어. 각 문장에 자연스러운 한국어 번역(ko)을 붙입니다.
+- noteKo: 한국어 한 줄. 자주 쓰는 짝(collocation)이나 헷갈리기 쉬운 점, 뉘앙스.
+- word는 목록에 있는 그대로 돌려주세요. "참고 문장"은 뜻을 정하는 용도이며 예문에 그대로 베끼지 마세요.
+${JSON.stringify(batch.map(([w, ctx]) => ({ word: w, 참고문장: ctx || '' })))}`;
+// 예문이 없는 단어에 Gemini로 예문을 채운다. (본인 키 사용, 결과는 단어장에 저장)
+async function fillExamples(keys, onStep) {
+  for (let i = 0; i < keys.length; i += 12) {
+    const batch = keys.slice(i, i + 12).map((k) => [k, vEntry(saved()[k]).ctx]);
+    onStep?.(Math.min(i + 12, keys.length), keys.length);
+    const r = await mkJson({ contents: [{ role: 'user', parts: [{ text: vPrompt(batch) }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: vSchema, temperature: 0.7 } });
+    const v = saved();
+    for (const e of r?.entries || []) {
+      const k = wordKey(String(e.word || ''));
+      if (!Object.hasOwn(v, k) || !e.examples?.length) continue;
+      v[k] = { ...vEntry(v[k]), pos: e.pos || '', note: e.noteKo || '', ex: e.examples.slice(0, 3) };
+    }
+    store.set('vocab', v);
+  }
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest?.('[data-rd]');
+  if (b) { e.preventDefault(); e.stopPropagation(); players.forEach((p) => p.pause?.()); say(b.dataset.rd); }
+}, true);
 function say(word) {
   const synth = window.speechSynthesis;
   if (!synth) return;
@@ -580,7 +624,8 @@ function openPop(el, playFrom) {
   const paintStar = () => { const on = Object.hasOwn(saved(), key); star.textContent = on ? '★ Saved' : '☆ Save'; star.classList.toggle('on', on); };
   star.onclick = () => {
     const v = saved();
-    if (Object.hasOwn(v, key)) delete v[key]; else v[key] = meanings || [];
+    if (Object.hasOwn(v, key)) delete v[key];
+    else { v[key] = { m: meanings || [], ctx: sentenceOf(el, key), ex: [] }; if (store.get('geminiKey', '')) fillExamples([key]).catch(() => {}); }
     store.set('vocab', v); paintStar(); drawList();
   };
   paintStar();
@@ -603,16 +648,33 @@ function bindWords(root, from) {
 document.addEventListener('click', (e) => { if (!e.target.closest('.pop, .w, .menu, .dd')) closePop(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePop(); });
 
+let lastNonVocab = '', resume = null;
 function vocab() {
   stop();
   run = null;
   const list = Object.entries(saved()).sort((a, b) => a[0].localeCompare(b[0]));
-  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
-    <div class="center"><div class="list">${list.map(([k, m]) => `<div class="item"><span><b>${esc(k)}</b><small>${esc(m.join(', ') || '저장된 뜻 없음')}</small></span><span><button class="mini" data-say="${esc(k)}">▷ 발음</button><button class="mini" data-del="${esc(k)}">삭제</button></span></div>`).join('') || '대본에서 단어를 누르고 Save 하면 여기에 모입니다.'}</div></div>`;
+  const missing = list.filter(([, v]) => !vEntry(v).ex.length).map(([k]) => k);
+  const sayBtn = (t) => `<button class="mini" data-says="${esc(t)}" aria-label="Read aloud">▷</button>`;
+  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button>${lastNonVocab ? '<button class="btn" id="vback">← 돌아가기</button>' : ''}<div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개${missing.length ? ` · 예문 없음 ${missing.length}개` : ''}</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
+    <div class="center vocab">${missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 예문 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
+    ${list.map(([k, raw]) => { const v = vEntry(raw); return `<div class="vcard"><div class="vtop"><b>${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="sp"></span><button class="mini" data-say="${esc(k)}">▷ 발음</button><button class="mini" data-del="${esc(k)}">삭제</button></div>
+      <div class="vmean">${esc(v.m.join(', ') || '저장된 뜻 없음')}</div>
+      ${v.ctx ? `<div class="vctx">📌 나온 문장: “${esc(v.ctx)}” ${sayBtn(v.ctx)}</div>` : ''}
+      ${v.ex.length ? `<ul class="vex">${v.ex.map((x) => `<li><span>“${esc(x.en)}”</span> ${sayBtn(x.en)}<br><small>${esc(x.ko)}</small></li>`).join('')}</ul>${v.note ? `<div class="vnote">💡 ${esc(v.note)}</div>` : ''}` : `<button class="chip" data-one="${esc(k)}">✨ 예문 만들기</button>`}</div>`; }).join('') || '<p class="empty">대본에서 단어를 누르고 Save 하면 여기에 모입니다.</p>'}</div>`;
   $('#home').onclick = () => goto(dayHash());
   $('.burger').onclick = () => toggleSide(true);
+  if ($('#vback')) $('#vback').onclick = () => goto(lastNonVocab);
   app.querySelectorAll('[data-say]').forEach((b) => (b.onclick = () => say(b.dataset.say)));
+  app.querySelectorAll('[data-says]').forEach((b) => (b.onclick = () => say(b.dataset.says)));
   app.querySelectorAll('[data-del]').forEach((b) => (b.onclick = () => { const v = saved(); delete v[b.dataset.del]; store.set('vocab', v); vocab(); drawList(); }));
+  const make = async (keys, btn) => {
+    if (!store.get('geminiKey', '')) return askKey(() => make(keys, btn));
+    btn.disabled = true;
+    try { await fillExamples(keys, (n, t) => { const st = $('#vst'); if (st) st.textContent = `${n}/${t} 만드는 중…`; btn.textContent = `만드는 중 ${n}/${t}`; }); vocab(); }
+    catch (e) { btn.disabled = false; btn.textContent = '✨ 다시 시도'; const er = $('#verr'); if (er) { er.hidden = false; er.textContent = e.message || '만들지 못했습니다.'; } else alert(e.message || '만들지 못했습니다.'); }
+  };
+  if ($('#vall')) $('#vall').onclick = (e) => make(missing, e.currentTarget);
+  app.querySelectorAll('[data-one]').forEach((b) => (b.onclick = () => make([b.dataset.one], b)));
 }
 
 const options = ({ q, n }, reveal) => q.options.map((o, i) => {
