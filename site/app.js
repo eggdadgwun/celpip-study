@@ -137,7 +137,7 @@ async function route() {
       store.set('skill', nav.skill); store.set('part', nav.part);
       // 다른 Part로 옮기면 그 Part의 Generation으로 바꾸고, 입력했던 내용(그림·글·요청·개수)은 비운다.
       if (mkState.skill !== nav.skill || mkState.part !== nav.part) {
-        Object.assign(mkState, { skill: nav.skill, part: nav.part, images: [], text: '', extra: '', count: 1, error: '', pubMsg: '' });
+        Object.assign(mkState, { skill: nav.skill, part: nav.part, images: [], text: '', extra: '', mode: 'asis', count: 1, error: '', pubMsg: '' });
         if (!mkState.busy) mkState.log = [];
       }
       nav.date = null; genView(); drawNav(); return;
