@@ -653,11 +653,120 @@ document.addEventListener('click', (e) => { if (!e.target.closest('.pop, .w, .me
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePop(); });
 
 let lastNonVocab = '', resume = null;
+// ---- 단어장 Story: 저장한 단어만으로 이야기를 만들고, 자연스럽게 읽어 준다 ----
+let storyView = { cur: null, busy: false, err: '', len: 250, topic: '', ko: false, idx: 0, playing: false, rate: 0.95 };
+let sTok = 0;
+const storyStore = () => store.get('stories', []);
+const sentencesOf = (t) => String(t).match(/[^.?!]+[.?!]*["”')]*/g)?.map((s) => s.trim()).filter(Boolean) || [];
+const storySchema = { type: 'OBJECT', properties: { title: { type: 'STRING' }, titleKo: { type: 'STRING' },
+  paragraphs: { type: 'ARRAY', items: { type: 'OBJECT', properties: { text: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['text', 'ko'] } } }, required: ['title', 'titleKo', 'paragraphs'] };
+function storyWords(all) {
+  const keys = Object.keys(all);
+  return keys.length <= 25 ? keys : [...keys].sort(() => Math.random() - 0.5).slice(0, 25);
+}
+function storyPrompt(words, len, topic) {
+  const list = words.map((w) => { const v = vEntry(saved()[w]); return `${w}${v.m[0] ? ` (${v.m[0]})` : ''}`; });
+  return `You write short stories for a Korean learner preparing for the CELPIP test, to help them remember their saved vocabulary.
+Write ONE coherent, engaging story of about ${len} words in natural Canadian English, set in everyday Canadian life or work.${topic ? ` Theme requested by the learner: ${topic}` : ''}
+Vocabulary list (with the Korean meaning the learner saved): ${list.join('; ')}
+Rules:
+- Use EVERY word in the list at least once, with the meaning shown, in any natural form (plural, past tense, -ing). The story's key vocabulary must come only from this list.
+- Everything else must be simple, common everyday English (CEFR A2-B1) so the saved words stand out and the whole story is easy to follow. No other difficult or rare words.
+- Natural spoken rhythm: mostly short and medium sentences, dialogue allowed, written to be read aloud. 3-5 paragraphs.
+- paragraphs: text = English paragraph, ko = natural Korean translation of that paragraph. title and titleKo: short.`;
+}
+const sMark = (text, words) => {
+  const re = words.length ? new RegExp(`\\b(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?:s|es|ed|d|ing)?\\b`, 'gi') : null;
+  const e = esc(text);
+  return re ? e.replace(re, (m) => `<mark>${m}</mark>`) : e;
+};
+function storyUsed(st) {
+  const txt = st.paragraphs.map((p) => p.text).join(' ').toLowerCase();
+  return st.words.filter((w) => new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:s|es|ed|d|ing)?\\b`).test(txt));
+}
+function storyPickVoice() {
+  const vs = window.speechSynthesis?.getVoices() || [], en = vs.filter((v) => v.lang.startsWith('en'));
+  const good = (v) => /natural|neural|online|google|premium|enhanced/i.test(v.name);
+  return en.find((v) => v.lang === 'en-CA' && good(v)) || en.find((v) => v.lang === 'en-CA') || en.find((v) => good(v)) || en[0];
+}
+function storyStop(keepIdx = true) {
+  sTok++; storyView.playing = false; window.speechSynthesis?.cancel();
+  document.querySelectorAll('.sent.on').forEach((e) => e.classList.remove('on'));
+  if (!keepIdx) storyView.idx = 0;
+  const b = document.getElementById('splay'); if (b) b.textContent = storyView.idx ? '▶ 이어 읽기' : '▶ 읽어 주기';
+}
+function storyPlay(from) {
+  const synth = window.speechSynthesis; if (!synth) return;
+  const sents = [...document.querySelectorAll('.sent')];
+  if (!sents.length) return;
+  synth.cancel(); const tok = ++sTok;
+  storyView.playing = true; storyView.idx = from >= 0 && from < sents.length ? from : 0;
+  const b = document.getElementById('splay'); if (b) b.textContent = '⏸ 일시정지';
+  const voice = storyPickVoice();
+  const next = () => {
+    if (tok !== sTok || !document.getElementById('story')) return;
+    const el = sents[storyView.idx];
+    if (!el) { storyView.playing = false; storyView.idx = 0; sents.forEach((x) => x.classList.remove('on')); const bb = document.getElementById('splay'); if (bb) bb.textContent = '▶ 읽어 주기'; return; }
+    sents.forEach((x) => x.classList.toggle('on', x === el));
+    el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    const u = new SpeechSynthesisUtterance(el.dataset.t);
+    u.lang = 'en-CA'; u.rate = storyView.rate; u.pitch = 1;
+    try { if (voice) u.voice = voice; } catch { /* 음성 지정 실패 시 기본 음성 */ }
+    const last = el.dataset.last === '1';
+    u.onend = () => { if (tok !== sTok) return; storyView.idx++; setTimeout(next, last ? 650 : 220); };   // 문장·문단 사이에 자연스러운 쉼
+    u.onerror = (e) => { if (tok === sTok && e.error !== 'canceled' && e.error !== 'interrupted') { storyView.idx++; setTimeout(next, 100); } };
+    synth.speak(u);
+  };
+  next();
+}
+function storyHtml() {
+  const st = storyView.cur, words = st?.words || [];
+  const saved10 = storyStore();
+  const body = st ? `<article id="story" class="story"><h2>${esc(st.title)}${storyView.ko && st.titleKo ? ` <small>${esc(st.titleKo)}</small>` : ''}</h2>
+    <div class="splayer"><button class="btn primary" id="splay">${storyView.idx ? '▶ 이어 읽기' : '▶ 읽어 주기'}</button><button class="btn" id="sstop">■ 처음부터</button>
+      <label>속도 <select id="srate">${[[0.8, '느리게'], [0.95, '보통'], [1.1, '빠르게']].map(([r, l]) => `<option value="${r}" ${r === storyView.rate ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="chk"><input type="checkbox" id="sko" ${storyView.ko ? 'checked' : ''}> 한국어 번역</label></div>
+    ${st.paragraphs.map((p, pi) => { const ss = sentencesOf(p.text); return `<p class="spara">${ss.map((s, si) => `<span class="sent" data-t="${esc(s)}" data-last="${si === ss.length - 1 ? 1 : 0}">${sMark(s, words)}</span>`).join(' ')}</p>${storyView.ko ? `<p class="sko">${esc(p.ko)}</p>` : ''}`; }).join('')}
+    <p class="hint">사용한 단어 ${storyUsed(st).length}/${words.length}${storyUsed(st).length < words.length ? ` · 빠진 단어: ${esc(words.filter((w) => !storyUsed(st).includes(w)).join(', '))}` : ''} · 문장을 누르면 거기부터 읽습니다.</p></article>` : '';
+  return `<div class="storybox"><p class="hint">저장한 단어를 모두 넣어 이야기를 만듭니다. 단어는 형광펜으로 표시되고, 나머지는 쉬운 영어로 씁니다. (본인 Gemini 키 사용${Object.keys(saved()).length > 25 ? ' · 단어가 25개를 넘어 매번 25개를 무작위로 고릅니다' : ''})</p>
+    <div class="sctl"><label>길이 <select id="slen">${[[150, '짧게 (150단어)'], [250, '보통 (250단어)'], [400, '길게 (400단어)']].map(([n, l]) => `<option value="${n}" ${n === storyView.len ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <input id="stopic" type="text" maxlength="100" placeholder="주제 (선택) 예: 새 직장 첫날" value="${esc(storyView.topic)}"><button class="btn primary" id="sgo" ${storyView.busy ? 'disabled' : ''}>${storyView.busy ? '만드는 중…' : storyView.cur ? '✨ 새 Story' : '✨ Story 만들기'}</button></div>
+    ${storyView.err ? `<div class="err">${esc(storyView.err)}</div>` : ''}${body}
+    ${saved10.length ? `<h3 class="skillhead">지난 Story</h3><div class="slist">${saved10.map((x) => `<div class="item"><button class="open" data-sopen="${x.id}"><b>${esc(x.title)}</b><small>${new Date(x.id).toLocaleString()} · 단어 ${x.words.length}개</small></button><button class="mini" data-sdel="${x.id}">삭제</button></div>`).join('')}</div>` : ''}</div>`;
+}
+function bindStory() {
+  const sv = storyView, q = (s) => document.querySelector(s);
+  const keep = () => { sv.len = +q('#slen').value; sv.topic = q('#stopic').value; };
+  q('#slen').onchange = keep; q('#stopic').oninput = keep;
+  q('#sgo').onclick = async () => {
+    keep();
+    if (!store.get('geminiKey', '')) return askKey(() => q('#sgo')?.click());
+    const all = saved(); if (!Object.keys(all).length) { sv.err = '먼저 단어를 저장하세요.'; return vocab(); }
+    storyStop(false); sv.busy = true; sv.err = ''; vocab();
+    try {
+      const words = storyWords(all);
+      const r = await mkJson({ contents: [{ role: 'user', parts: [{ text: storyPrompt(words, sv.len, sv.topic.trim()) }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: storySchema, temperature: 0.9 } });
+      const paragraphs = (r.paragraphs || []).filter((p) => p?.text?.trim()).map((p) => ({ text: String(p.text).trim(), ko: String(p.ko || '') }));
+      if (!paragraphs.length) throw new Error('이야기를 만들지 못했습니다. 다시 눌러 주세요.');
+      sv.cur = { id: Date.now(), title: String(r.title || 'Story'), titleKo: String(r.titleKo || ''), paragraphs, words };
+      store.set('stories', [sv.cur, ...storyStore()].slice(0, 10));
+    } catch (e) { sv.err = e.message || '이야기를 만들지 못했습니다.'; }
+    sv.busy = false; sv.idx = 0; if (document.querySelector('.vmodes')) vocab();
+  };
+  if (!sv.cur) return;
+  q('#splay').onclick = () => { if (sv.playing) storyStop(true); else storyPlay(sv.idx); };
+  q('#sstop').onclick = () => { storyStop(false); };
+  q('#srate').onchange = (e) => { sv.rate = +e.target.value; if (sv.playing) storyPlay(sv.idx); };
+  q('#sko').onchange = (e) => { sv.ko = e.target.checked; storyStop(true); vocab(); };
+  document.querySelectorAll('.sent').forEach((el, i) => (el.onclick = () => storyPlay(i)));
+}
+
 let vView = { i: 0, flip: false, order: null };   // 카드 보기 상태
 function vocab() {
   stop();
   run = null;
   const mode = store.get('vmode', 'card');
+  if (mode !== 'story') storyStop(true);
   const entries = Object.entries(saved()).sort((a, b) => a[0].localeCompare(b[0]));
   const byKey = Object.fromEntries(entries);
   // 섞은 순서가 있으면 그대로 쓰되, 지워졌거나 새로 생긴 단어를 맞춘다.
@@ -684,9 +793,9 @@ function vocab() {
       <div class="fc-tools"><button class="chip" id="fshuf">🔀 섞기</button><button class="chip" id="fdel">🗑 이 카드 삭제</button></div>`;
   }
   app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button>${lastNonVocab ? '<button class="btn" id="vback">← 돌아가기</button>' : ''}<div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개${missing.length ? ` · 예문 없음 ${missing.length}개` : ''}</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
-    <div class="center vocab"><div class="vmodes"><button class="chip ${mode === 'card' ? 'on' : ''}" data-vmode="card">🃏 카드</button><button class="chip ${mode === 'list' ? 'on' : ''}" data-vmode="list">☰ 목록</button></div>
-    ${missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 예문 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
-    ${list.length ? (mode === 'card' ? cardHtml : listHtml) : '<p class="empty">대본에서 단어를 누르고 Save 하면 여기에 모입니다.</p>'}</div>`;
+    <div class="center vocab"><div class="vmodes"><button class="chip ${mode === 'card' ? 'on' : ''}" data-vmode="card">🃏 카드</button><button class="chip ${mode === 'list' ? 'on' : ''}" data-vmode="list">☰ 목록</button><button class="chip ${mode === 'story' ? 'on' : ''}" data-vmode="story">📖 Story</button></div>
+    ${mode === 'story' ? '' : missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 예문 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
+    ${mode === 'story' ? (list.length ? storyHtml() : '<p class="empty">대본에서 단어를 누르고 Save 하면 이야기를 만들 수 있습니다.</p>') : list.length ? (mode === 'card' ? cardHtml : listHtml) : '<p class="empty">대본에서 단어를 누르고 Save 하면 여기에 모입니다.</p>'}</div>`;
   $('#home').onclick = () => goto(dayHash());
   $('.burger').onclick = () => toggleSide(true);
   if ($('#vback')) $('#vback').onclick = () => goto(lastNonVocab);
@@ -701,6 +810,11 @@ function vocab() {
     try { await fillExamples(keys2, (n, t) => { const st = $('#vst'); if (st) st.textContent = `${n}/${t} 만드는 중…`; btn.textContent = `만드는 중 ${n}/${t}`; }); vocab(); }
     catch (e) { btn.disabled = false; btn.textContent = '✨ 다시 시도'; const er = $('#verr'); if (er) { er.hidden = false; er.textContent = e.message || '만들지 못했습니다.'; } else alert(e.message || '만들지 못했습니다.'); }
   };
+  if (mode === 'story' && list.length) {
+    bindStory();
+    app.querySelectorAll('[data-sopen]').forEach((b) => (b.onclick = () => { storyStop(false); storyView.cur = storyStore().find((x) => String(x.id) === b.dataset.sopen) || null; vocab(); }));
+    app.querySelectorAll('[data-sdel]').forEach((b) => (b.onclick = () => { store.set('stories', storyStore().filter((x) => String(x.id) !== b.dataset.sdel)); if (storyView.cur && String(storyView.cur.id) === b.dataset.sdel) storyView.cur = null; vocab(); }));
+  }
   if ($('#vall')) $('#vall').onclick = (e) => make(missing, e.currentTarget);
   app.querySelectorAll('[data-one]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); make([b.dataset.one], b); }));
   if (mode === 'card' && list.length) {
