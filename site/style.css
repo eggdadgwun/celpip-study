@@ -276,3 +276,14 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 /* My Template */
 .tplbox textarea{width:100%;box-sizing:border-box;border:1px solid #d1d5db;border-radius:10px;padding:10px;font:inherit;line-height:1.5}
 .tplbar{margin:8px 0}.tlabel{color:#4338ca;font-weight:700;font-size:12px;text-transform:uppercase}.tnote{background:#fffbeb;border-radius:8px;padding:6px 10px;font-size:14px}
+
+/* 단어장 카드 */
+.vmodes{display:flex;gap:8px;margin-bottom:12px}
+.fc-count{text-align:center;color:#6b7280;margin-bottom:8px;font-weight:600}
+.flash{background:#fff;border:1px solid #e5e7eb;border-radius:22px;box-shadow:0 6px 24px rgba(0,0,0,.08);min-height:320px;padding:22px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;max-width:680px;margin:0 auto}
+.flash.front{align-items:center;text-align:center;background:linear-gradient(160deg,#eef2ff,#fff)}
+.fc-front{display:flex;flex-direction:column;align-items:center;gap:12px}.fc-word{font-size:40px}.fc-front small{color:#6b7280}.fc-hint{color:#9ca3af;font-size:13px;margin-top:10px}
+.flash.back{justify-content:flex-start;cursor:default}.fc-back .vmean{font-size:18px}
+.fc-nav{display:flex;gap:10px;justify-content:center;margin:16px 0 8px}
+.fc-tools{display:flex;gap:10px;justify-content:center}
+.fc-say{position:absolute;right:16px;bottom:12px}.flash{position:relative}

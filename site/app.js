@@ -653,32 +653,70 @@ document.addEventListener('click', (e) => { if (!e.target.closest('.pop, .w, .me
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePop(); });
 
 let lastNonVocab = '', resume = null;
+let vView = { i: 0, flip: false, order: null };   // 카드 보기 상태
 function vocab() {
   stop();
   run = null;
-  const list = Object.entries(saved()).sort((a, b) => a[0].localeCompare(b[0]));
+  const mode = store.get('vmode', 'card');
+  const entries = Object.entries(saved()).sort((a, b) => a[0].localeCompare(b[0]));
+  const byKey = Object.fromEntries(entries);
+  // 섞은 순서가 있으면 그대로 쓰되, 지워졌거나 새로 생긴 단어를 맞춘다.
+  let keys = entries.map(([k]) => k);
+  if (vView.order) { const keep = vView.order.filter((k) => k in byKey); keys = [...keep, ...keys.filter((k) => !keep.includes(k))]; }
+  const list = keys.map((k) => [k, byKey[k]]);
+  vView.i = Math.max(0, Math.min(vView.i, list.length - 1));
   const missing = list.filter(([, v]) => !vEntry(v).ex.length).map(([k]) => k);
   const sayBtn = (t) => `<button class="mini" data-says="${esc(t)}" aria-label="Read aloud">▷</button>`;
-  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button>${lastNonVocab ? '<button class="btn" id="vback">← 돌아가기</button>' : ''}<div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개${missing.length ? ` · 예문 없음 ${missing.length}개` : ''}</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
-    <div class="center vocab">${missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 예문 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
-    ${list.map(([k, raw]) => { const v = vEntry(raw); return `<div class="vcard"><div class="vtop"><b>${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="sp"></span><button class="mini" data-say="${esc(k)}">▷ 발음</button><button class="mini" data-del="${esc(k)}">삭제</button></div>
-      <div class="vmean">${esc(v.m.join(', ') || '저장된 뜻 없음')}</div>
+  const body = (k, raw) => { const v = vEntry(raw); return `<div class="vmean">${esc(v.m.join(', ') || '저장된 뜻 없음')}</div>
       ${v.ctx ? `<div class="vctx">📌 나온 문장: “${esc(v.ctx)}” ${sayBtn(v.ctx)}</div>` : ''}
-      ${v.ex.length ? `<ul class="vex">${v.ex.map((x) => `<li><span>“${esc(x.en)}”</span> ${sayBtn(x.en)}<br><small>${esc(x.ko)}</small></li>`).join('')}</ul>${v.note ? `<div class="vnote">💡 ${esc(v.note)}</div>` : ''}` : `<button class="chip" data-one="${esc(k)}">✨ 예문 만들기</button>`}</div>`; }).join('') || '<p class="empty">대본에서 단어를 누르고 Save 하면 여기에 모입니다.</p>'}</div>`;
+      ${v.ex.length ? `<ul class="vex">${v.ex.map((x) => `<li><span>“${esc(x.en)}”</span> ${sayBtn(x.en)}<br><small>${esc(x.ko)}</small></li>`).join('')}</ul>${v.note ? `<div class="vnote">💡 ${esc(v.note)}</div>` : ''}` : `<button class="chip" data-one="${esc(k)}">✨ 예문 만들기</button>`}`; };
+  const listHtml = list.map(([k, raw]) => { const v = vEntry(raw); return `<div class="vcard"><div class="vtop"><b>${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="sp"></span><button class="mini" data-say="${esc(k)}">▷ 발음</button><button class="mini" data-del="${esc(k)}">삭제</button></div>${body(k, raw)}</div>`; }).join('');
+  let cardHtml = '';
+  if (list.length) {
+    const [k, raw] = list[vView.i], v = vEntry(raw);
+    cardHtml = `<div class="fc-count">${vView.i + 1} / ${list.length}</div>
+      <div class="flash ${vView.flip ? 'back' : 'front'}" id="fcard" tabindex="0" role="button" aria-label="Flip card">
+        ${vView.flip
+    ? `<div class="fc-back"><div class="vtop"><b>${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="sp"></span><button class="mini" data-say="${esc(k)}">▷ 발음</button></div>${body(k, raw)}</div>`
+    : `<div class="fc-front"><b class="fc-word">${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="fc-hint">카드를 누르면 뜻과 예문이 보입니다</span><button class="mini fc-say" data-say="${esc(k)}">▷ 발음</button></div>`}
+      </div>
+      <div class="fc-nav"><button class="btn" id="fprev" ${vView.i ? '' : 'disabled'}>← 이전</button><button class="btn primary" id="fflip">${vView.flip ? '앞면' : '뒤집기'}</button><button class="btn" id="fnext" ${vView.i < list.length - 1 ? '' : 'disabled'}>다음 →</button></div>
+      <div class="fc-tools"><button class="chip" id="fshuf">🔀 섞기</button><button class="chip" id="fdel">🗑 이 카드 삭제</button></div>`;
+  }
+  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button>${lastNonVocab ? '<button class="btn" id="vback">← 돌아가기</button>' : ''}<div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개${missing.length ? ` · 예문 없음 ${missing.length}개` : ''}</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
+    <div class="center vocab"><div class="vmodes"><button class="chip ${mode === 'card' ? 'on' : ''}" data-vmode="card">🃏 카드</button><button class="chip ${mode === 'list' ? 'on' : ''}" data-vmode="list">☰ 목록</button></div>
+    ${missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 예문 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
+    ${list.length ? (mode === 'card' ? cardHtml : listHtml) : '<p class="empty">대본에서 단어를 누르고 Save 하면 여기에 모입니다.</p>'}</div>`;
   $('#home').onclick = () => goto(dayHash());
   $('.burger').onclick = () => toggleSide(true);
   if ($('#vback')) $('#vback').onclick = () => goto(lastNonVocab);
-  app.querySelectorAll('[data-say]').forEach((b) => (b.onclick = () => say(b.dataset.say)));
-  app.querySelectorAll('[data-says]').forEach((b) => (b.onclick = () => say(b.dataset.says)));
+  app.querySelectorAll('[data-vmode]').forEach((b) => (b.onclick = () => { store.set('vmode', b.dataset.vmode); vocab(); }));
+  // 버튼 안의 버튼(발음 등)을 눌렀을 때 카드가 뒤집히지 않도록 이벤트를 분리한다.
+  app.querySelectorAll('[data-say]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); say(b.dataset.say); }));
+  app.querySelectorAll('[data-says]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); say(b.dataset.says); }));
   app.querySelectorAll('[data-del]').forEach((b) => (b.onclick = () => { const v = saved(); delete v[b.dataset.del]; store.set('vocab', v); vocab(); drawList(); }));
-  const make = async (keys, btn) => {
-    if (!store.get('geminiKey', '')) return askKey(() => make(keys, btn));
+  const make = async (keys2, btn) => {
+    if (!store.get('geminiKey', '')) return askKey(() => make(keys2, btn));
     btn.disabled = true;
-    try { await fillExamples(keys, (n, t) => { const st = $('#vst'); if (st) st.textContent = `${n}/${t} 만드는 중…`; btn.textContent = `만드는 중 ${n}/${t}`; }); vocab(); }
+    try { await fillExamples(keys2, (n, t) => { const st = $('#vst'); if (st) st.textContent = `${n}/${t} 만드는 중…`; btn.textContent = `만드는 중 ${n}/${t}`; }); vocab(); }
     catch (e) { btn.disabled = false; btn.textContent = '✨ 다시 시도'; const er = $('#verr'); if (er) { er.hidden = false; er.textContent = e.message || '만들지 못했습니다.'; } else alert(e.message || '만들지 못했습니다.'); }
   };
   if ($('#vall')) $('#vall').onclick = (e) => make(missing, e.currentTarget);
-  app.querySelectorAll('[data-one]').forEach((b) => (b.onclick = () => make([b.dataset.one], b)));
+  app.querySelectorAll('[data-one]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); make([b.dataset.one], b); }));
+  if (mode === 'card' && list.length) {
+    const go = (d) => { vView.i = Math.max(0, Math.min(list.length - 1, vView.i + d)); vView.flip = false; vView.order = keys; window.speechSynthesis?.cancel(); vocab(); };
+    const flip = () => { vView.flip = !vView.flip; vView.order = keys; vocab(); };
+    $('#fcard').onclick = (e) => { if (!vView.flip && !e.target.closest('button, a')) flip(); };
+    $('#fflip').onclick = flip;
+    $('#fprev').onclick = () => go(-1);
+    $('#fnext').onclick = () => go(1);
+    $('#fshuf').onclick = () => { vView = { i: 0, flip: false, order: [...keys].sort(() => Math.random() - 0.5) }; vocab(); };
+    $('#fdel').onclick = () => { const v = saved(); delete v[list[vView.i][0]]; store.set('vocab', v); vView.flip = false; vView.order = keys.filter((x) => x in v); vocab(); drawList(); };
+    document.onkeydown = (e) => {
+      if (!document.getElementById('fcard') || e.target.closest('input, textarea')) return;
+      if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); else if (e.key === ' ' || e.key === 'Enter') { if (e.target.closest('button')) return; e.preventDefault(); flip(); }
+    };
+  }
 }
 
 const options = ({ q, n }, reveal) => q.options.map((o, i) => {
