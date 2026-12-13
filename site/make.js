@@ -419,16 +419,19 @@ function genView() {
     s.busy = true; s.error = ''; s.log = []; genView();
     const n = needImg ? 1 : s.count, made = [];
     const here = { skill: s.skill, part: s.part };
+    const same = () => s.skill === here.skill && s.part === here.part;
+    const mat = { ...s, images: [...s.images] };  // 시작 시점의 입력을 고정(도중에 다른 Part로 옮겨도 이 Part로 생성)
     try {
       for (let i = 0; i < n; i++) {
         const tag = n > 1 ? `[${i + 1}/${n}] ` : '';
-        made.push(await makeOne(here.skill, here.part, s, (m) => { s.log = [...s.log.filter((x) => !x.startsWith('…')), `… ${tag}${m}`]; if (document.getElementById('go')) genView(); }));
-        s.log = [...s.log.filter((x) => !x.startsWith('…')), `✓ ${tag}완료`];
+        made.push(await makeOne(here.skill, here.part, mat, (m) => { if (!same()) return; s.log = [...s.log.filter((x) => !x.startsWith('…')), `… ${tag}${m}`]; if (document.getElementById('go')) genView(); }));
+        if (same()) s.log = [...s.log.filter((x) => !x.startsWith('…')), `✓ ${tag}완료`];
       }
-    } catch (e) { s.error = e.message; }
+    } catch (e) { if (same()) s.error = e.message; }
     s.busy = false;
     drawList();
-    if (made.length && !s.error) { s.log = []; if (here.skill === s.skill && here.part === s.part && location.hash.startsWith('#gen')) { genView(); } }
+    if (!same()) { if (document.getElementById('go')) genView(); }
+    else if (made.length && !s.error) { s.log = []; if (location.hash.startsWith('#gen')) genView(); }
     else if (document.getElementById('go')) genView();
   };
 }

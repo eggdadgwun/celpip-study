@@ -135,7 +135,11 @@ async function route() {
     if (g) {
       nav.skill = g[1]; nav.part = Math.min(+g[2], SKILLS.find((k) => k.key === g[1]).parts.length);
       store.set('skill', nav.skill); store.set('part', nav.part);
-      Object.assign(mkState, { skill: nav.skill, part: nav.part }); if (mkState.images.length && mkState.part !== nav.part) mkState.images = [];
+      // 다른 Part로 옮기면 그 Part의 Generation으로 바꾸고, 입력했던 내용(그림·글·요청·개수)은 비운다.
+      if (mkState.skill !== nav.skill || mkState.part !== nav.part) {
+        Object.assign(mkState, { skill: nav.skill, part: nav.part, images: [], text: '', extra: '', count: 1, error: '', pubMsg: '' });
+        if (!mkState.busy) mkState.log = [];
+      }
       nav.date = null; genView(); drawNav(); return;
     }
     if (view === 'vocab') {
