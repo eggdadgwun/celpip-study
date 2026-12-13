@@ -296,3 +296,10 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 .sent{cursor:pointer;border-radius:6px;padding:1px 2px;transition:background .2s}.sent:hover{background:#f3f4f6}.sent.on{background:#fef3c7}
 .story mark{background:#c7d2fe;color:#312e81;border-radius:4px;padding:0 3px;font-weight:600}
 .sko{color:#6b7280;font-size:15px;margin:-6px 0 12px;padding-left:10px;border-left:3px solid #e5e7eb}
+
+/* 단어장 상세 형식 */
+.vpron{color:#4338ca;font-weight:600;margin:2px 0 6px}
+.vnuance{margin:4px 0 8px;line-height:1.6}
+.vh{margin:14px 0 6px;font-size:15px;color:#374151}
+.vpat{margin:6px 0 10px}.vpat>b{font-size:16px}
+.vcmp{width:100%;border-collapse:collapse;font-size:14px}.vcmp th,.vcmp td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top}.vcmp th{background:#f3f4f6}
