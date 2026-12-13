@@ -551,34 +551,46 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
 // ---- 단어 팝업, 발음, 단어장
 const saved = () => store.get('vocab', {});
 // 단어장 항목: 예전에는 뜻 배열이었고, 지금은 { m: 뜻, ctx: 나온 문장, ex: 예문, pos, note }. 둘 다 읽는다.
-const vEntry = (v) => (Array.isArray(v) ? { m: v, ex: [], ctx: '', pos: '', note: '' } : { m: v?.m || [], ex: v?.ex || [], ctx: v?.ctx || '', pos: v?.pos || '', note: v?.note || '' });
+// 단어장 항목: 예전에는 뜻 배열 → { m, ctx, ex, pos, note } → 지금은 상세 형식(ipa, pron, core, nuance, pat, cmp)까지. 모두 읽는다.
+const vEntry = (v) => {
+  const o = Array.isArray(v) ? { m: v } : v || {};
+  return { m: o.m || [], ex: o.ex || [], ctx: o.ctx || '', pos: o.pos || '', note: o.note || '', ipa: o.ipa || '', pron: o.pron || '', core: o.core || '', nuance: o.nuance || '', pat: o.pat || [], cmp: o.cmp || [] };
+};
 function sentenceOf(el, key) {
   const box = el.closest('.turn') || el.closest('p, li') || el.parentElement;
   const text = (box?.textContent || '').replace(/▷/g, '').replace(/\s+/g, ' ').trim();
   const sents = text.split(/(?<=[.?!])\s+/);
   return sents.find((s) => wordKey(s).includes(key) || splitWords(s).map(wordKey).includes(key)) || '';
 }
+const exS = { type: 'ARRAY', items: { type: 'OBJECT', properties: { en: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['en', 'ko'] } };
 const vSchema = { type: 'OBJECT', properties: { entries: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
-  word: { type: 'STRING' }, pos: { type: 'STRING' }, noteKo: { type: 'STRING' },
-  examples: { type: 'ARRAY', items: { type: 'OBJECT', properties: { en: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['en', 'ko'] } },
-}, required: ['word', 'pos', 'noteKo', 'examples'] } } }, required: ['entries'] };
-const vPrompt = (batch) => `당신은 한국인 CELPIP 수험생(캐나다 거주 IT 엔지니어)을 가르치는 영어 선생님입니다. 아래 단어마다 아주 유용한 예문을 만들어 주세요.
+  word: { type: 'STRING' }, pos: { type: 'STRING' }, ipa: { type: 'STRING' }, pronKo: { type: 'STRING' }, coreKo: { type: 'STRING' }, nuanceKo: { type: 'STRING' },
+  patterns: { type: 'ARRAY', items: { type: 'OBJECT', properties: { pattern: { type: 'STRING' }, meaningKo: { type: 'STRING' }, examples: exS }, required: ['pattern', 'meaningKo', 'examples'] } },
+  compare: { type: 'ARRAY', items: { type: 'OBJECT', properties: { word: { type: 'STRING' }, noteKo: { type: 'STRING' } }, required: ['word', 'noteKo'] } },
+}, required: ['word', 'pos', 'ipa', 'pronKo', 'coreKo', 'nuanceKo', 'patterns', 'compare'] } } }, required: ['entries'] };
+const vPrompt = (batch) => `당신은 한국인 CELPIP 수험생(캐나다 거주 IT 엔지니어)을 가르치는 영어 선생님입니다. 아래 단어(또는 표현)마다 단어장 설명을 만들어 주세요.
 - pos: 품사를 한국어로(명사, 동사, 형용사, 부사, 구동사, 표현 등).
-- examples: 정확히 3개. 자연스러운 캐나다 영어 한 문장씩, 서로 다른 상황으로: ① 캐나다 일상(이웃, 마트, 병원, 교통 등) ② 직장·IT 실무 ③ CELPIP 말하기·쓰기에서 쓸 만한 문장(이메일, 의견 말하기 등). 단어는 주어진 형태 또는 흔한 변화형으로 쓰고, 문장은 8~20단어. 각 문장에 자연스러운 한국어 번역(ko)을 붙입니다.
-- noteKo: 한국어 한 줄. 자주 쓰는 짝(collocation)이나 헷갈리기 쉬운 점, 뉘앙스.
-- word는 목록에 있는 그대로 돌려주세요. "참고 문장"은 뜻을 정하는 용도이며 예문에 그대로 베끼지 마세요.
-${JSON.stringify(batch.map(([w, ctx]) => ({ word: w, 참고문장: ctx || '' })))}`;
-// 예문이 없는 단어에 Gemini로 예문을 채운다. (본인 키 사용, 결과는 단어장에 저장)
+- ipa: 미국/캐나다 발음의 IPA를 슬래시 없이 대괄호 안 내용만 (예: dɪˈpraɪv). pronKo: 한글 발음 표기 (예: 디프라이브).
+- coreKo: 핵심 뜻. 한국어로 한 줄, 필요하면 비슷한 뜻을 쉼표로 (예: (필수적이거나 중요한 것을) 빼앗다, 박탈하다).
+- nuanceKo: 뉘앙스. 한국어 1~2문장. 비슷한 말과 무엇이 다른지, 어떤 느낌·격식·상황에서 쓰는지.
+- patterns: 핵심 문법 패턴·쓰임 1~3개. 반드시 짝으로 쓰는 전치사/구조가 있으면 그것을 먼저 (예: "deprive A of B", "be deprived of B (수동태)"). 없으면 자주 쓰는 collocation. pattern: 패턴, meaningKo: 한국어 뜻, examples: 그 패턴을 쓴 자연스러운 캐나다 영어 예문 정확히 2개(일상·직장·IT·CELPIP 말하기/쓰기에서 쓸 만한 상황, 8~20단어)와 자연스러운 한국어 번역.
+- compare: 헷갈리기 쉬운 비슷한 단어·표현 2~3개. word: 영어(필요하면 패턴 포함, 예: "strip A of B"), noteKo: 이 단어와의 뉘앙스 차이와 예시를 한국어 한 줄로.
+- word는 목록에 있는 그대로 돌려주세요. "참고문장"은 뜻을 정하는 용도이며 예문에 그대로 베끼지 마세요.
+${JSON.stringify(batch.map(([w, ctx, m]) => ({ word: w, 저장한뜻: m || '', 참고문장: ctx || '' })))}`;
+// 상세 설명이 없는 단어를 Gemini로 채운다. (본인 키 사용, 결과는 단어장에 저장)
 async function fillExamples(keys, onStep) {
-  for (let i = 0; i < keys.length; i += 12) {
-    const batch = keys.slice(i, i + 12).map((k) => [k, vEntry(saved()[k]).ctx]);
-    onStep?.(Math.min(i + 12, keys.length), keys.length);
-    const r = await mkJson({ contents: [{ role: 'user', parts: [{ text: vPrompt(batch) }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: vSchema, temperature: 0.7 } });
+  const N = 6;
+  for (let i = 0; i < keys.length; i += N) {
+    const batch = keys.slice(i, i + N).map((k) => { const e = vEntry(saved()[k]); return [k, e.ctx, e.m.join(', ')]; });
+    onStep?.(Math.min(i + N, keys.length), keys.length);
+    const r = await mkJson({ contents: [{ role: 'user', parts: [{ text: vPrompt(batch) }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: vSchema, temperature: 0.6 } });
     const v = saved();
     for (const e of r?.entries || []) {
       const k = wordKey(String(e.word || ''));
-      if (!Object.hasOwn(v, k) || !e.examples?.length) continue;
-      v[k] = { ...vEntry(v[k]), pos: e.pos || '', note: e.noteKo || '', ex: e.examples.slice(0, 3) };
+      const pat = (e.patterns || []).filter((x) => x?.pattern && x.examples?.length).slice(0, 3).map((x) => ({ pattern: String(x.pattern), meaningKo: String(x.meaningKo || ''), examples: x.examples.slice(0, 3) }));
+      if (!Object.hasOwn(v, k) || !pat.length) continue;
+      v[k] = { ...vEntry(v[k]), pos: e.pos || '', ipa: String(e.ipa || '').replace(/^\/|\/$|^\[|\]$/g, ''), pron: e.pronKo || '', core: e.coreKo || '', nuance: e.nuanceKo || '', pat,
+        cmp: (e.compare || []).filter((x) => x?.word).slice(0, 4).map((x) => ({ word: String(x.word), noteKo: String(x.noteKo || '') })), ex: [], note: '' };
     }
     store.set('vocab', v);
   }
@@ -774,11 +786,23 @@ function vocab() {
   if (vView.order) { const keep = vView.order.filter((k) => k in byKey); keys = [...keep, ...keys.filter((k) => !keep.includes(k))]; }
   const list = keys.map((k) => [k, byKey[k]]);
   vView.i = Math.max(0, Math.min(vView.i, list.length - 1));
-  const missing = list.filter(([, v]) => !vEntry(v).ex.length).map(([k]) => k);
+  const missing = list.filter(([, v]) => !vEntry(v).pat.length).map(([k]) => k);
   const sayBtn = (t) => `<button class="mini" data-says="${esc(t)}" aria-label="Read aloud">▷</button>`;
-  const body = (k, raw) => { const v = vEntry(raw); return `<div class="vmean">${esc(v.m.join(', ') || '저장된 뜻 없음')}</div>
-      ${v.ctx ? `<div class="vctx">📌 나온 문장: “${esc(v.ctx)}” ${sayBtn(v.ctx)}</div>` : ''}
-      ${v.ex.length ? `<ul class="vex">${v.ex.map((x) => `<li><span>“${esc(x.en)}”</span> ${sayBtn(x.en)}<br><small>${esc(x.ko)}</small></li>`).join('')}</ul>${v.note ? `<div class="vnote">💡 ${esc(v.note)}</div>` : ''}` : `<button class="chip" data-one="${esc(k)}">✨ 예문 만들기</button>`}`; };
+  const body = (k, raw) => {
+    const v = vEntry(raw);
+    const ctx = v.ctx ? `<div class="vctx">📌 나온 문장: “${esc(v.ctx)}” ${sayBtn(v.ctx)}</div>` : '';
+    if (v.pat.length) {
+      return `<div class="vpron">${v.ipa ? `[${esc(v.ipa)}]` : ''} ${v.pron ? `(${esc(v.pron)})` : ''}</div>
+      <div class="vmean"><b>핵심 뜻</b>: ${esc(v.core || v.m.join(', ') || '저장된 뜻 없음')}</div>
+      ${v.nuance ? `<div class="vnuance"><b>뉘앙스</b>: ${esc(v.nuance)}</div>` : ''}${ctx}
+      <h4 class="vh">핵심 문법 패턴</h4>${v.pat.map((x) => `<div class="vpat"><b>${esc(x.pattern)}</b> — ${esc(x.meaningKo)}<ul class="vex">${x.examples.map((e) => `<li><span>“${esc(e.en)}”</span> ${sayBtn(e.en)}<br><small>${esc(e.ko)}</small></li>`).join('')}</ul></div>`).join('')}
+      ${v.cmp.length ? `<h4 class="vh">비슷한 단어와 비교</h4><table class="vcmp"><tr><th>단어</th><th>뉘앙스</th></tr>${v.cmp.map((x) => `<tr><td><b>${esc(x.word)}</b></td><td>${esc(x.noteKo)}</td></tr>`).join('')}</table>` : ''}`;
+    }
+    // 예전 형식(뜻 + 예문 3개)도 그대로 보여 주고, 새 형식으로 다시 만들 수 있다.
+    return `<div class="vmean">${esc(v.m.join(', ') || '저장된 뜻 없음')}</div>${ctx}
+      ${v.ex.length ? `<ul class="vex">${v.ex.map((x) => `<li><span>“${esc(x.en)}”</span> ${sayBtn(x.en)}<br><small>${esc(x.ko)}</small></li>`).join('')}</ul>${v.note ? `<div class="vnote">💡 ${esc(v.note)}</div>` : ''}` : ''}
+      <button class="chip" data-one="${esc(k)}">${v.ex.length ? '✨ 새 형식으로 다시 만들기' : '✨ 상세 설명 만들기'}</button>`;
+  };
   const listHtml = list.map(([k, raw]) => { const v = vEntry(raw); return `<div class="vcard"><div class="vtop"><b>${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="sp"></span><button class="mini" data-say="${esc(k)}">▷ 발음</button><button class="mini" data-del="${esc(k)}">삭제</button></div>${body(k, raw)}</div>`; }).join('');
   let cardHtml = '';
   if (list.length) {
@@ -787,14 +811,14 @@ function vocab() {
       <div class="flash ${vView.flip ? 'back' : 'front'}" id="fcard" tabindex="0" role="button" aria-label="Flip card">
         ${vView.flip
     ? `<div class="fc-back"><div class="vtop"><b>${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="sp"></span><button class="mini" data-say="${esc(k)}">▷ 발음</button></div>${body(k, raw)}</div>`
-    : `<div class="fc-front"><b class="fc-word">${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}<span class="fc-hint">카드를 누르면 뜻과 예문이 보입니다</span><button class="mini fc-say" data-say="${esc(k)}">▷ 발음</button></div>`}
+    : `<div class="fc-front"><b class="fc-word">${esc(k)}</b>${v.pos ? `<small>${esc(v.pos)}</small>` : ''}${v.ipa ? `<small class="fc-ipa">[${esc(v.ipa)}] ${v.pron ? `(${esc(v.pron)})` : ''}</small>` : ''}<span class="fc-hint">카드를 누르면 뜻과 예문이 보입니다</span><button class="mini fc-say" data-say="${esc(k)}">▷ 발음</button></div>`}
       </div>
       <div class="fc-nav"><button class="btn" id="fprev" ${vView.i ? '' : 'disabled'}>← 이전</button><button class="btn primary" id="fflip">${vView.flip ? '앞면' : '뒤집기'}</button><button class="btn" id="fnext" ${vView.i < list.length - 1 ? '' : 'disabled'}>다음 →</button></div>
       <div class="fc-tools"><button class="chip" id="fshuf">🔀 섞기</button><button class="chip" id="fdel">🗑 이 카드 삭제</button></div>`;
   }
-  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button>${lastNonVocab ? '<button class="btn" id="vback">← 돌아가기</button>' : ''}<div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개${missing.length ? ` · 예문 없음 ${missing.length}개` : ''}</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
+  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button>${lastNonVocab ? '<button class="btn" id="vback">← 돌아가기</button>' : ''}<div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개${missing.length ? ` · 상세 설명 없음 ${missing.length}개` : ''}</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
     <div class="center vocab"><div class="vmodes"><button class="chip ${mode === 'card' ? 'on' : ''}" data-vmode="card">🃏 카드</button><button class="chip ${mode === 'list' ? 'on' : ''}" data-vmode="list">☰ 목록</button><button class="chip ${mode === 'story' ? 'on' : ''}" data-vmode="story">📖 Story</button></div>
-    ${mode === 'story' ? '' : missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 예문 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
+    ${mode === 'story' ? '' : missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 상세 설명 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
     ${mode === 'story' ? (list.length ? storyHtml() : '<p class="empty">대본에서 단어를 누르고 Save 하면 이야기를 만들 수 있습니다.</p>') : list.length ? (mode === 'card' ? cardHtml : listHtml) : '<p class="empty">대본에서 단어를 누르고 Save 하면 여기에 모입니다.</p>'}</div>`;
   $('#home').onclick = () => goto(dayHash());
   $('.burger').onclick = () => toggleSide(true);
