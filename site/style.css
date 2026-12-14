@@ -303,3 +303,5 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 .vh{margin:14px 0 6px;font-size:15px;color:#374151}
 .vpat{margin:6px 0 10px}.vpat>b{font-size:16px}
 .vcmp{width:100%;border-collapse:collapse;font-size:14px}.vcmp th,.vcmp td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top}.vcmp th{background:#f3f4f6}
+
+.vrel{margin:6px 0 10px;line-height:1.6}.vrex{margin-left:10px;padding-left:10px;border-left:3px solid #e5e7eb}.vrex small{color:#6b7280}

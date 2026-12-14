@@ -417,7 +417,7 @@ ${tpl}
 }
 function tplHtml() {
   const tpl = tplStore()[sp.part.part] || '', ans = tplAnsStore()[spKey(sp)];
-  const out = sp.tplBusy ? '<p class="hint">만드는 중… (몇 초 걸립니다)</p>' : ans ? `<div class="sample tplout">${ans.parts.map((x) => `<p><small class="tlabel">${esc(x.label)}</small><br>${wordify(x.text)}</p>`).join('')}${ans.noteKo ? `<p class="tnote">💡 ${esc(ans.noteKo)}</p>` : ''}<button class="chip" data-readtpl="1">▷ 듣기</button></div>` : '';
+  const out = sp.tplBusy ? '<p class="hint">만드는 중… (몇 초 걸립니다)</p>' : ans ? `<div class="sample tplout">${ans.parts.map((x) => `<p><small class="tlabel">${esc(x.label)}</small><br>${wordify(x.text)}</p>`).join('')}${ans.noteKo ? `<p class="tnote">💡 ${esc(ans.noteKo)}</p>` : ''}<button class="chip" data-readtpl="1">▷ 듣기</button><select id="tplvoice" aria-label="Voice">${[['Kore', '여성 (Kore)'], ['Aoede', '여성 (Aoede)'], ['Puck', '남성 (Puck)'], ['Charon', '남성 (Charon)']].map(([v, l]) => `<option value="${v}" ${v === store.get('tplVoice', 'Kore') ? 'selected' : ''}>${l}</option>`).join('')}</select></div>` : '';
   return `<div class="tplbox"><p class="hint">Task ${sp.part.part} 용 답변 틀(Template)을 붙여 넣으면, 그 형식 그대로 이 문제의 예문을 CELPIP 10-12 수준으로 만듭니다. Template은 이 브라우저에 저장됩니다.</p>
     <textarea id="tpltext" rows="7" placeholder="예) Opening: I'd go with ... / Reason 1: First of all, ... / Example: For instance, ... / Closing: That's why ...">${esc(tpl)}</textarea>
     <div class="tplbar"><button class="chip on" id="tplgo" ${sp.tplBusy ? 'disabled' : ''}>${ans ? '↻ 다시 만들기' : '✨ 예문 만들기'}</button></div>
@@ -428,7 +428,34 @@ function bindTpl(box) {
   if (ta) ta.oninput = () => { const t = tplStore(); t[sp.part.part] = ta.value; store.set('spTpl', t); };
   const go = box.querySelector('#tplgo');
   if (go) go.onclick = () => (store.get('geminiKey', '') ? makeTpl() : askKey(makeTpl));
-  box.querySelectorAll('[data-readtpl]').forEach((b) => (b.onclick = () => readAloud(tplAnsStore()[spKey(sp)].parts.map((x) => x.text).join(' '))));
+  const vs = box.querySelector('#tplvoice'); if (vs) vs.onchange = () => { store.set('tplVoice', vs.value); tplStopAudio(); };
+  box.querySelectorAll('[data-readtpl]').forEach((b) => (b.onclick = () => tplSpeak(b, tplAnsStore()[spKey(sp)].parts.map((x) => x.text))));
+}
+// Listening과 같은 Gemini 음성(TTS)으로 읽어 부드럽게 들려 준다. 한 번 만든 음성은 이 화면에서 다시 쓴다.
+const tplAudio = new Map();
+let tplPlayer = null;
+function tplStopAudio() { if (tplPlayer) { tplPlayer.pause(); tplPlayer = null; } window.speechSynthesis?.cancel(); document.querySelectorAll('[data-readtpl]').forEach((b) => (b.textContent = '▷ 듣기')); }
+async function tplSpeak(btn, paras) {
+  if (tplPlayer) { tplStopAudio(); return; }
+  const voice = store.get('tplVoice', 'Kore'), text = paras.join('\n\n'), key = `${voice}|${text}`;
+  try {
+    let url = tplAudio.get(key);
+    if (!url) {
+      if (!store.get('geminiKey', '')) return askKey(() => tplSpeak(btn, paras));
+      btn.disabled = true; btn.textContent = '음성 만드는 중…';
+      const buf = await mkTts([{ speaker: 'Narrator', text: `Say this in a warm, natural, conversational tone at a relaxed, steady pace, with natural pauses between sentences:\n\n${text}` }], [{ name: 'Narrator', voice }]);
+      url = URL.createObjectURL(wavOf(pcmOf(buf)));
+      tplAudio.set(key, url);
+    }
+    btn.disabled = false; btn.textContent = '■ 멈추기';
+    const au = new Audio(url); tplPlayer = au;
+    au.onended = () => { if (tplPlayer === au) { tplPlayer = null; btn.textContent = '▷ 듣기'; } };
+    await au.play();
+  } catch (e) {
+    btn.disabled = false; btn.textContent = '▷ 듣기'; tplPlayer = null;
+    readAloud(paras.join(' '));   // 음성 생성이 안 되면 브라우저 음성으로 대신 읽는다.
+    const w = document.querySelector('.tplbox .hint'); if (w) w.textContent = `AI 음성을 만들지 못해 브라우저 음성으로 읽었습니다. (${e.message || '오류'})`;
+  }
 }
 async function makeTpl() {
   const s = sp, p = s.part, k = spKey(s), tpl = (tplStore()[p.part] || '').trim();
