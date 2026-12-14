@@ -554,7 +554,7 @@ const saved = () => store.get('vocab', {});
 // 단어장 항목: 예전에는 뜻 배열 → { m, ctx, ex, pos, note } → 지금은 상세 형식(ipa, pron, core, nuance, pat, cmp)까지. 모두 읽는다.
 const vEntry = (v) => {
   const o = Array.isArray(v) ? { m: v } : v || {};
-  return { m: o.m || [], ex: o.ex || [], ctx: o.ctx || '', pos: o.pos || '', note: o.note || '', ipa: o.ipa || '', pron: o.pron || '', core: o.core || '', nuance: o.nuance || '', pat: o.pat || [], cmp: o.cmp || [] };
+  return { m: o.m || [], ex: o.ex || [], ctx: o.ctx || '', pos: o.pos || '', note: o.note || '', ipa: o.ipa || '', pron: o.pron || '', core: o.core || '', nuance: o.nuance || '', pat: o.pat || [], cmp: o.cmp || [], syn: o.syn || [], ant: o.ant || [], ver: o.ver || 0 };
 };
 function sentenceOf(el, key) {
   const box = el.closest('.turn') || el.closest('p, li') || el.parentElement;
@@ -563,11 +563,13 @@ function sentenceOf(el, key) {
   return sents.find((s) => wordKey(s).includes(key) || splitWords(s).map(wordKey).includes(key)) || '';
 }
 const exS = { type: 'ARRAY', items: { type: 'OBJECT', properties: { en: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['en', 'ko'] } };
+const relS = { type: 'OBJECT', properties: { word: { type: 'STRING' }, ipa: { type: 'STRING' }, pronKo: { type: 'STRING' }, meaningKo: { type: 'STRING' }, example: { type: 'OBJECT', properties: { en: { type: 'STRING' }, ko: { type: 'STRING' } }, required: ['en', 'ko'] } }, required: ['word', 'ipa', 'pronKo', 'meaningKo', 'example'] };
 const vSchema = { type: 'OBJECT', properties: { entries: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
   word: { type: 'STRING' }, pos: { type: 'STRING' }, ipa: { type: 'STRING' }, pronKo: { type: 'STRING' }, coreKo: { type: 'STRING' }, nuanceKo: { type: 'STRING' },
   patterns: { type: 'ARRAY', items: { type: 'OBJECT', properties: { pattern: { type: 'STRING' }, meaningKo: { type: 'STRING' }, examples: exS }, required: ['pattern', 'meaningKo', 'examples'] } },
   compare: { type: 'ARRAY', items: { type: 'OBJECT', properties: { word: { type: 'STRING' }, noteKo: { type: 'STRING' } }, required: ['word', 'noteKo'] } },
-}, required: ['word', 'pos', 'ipa', 'pronKo', 'coreKo', 'nuanceKo', 'patterns', 'compare'] } } }, required: ['entries'] };
+  synonyms: { type: 'ARRAY', items: relS }, antonyms: { type: 'ARRAY', items: relS },
+}, required: ['word', 'pos', 'ipa', 'pronKo', 'coreKo', 'nuanceKo', 'patterns', 'compare', 'synonyms', 'antonyms'] } } }, required: ['entries'] };
 const vPrompt = (batch) => `당신은 한국인 CELPIP 수험생(캐나다 거주 IT 엔지니어)을 가르치는 영어 선생님입니다. 아래 단어(또는 표현)마다 단어장 설명을 만들어 주세요.
 - pos: 품사를 한국어로(명사, 동사, 형용사, 부사, 구동사, 표현 등).
 - ipa: 미국/캐나다 발음의 IPA를 슬래시 없이 대괄호 안 내용만 (예: dɪˈpraɪv). pronKo: 한글 발음 표기 (예: 디프라이브).
@@ -575,11 +577,13 @@ const vPrompt = (batch) => `당신은 한국인 CELPIP 수험생(캐나다 거�
 - nuanceKo: 뉘앙스. 한국어 1~2문장. 비슷한 말과 무엇이 다른지, 어떤 느낌·격식·상황에서 쓰는지.
 - patterns: 핵심 문법 패턴·쓰임 1~3개. 반드시 짝으로 쓰는 전치사/구조가 있으면 그것을 먼저 (예: "deprive A of B", "be deprived of B (수동태)"). 없으면 자주 쓰는 collocation. pattern: 패턴, meaningKo: 한국어 뜻, examples: 그 패턴을 쓴 자연스러운 캐나다 영어 예문 정확히 2개(일상·직장·IT·CELPIP 말하기/쓰기에서 쓸 만한 상황, 8~20단어)와 자연스러운 한국어 번역.
 - compare: 헷갈리기 쉬운 비슷한 단어·표현 2~3개. word: 영어(필요하면 패턴 포함, 예: "strip A of B"), noteKo: 이 단어와의 뉘앙스 차이와 예시를 한국어 한 줄로.
+- synonyms: 동의어 2~3개 (같은 뜻으로 바꿔 쓸 수 있는 단어·표현, CELPIP 10-12에서 쓸 만한 것). antonyms: 반의어 1~3개 (반대 뜻이 분명하지 않은 단어는 빈 배열 허용). 각 항목: word(영어), ipa(대괄호 안 IPA), pronKo(한글 발음), meaningKo(뜻과 이 단어와의 뉘앙스 차이를 한국어 한 줄), example(그 단어를 쓴 자연스러운 캐나다 영어 예문 1개 + 한국어 번역).
 - word는 목록에 있는 그대로 돌려주세요. "참고문장"은 뜻을 정하는 용도이며 예문에 그대로 베끼지 마세요.
 ${JSON.stringify(batch.map(([w, ctx, m]) => ({ word: w, 저장한뜻: m || '', 참고문장: ctx || '' })))}`;
 // 상세 설명이 없는 단어를 Gemini로 채운다. (본인 키 사용, 결과는 단어장에 저장)
+const rel = (arr, n) => (arr || []).filter((x) => x?.word && x.example?.en).slice(0, n).map((x) => ({ word: String(x.word), ipa: String(x.ipa || '').replace(/^\/|\/$|^\[|\]$/g, ''), pron: String(x.pronKo || ''), m: String(x.meaningKo || ''), ex: { en: String(x.example.en), ko: String(x.example.ko || '') } }));
 async function fillExamples(keys, onStep) {
-  const N = 6;
+  const N = 4;
   for (let i = 0; i < keys.length; i += N) {
     const batch = keys.slice(i, i + N).map((k) => { const e = vEntry(saved()[k]); return [k, e.ctx, e.m.join(', ')]; });
     onStep?.(Math.min(i + N, keys.length), keys.length);
@@ -590,7 +594,8 @@ async function fillExamples(keys, onStep) {
       const pat = (e.patterns || []).filter((x) => x?.pattern && x.examples?.length).slice(0, 3).map((x) => ({ pattern: String(x.pattern), meaningKo: String(x.meaningKo || ''), examples: x.examples.slice(0, 3) }));
       if (!Object.hasOwn(v, k) || !pat.length) continue;
       v[k] = { ...vEntry(v[k]), pos: e.pos || '', ipa: String(e.ipa || '').replace(/^\/|\/$|^\[|\]$/g, ''), pron: e.pronKo || '', core: e.coreKo || '', nuance: e.nuanceKo || '', pat,
-        cmp: (e.compare || []).filter((x) => x?.word).slice(0, 4).map((x) => ({ word: String(x.word), noteKo: String(x.noteKo || '') })), ex: [], note: '' };
+        cmp: (e.compare || []).filter((x) => x?.word).slice(0, 4).map((x) => ({ word: String(x.word), noteKo: String(x.noteKo || '') })), ex: [], note: '', ver: 2,
+        syn: rel(e.synonyms, 3), ant: rel(e.antonyms, 3) };
     }
     store.set('vocab', v);
   }
@@ -786,8 +791,9 @@ function vocab() {
   if (vView.order) { const keep = vView.order.filter((k) => k in byKey); keys = [...keep, ...keys.filter((k) => !keep.includes(k))]; }
   const list = keys.map((k) => [k, byKey[k]]);
   vView.i = Math.max(0, Math.min(vView.i, list.length - 1));
-  const missing = list.filter(([, v]) => !vEntry(v).pat.length).map(([k]) => k);
+  const missing = list.filter(([, v]) => vEntry(v).ver < 2).map(([k]) => k);
   const sayBtn = (t) => `<button class="mini" data-says="${esc(t)}" aria-label="Read aloud">▷</button>`;
+  const relHtml = (title, items) => (items.length ? `<h4 class="vh">${title}</h4>${items.map((x) => `<div class="vrel"><div><b>${esc(x.word)}</b> ${x.ipa ? `<span class="vpron">[${esc(x.ipa)}]</span>` : ''} ${x.pron ? `(${esc(x.pron)})` : ''} <button class="mini" data-say="${esc(x.word)}" aria-label="Pronounce">▷</button> — ${esc(x.m)}</div><div class="vrex">“${esc(x.ex.en)}” ${sayBtn(x.ex.en)}<br><small>${esc(x.ex.ko)}</small></div></div>`).join('')}` : '');
   const body = (k, raw) => {
     const v = vEntry(raw);
     const ctx = v.ctx ? `<div class="vctx">📌 나온 문장: “${esc(v.ctx)}” ${sayBtn(v.ctx)}</div>` : '';
@@ -796,7 +802,9 @@ function vocab() {
       <div class="vmean"><b>핵심 뜻</b>: ${esc(v.core || v.m.join(', ') || '저장된 뜻 없음')}</div>
       ${v.nuance ? `<div class="vnuance"><b>뉘앙스</b>: ${esc(v.nuance)}</div>` : ''}${ctx}
       <h4 class="vh">핵심 문법 패턴</h4>${v.pat.map((x) => `<div class="vpat"><b>${esc(x.pattern)}</b> — ${esc(x.meaningKo)}<ul class="vex">${x.examples.map((e) => `<li><span>“${esc(e.en)}”</span> ${sayBtn(e.en)}<br><small>${esc(e.ko)}</small></li>`).join('')}</ul></div>`).join('')}
-      ${v.cmp.length ? `<h4 class="vh">비슷한 단어와 비교</h4><table class="vcmp"><tr><th>단어</th><th>뉘앙스</th></tr>${v.cmp.map((x) => `<tr><td><b>${esc(x.word)}</b></td><td>${esc(x.noteKo)}</td></tr>`).join('')}</table>` : ''}`;
+      ${relHtml('동의어', v.syn)}${relHtml('반의어', v.ant)}
+      ${v.cmp.length ? `<h4 class="vh">비슷한 단어와 비교</h4><table class="vcmp"><tr><th>단어</th><th>뉘앙스</th></tr>${v.cmp.map((x) => `<tr><td><b>${esc(x.word)}</b></td><td>${esc(x.noteKo)}</td></tr>`).join('')}</table>` : ''}
+      ${v.ver < 2 ? `<button class="chip" data-one="${esc(k)}">✨ 동의어·반의어 넣어 다시 만들기</button>` : ''}`;
     }
     // 예전 형식(뜻 + 예문 3개)도 그대로 보여 주고, 새 형식으로 다시 만들 수 있다.
     return `<div class="vmean">${esc(v.m.join(', ') || '저장된 뜻 없음')}</div>${ctx}
