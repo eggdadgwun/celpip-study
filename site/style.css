@@ -305,3 +305,9 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 .vcmp{width:100%;border-collapse:collapse;font-size:14px}.vcmp th,.vcmp td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left;vertical-align:top}.vcmp th{background:#f3f4f6}
 
 .vrel{margin:6px 0 10px;line-height:1.6}.vrex{margin-left:10px;padding-left:10px;border-left:3px solid #e5e7eb}.vrex small{color:#6b7280}
+
+/* Reading 읽어 주기 */
+.rbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:8px 10px;margin-bottom:10px;font-size:13px}
+.rbar #rseek{flex:1;min-width:120px}#rmsg{color:#6b7280;flex-basis:100%}#rmsg:empty{display:none}
+.ru-on{background:#fef3c7;border-radius:8px;box-shadow:0 0 0 4px #fef3c7}
+.biz h3 .ru{float:none}
