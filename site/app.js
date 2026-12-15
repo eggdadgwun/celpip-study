@@ -14,7 +14,7 @@ const getJson = async (u) => { const r = await fetch(u, { cache: 'no-store' }); 
 const $ = (s) => app.querySelector(s);
 const $s = (s) => root.querySelector(s);
 
-function stop() { speakStop(); writeStop(); closePop(); players.forEach((p) => p.destroy()); players = []; clearInterval(clock); window.speechSynthesis?.cancel(); }
+function stop() { readerStop(true); speakStop(); writeStop(); closePop(); players.forEach((p) => p.destroy()); players = []; clearInterval(clock); window.speechSynthesis?.cancel(); }
 
 const SKILLS = [
   { key: 'L', name: 'Listening', icon: '👂', parts: ['Problem Solving', 'Daily Life Conversation', 'Information', 'News Item', 'Discussion', 'Viewpoints'], ready: true },
@@ -237,26 +237,105 @@ function segmentsHtml(segments, plain = false) {
     ? (plain ? '<span class="blank">______</span>' : `<button class="dd" data-n="${s.blank}" aria-haspopup="listbox" aria-label="Blank ${s.blank}"></button>`)
     : wordify(s.text))).join('');
 }
+// ---- Reading 읽어 주기: Gemini 음성으로 자연스럽게, 일시정지·문단 이동·10초 이동·위치 바 ----
+const rdCache = new Map();
+let rd = null;   // { key, a, starts, end, cur }
+const readerUnits = (p) => (p.layout === 'diagram' ? (p.passage.diagram?.blocks || []).map((b) => [b.title, ...(b.lines || [])].join('. ')) : (p.passage.paragraphs || []).map((x) => (typeof x === 'string' ? x : x.text))).filter(Boolean);
+const ruBtn = (i) => `<button class="rd ru" data-ru="${i}" aria-label="Read from here" title="여기부터 읽기">▷</button>`;
+const rdKey = () => `${lesson.date}|${run.part.part}|${store.get('rdVoice', 'Kore')}`;
+const fmtT = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+function readerBar(p) {
+  if (exam || !readerUnits(p).length) return '';
+  const v = store.get('rdVoice', 'Kore');
+  return `<div class="rbar" id="rbar"><button class="btn primary" id="rplay">▶ 읽어 주기</button><button class="mini" id="rprev" aria-label="Previous paragraph" title="이전 문단">⏮</button><button class="mini" id="rnext" aria-label="Next paragraph" title="다음 문단">⏭</button><button class="mini" id="rrw">↺10</button><button class="mini" id="rff">10↻</button>
+    <input type="range" id="rseek" min="0" max="0" step="0.1" value="0" aria-label="Position"><span id="rtime">0:00</span>
+    <select id="rrate" aria-label="Speed">${[[0.8, '0.8x'], [1, '1x'], [1.15, '1.15x']].map(([r, l]) => `<option value="${r}" ${r === store.get('rdRate', 1) ? 'selected' : ''}>${l}</option>`).join('')}</select>
+    <select id="rvoice" aria-label="Voice">${[['Kore', '여성 Kore'], ['Aoede', '여성 Aoede'], ['Puck', '남성 Puck'], ['Charon', '남성 Charon']].map(([x, l]) => `<option value="${x}" ${x === v ? 'selected' : ''}>${l}</option>`).join('')}</select><span id="rmsg"></span></div>`;
+}
+function readerMark(i) {
+  document.querySelectorAll('.left [data-u].ru-on').forEach((e) => e.classList.remove('ru-on'));
+  const el = document.querySelector(`.left [data-u="${i}"]`);
+  if (el) { el.classList.add('ru-on'); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+}
+function readerPaint() {
+  const b = $('#rplay'); if (!b) return;
+  const a = rd?.a, playing = a && !a.paused;
+  b.textContent = playing ? '❚❚ 일시정지' : a && a.currentTime > 0.1 && !a.ended ? '▶ 이어 읽기' : '▶ 읽어 주기';
+  const sk = $('#rseek');
+  if (a && rd.end) { sk.max = rd.end; sk.value = a.currentTime; $('#rtime').textContent = `${fmtT(a.currentTime)} / ${fmtT(rd.end)}`; }
+}
+function readerStop(destroy) {
+  if (rd?.a) { rd.a.pause(); if (destroy) { rd.a.onended = rd.a.ontimeupdate = null; rd = null; } }
+  document.querySelectorAll('.ru-on').forEach((e) => e.classList.remove('ru-on'));
+  if (!destroy) readerPaint();
+}
+async function readerEnsure(retry) {
+  const key = rdKey();
+  if (rd && rd.key === key) return rd;
+  readerStop(true);
+  let c = rdCache.get(key);
+  if (!c) {
+    if (!store.get('geminiKey', '')) { askKey(retry); return null; }
+    const units = readerUnits(run.part), msg = $('#rmsg');
+    if (msg) msg.textContent = '음성 만드는 중… (몇 초~1분)';
+    try {
+      const buf = await mkTts([{ speaker: 'Narrator', text: `Read the following text aloud in a natural, clear, steady voice, like a calm narrator. Pause naturally between sentences and a little longer between paragraphs:\n\n${units.join('\n\n')}` }], [{ name: 'Narrator', voice: store.get('rdVoice', 'Kore') }]);
+      const url = URL.createObjectURL(wavOf(pcmOf(buf)));
+      const info = await audioInfo(url);
+      const words = units.map((u) => splitWords(u)), flat = words.flat(), end = info.lastSound + 0.1;
+      const times = alignWords(flat, 0, end, info.sil);
+      let at = 0; const starts = words.map((w) => { const t = times[at] ?? 0; at += w.length; return t; });
+      c = { url, starts, end }; rdCache.set(key, c);
+    } catch (e) { if (msg) msg.textContent = `음성을 만들지 못했습니다. ${e.message || ''}`; return null; }
+    if (key !== rdKey()) return null;   // 만드는 동안 다른 Part로 옮겼다면 버린다.
+  }
+  const a = new Audio(c.url); a.playbackRate = store.get('rdRate', 1);
+  rd = { key, a, starts: c.starts, end: c.end, cur: -1 };
+  a.ontimeupdate = () => { let i = rd.starts.length - 1; while (i > 0 && a.currentTime < rd.starts[i] - 0.05) i--; if (i !== rd.cur) { rd.cur = i; readerMark(i); } readerPaint(); };
+  a.onended = () => { readerPaint(); document.querySelectorAll('.ru-on').forEach((e) => e.classList.remove('ru-on')); };
+  a.onpause = a.onplay = readerPaint;
+  const msg = $('#rmsg'); if (msg) msg.textContent = '';
+  return rd;
+}
+async function readerPlayFrom(i) {
+  const r = await readerEnsure(() => readerPlayFrom(i)); if (!r) return;
+  if (i != null) r.a.currentTime = r.starts[i] ?? 0;
+  await r.a.play().catch(() => {});
+}
+function readerBind() {
+  const bar = $('#rbar'); if (!bar) return;
+  if (rd && rd.key !== rdKey()) readerStop(true);
+  readerPaint(); if (rd && rd.cur >= 0) readerMark(rd.cur);
+  $('#rplay').onclick = async () => { if (rd?.a && !rd.a.paused) rd.a.pause(); else if (rd?.a && rd.key === rdKey()) { if (rd.a.ended) rd.a.currentTime = 0; await rd.a.play(); } else readerPlayFrom(0); };
+  const go = async (d) => { const r = await readerEnsure(() => go(d)); if (!r) return; const t = r.a.currentTime, cur = Math.max(0, r.cur); r.a.currentTime = d < 0 ? (t - r.starts[cur] > 2 || cur === 0 ? r.starts[cur] : r.starts[cur - 1]) : (r.starts[cur + 1] ?? r.end); if (r.a.paused) r.a.play().catch(() => {}); };
+  $('#rprev').onclick = () => go(-1); $('#rnext').onclick = () => go(1);
+  $('#rrw').onclick = () => rd && (rd.a.currentTime = Math.max(0, rd.a.currentTime - 10));
+  $('#rff').onclick = () => rd && (rd.a.currentTime = Math.min(rd.end, rd.a.currentTime + 10));
+  $('#rseek').oninput = (e) => { if (rd) rd.a.currentTime = +e.target.value; };
+  $('#rrate').onchange = (e) => { store.set('rdRate', +e.target.value); if (rd) rd.a.playbackRate = +e.target.value; };
+  $('#rvoice').onchange = (e) => { store.set('rdVoice', e.target.value); readerStop(true); readerPaint(); };
+  app.querySelectorAll('[data-ru]').forEach((b) => (b.onclick = () => readerPlayFrom(+b.dataset.ru)));
+}
 function parasHtml(paragraphs) {
-  return `<div class="doc">${(paragraphs || []).map((p) => (typeof p === 'string'
-    ? `<p>${rdBtn(p)}${wordify(p)}</p>`
-    : `<p>${rdBtn(p.text)}<b class="plabel">${esc(p.label)}.</b> ${wordify(p.text)}</p>`)).join('')}</div>`;
+  return `<div class="doc">${(paragraphs || []).map((p, i) => (typeof p === 'string'
+    ? `<p data-u="${i}">${ruBtn(i)}${wordify(p)}</p>`
+    : `<p data-u="${i}">${ruBtn(i)}<b class="plabel">${esc(p.label)}.</b> ${wordify(p.text)}</p>`)).join('')}</div>`;
 }
 function diagramHtml(d) {
   const kind = d.kind ? ` kind-${esc(d.kind)}` : '';
   return `<article class="flyer${kind}"><h2>${esc(d.title)}</h2>${d.subtitle ? `<p class="tagline">${esc(d.subtitle)}</p>` : ''}
-    <div class="flyer-grid">${(d.blocks || []).map((b) => `<section class="biz">${b.img ? `<img class="bimg" alt="" loading="lazy" src="data/reading/${esc(lesson.date)}/${esc(b.img)}">` : ''}${b.badge ? `<span class="badge">${esc(b.badge)}</span>` : ''}<h3>${esc(b.title)}${rdBtn([b.title, ...(b.lines || [])].join('. '))}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}</div>
+    <div class="flyer-grid">${(d.blocks || []).map((b, bi) => `<section class="biz" data-u="${bi}">${b.img ? `<img class="bimg" alt="" loading="lazy" src="data/reading/${esc(lesson.date)}/${esc(b.img)}">` : ''}${b.badge ? `<span class="badge">${esc(b.badge)}</span>` : ''}<h3>${ruBtn(bi)}${esc(b.title)}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}</div>
     ${d.note ? `<p class="fine">${wordify(d.note)}</p>` : ''}</article>`;
 }
 function stmtHtml(q) {
   return `<div class="stmt"><b>${q.n}.</b> <span>${esc(q.question)}</span> <button class="dd" data-n="${q.n}" aria-haspopup="listbox" aria-label="Answer ${q.n}"></button></div>`;
 }
 function leftHtml(p, review) {
-  if (p.layout === 'diagram') return `<div class="left">${diagramHtml(p.passage.diagram)}${review ? `<div class="doc mail">${segmentsHtml(p.passage.segments, true)}</div>` : ''}</div>`;
+  if (p.layout === 'diagram') return `<div class="left">${readerBar(p)}${diagramHtml(p.passage.diagram)}${review ? `<div class="doc mail">${segmentsHtml(p.passage.segments, true)}</div>` : ''}</div>`;
   const head = p.layout === 'information'
     ? `<h2 class="info">${esc(READ_COPY.information.left)}</h2>`
     : (p.passage.heading ? `<h2 class="dochead">${esc(p.passage.heading)}</h2>` : '');
-  return `<div class="left">${head}${parasHtml(p.passage.paragraphs)}</div>`;
+  return `<div class="left">${readerBar(p)}${head}${parasHtml(p.passage.paragraphs)}</div>`;
 }
 function rightHtml(p) {
   const c = READ_COPY[p.layout];
@@ -272,6 +351,7 @@ function renderReading() {
   shell(`<div class="split read">${leftHtml(p)}<div class="right">${rightHtml(p)}</div></div>`, true);
   p.items.forEach((q) => bindDrop({ q, n: q.n }));
   app.querySelectorAll('.doc, .reply, .flyer').forEach((el) => bindWords(el));
+  readerBind();
   countdown((p.minutes || 10) * 60);
   const past = store.get('answers', {})[`R:${lesson.date}:${p.part}`];
   if (past) {
@@ -310,6 +390,7 @@ function resultReading() {
     ${summaryCardHtml()}
     ${items.map(reviewCard).join('')}</div></div>`);
   bindSummary();
+  readerBind();
   app.querySelectorAll('[data-go]').forEach((b) => (b.onclick = () => $(`.rq[data-n="${b.dataset.go}"]`).scrollIntoView({ behavior: 'smooth', block: 'start' })));
   items.forEach((x) => {
     const card = $(`.rq[data-n="${x.n}"]`), more = card.querySelector('.more');
