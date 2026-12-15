@@ -32,6 +32,7 @@ export const READ_PARTS = [
     brief: 'An article that presents at least two opposing viewpoints on a public issue, with reasons. Then a reader comment with blanks.' },
 ];
 
+const BLANK_RULE = `Blank design (very important, like the real CELPIP test): each marker sits INSIDE a sentence of the writer's own text, so the blank is completed by a phrase or clause that fits that sentence grammatically. The words before the marker must be a lead-in that cannot stand alone (for example "I would like to know whether", "Since the class costs", "I plan to bring"), and the words after the marker must finish the same sentence or continue it naturally (end punctuation comes after the blank). Never place a marker after a complete sentence, and never make an option a standalone answer sentence that starts with Yes or No or its own capital letter. The 4 options are parallel in grammar, start in lowercase (unless a proper noun or I), do not end with a period, and all fit the sentence grammatically; exactly one is correct according to the source, the other three are plausible but wrong (a fact from a different block, a wrong number, a wrong condition).`;
 const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
 const DIAGRAM_KINDS = [
   { kind: 'comparison', hint: 'A side-by-side flyer comparing exactly 4 local businesses or services, with names, addresses or locations, prices, hours and one restriction each. Advertisement style.' },
@@ -124,6 +125,7 @@ ${spec.brief}
 paragraphs: 4 to 6 paragraphs, together 300-420 words, the email or letter itself. Include specific names, dates, amounts, subtle tone/attitude, and an underlying request or problem.
 questions: exactly 6. Each "question" is an INCOMPLETE statement the option finishes, with no question mark and no blank symbol. Example stem: "Nora is writing mainly to". At least 3 of the 6 questions must test inference, writer's tone/attitude, or implied relationship rather than simple surface facts.
 reply: the other person's answer, 100-150 words, with the markers {7} {8} {9} {10} {11} each used once, written exactly like {7} with no spaces inside the braces. A marker stands where a short phrase (1-8 words) is missing. The reply must read naturally once the correct phrases are inserted.
+${BLANK_RULE}
 blanks: exactly 5, in order for markers 7 through 11. Each blank must require synthesizing or inferring from the original message (not simple word-matching). "question" is the reply sentence with ______ where the marker was.`;
   if (spec.layout === 'diagram') {
     const kind = dayKind(date);
@@ -133,6 +135,7 @@ Diagram type for today (${kind.kind}): ${kind.hint}
 blocks: exactly 4. Each has a short title, a short eye-catching badge (1-3 words fitting the diagram type, such as "BEST VALUE", "20% OFF", "MON-FRI", "ZONE A", "$45/MO", or "IMPORTANT"), and 5 to 7 dense lines (prices, overlapping hours, conditional discounts, restrictions, exceptions, or locations). note: one important fine-print exception or condition that affects at least one question.
 imagePrompt (inside every block): one English sentence describing a concrete, attractive photo that illustrates that block's business, offer, place or service (for example a cozy cafe interior or a bus at a stop). Describe only what is visible. No text, signs, logos, prices or numbers in the picture.
 email: 130-190 words from one person to another, with markers {1} {2} {3} {4} {5} each once, written exactly like {1} with no spaces inside the braces. Every marker must be answerable ONLY by carefully cross-referencing the email's constraints with specific facts/conditions in the diagram. Do not repeat that fact in the email except through the marker.
+${BLANK_RULE}
 blanks: exactly 5, for markers 1 through 5. "question" shows the email sentence with ______.
 questions: exactly 3 direct questions (with a question mark) requiring inference about the writer's purpose, tone, or a non-obvious link between the email and the diagram's restrictions/fine print.`;
   }
@@ -152,6 +155,7 @@ ${spec.brief}
 paragraphs: 4 to 6 paragraphs, together 480-620 words. Write in an editorial/column style with nuanced Canadian English. Name the two speakers and give each a sophisticated, well-reasoned position including subtle concessions or trade-offs. No personal attack.
 questions: exactly 5 direct questions about the article testing subtle points of disagreement, underlying assumptions, tone/attitude, or how one speaker would likely respond to the other's argument.
 comment: 120-170 words, a third person's nuanced comment, with markers {6} {7} {8} {9} {10} each once, written exactly like {6} with no spaces inside the braces. Each marker is a short phrase (1-10 words) requiring careful inference and paraphrasing from the article.
+${BLANK_RULE}
 blanks: exactly 5, for markers 6 through 10. "question" shows the comment sentence with ______.
 evidence for every item must be copied from the article, not from the comment.`;
 }
