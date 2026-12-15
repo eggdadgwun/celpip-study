@@ -20,6 +20,8 @@ const Kit = (() => {
     return { ...q, options: items.map((x) => x.o), optionNotesKo: items.map((x) => x.note), answerIndex: items.findIndex((x) => x.ok) };
   }
 
+  const BLANK_RULE = `Blank design (very important, like the real CELPIP test): each marker sits INSIDE a sentence of the writer's own text, so the blank is completed by a phrase or clause that fits that sentence grammatically. The words before the marker must be a lead-in that cannot stand alone (for example "I would like to know whether", "Since the class costs", "I plan to bring"), and the words after the marker must finish the same sentence or continue it naturally (end punctuation comes after the blank). Never place a marker after a complete sentence, and never make an option a standalone answer sentence that starts with Yes or No or its own capital letter. The 4 options are parallel in grammar, start in lowercase (unless a proper noun or I), do not end with a period, and all fit the sentence grammatically; exactly one is correct according to the source, the other three are plausible but wrong (a fact from a different block, a wrong number, a wrong condition).`;
+
   // ---------------- Listening ----------------
   const L_PARTS = [
     { part: 1, name: 'Listening to Problem Solving', sections: [3, 3, 2], speakers: 2, words: '150-220 per section',
@@ -124,6 +126,7 @@ ${spec.brief}
 paragraphs: 4 to 6 paragraphs, together 260-380 words, the email or letter itself. Include names, dates, amounts and a clear request or problem.
 questions: exactly 6. Each "question" is an INCOMPLETE statement the option finishes, with no question mark and no blank symbol. Example stem: "Nora is writing mainly to".
 reply: the other person's answer, 90-140 words, with the markers {7} {8} {9} {10} {11} each used once, written exactly like {7} with no spaces inside the braces. A marker stands where a short phrase (1-8 words) is missing. The reply must read naturally once the correct phrases are inserted.
+${BLANK_RULE}
 blanks: exactly 5, in order for markers 7 through 11. Each blank is answered from facts in the original message, not from new information. "question" is the reply sentence with ______ where the marker was.`;
     if (spec.layout === 'diagram') return `${common}
 Create Part 2, Reading to Apply a Diagram.
@@ -131,6 +134,7 @@ Diagram type: follow the type of the reference material if there is one, choosin
 ${DIAGRAM_KINDS.map((k) => `- ${k}`).join('\n')}
 blocks: exactly 4. Each has a short title and 4 to 7 short lines (price, time, rule, address or contact). note: one fine-print warning.
 email: 120-180 words from one person to another, with markers {1} {2} {3} {4} {5} each once, written exactly like {1} with no spaces inside the braces. Every marker must be answerable ONLY from a specific fact in the diagram (a name, price, time or rule). Do not repeat that fact in the email except through the marker.
+${BLANK_RULE}
 blanks: exactly 5, for markers 1 through 5. "question" shows the email sentence with ______.
 questions: exactly 3 direct questions (with a question mark) about the writer's purpose or a fact that links the email to the diagram.`;
     if (spec.layout === 'information') return `${common}
@@ -148,6 +152,7 @@ ${spec.brief}
 paragraphs: 4 to 6 paragraphs, together 420-560 words. Name the two speakers and give each a distinct position with reasons. No personal attack.
 questions: exactly 5 direct questions about the article (main idea, one person's view, a point of disagreement, tone or inference).
 comment: 110-160 words, a third person's comment, with markers {6} {7} {8} {9} {10} each once, written exactly like {6} with no spaces inside the braces. Each marker is a short phrase (1-10 words) inferred from the article.
+${BLANK_RULE}
 blanks: exactly 5, for markers 6 through 10. "question" shows the comment sentence with ______.
 evidence for every item must be copied from the article, not from the comment.`;
   };
