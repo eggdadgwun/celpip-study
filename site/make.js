@@ -6,7 +6,7 @@ const MK_TTS = ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'];
 let MK_TTS_GAP = 21000;
 const mkSleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const customIdx = { L: [], R: [], S: [], W: [] };
-let mkState = { skill: 'S', part: 1, images: [], text: '', extra: '', mode: 'asis', count: 1, busy: false, log: [], error: '' };
+let mkState = { skill: 'S', part: 1, credit: '', images: [], text: '', extra: '', mode: 'asis', count: 1, busy: false, log: [], error: '' };
 
 // ---- 저장소
 function mkDb() {
@@ -237,7 +237,7 @@ async function makeOne(skill, part, mat, note) {
   for (let i = 0; i < 3 && !packed; i++) {
     note(i ? `다시 만드는 중 (${i + 1}/3)` : '문제 만드는 중');
     const raw = await mkJson({ contents: [{ role: 'user', parts }], generationConfig: { responseMimeType: 'application/json', responseSchema: Kit.schema(skill, part), temperature: 1 } });
-    try { packed = Kit.pack(skill, part, raw, { images: mat.images }); } catch (e) { last = e; }
+    try { packed = Kit.pack(skill, part, raw, { images: mat.images, credit: (mat.credit || '').trim().slice(0, 120) }); } catch (e) { last = e; }
   }
   if (!packed) throw new Error(`형식에 맞는 문제를 만들지 못했습니다. (${last?.message || ''}) 다시 시도하세요.`);
   const audio = [];
@@ -362,7 +362,7 @@ function genView() {
   ${s.images.length ? `<div class="thumbs">${s.images.map((u, i) => `<figure><img src="${u}" alt=""><figcaption>${mkRole() === 'options' && s.images.length === 2 ? `Option ${i + 1}` : mkRole() === 'scene' ? (i ? '(사용 안 함)' : '문제 그림') : `자료 ${i + 1}`}</figcaption><button class="mini" data-rm="${i}">삭제</button></figure>`).join('')}</div>` : ''}
   <textarea id="gtext" rows="5" placeholder="참고할 문제나 글을 붙여넣기 (선택)">${esc(s.text)}</textarea>
   <input id="gextra" type="text" maxlength="300" placeholder="추가 요청 (선택) 예: 병원 예약 상황으로" value="${esc(s.extra)}">
-  <div class="gbar">${mkRole() === 'scene' ? '' : `<label>자료 사용 <select id="gmode"><option value="asis" ${s.mode === 'asis' ? 'selected' : ''}>자료 그대로 문제로 만들기</option><option value="new" ${s.mode === 'new' ? 'selected' : ''}>형식만 참고해 새 문제 만들기</option></select></label>`}<label>개수 <select id="gcount">${[1, 2, 3].map((n) => `<option ${n === s.count ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+  <div class="gbar">${mkRole() === 'scene' ? `<label>그림 출처 (선택) <input id="gcredit" type="text" maxlength="120" placeholder="예: Photo by Jane Doe / Unsplash" value="${esc(s.credit || '')}"></label>` : ''}${mkRole() === 'scene' ? '' : `<label>자료 사용 <select id="gmode"><option value="asis" ${s.mode === 'asis' ? 'selected' : ''}>자료 그대로 문제로 만들기</option><option value="new" ${s.mode === 'new' ? 'selected' : ''}>형식만 참고해 새 문제 만들기</option></select></label>`}<label>개수 <select id="gcount">${[1, 2, 3].map((n) => `<option ${n === s.count ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
     <button class="btn primary" id="go" ${s.busy ? 'disabled' : ''}>${s.busy ? '생성 중…' : '문제 생성'}</button>${s.skill === 'L' ? '<small>듣기는 음성 때문에 한 개에 몇 분 걸립니다. 창을 닫지 마세요.</small>' : ''}</div>
   ${s.error ? `<div class="err">${esc(s.error)}</div>` : ''}${s.log.length ? `<ul class="glog">${s.log.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
   <h2 class="skillhead">내가 만든 문제 (${mine.length})</h2>
@@ -371,7 +371,7 @@ function genView() {
   $('#key').onclick = () => askKey();
   $('#ghkey').onclick = () => askGh();
   const drop = $('#drop');
-  const keep = () => { s.text = $('#gtext').value; s.extra = $('#gextra').value; s.count = +$('#gcount').value; if ($('#gmode')) s.mode = $('#gmode').value; };
+  const keep = () => { s.text = $('#gtext').value; s.extra = $('#gextra').value; s.count = +$('#gcount').value; if ($('#gmode')) s.mode = $('#gmode').value; if ($('#gcredit')) s.credit = $('#gcredit').value; };
   const take = async (files, text, urls) => { keep(); await takeItems(files, text, urls); genView(); };
   drop.onclick = () => drop.focus();
   $('#pick').onclick = (e) => { e.stopPropagation(); $('#file').click(); };

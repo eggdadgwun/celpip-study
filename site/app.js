@@ -137,7 +137,7 @@ async function route() {
       store.set('skill', nav.skill); store.set('part', nav.part);
       // 다른 Part로 옮기면 그 Part의 Generation으로 바꾸고, 입력했던 내용(그림·글·요청·개수)은 비운다.
       if (mkState.skill !== nav.skill || mkState.part !== nav.part) {
-        Object.assign(mkState, { skill: nav.skill, part: nav.part, images: [], text: '', extra: '', mode: 'asis', count: 1, error: '', pubMsg: '' });
+        Object.assign(mkState, { skill: nav.skill, part: nav.part, images: [], credit: '', text: '', extra: '', mode: 'asis', count: 1, error: '', pubMsg: '' });
         if (!mkState.busy) mkState.log = [];
       }
       nav.date = null; genView(); drawNav(); return;
@@ -658,7 +658,7 @@ const vPrompt = (batch) => `당신은 한국인 CELPIP 수험생(캐나다 거�
 - nuanceKo: 뉘앙스. 한국어 1~2문장. 비슷한 말과 무엇이 다른지, 어떤 느낌·격식·상황에서 쓰는지.
 - patterns: 핵심 문법 패턴·쓰임 1~3개. 반드시 짝으로 쓰는 전치사/구조가 있으면 그것을 먼저 (예: "deprive A of B", "be deprived of B (수동태)"). 없으면 자주 쓰는 collocation. pattern: 패턴, meaningKo: 한국어 뜻, examples: 그 패턴을 쓴 자연스러운 캐나다 영어 예문 정확히 2개(일상·직장·IT·CELPIP 말하기/쓰기에서 쓸 만한 상황, 8~20단어)와 자연스러운 한국어 번역.
 - compare: 헷갈리기 쉬운 비슷한 단어·표현 2~3개. word: 영어(필요하면 패턴 포함, 예: "strip A of B"), noteKo: 이 단어와의 뉘앙스 차이와 예시를 한국어 한 줄로.
-- synonyms: 동의어 2~3개 (같은 뜻으로 바꿔 쓸 수 있는 단어·표현, CELPIP 10-12에서 쓸 만한 것). antonyms: 반의어 1~3개 (반대 뜻이 분명하지 않은 단어는 빈 배열 허용). 각 항목: word(영어), ipa(대괄호 안 IPA), pronKo(한글 발음), meaningKo(뜻과 이 단어와의 뉘앙스 차이를 한국어 한 줄), example(그 단어를 쓴 자연스러운 캐나다 영어 예문 1개 + 한국어 번역).
+- synonyms: 동의어 2~3개 (같은 뜻으로 바꿔 쓸 수 있는 단어·표현, CELPIP 9-10에서 쓸 만한 것). antonyms: 반의어 1~3개 (반대 뜻이 분명하지 않은 단어는 빈 배열 허용). 각 항목: word(영어), ipa(대괄호 안 IPA), pronKo(한글 발음), meaningKo(뜻과 이 단어와의 뉘앙스 차이를 한국어 한 줄), example(그 단어를 쓴 자연스러운 캐나다 영어 예문 1개 + 한국어 번역).
 - word는 목록에 있는 그대로 돌려주세요. "참고문장"은 뜻을 정하는 용도이며 예문에 그대로 베끼지 마세요.
 ${JSON.stringify(batch.map(([w, ctx, m]) => ({ word: w, 저장한뜻: m || '', 참고문장: ctx || '' })))}`;
 // 상세 설명이 없는 단어를 Gemini로 채운다. (본인 키 사용, 결과는 단어장에 저장)

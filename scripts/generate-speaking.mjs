@@ -17,7 +17,7 @@ const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1
 const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
-const LEVEL = env.TARGET_LEVEL || 'CELPIP level 10-12';
+const LEVEL = env.TARGET_LEVEL || 'CELPIP level 9-10';
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const DATA = path.join(env.DATA_DIR || path.join(ROOT, 'site', 'data'), 'speaking');
 
@@ -56,8 +56,8 @@ const base = {
 const task = (extra = {}) => obj({ ...base, ...extra });
 
 function schemaOf(spec) {
-  if (spec.scene === 'shared') return obj({ sceneDescription: str, imagePrompt: str, describe: task(), predict: task() });
-  if (spec.scene === 'unusual') return task({ sceneDescription: str, imagePrompt: str });
+  if (spec.scene === 'shared') return obj({ sceneDescription: str, imagePrompt: str, photoQuery: str, describe: task(), predict: task() });
+  if (spec.scene === 'unusual') return task({ sceneDescription: str, imagePrompt: str, photoQuery: str });
   if (spec.part === 5) return task({ options: arr(option), rival: option, followUp: str });
   if (spec.part === 6) return task({ choices: arr(str) });
   return task();
@@ -71,6 +71,7 @@ samples: three spoken answers to the same prompt. weak is about CELPIP level 5, 
 keywords: 6-8 useful words or phrases that appear in the top sample, each with a short Korean meaning.
 tipsKo: 3 short Korean tips on how to organize an answer to this prompt.`;
   const imgRules = `imagePrompt: a detailed English prompt (2-3 sentences) for an AI image generator to draw the scene in a clear, realistic everyday illustration style with natural lighting, no text, no labels, and no watermarks. Clearly describe the setting, each person's appearance/action/position, and key objects.
+photoQuery: a short English search phrase (3-6 words, no names or brands) to find a matching real stock photo, e.g. "family baking cookies kitchen".
 sceneDescription: an accurate English inventory of everything in the image and where it is (used to check the test-taker's answer).`;
   if (spec.scene === 'shared') return `${common}
 Create one picture used for both Task 3 (Describing a Scene, 60 seconds) and Task 4 (Making Predictions, 60 seconds).
@@ -138,7 +139,7 @@ export function packTask(spec, raw) {
   }
   if (spec.scene === 'unusual') {
     if (!raw.sceneDescription?.trim() || !raw.imagePrompt?.trim()) throw new Error('Task 8: sceneDescription/imagePrompt');
-    return { ...p, sceneDescription: raw.sceneDescription, imagePrompt: raw.imagePrompt };
+    return { ...p, sceneDescription: raw.sceneDescription, imagePrompt: raw.imagePrompt, photoQuery: String(raw.photoQuery || '') };
   }
   return p;
 }
@@ -149,6 +150,7 @@ export function packScene(raw) {
     ...common(SPEAK_TASKS[n - 1], t),
     sceneDescription: raw.sceneDescription,
     imagePrompt: raw.imagePrompt,
+    photoQuery: String(raw.photoQuery || ''),
   }));
 }
 
@@ -180,6 +182,34 @@ async function callGemini(models, body) {
     if (/HTTP 5\d\d/.test(String(last?.message))) down.add(model.trim());
   }
   throw last;
+}
+
+// 실제 사진(Pexels, 무료 라이선스)을 찾아 저장한다. 키(PEXELS_API_KEY)가 없거나 실패하면 null → 기존 AI 그림으로 대체.
+export async function fetchStockPhoto(query, outPath) {
+  const key = process.env.PEXELS_API_KEY;
+  if (!key || !query?.trim()) return null;
+  try {
+    const res = await fetch(`${process.env.PEXELS_API_BASE || 'https://api.pexels.com'}/v1/search?query=${encodeURIComponent(query)}&per_page=15&orientation=landscape`, { headers: { Authorization: key }, signal: AbortSignal.timeout(30000) });
+    if (!res.ok) throw new Error(`Pexels HTTP ${res.status}`);
+    const list = ((await res.json()).photos || []).filter((x) => x.width >= x.height && x.src?.large);
+    if (!list.length) throw new Error('no photo found');
+    const ph = list[Math.floor(Math.random() * Math.min(5, list.length))];
+    const img = await fetch(ph.src.large, { signal: AbortSignal.timeout(60000) });
+    if (!img.ok) throw new Error(`photo HTTP ${img.status}`);
+    const buf = Buffer.from(await img.arrayBuffer());
+    await writeFile(outPath, buf);
+    return { buf, credit: { text: `Photo by ${ph.photographer} on Pexels`, url: ph.url, by: ph.photographer, byUrl: ph.photographer_url } };
+  } catch (e) { console.warn(`Pexels 사진을 쓰지 못했습니다: ${e.message}`); return null; }
+}
+// 고른 사진을 Gemini가 보고 제목(caption)과 정확한 장면 설명을 만든다. (채점 근거와 사진이 일치해야 하므로)
+async function describePhoto(buf) {
+  const res = await callGemini(TEXT_MODELS, {
+    contents: [{ role: 'user', parts: [{ text: 'Look at this photo for a CELPIP Speaking picture task. Return caption: a short title case caption (3-7 words, like "Family Baking Cookies Together"), and sceneDescription: an accurate English inventory of everything visible and where it is (people, actions, objects, setting).' }, { inlineData: { mimeType: 'image/jpeg', data: buf.toString('base64') } }] }],
+    generationConfig: { responseMimeType: 'application/json', responseSchema: obj({ caption: str, sceneDescription: str }), temperature: 0.2 },
+  });
+  const r = JSON.parse(textOf(res));
+  if (!r.caption?.trim() || !r.sceneDescription?.trim()) throw new Error('describePhoto: empty');
+  return r;
 }
 
 async function generateImageCF(promptText, outPath) {
@@ -280,10 +310,14 @@ async function main() {
       if (spec.scene === 'shared' || spec.scene === 'unusual') {
         const imgName = spec.scene === 'shared' ? 'task34.jpg' : 'task8.jpg';
         console.log(`[${date}] Speaking Task ${label} 그림 생성 중...`);
-        await generateImageCF(made[0].imagePrompt, path.join(dir, imgName));
+        const stock = await fetchStockPhoto(made[0].photoQuery, path.join(dir, imgName));
+        let seen = null;
+        if (stock) { try { seen = await describePhoto(stock.buf); } catch (e) { console.warn(`사진 설명 실패, AI 그림으로 대체: ${e.message}`); } }
+        if (!seen) await generateImageCF(made[0].imagePrompt, path.join(dir, imgName));
         for (const m of made) {
           m.image = imgName;
-          delete m.imagePrompt;
+          if (seen) { m.sceneDescription = seen.sceneDescription; m.credit = { caption: seen.caption, ...stock.credit }; }
+          delete m.imagePrompt; delete m.photoQuery;
         }
       }
       lesson.parts = [...lesson.parts.filter((p) => !made.some((m) => m.part === p.part)), ...made].sort((a, b) => a.part - b.part);

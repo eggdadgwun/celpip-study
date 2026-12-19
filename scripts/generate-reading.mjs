@@ -14,7 +14,7 @@ const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1
 const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
-const LEVEL = env.TARGET_LEVEL || 'CELPIP level 10-12';
+const LEVEL = env.TARGET_LEVEL || 'CELPIP level 9-10';
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const CF_ACCOUNT_ID = env.CF_ACCOUNT_ID;
 const CF_API_TOKEN = env.CF_API_TOKEN;
@@ -110,7 +110,7 @@ function dayKind(date) {
 function prompt(spec, recent, date) {
   const avoid = recent.join('; ') || '(none)';
   const common = `You write authentic, challenging practice for the CELPIP-General Reading test (Canadian English). Never copy official, published, or previously seen test content. Use fictional people, businesses and places.
-Difficulty: ${LEVEL} (real exam upper-band difficulty, CLB 10-12). Use natural, sophisticated Canadian English with nuanced vocabulary, idiomatic expressions, and complex sentence structures.
+Difficulty: ${LEVEL} (CLB 9-10: not too hard). Use natural Canadian English with some nuanced vocabulary and idioms, but mostly clear sentences and common words. Avoid rare or academic words and avoid very long, complex sentence structures.
 CRITICAL QUESTION DESIGN RULES:
 1. Heavy Paraphrasing: NEVER copy key content words from the passage directly into the correct option. Express the correct answer using synonyms, conceptual rephrasing, or logical inference.
 2. Plausible Distractors: Do NOT write obviously absurd wrong options. At least 2 wrong options per question must reuse real words or details from the passage, but subtly distort the subject, tense, condition, cause-and-effect, or scope (too extreme, reversed, or true for a different person/time).
