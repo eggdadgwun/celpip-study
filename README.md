@@ -130,6 +130,7 @@ Part를 끝내면 점수, Recording별 다시 듣기와 대본, 문제별 해설
 - My Template 듣기는 Listening과 같은 Gemini 음성(TTS)을 사용해 부드럽게 읽습니다(목소리 4종 선택, 같은 내용은 다시 만들지 않고 재생, 실패하면 브라우저 음성으로 대체).
 - Reading 읽어 주기: 지문 위쪽 바에서 Gemini 음성으로 지문 전체를 자연스럽게 읽어 줍니다(문단 사이 쉼). ⏮/⏭ 문단 이동, ↺10/10↻ 10초 이동, 위치 바 드래그, 일시정지/이어 읽기, 속도(0.8/1/1.15x)와 목소리 4종 선택, 읽는 문단 강조, 문단 옆 ▷로 그 문단부터 읽기를 지원합니다. 같은 지문은 한 번만 음성을 만듭니다. Exam 모드에서는 표시되지 않습니다.
 - 실제 사진 + 출처 표시: Speaking Task 3·4·8의 그림은 저장소 Secret `PEXELS_API_KEY`(무료, pexels.com/api)가 있으면 Pexels의 실제 사진을 검색해 쓰고, 그림 아래에 제목과 `Source: Photo by 작가 on Pexels`(링크)를 보여 줍니다. 사진 장면 설명(채점 근거)은 Gemini가 사진을 보고 다시 만듭니다. 키가 없거나 사진을 못 찾으면 기존처럼 Cloudflare AI 그림을 씁니다. Generation 탭에는 "그림 출처(선택)" 입력칸이 있습니다.
+- 출처 표시 원칙: 사진은 반드시 출처를 밝힙니다(Pexels는 작가·링크 자동 표시, Generation에서 올린 그림은 "그림 출처" 입력이 필수). AI가 만든 그림에는 만든 도구를 표시합니다: Speaking/Listening Part 5/Reading Part 2 그림은 "AI-generated image: FLUX.1 [schnell] (Black Forest Labs) via Cloudflare Workers AI", Speaking SVG 그림은 "drawn by Google Gemini". 예전에 만든 문제에도 같은 표시가 붙습니다.
 - 난이도: 모든 생성 기본 수준은 CELPIP 9-10입니다(Secret/환경변수 TARGET_LEVEL로 바꿀 수 있음).
 - Speaking Sample Answers의 "✨ My Template" 탭: Task별 답변 틀(Template)을 붙여 넣으면 그 형식(섹션 순서·문장 틀)대로 이 문제의 예문을 CELPIP 9-10 수준으로 만들어 줍니다(본인 Gemini 키 사용, 시간 제한에 맞는 분량, ▷ 듣기 지원). Template과 결과는 이 브라우저에만 저장됩니다.
 - 점수·완료 표시·단어장은 사용하는 브라우저에만 저장됩니다.

@@ -193,7 +193,8 @@ export async function fetchStockPhoto(query, outPath) {
     if (!res.ok) throw new Error(`Pexels HTTP ${res.status}`);
     const list = ((await res.json()).photos || []).filter((x) => x.width >= x.height && x.src?.large);
     if (!list.length) throw new Error('no photo found');
-    const ph = list[Math.floor(Math.random() * Math.min(5, list.length))];
+    const ph = list.filter((x) => x.photographer && x.url)[0] && list.filter((x) => x.photographer && x.url).slice(0, 5).sort(() => Math.random() - 0.5)[0];
+    if (!ph) throw new Error('no photo with photographer credit');
     const img = await fetch(ph.src.large, { signal: AbortSignal.timeout(60000) });
     if (!img.ok) throw new Error(`photo HTTP ${img.status}`);
     const buf = Buffer.from(await img.arrayBuffer());
@@ -317,6 +318,7 @@ async function main() {
         for (const m of made) {
           m.image = imgName;
           if (seen) { m.sceneDescription = seen.sceneDescription; m.credit = { caption: seen.caption, ...stock.credit }; }
+          else m.credit = { text: 'AI-generated image: FLUX.1 [schnell] (Black Forest Labs) via Cloudflare Workers AI' };
           delete m.imagePrompt; delete m.photoQuery;
         }
       }

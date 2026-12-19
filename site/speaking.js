@@ -82,21 +82,22 @@ function chosenText() {
   return '';
 }
 
+const AI_SVG_CREDIT = 'AI-generated illustration: drawn by Google Gemini';
 function creditHtml(c) {
   if (!c || !(c.text || c.caption)) return '';
   const src = c.url && /^https?:/.test(c.url) ? `<a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.text || 'Source')}</a>` : esc(c.text || '');
-  return `<p class="credit">${c.caption ? `<i>${esc(c.caption)}.</i> ` : ''}${src ? `Source: ${src}` : ''}</p>`;
+  return `<p class="credit">${c.caption ? `<i>${esc(c.caption)}.</i> ` : ''}${src ? `${/^AI-generated/.test(c.text || '') ? '' : 'Source: '}${src}` : ''}</p>`;
 }
 function drawTask() {
   const p = sp.part, box = $('#task');
   const comparing = p.options && sp.pick !== null && sp.phase !== 'choose';
   let extra = '';
-  if (p.image) extra = `<img class="scene" alt="Scene picture" src="${esc(sceneImgUrl(p.image, sp.date))}">${creditHtml(p.credit)}`;
-  else if (p.svg) extra = `<img class="scene" alt="Scene picture" src="${esc(svgUrl(p.svg))}">`;
+  if (p.image) extra = `<img class="scene" alt="Scene picture" src="${esc(sceneImgUrl(p.image, sp.date))}">${creditHtml(p.credit || (/^(https?:|data:|blob:)/.test(p.image) ? null : { text: AI_IMG_CREDIT }))}`;
+  else if (p.svg) extra = `<img class="scene" alt="Scene picture" src="${esc(svgUrl(p.svg))}">${creditHtml({ text: AI_SVG_CREDIT })}`;
   if (p.options) {
     extra = comparing
       ? `<p class="prompt">${wordify(p.followUp)}</p><div class="sopts">${optionCard(p.options[sp.pick], 'Your choice')}${optionCard(p.rival, 'The other idea')}</div>`
-      : `<div class="sopts">${p.options.map((o, i) => optionCard(o, `Option ${i + 1}`, sp.phase === 'choose' || sp.phase === 'idle' ? i : undefined)).join('')}</div>`;
+      : `<div class="sopts">${p.options.map((o, i) => optionCard(o, `Option ${i + 1}`, sp.phase === 'choose' || sp.phase === 'idle' ? i : undefined)).join('')}</div>${p.options.some((x) => x.img) ? creditHtml(p.credit) : ''}`;
   }
   if (p.choices) extra = `<p><b>Choose ONE:</b></p><div class="choices2">${p.choices.map((c, i) => `<button class="chip ${sp.pick === i ? 'on' : ''}" data-choice="${i}">${i ? 'OR' : 'EITHER'}: ${esc(c)}</button>`).join('')}</div>`;
   const quiet = ['prep', 'rec', 'choose'].includes(sp.phase);

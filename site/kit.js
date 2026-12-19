@@ -295,7 +295,7 @@ prompt: the dilemma only, without the choices. choices: exactly 2, each an instr
       const ok = (o) => o?.title?.trim() && o.points?.length >= 2;
       if (raw.options?.length !== 2 || !raw.options.every(ok) || !ok(raw.rival) || !raw.followUp?.trim()) throw new Error('Task 5: options');
       const options = raw.options.map((o, i) => (ctx.images?.length === 2 ? { ...o, img: ctx.images[i] } : o));
-      return { ...p, options, rival: raw.rival, followUp: raw.followUp };
+      return { ...p, options, rival: raw.rival, followUp: raw.followUp, ...(ctx.images?.length === 2 && ctx.credit ? { credit: { text: ctx.credit } } : {}) };
     }
     if (spec.part === 6) {
       if (raw.choices?.length !== 2 || raw.choices.some((c) => !c?.trim())) throw new Error('Task 6: choices');

@@ -325,7 +325,7 @@ function diagramHtml(d) {
   const kind = d.kind ? ` kind-${esc(d.kind)}` : '';
   return `<article class="flyer${kind}"><h2>${esc(d.title)}</h2>${d.subtitle ? `<p class="tagline">${esc(d.subtitle)}</p>` : ''}
     <div class="flyer-grid">${(d.blocks || []).map((b, bi) => `<section class="biz" data-u="${bi}">${b.img ? `<img class="bimg" alt="" loading="lazy" src="data/reading/${esc(lesson.date)}/${esc(b.img)}">` : ''}${b.badge ? `<span class="badge">${esc(b.badge)}</span>` : ''}<h3>${ruBtn(bi)}${esc(b.title)}</h3>${(b.lines || []).map((l) => `<p>${wordify(l)}</p>`).join('')}</section>`).join('')}</div>
-    ${d.note ? `<p class="fine">${wordify(d.note)}</p>` : ''}</article>`;
+    ${(d.blocks || []).some((b) => b.img) ? aiCredit(`Pictures: ${AI_IMG_CREDIT}`) : ''}${d.note ? `<p class="fine">${wordify(d.note)}</p>` : ''}</article>`;
 }
 function stmtHtml(q) {
   return `<div class="stmt"><b>${q.n}.</b> <span>${esc(q.question)}</span> <button class="dd" data-n="${q.n}" aria-haspopup="listbox" aria-label="Answer ${q.n}"></button></div>`;
@@ -463,7 +463,9 @@ const playerHtml = (label, body, strict = exam, open = false) => `<div class="ca
 
 const COLORS = ['#8b5cf6', '#d97706', '#0d9488'];
 // 세 사람 토론(Part 5)의 사진: 사람마다 이름표를 붙이고, 말하는 사람의 이름표에는 소리 막대가 움직인다.
-const stageHtml = (p) => (p.stage ? `<div class="stage5"><img alt="Three people at a meeting table" src="data/${esc(lesson.date)}/${esc(p.stage.image)}">${p.stage.people.map((x) => `<div class="tag" data-sp="${esc(x.speaker)}" style="left:${x.x * 100}%;top:${x.y * 100}%"><i class="dot"></i><b>${esc(x.speaker)}</b><span class="bars"><i></i><i></i><i></i></span></div>`).join('')}</div>` : '');
+const AI_IMG_CREDIT = 'AI-generated image: FLUX.1 [schnell] (Black Forest Labs) via Cloudflare Workers AI';
+const aiCredit = (t = AI_IMG_CREDIT) => `<p class="credit">${esc(t)}</p>`;
+const stageHtml = (p) => (p.stage ? `<div class="stage5"><img alt="Three people at a meeting table" src="data/${esc(lesson.date)}/${esc(p.stage.image)}">${p.stage.people.map((x) => `<div class="tag" data-sp="${esc(x.speaker)}" style="left:${x.x * 100}%;top:${x.y * 100}%"><i class="dot"></i><b>${esc(x.speaker)}</b><span class="bars"><i></i><i></i><i></i></span></div>`).join('')}</div>${aiCredit()}` : '');
 // 단어마다 버튼처럼 누를 수 있는 대본
 const transcript = (turns, speakers) => turns.map((t, ti) => {
   const k = Math.max(0, speakers.findIndex((s) => s.name === t.speaker));
