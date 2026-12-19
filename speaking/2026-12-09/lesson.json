@@ -1,0 +1,5660 @@
+{
+ "date": "2026-12-09",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Giving Advice",
+   "title": "Advising a Friend on Joining a Community Choir",
+   "topic": "Leisure",
+   "prep": 30,
+   "speak": 90,
+   "prompt": "Your friend Sarah is hesitant about joining the local Maplewood Community Choir because she has not sung in public since high school and worries she lacks the necessary confidence. Give Sarah some advice on how to overcome her hesitation and prepare for the audition.",
+   "samples": {
+    "weak": "Hi Sarah, I hear you are thinking about the Maplewood Community Choir. I think you should just go for it. You sing very well in the shower and at karaoke. Do not worry about high school. Just practice a simple song like Happy Birthday or something easy. When you go to the audition, take a deep breath and smile. The people there are very nice and they will not judge you too hard. Let me know if you want to practice together this weekend.",
+    "normal": "Hey Sarah, I was so glad to hear you are considering joining the Maplewood Community Choir. I totally understand why you are nervous since it has been a while, but you really have a wonderful voice. First, I recommend choosing a comfortable audition piece that showcases your range without being overly complex. Second, try practicing in front of a mirror or a small group of friends to build up your stage presence. Don't let self-doubt hold you back from something you enjoy.",
+    "top": "Hi Sarah, I am thrilled you are contemplating joining the Maplewood Community Choir. It is completely natural to feel apprehensive after a long hiatus, but your musical talent deserves to be shared. To ease your nerves, I strongly suggest starting with vocal warm-ups daily and selecting a familiar, soulful piece for your audition that highlights your vocal tone. Furthermore, consider attending one of their open rehearsals beforehand to acclimate yourself to the acoustics and the friendly atmosphere. Embrace this opportunity for personal growth and step out of your comfort zone with confidence."
+   },
+   "keywords": [
+    {
+     "phrase": "contemplating",
+     "meaningKo": "고심하는, 고려하는"
+    },
+    {
+     "phrase": "apprehensive",
+     "meaningKo": "염려되는, 불안한"
+    },
+    {
+     "phrase": "hiatus",
+     "meaningKo": "(활동의) 중단, 공백기"
+    },
+    {
+     "phrase": "showcases",
+     "meaningKo": "돋보이게 하다, 보여주다"
+    },
+    {
+     "phrase": "acclimate",
+     "meaningKo": "적응하다"
+    },
+    {
+     "phrase": "acoustics",
+     "meaningKo": "음향 시설, 음향 효과"
+    },
+    {
+     "phrase": "comfort zone",
+     "meaningKo": "안정권, 익숙한 영역"
+    }
+   ],
+   "tipsKo": [
+    "친구의 걱정에 공감하는 따뜻한 인사말로 시작하세요.",
+    "구체적이고 실천 가능한 조언을 두세 가지 제시하세요.",
+    "친구의 성공을 응원하는 긍정적인 마무리로 답변을 끝내세요."
+   ],
+   "glossary": {
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "friend": [
+     "친구"
+    ],
+    "sarah": [
+     "사람 이름 (사라)"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "hesitant": [
+     "망설이는",
+     "주저하는"
+    ],
+    "about": [
+     "~에 대해",
+     "약"
+    ],
+    "joining": [
+     "가입하는",
+     "참여하는"
+    ],
+    "the": [
+     "그"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "maplewood": [
+     "지명 이름 (메이플우드)"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "choir": [
+     "합창단"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "she": [
+     "그녀는"
+    ],
+    "has": [
+     "가지다",
+     "~해 왔다"
+    ],
+    "not": [
+     "~가 아닌",
+     "아니다"
+    ],
+    "sung": [
+     "노래한"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "public": [
+     "대중 앞에서",
+     "공공의"
+    ],
+    "since": [
+     "~ 이후로"
+    ],
+    "high": [
+     "고등학교의",
+     "높은"
+    ],
+    "school": [
+     "학교"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "worries": [
+     "걱정한다"
+    ],
+    "lacks": [
+     "부족하다"
+    ],
+    "necessary": [
+     "필요한"
+    ],
+    "confidence": [
+     "자신감"
+    ],
+    "give": [
+     "주다",
+     "제시하다"
+    ],
+    "some": [
+     "약간의",
+     "몇몇의"
+    ],
+    "advice": [
+     "조언"
+    ],
+    "on": [
+     "~에 대한",
+     "~위에"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "to": [
+     "~하는 것",
+     "~에게"
+    ],
+    "overcome": [
+     "극복하다"
+    ],
+    "her": [
+     "그녀의",
+     "그녀를"
+    ],
+    "hesitation": [
+     "망설임",
+     "주저함"
+    ],
+    "prepare": [
+     "준비하다"
+    ],
+    "for": [
+     "~을 위해"
+    ],
+    "audition": [
+     "오디션"
+    ],
+    "hi": [
+     "안녕"
+    ],
+    "i": [
+     "나는"
+    ],
+    "hear": [
+     "듣다"
+    ],
+    "you": [
+     "너는",
+     "당신은"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "thinking": [
+     "생각하는"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "just": [
+     "그냥",
+     "단지"
+    ],
+    "go": [
+     "가다",
+     "도전하다"
+    ],
+    "it": [
+     " 그것"
+    ],
+    "sing": [
+     "노래하다"
+    ],
+    "very": [
+     "매우"
+    ],
+    "well": [
+     "잘"
+    ],
+    "shower": [
+     "샤워실",
+     "샤워"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "karaoke": [
+     "노래방"
+    ],
+    "do": [
+     "하다",
+     "하지 마라"
+    ],
+    "worry": [
+     "걱정하다"
+    ],
+    "practice": [
+     "연습하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "simple": [
+     "간단한",
+     "단순한"
+    ],
+    "song": [
+     "노래"
+    ],
+    "like": [
+     "~처럼",
+     "좋아하다"
+    ],
+    "happy": [
+     "행복한"
+    ],
+    "birthday": [
+     "생일"
+    ],
+    "or": [
+     "또는",
+     " 혹은"
+    ],
+    "something": [
+     "무언가"
+    ],
+    "easy": [
+     "쉬운"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "take": [
+     "쉬다",
+     "가지다"
+    ],
+    "deep": [
+     "깊은"
+    ],
+    "breath": [
+     "숨",
+     "호흡"
+    ],
+    "smile": [
+     "미소 짓다",
+     "웃다"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "there": [
+     "거기에",
+     "거기의"
+    ],
+    "nice": [
+     "친절한",
+     "좋은"
+    ],
+    "they": [
+     "그들은"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "judge": [
+     "판단하다",
+     "평가하다"
+    ],
+    "too": [
+     "너무"
+    ],
+    "hard": [
+     "심하게",
+     "어려운",
+     "열심히"
+    ],
+    "let": [
+     "~하게 하다",
+     "알려주다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "know": [
+     "알다"
+    ],
+    "if": [
+     "만약 ~라면",
+     "~인지 아닌지"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "together": [
+     "함께"
+    ],
+    "this": [
+     "이번의",
+     "이"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "hey": [
+     "이봐",
+     "저기"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "so": [
+     "정말",
+     "매우"
+    ],
+    "glad": [
+     "기쁜",
+     "반가운"
+    ],
+    "considering": [
+     "고려하는"
+    ],
+    "totally": [
+     "전적으로",
+     "완전히"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "why": [
+     "왜"
+    ],
+    "nervous": [
+     "긴장한",
+     "불안한"
+    ],
+    "been": [
+     "~였다"
+    ],
+    "while": [
+     "동안",
+     "잠시"
+    ],
+    "but": [
+     "하지만",
+     "그러나"
+    ],
+    "really": [
+     "정말로"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "wonderful": [
+     "멋진",
+     "훌륭한"
+    ],
+    "voice": [
+     "목소리"
+    ],
+    "first": [
+     "첫째로",
+     "처음의"
+    ],
+    "recommend": [
+     "추천하다"
+    ],
+    "choosing": [
+     "선택하는"
+    ],
+    "comfortable": [
+     "편안한"
+    ],
+    "piece": [
+     "곡",
+     "조각"
+    ],
+    "that": [
+     "~하는",
+     "저것"
+    ],
+    "showcases": [
+     "보여주다",
+     "드러내다"
+    ],
+    "range": [
+     "음역대",
+     "범위"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "being": [
+     "~인 상태인"
+    ],
+    "overly": [
+     " 지나치게",
+     "과도하게"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "second": [
+     "둘째로",
+     "두 번째의"
+    ],
+    "try": [
+     "시도해 보다"
+    ],
+    "practicing": [
+     "연습하기"
+    ],
+    "front": [
+     "앞"
+    ],
+    "of": [
+     "~의"
+    ],
+    "mirror": [
+     "거울"
+    ],
+    "small": [
+     "작은"
+    ],
+    "group": [
+     "그룹",
+     "모임"
+    ],
+    "friends": [
+     "친구들"
+    ],
+    "build": [
+     "쌓다",
+     "기르다"
+    ],
+    "up": [
+     "높이다",
+     "키우다"
+    ],
+    "stage": [
+     "무대"
+    ],
+    "presence": [
+     "존재감",
+     "출석"
+    ],
+    "don't": [
+     "~하지 마라"
+    ],
+    "self-doubt": [
+     "자기 의심"
+    ],
+    "hold": [
+     "잡다",
+     "억제하다"
+    ],
+    "back": [
+     "뒤로",
+     "말리다"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "enjoy": [
+     " 즐기다"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "thrilled": [
+     "매우 신나는",
+     "흥분한"
+    ],
+    "contemplating": [
+     "고심하는",
+     "생각해 보는"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "natural": [
+     "자연스러운"
+    ],
+    "feel": [
+     "느끼다"
+    ],
+    "apprehensive": [
+     "불안한",
+     "걱정하는"
+    ],
+    "after": [
+     "~후에"
+    ],
+    "long": [
+     "오랜",
+     "긴"
+    ],
+    "hiatus": [
+     "중단",
+     "공백기"
+    ],
+    "musical": [
+     "음악의",
+     "뮤지컬"
+    ],
+    "talent": [
+     "재능"
+    ],
+    "deserves": [
+     "~할 만하다",
+     "가치가 있다"
+    ],
+    "be": [
+     "~이다",
+     "되다"
+    ],
+    "shared": [
+     "공유되는",
+     "함께하는"
+    ],
+    "ease": [
+     "진정시키다",
+     "완화하다"
+    ],
+    "nerves": [
+     "긴장",
+     "불안",
+     "초조"
+    ],
+    "strongly": [
+     "강하게",
+     "간곡히"
+    ],
+    "suggest": [
+     "제안하다",
+     "추천하다"
+    ],
+    "starting": [
+     "시작하기",
+     "출발"
+    ],
+    "with": [
+     "~와 함께",
+     "~로"
+    ],
+    "vocal": [
+     "성대의",
+     "목소리의"
+    ],
+    "warm-ups": [
+     "준비 운동",
+     "발성 연습"
+    ],
+    "daily": [
+     "매일",
+     "나날의"
+    ],
+    "selecting": [
+     "선택하기",
+     "고르기"
+    ],
+    "familiar": [
+     "친숙한",
+     "익숙한"
+    ],
+    "soulful": [
+     "감정이 실린",
+     "소울이 담긴"
+    ],
+    "highlights": [
+     "돋보이게 하다",
+     "강조하다"
+    ],
+    "tone": [
+     "음색",
+     "어조"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "consider": [
+     "고려하다",
+     "생각해 보다"
+    ],
+    "attending": [
+     "참석하기",
+     "다니기"
+    ],
+    "one": [
+     "하나",
+     "어떤 것"
+    ],
+    "their": [
+     "그들의",
+     "그것들의"
+    ],
+    "open": [
+     "공개된",
+     "열린"
+    ],
+    "rehearsals": [
+     "연습",
+     "리허설"
+    ],
+    "beforehand": [
+     "사전에",
+     "미리"
+    ],
+    "acclimate": [
+     "적응하다"
+    ],
+    "yourself": [
+     "너 자신",
+     "스스로"
+    ],
+    "acoustics": [
+     "음향 시설",
+     "음향 효과"
+    ],
+    "friendly": [
+     "친근한",
+     "다정한"
+    ],
+    "atmosphere": [
+     "분위기",
+     "환경"
+    ],
+    "embrace": [
+     " 받아들이다",
+     "포옹하다"
+    ],
+    "opportunity": [
+     "기회"
+    ],
+    "personal": [
+     "개인적인",
+     "자신의"
+    ],
+    "growth": [
+     "성장",
+     "발전"
+    ],
+    "step": [
+     "발걸음을 내딛다",
+     "걸음"
+    ],
+    "out": [
+     "밖으로"
+    ],
+    "comfort": [
+     "안락함",
+     "편안함"
+    ],
+    "zone": [
+     "구역",
+     "영역"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Talking about a Personal Experience",
+   "title": "A Memorable Visit to an Open-Air Farmers Market",
+   "topic": "Shopping & Services",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "Talk about a memorable visit to a local open-air farmers market. Perhaps you discovered an unusual local craft, tried a unique food sample, or had an unexpected interaction with a vendor. What happened during this visit, and how did you feel about the entire experience?",
+   "samples": {
+    "weak": "Last weekend, I went to the Maplewood Farmers Market with my friend. It was very sunny and crowded. I bought some fresh strawberries and apple pie. While walking, I met my old teacher. We talked for ten minutes. I felt very happy because I did not expect to see her. The market was nice and lively.",
+    "normal": "Last Saturday morning, I decided to visit the downtown farmers market to buy some fresh produce. As I was browsing through the vegetable stalls, I struck up a conversation with a local honey vendor who let me taste three different varieties of artisanal honey. Afterward, I stumbled upon a talented street musician playing acoustic guitar. I felt quite relaxed and thoroughly enjoyed immersing myself in the vibrant atmosphere.",
+    "top": "Last Sunday, I wandered into the historic Harborfront Farmers Market on a whim and had a surprisingly enchanting experience. While sampling some artisanal goat cheese at a rustic dairy stall, the charismatic vendor shared the fascinating multi-generational history behind their family-run farm. Shortly after, a sudden summer downpour forced everyone to crowd under a large canvas awning, which unexpectedly sparked a lively, heartwarming chat among complete strangers sharing shelter. I felt an overwhelming sense of warmth and genuine community connection that completely revitalized my appreciation for local artisans."
+   },
+   "keywords": [
+    {
+     "phrase": "wandered into",
+     "meaningKo": "우연히 들어가다"
+    },
+    {
+     "phrase": "on a whim",
+     "meaningKo": "즉흥적으로"
+    },
+    {
+     "phrase": "multi-generational",
+     "meaningKo": "여러 세대에 걸친"
+    },
+    {
+     "phrase": "downpour",
+     "meaningKo": "폭우"
+    },
+    {
+     "phrase": "unexpectedly",
+     "meaningKo": "뜻밖에도"
+    },
+    {
+     "phrase": "overwhelming sense",
+     "meaningKo": "압도적인 감정"
+    },
+    {
+     "phrase": "revitalized",
+     "meaningKo": "활력을 되찾게 하다"
+    }
+   ],
+   "tipsKo": [
+    "도입부에서 언제, 어디서 그 시장을 방문하게 되었는지 구체적인 상황을 설정하세요.",
+    "시장에서 겪었던 구체적인 사건이나 인상적인 상호작용을 생생한 묘사와 함께 서술하세요.",
+    "마무리에서는 당시 느꼈던 감정과 그 경험이 본인에게 준 의미를 강조하며 끝맺으세요."
+   ],
+   "glossary": {
+    "talk": [
+     "이야기하다",
+     "말하다"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "memorable": [
+     "기억할 만한",
+     "추억이 되는"
+    ],
+    "visit": [
+     "방문",
+     "찾아가기"
+    ],
+    "to": [
+     "~로",
+     "~에"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "open-air": [
+     "야외의"
+    ],
+    "farmers": [
+     "농부들의"
+    ],
+    "market": [
+     "시장",
+     "장터"
+    ],
+    "perhaps": [
+     "어쩌면",
+     "아마도"
+    ],
+    "you": [
+     "당신은",
+     "너는"
+    ],
+    "discovered": [
+     "발견했다",
+     "찾아냈다"
+    ],
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "unusual": [
+     "색다른",
+     "흔치 않은"
+    ],
+    "craft": [
+     "공예품",
+     "공예"
+    ],
+    "tried": [
+     "먹어 보았다",
+     "시도했다"
+    ],
+    "unique": [
+     "독특한"
+    ],
+    "food": [
+     "음식"
+    ],
+    "sample": [
+     "시식",
+     "샘플"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "had": [
+     "가졌다",
+     "했다"
+    ],
+    "unexpected": [
+     "예기치 않은",
+     "뜻밖의"
+    ],
+    "interaction": [
+     "교류",
+     "상호작용"
+    ],
+    "with": [
+     "~와 함께",
+     "~와"
+    ],
+    "vendor": [
+     "상인",
+     "판매상"
+    ],
+    "what": [
+     "무엇",
+     "어떤 것"
+    ],
+    "happened": [
+     "일어났다",
+     "발생했다"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "did": [
+     "~했다 (과거형 조동사)"
+    ],
+    "feel": [
+     "느끼다"
+    ],
+    "the": [
+     "그"
+    ],
+    "entire": [
+     "전체의",
+     "모든"
+    ],
+    "experience": [
+     "경험"
+    ],
+    "last": [
+     "지난",
+     "마지막의"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "i": [
+     "나는"
+    ],
+    "went": [
+     "갔다"
+    ],
+    "maplewood": [
+     "메이플우드 (지명/이름)"
+    ],
+    "my": [
+     "나의"
+    ],
+    "friend": [
+     "친구"
+    ],
+    "it": [
+     "그것"
+    ],
+    "was": [
+     "~이었다"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "sunny": [
+     "화창한",
+     "햇볕이 쨍쨍한"
+    ],
+    "crowded": [
+     "사람이 붐비는",
+     "복잡한"
+    ],
+    "bought": [
+     "샀다"
+    ],
+    "some": [
+     "약간의",
+     "조금의"
+    ],
+    "fresh": [
+     "신선한"
+    ],
+    "strawberries": [
+     "딸기들"
+    ],
+    "apple": [
+     "사과"
+    ],
+    "pie": [
+     "파이"
+    ],
+    "while": [
+     "~하는 동안에"
+    ],
+    "walking": [
+     "걷는 중인",
+     "걷기"
+    ],
+    "met": [
+     "만났다"
+    ],
+    "old": [
+     "예전의",
+     "나이 든"
+    ],
+    "teacher": [
+     "선생님"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "talked": [
+     "이야기했다"
+    ],
+    "for": [
+     "~동안",
+     "~를 위해"
+    ],
+    "ten": [
+     "열의",
+     "10의"
+    ],
+    "minutes": [
+     "분들"
+    ],
+    "felt": [
+     "느꼈다"
+    ],
+    "happy": [
+     "행복한",
+     "기쁜"
+    ],
+    "because": [
+     "~때문에"
+    ],
+    "not": [
+     "~않다"
+    ],
+    "expect": [
+     "예상하다",
+     "기대하다"
+    ],
+    "see": [
+     "보다",
+     "만나다"
+    ],
+    "her": [
+     "그녀를",
+     "그녀의"
+    ],
+    "nice": [
+     "좋은",
+     "멋진"
+    ],
+    "lively": [
+     "활기찬",
+     "생기 넘치는"
+    ],
+    "saturday": [
+     "토요일"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "decided": [
+     "결정했다"
+    ],
+    "downtown": [
+     "시내의",
+     "도심의"
+    ],
+    "buy": [
+     "사다",
+     "구입하다"
+    ],
+    "produce": [
+     "농산물"
+    ],
+    "as": [
+     "~할 때",
+     "~로서"
+    ],
+    "browsing": [
+     "둘러보는 중인"
+    ],
+    "through": [
+     "~를 통하여",
+     "사이로"
+    ],
+    "vegetable": [
+     "채소",
+     "야채"
+    ],
+    "stalls": [
+     "가대",
+     "매대"
+    ],
+    "struck": [
+     "치다",
+     "시작하다"
+    ],
+    "up": [
+     "위로",
+     "관계 등을 트다"
+    ],
+    "conversation": [
+     "대화"
+    ],
+    "honey": [
+     "꿀"
+    ],
+    "who": [
+     "~하는 사람",
+     "누가"
+    ],
+    "let": [
+     "~하게 해 주다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "taste": [
+     "맛보다"
+    ],
+    "three": [
+     "셋의",
+     "3개의"
+    ],
+    "different": [
+     "다른",
+     "다양한"
+    ],
+    "varieties": [
+     "종류들",
+     "품종들"
+    ],
+    "of": [
+     "~의"
+    ],
+    "artisanal": [
+     "수제작의",
+     "장인의"
+    ],
+    "afterward": [
+     "그 후에",
+     "나중에"
+    ],
+    "stumbled": [
+     "우연히 발견하다",
+     "비틀거리다"
+    ],
+    "upon": [
+     "~위에",
+     "~을 우연히 만나다"
+    ],
+    "talented": [
+     "재능 있는"
+    ],
+    "street": [
+     "거리의",
+     "길"
+    ],
+    "musician": [
+     "음악가"
+    ],
+    "playing": [
+     "연주하는"
+    ],
+    "acoustic": [
+     "통기타의",
+     "어쿠스틱의"
+    ],
+    "guitar": [
+     "기타"
+    ],
+    "quite": [
+     "꽤",
+     ", 상당히"
+    ],
+    "relaxed": [
+     "마음이 편안한",
+     "느긋한"
+    ],
+    "thoroughly": [
+     "철저히",
+     "완전히"
+    ],
+    "enjoyed": [
+     "즐겼다"
+    ],
+    "immersing": [
+     "몰두하는",
+     "빠져드는"
+    ],
+    "myself": [
+     "나 자신을"
+    ],
+    "in": [
+     "~안에",
+     "~에"
+    ],
+    "vibrant": [
+     "활기찬",
+     "생동감 넘치는"
+    ],
+    "atmosphere": [
+     "분위기"
+    ],
+    "sunday": [
+     "일요일"
+    ],
+    "wandered": [
+     "정처 없이 돌아다녔다",
+     "거닐었다"
+    ],
+    "into": [
+     "~ 안으로"
+    ],
+    "historic": [
+     "역사적인"
+    ],
+    "harborfront": [
+     "항구 주변의 (지명/이름)"
+    ],
+    "on": [
+     "~에",
+     "~위에"
+    ],
+    "whim": [
+     "변덕",
+     "충동"
+    ],
+    "surprisingly": [
+     "놀랍게도"
+    ],
+    "enchanting": [
+     "매혹적인",
+     "황홀한"
+    ],
+    "sampling": [
+     "맛보는 것",
+     "시식하는"
+    ],
+    "goat": [
+     "염소"
+    ],
+    "cheese": [
+     "치즈"
+    ],
+    "rustic": [
+     "소박한",
+     "시골풍의"
+    ],
+    "dairy": [
+     "유제품의",
+     "낙농장의"
+    ],
+    "stall": [
+     "가대",
+     "매대"
+    ],
+    "charismatic": [
+     "카리스마 있는",
+     "매력적인"
+    ],
+    "shared": [
+     "공유했다",
+     "나누었다"
+    ],
+    "fascinating": [
+     "매혹적인",
+     "fascinating한"
+    ],
+    "multi-generational": [
+     "대대로 내려오는",
+     "여러 세대에 걸친"
+    ],
+    "history": [
+     "역사"
+    ],
+    "behind": [
+     "~의 이면에",
+     "~뒤에"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "family-run": [
+     "가족이 운영하는"
+    ],
+    "farm": [
+     "농장"
+    ],
+    "shortly": [
+     "곧",
+     "잠시 후에"
+    ],
+    "after": [
+     "~ 후에"
+    ],
+    "sudden": [
+     "갑작스러운"
+    ],
+    "summer": [
+     "여름"
+    ],
+    "downpour": [
+     "폭우",
+     "소나기"
+    ],
+    "forced": [
+     "강요했다",
+     "어쩔 수 없이 ~하게 만들었다"
+    ],
+    "everyone": [
+     "모든 사람",
+     "모두"
+    ],
+    "crowd": [
+     "몰려들다",
+     "군중"
+    ],
+    "under": [
+     "~ 아래에"
+    ],
+    "large": [
+     "큰",
+     "커다란"
+    ],
+    "canvas": [
+     "방수포",
+     "천"
+    ],
+    "awning": [
+     "차양",
+     "차광막"
+    ],
+    "which": [
+     "그리고 그것은",
+     "어떤"
+    ],
+    "unexpectedly": [
+     "뜻밖에",
+     "갑자기"
+    ],
+    "sparked": [
+     "불러일으켰다",
+     "촉발했다"
+    ],
+    "heartwarming": [
+     "마음이 따뜻해지는",
+     "훈훈한"
+    ],
+    "chat": [
+     "담소",
+     "이야기"
+    ],
+    "among": [
+     "~ 사이에서"
+    ],
+    "complete": [
+     "완전한",
+     "전혀 모르는"
+    ],
+    "strangers": [
+     "모르는 사람들",
+     "문외한"
+    ],
+    "sharing": [
+     "함께 쓰는",
+     "공유하는"
+    ],
+    "shelter": [
+     "피난처",
+     "비바람을 피하는 곳"
+    ],
+    "overwhelming": [
+     "압도적인",
+     "너무도 강렬한"
+    ],
+    "sense": [
+     "느낌",
+     "감각"
+    ],
+    "warmth": [
+     "온기",
+     "따뜻함"
+    ],
+    "genuine": [
+     "진정한",
+     "진짜의"
+    ],
+    "community": [
+     "공동체",
+     "지역 사회"
+    ],
+    "connection": [
+     "유대감",
+     "연결"
+    ],
+    "that": [
+     "~라는",
+     "저것"
+    ],
+    "completely": [
+     "완전히",
+     "전적으로"
+    ],
+    "revitalized": [
+     "되살려 주었다",
+     "활력을 불어넣었다"
+    ],
+    "appreciation": [
+     "가치 인식",
+     "감사",
+     "감상"
+    ],
+    "artisans": [
+     "장인들",
+     "수공예가들"
+    ],
+    "at": [
+     "~에",
+     "~에서"
+    ]
+   }
+  },
+  {
+   "part": 3,
+   "name": "Describing a Scene",
+   "title": "A Chaotic Morning at the Maple Leaf Cafe",
+   "topic": "Shopping & Services",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "Describe the scene in the image in detail. Imagine you are describing it to someone over the phone who cannot see the picture.",
+   "samples": {
+    "weak": "I can see a cafe. There is a man working behind the counter. He is pouring milk in a cup, but he is looking at his phone and the milk is going everywhere. In the middle, a woman is walking with coffee cups and she is also looking at her phone. In the back, an old man is standing on a chair to get a teapot. Also, a girl is working on a laptop with a coffee cup near the edge.",
+    "normal": "This is a lively scene inside what looks like a busy cafe called the Maple Leaf Cafe. On the left side behind the counter, a barista is pouring steamed milk into a mug, but because he is distracted by his smartphone, the milk is overflowing onto the countertop. In the middle of the room, a customer wearing a yellow jacket is walking toward the exit while balancing three takeaway cups, and she is also texting. In the background on the right, an elderly man is standing precariously on a rolling swivel chair to reach a teapot on a high shelf. Finally, on the far left, a young woman is seated at a table, working on her laptop right next to an unsecured coffee cup on the edge.",
+    "top": "This illustration captures a chaotic morning inside a warmly lit Canadian cafe. Dominating the foreground on the left, a barista is engrossed in his smartphone while pouring steamed milk, inevitably resulting in a messy overflow cascading down the counter. Right through the center, a customer sporting a bright yellow puffer jacket strides purposefully toward the exit, dangerously balancing a towering stack of takeaway beverages while simultaneously reading her mobile screen. Further back on the right, an elderly gentleman wearing tweed has climbed onto a rolling swivel chair to retrieve a heavy teapot from an elevated shelf, creating a significant fall hazard. Meanwhile, in the background corner, a student is typing intensely on her laptop, oblivious to the fact that her open coffee mug is resting perilously close to the edge of the table."
+   },
+   "keywords": [
+    {
+     "phrase": "engrossed in his smartphone",
+     "meaningKo": "스마트폰에 몰두한"
+    },
+    {
+     "phrase": "inevitably resulting in",
+     "meaningKo": "필연적으로 ~를 야기하는"
+    },
+    {
+     "phrase": "cascading down",
+     "meaningKo": "아래로 흘러내리는"
+    },
+    {
+     "phrase": "dangerously balancing",
+     "meaningKo": "위험하게 균형을 잡는"
+    },
+    {
+     "phrase": "precariously",
+     "meaningKo": "위태롭게"
+    },
+    {
+     "phrase": "elevated shelf",
+     "meaningKo": "높은 선반"
+    },
+    {
+     "phrase": "perilously close",
+     "meaningKo": "위험할 정도로 가까운"
+    }
+   ],
+   "tipsKo": [
+    "전체적인 장소와 분위기를 먼저 한 문장으로 요약하세요.",
+    "왼쪽에서 오른쪽, 혹은 전경에서 후경 순으로 공간을 체계적으로 이동하며 설명하세요.",
+    "각 인물의 위치, 외모, 현재 행동을 구체적인 묘사 어휘를 사용하여 상세히 전달하세요."
+   ],
+   "sceneDescription": "A bustling interior of the 'Maple Leaf Cafe' with warm wooden decor and large glass windows. In the foreground on the left, a barista in a green apron named Liam is eagerly pouring steamed milk into a ceramic mug while looking completely distracted by a smartphone propped up against the espresso machine, causing the milk pitcher to overflow onto the counter. In the center foreground, a customer named Sarah wearing a bright yellow puffer jacket is walking briskly toward the exit while balancing a towering stack of three takeaway cups and a pastry bag, her eyes glued to her text messages. In the background on the right, an elderly man named Arthur wearing a tweed jacket is reaching for a heavy ceramic teapot on a high wooden shelf while standing precariously on a rolling swivel chair instead of a step stool. In the background on the left, a young woman named Chloe is seated at a corner table typing furiously on her laptop next to an open cup of dark coffee positioned right on the edge of the table.",
+   "image": "task34.jpg",
+   "glossary": {
+    "describe": [
+     "묘사하다",
+     "설명하다"
+    ],
+    "the": [
+     "그"
+    ],
+    "scene": [
+     "장면",
+     "풍경"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "image": [
+     "이미지",
+     "그림"
+    ],
+    "detail": [
+     "상세히",
+     "세부사항"
+    ],
+    "imagine": [
+     "상상하다"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "describing": [
+     "묘사하는"
+    ],
+    "it": [
+     "그것"
+    ],
+    "to": [
+     "~에게",
+     "~로"
+    ],
+    "someone": [
+     "누군가"
+    ],
+    "over": [
+     "~를 통해",
+     "~너머의"
+    ],
+    "phone": [
+     "전화"
+    ],
+    "who": [
+     "~하는 사람"
+    ],
+    "cannot": [
+     "할 수 없다"
+    ],
+    "see": [
+     "보다"
+    ],
+    "picture": [
+     "사진",
+     "그림"
+    ],
+    "i": [
+     "나는"
+    ],
+    "can": [
+     "할 수 있다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "cafe": [
+     "카페"
+    ],
+    "there": [
+     "거기에"
+    ],
+    "is": [
+     "~가 있다"
+    ],
+    "man": [
+     "남성",
+     "사람"
+    ],
+    "working": [
+     "일하는"
+    ],
+    "behind": [
+     "~의 뒤에"
+    ],
+    "counter": [
+     "카운터",
+     "계산대"
+    ],
+    "he": [
+     "그는"
+    ],
+    "pouring": [
+     "붓는"
+    ],
+    "milk": [
+     "우유"
+    ],
+    "cup": [
+     "컵"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "looking": [
+     "보는"
+    ],
+    "at": [
+     "~을 향해",
+     "~에"
+    ],
+    "his": [
+     "그의"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "going": [
+     "흐르는",
+     "가는"
+    ],
+    "everywhere": [
+     "사방으로",
+     "어디에나"
+    ],
+    "middle": [
+     "중앙",
+     "가운데"
+    ],
+    "woman": [
+     "여성"
+    ],
+    "walking": [
+     "걷는"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가지고"
+    ],
+    "coffee": [
+     "커피"
+    ],
+    "cups": [
+     "컵들"
+    ],
+    "she": [
+     "그녀는"
+    ],
+    "also": [
+     "또한"
+    ],
+    "her": [
+     "그녀의"
+    ],
+    "back": [
+     "뒤쪽",
+     "등"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "old": [
+     "나이가 많은",
+     "노인의"
+    ],
+    "standing": [
+     "서 있는"
+    ],
+    "on": [
+     "~위에"
+    ],
+    "chair": [
+     "의자"
+    ],
+    "get": [
+     "가져오다",
+     "얻다"
+    ],
+    "teapot": [
+     "차 주전자"
+    ],
+    "girl": [
+     "소녀",
+     "여성"
+    ],
+    "laptop": [
+     "노트북"
+    ],
+    "near": [
+     "~의 근처에"
+    ],
+    "edge": [
+     "가장자리",
+     "끝"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "lively": [
+     "활기찬"
+    ],
+    "inside": [
+     "안에",
+     "내부"
+    ],
+    "what": [
+     "~하는 것",
+     "무엇"
+    ],
+    "looks": [
+     "보인다",
+     "생겼다"
+    ],
+    "like": [
+     "~처럼"
+    ],
+    "busy": [
+     "바쁜"
+    ],
+    "called": [
+     "~라고 불리는"
+    ],
+    "maple": [
+     "단풍나무"
+    ],
+    "leaf": [
+     "잎"
+    ],
+    "left": [
+     "왼쪽의"
+    ],
+    "side": [
+     "쪽",
+     "면"
+    ],
+    "barista": [
+     "바리스타"
+    ],
+    "steamed": [
+     "스팀된",
+     "거품을 낸"
+    ],
+    "into": [
+     "~안으로"
+    ],
+    "mug": [
+     "머그잔"
+    ],
+    "because": [
+     "~때문에"
+    ],
+    "distracted": [
+     "정신이 산만한",
+     "한눈을 파는"
+    ],
+    "by": [
+     "~에 의해"
+    ],
+    "smartphone": [
+     "스마트폰"
+    ],
+    "overflowing": [
+     "넘쳐흐르는"
+    ],
+    "onto": [
+     "~위로"
+    ],
+    "countertop": [
+     "카운터 상판"
+    ],
+    "of": [
+     "~의"
+    ],
+    "room": [
+     "공간",
+     "방"
+    ],
+    "customer": [
+     "손님",
+     "고객"
+    ],
+    "wearing": [
+     "입고 있는",
+     "착용한"
+    ],
+    "yellow": [
+     "노란색의"
+    ],
+    "jacket": [
+     "재킷"
+    ],
+    "toward": [
+     "~을 향해"
+    ],
+    "exit": [
+     "출구"
+    ],
+    "while": [
+     "~하는 동안"
+    ],
+    "balancing": [
+     "균형을 잡는"
+    ],
+    "three": [
+     "셋",
+     "3개의"
+    ],
+    "takeaway": [
+     "포장용의"
+    ],
+    "texting": [
+     "문자 메시지를 보내는"
+    ],
+    "background": [
+     "배경"
+    ],
+    "right": [
+     "오른쪽의",
+     "바로"
+    ],
+    "elderly": [
+     "나이가 지드신",
+     "고령의"
+    ],
+    "precariously": [
+     "위태롭게"
+    ],
+    "rolling": [
+     "바퀴가 달린",
+     "구르는"
+    ],
+    "swivel": [
+     "회전하는"
+    ],
+    "reach": [
+     "손을 뻗다",
+     "닿다"
+    ],
+    "high": [
+     "높은"
+    ],
+    "shelf": [
+     "선반"
+    ],
+    "finally": [
+     "마지막으로",
+     "결국"
+    ],
+    "far": [
+     "먼",
+     "멀리"
+    ],
+    "young": [
+     "젊은"
+    ],
+    "seated": [
+     "앉아 있는"
+    ],
+    "table": [
+     "테이블",
+     "식탁"
+    ],
+    "next": [
+     "옆에"
+    ],
+    "unsecured": [
+     "고정되지 않은",
+     "불안정한"
+    ],
+    "illustration": [
+     "삽화",
+     "그림"
+    ],
+    "captures": [
+     "포착하다",
+     "담아내다"
+    ],
+    "chaotic": [
+     "혼란스러운"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "warmly": [
+     "따뜻하게"
+    ],
+    "lit": [
+     "불이 밝혀진"
+    ],
+    "canadian": [
+     "캐나다의"
+    ],
+    "dominating": [
+     "지배하는",
+     "두드러지는"
+    ],
+    "foreground": [
+     "전경",
+     "앞쪽"
+    ],
+    "engrossed": [
+     "몰두한"
+    ],
+    "inevitably": [
+     "필연적으로"
+    ],
+    "resulting": [
+     "결과적으로 생기는"
+    ],
+    "messy": [
+     "지저분한"
+    ],
+    "overflow": [
+     "넘침",
+     "범람"
+    ],
+    "cascading": [
+     "쏟아져 내리는"
+    ],
+    "down": [
+     "아래로"
+    ],
+    "through": [
+     "~를 통과하여",
+     "~를 관통하여"
+    ],
+    "center": [
+     "중심",
+     "중앙"
+    ],
+    "sporting": [
+     "착용한",
+     "뽐내는"
+    ],
+    "bright": [
+     "밝은"
+    ],
+    "puffer": [
+     "패딩",
+     "푸퍼"
+    ],
+    "strides": [
+     "성성히 걷다",
+     "성큼성큼 걷다"
+    ],
+    "purposefully": [
+     "목적을 가지고",
+     "의도적으로"
+    ],
+    "dangerously": [
+     "위험하게"
+    ],
+    "towering": [
+     "높이 솟은"
+    ],
+    "stack": [
+     "쌓인 더위",
+     "더미"
+    ],
+    "beverages": [
+     "음료들"
+    ],
+    "simultaneously": [
+     "동시에"
+    ],
+    "reading": [
+     "읽는"
+    ],
+    "mobile": [
+     "모바일의",
+     "휴대폰의"
+    ],
+    "screen": [
+     "화면"
+    ],
+    "further": [
+     "더 멀리",
+     "추가적인"
+    ],
+    "gentleman": [
+     "신사"
+    ],
+    "tweed": [
+     "트위드(직물)"
+    ],
+    "has": [
+     "가지다",
+     "~완료형 조동사"
+    ],
+    "climbed": [
+     "올라간"
+    ],
+    "retrieve": [
+     "가져오다",
+     "되찾다"
+    ],
+    "heavy": [
+     "무거운",
+     "심한"
+    ],
+    "from": [
+     "~로부터",
+     "~에서"
+    ],
+    "elevated": [
+     "높은",
+     "고가의"
+    ],
+    "creating": [
+     "만들어내는",
+     "생성하는"
+    ],
+    "significant": [
+     "상당한",
+     "중대한"
+    ],
+    "fall": [
+     "낙상",
+     "떨어짐"
+    ],
+    "hazard": [
+     "위험",
+     "위험 요소"
+    ],
+    "meanwhile": [
+     "그러는 동안에",
+     "한편"
+    ],
+    "corner": [
+     "구석",
+     "모퉁이"
+    ],
+    "student": [
+     "학생"
+    ],
+    "typing": [
+     "타이핑하는",
+     "글을 치는"
+    ],
+    "intensely": [
+     "열중하여",
+     "강렬하게"
+    ],
+    "oblivious": [
+     "의식하지 못하는",
+     "무관심한"
+    ],
+    "fact": [
+     "사실"
+    ],
+    "that": [
+     "~라는 것",
+     "그"
+    ],
+    "open": [
+     "뚜껑이 열린",
+     "열린"
+    ],
+    "resting": [
+     "놓여 있는",
+     "쉬고 있는"
+    ],
+    "perilously": [
+     "위태롭게"
+    ],
+    "close": [
+     "가까운",
+     "접근한"
+    ]
+   }
+  },
+  {
+   "part": 4,
+   "name": "Making Predictions",
+   "title": "Impending Mishaps at the Cafe",
+   "topic": "Shopping & Services",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "Based on the image, what do you think will most probably happen next? Explain your reasoning.",
+   "samples": {
+    "weak": "I think many bad things will happen next. First, the barista's milk will spill all over the counter because he is not looking. Second, the woman with the coffee cups will drop them because she is walking fast and looking at her phone. Also, the old man on the chair will fall down because chairs have wheels. Lastly, the girl's coffee will fall on her laptop.",
+    "normal": "Looking at the situation in the cafe, several accidents are bound to happen within seconds. The barista is completely distracted by his phone, so the milk pitcher will continue to overflow, making a huge mess on the counter. The woman walking with the stacked cups is likely to trip or lose her balance because she is staring at her text messages while carrying too much. In the background, the elderly gentleman standing on the rolling swivel chair will surely lose his footing since the chair is unstable. Finally, the student typing on her laptop will likely knock her coffee mug off the edge, ruining her computer.",
+    "top": "Given the perilous circumstances depicted in the scene, a series of unfortunate mishaps is about to unfold. Most immediately, the distracted barista will realize his mistake far too late as the overflowing milk soaks the counter and damages his equipment. Simultaneously, the customer navigating the room while fixated on her phone is destined to drop her precarious tower of coffee cups, spilling beverages across the floor. In the background, the elderly man attempting to reach the high shelf by standing on a rolling swivel chair will inevitably slip as the casters shift under his weight. Lastly, the student's agitated typing motions will cause her edge-dwelling mug to plunge onto the table or floor, soaking her electronic device."
+   },
+   "keywords": [
+    {
+     "phrase": "perilous circumstances",
+     "meaningKo": "위험한 상황들"
+    },
+    {
+     "phrase": "bound to happen",
+     "meaningKo": "반드시 일어날 법한"
+    },
+    {
+     "phrase": "completely distracted",
+     "meaningKo": "완전히 정신이 팔린"
+    },
+    {
+     "phrase": "destined to drop",
+     "meaningKo": "떨어뜨릴 운명인"
+    },
+    {
+     "phrase": "precarious tower",
+     "meaningKo": "위태로운 탑"
+    },
+    {
+     "phrase": "inevitably slip",
+     "meaningKo": "필연적으로 미끄러지다"
+    },
+    {
+     "phrase": "casters shift",
+     "meaningKo": "바퀴가 움직이다"
+    }
+   ],
+   "tipsKo": [
+    "그림 속 인물들의 위험한 행동이나 부주의한 태도를 근거로 예측을 시작하세요.",
+    "가까운 미래에 일어날 구체적인 사고 상황을 인물별로 논리적으로 전개하세요.",
+    "미래형 조동사(will, is bound to, is likely to)를 활용하여 설득력 있게 답변하세요."
+   ],
+   "sceneDescription": "A bustling interior of the 'Maple Leaf Cafe' with warm wooden decor and large glass windows. In the foreground on the left, a barista in a green apron named Liam is eagerly pouring steamed milk into a ceramic mug while looking completely distracted by a smartphone propped up against the espresso machine, causing the milk pitcher to overflow onto the counter. In the center foreground, a customer named Sarah wearing a bright yellow puffer jacket is walking briskly toward the exit while balancing a towering stack of three takeaway cups and a pastry bag, her eyes glued to her text messages. In the background on the right, an elderly man named Arthur wearing a tweed jacket is reaching for a heavy ceramic teapot on a high wooden shelf while standing precariously on a rolling swivel chair instead of a step stool. In the background on the left, a young woman named Chloe is seated at a corner table typing furiously on her laptop next to an open cup of dark coffee positioned right on the edge of the table.",
+   "image": "task34.jpg",
+   "glossary": {
+    "based": [
+     "기반한",
+     "근거하여"
+    ],
+    "on": [
+     "~에",
+     "위에"
+    ],
+    "the": [
+     "그"
+    ],
+    "image": [
+     "이미지",
+     "사진"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "do": [
+     "하다"
+    ],
+    "you": [
+     "당신"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "most": [
+     "가장"
+    ],
+    "probably": [
+     "아마도"
+    ],
+    "happen": [
+     "일어나다"
+    ],
+    "next": [
+     "다음의",
+     "다음에"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "reasoning": [
+     "추론",
+     "이유 설명"
+    ],
+    "i": [
+     "나"
+    ],
+    "many": [
+     "많은"
+    ],
+    "bad": [
+     "나쁜"
+    ],
+    "things": [
+     "일들",
+     "것들"
+    ],
+    "first": [
+     "첫째로",
+     "먼저"
+    ],
+    "barista's": [
+     "바리스타의"
+    ],
+    "milk": [
+     "우유"
+    ],
+    "spill": [
+     "쏟다",
+     "흘리다"
+    ],
+    "all": [
+     "모두"
+    ],
+    "over": [
+     "~전에",
+     "~위에"
+    ],
+    "counter": [
+     "카운터",
+     "매대"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "he": [
+     "그는"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "not": [
+     "~아니다"
+    ],
+    "looking": [
+     "보는 중인"
+    ],
+    "second": [
+     "둘째로",
+     "두 번째의"
+    ],
+    "woman": [
+     "여성"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가진"
+    ],
+    "coffee": [
+     "커피"
+    ],
+    "cups": [
+     "컵들"
+    ],
+    "drop": [
+     "떨어뜨리다"
+    ],
+    "them": [
+     "그것들을"
+    ],
+    "she": [
+     "그녀는"
+    ],
+    "walking": [
+     "걷는 중인"
+    ],
+    "fast": [
+     "빠르게"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "at": [
+     "~에"
+    ],
+    "her": [
+     "그녀의"
+    ],
+    "phone": [
+     "전화기",
+     "휴대폰"
+    ],
+    "also": [
+     "또한"
+    ],
+    "old": [
+     "나이가 많은",
+     "노인인"
+    ],
+    "man": [
+     "남성",
+     "사람"
+    ],
+    "chair": [
+     "의자"
+    ],
+    "fall": [
+     "떨어지다",
+     "넘어지다"
+    ],
+    "down": [
+     "아래로"
+    ],
+    "chairs": [
+     "의자들"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "wheels": [
+     "바퀴들"
+    ],
+    "lastly": [
+     "마지막으로"
+    ],
+    "girl's": [
+     "소녀의"
+    ],
+    "laptop": [
+     "노트북"
+    ],
+    "situation": [
+     "상황"
+    ],
+    "in": [
+     "~안에"
+    ],
+    "cafe": [
+     "카페"
+    ],
+    "several": [
+     "여러 개의"
+    ],
+    "accidents": [
+     "사고들"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "bound": [
+     "틀림없이 ~하는"
+    ],
+    "to": [
+     "~에게",
+     "~로"
+    ],
+    "within": [
+     "~이내에"
+    ],
+    "seconds": [
+     "초들",
+     "잠시"
+    ],
+    "barista": [
+     "바리스타"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "distracted": [
+     "산만해진",
+     "한눈을 파는"
+    ],
+    "by": [
+     "~에 의해"
+    ],
+    "his": [
+     "그의"
+    ],
+    "so": [
+     "그래서",
+     "매우"
+    ],
+    "pitcher": [
+     "피처",
+     "주전자"
+    ],
+    "continue": [
+     "계속하다"
+    ],
+    "overflow": [
+     "넘치다"
+    ],
+    "making": [
+     "만드는 중인"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "huge": [
+     "거대한"
+    ],
+    "mess": [
+     "엉망진창"
+    ],
+    "stacked": [
+     "쌓인"
+    ],
+    "likely": [
+     "~할 것 같은"
+    ],
+    "trip": [
+     "발을 헛디디다",
+     "걸려 넘어지다"
+    ],
+    "or": [
+     "또는"
+    ],
+    "lose": [
+     "잃다",
+     "잃어버리다"
+    ],
+    "balance": [
+     "균형"
+    ],
+    "staring": [
+     "응시하는 중인"
+    ],
+    "text": [
+     "문자"
+    ],
+    "messages": [
+     "메시지들"
+    ],
+    "while": [
+     "~하는 동안"
+    ],
+    "carrying": [
+     "나르는 중인"
+    ],
+    "too": [
+     "너무"
+    ],
+    "much": [
+     "많은"
+    ],
+    "background": [
+     "배경"
+    ],
+    "elderly": [
+     "나이가 드신",
+     "연세가 있으신"
+    ],
+    "gentleman": [
+     "신사"
+    ],
+    "standing": [
+     "서 있는 중인"
+    ],
+    "rolling": [
+     "구르는"
+    ],
+    "swivel": [
+     "회전하는"
+    ],
+    "surely": [
+     "확실히"
+    ],
+    "footing": [
+     "발 디딤새",
+     "발판"
+    ],
+    "since": [
+     "~이기 때문에"
+    ],
+    "unstable": [
+     "불안정한"
+    ],
+    "finally": [
+     "마침내"
+    ],
+    "student": [
+     "학생"
+    ],
+    "typing": [
+     "타이핑하는 중인"
+    ],
+    "knock": [
+     "쳐서 떨어뜨리다",
+     "부딪치다"
+    ],
+    "mug": [
+     "머그잔"
+    ],
+    "off": [
+     "떨어져"
+    ],
+    "edge": [
+     "가장자리"
+    ],
+    "ruining": [
+     "망치는 중인"
+    ],
+    "computer": [
+     "컴퓨터"
+    ],
+    "given": [
+     "~을 고려할 때"
+    ],
+    "perilous": [
+     "위험한"
+    ],
+    "circumstances": [
+     "상황들",
+     "환경"
+    ],
+    "depicted": [
+     "묘사된"
+    ],
+    "scene": [
+     "장면"
+    ],
+    "series": [
+     "연속"
+    ],
+    "of": [
+     "~의"
+    ],
+    "unfortunate": [
+     "불운한"
+    ],
+    "mishaps": [
+     "사소한 사고들",
+     "재난들"
+    ],
+    "about": [
+     "~에 대한",
+     "막 ~하려는"
+    ],
+    "unfold": [
+     "펼쳐지다"
+    ],
+    "immediately": [
+     "즉시"
+    ],
+    "realize": [
+     "깨닫다"
+    ],
+    "mistake": [
+     "실수"
+    ],
+    "far": [
+     "멀리",
+     "훨씬"
+    ],
+    "late": [
+     "늦은"
+    ],
+    "as": [
+     "~할 때",
+     "~로서"
+    ],
+    "overflowing": [
+     "넘쳐흐르는"
+    ],
+    "soaks": [
+     "적시다"
+    ],
+    "damages": [
+     "손상시키다",
+     "피해"
+    ],
+    "equipment": [
+     "장비"
+    ],
+    "simultaneously": [
+     "동시에"
+    ],
+    "customer": [
+     "고객"
+    ],
+    "navigating": [
+     "이동하는 중인",
+     "길을 찾는 중인"
+    ],
+    "room": [
+     "방",
+     "공간"
+    ],
+    "fixated": [
+     "집착하는",
+     "시선이 고정된"
+    ],
+    "destined": [
+     "~할 운명인"
+    ],
+    "precarious": [
+     "위태로운"
+    ],
+    "tower": [
+     "탑"
+    ],
+    "spilling": [
+     "쏟는 중인"
+    ],
+    "beverages": [
+     "음료들"
+    ],
+    "across": [
+     "가로질러",
+     "전체에"
+    ],
+    "floor": [
+     "바닥"
+    ],
+    "attempting": [
+     "시도하는 중인"
+    ],
+    "reach": [
+     "도달하다",
+     "손을 뻗다"
+    ],
+    "high": [
+     "높은"
+    ],
+    "shelf": [
+     "선반"
+    ],
+    "inevitably": [
+     "필연적으로",
+     "반드시"
+    ],
+    "slip": [
+     "미끄러지다",
+     "실수하다"
+    ],
+    "casters": [
+     "바퀴",
+     "캐스터"
+    ],
+    "shift": [
+     "움직이다",
+     "변화하다"
+    ],
+    "under": [
+     "~하에",
+     "~아래에"
+    ],
+    "weight": [
+     "무게",
+     "체중"
+    ],
+    "student's": [
+     "학생의"
+    ],
+    "agitated": [
+     "동요하는",
+     "불안해하는"
+    ],
+    "motions": [
+     "움직임",
+     "동작"
+    ],
+    "cause": [
+     "야기하다",
+     "원인"
+    ],
+    "edge-dwelling": [
+     "가자미에 걸쳐 있는"
+    ],
+    "plunge": [
+     "떨어지다",
+     "곤두박질치다"
+    ],
+    "onto": [
+     "~ 위에"
+    ],
+    "table": [
+     "식탁",
+     "테이블"
+    ],
+    "soaking": [
+     "적시는",
+     "흠뻑 젖는"
+    ],
+    "electronic": [
+     "전자의"
+    ],
+    "device": [
+     "기기",
+     "장치"
+    ]
+   }
+  },
+  {
+   "part": 5,
+   "name": "Comparing and Persuading",
+   "title": "Selecting a Family Pet Grooming Service",
+   "topic": "Home",
+   "prep": 60,
+   "speak": 60,
+   "choose": 60,
+   "prompt": "Your family wants to hire a professional mobile grooming service for your golden retriever, Barnaby. You are looking at two local services that come to your house. Option A is \"Paws & Claws Mobile Salon,\" which costs $85 per session and uses organic shampoos with a fully enclosed climate-controlled van. Option B is \"Rover's Express Grooming,\" which costs $75 per session, takes slightly less time, and includes free teeth brushing. Review the details of both options and decide which one you prefer. In the next part of the test, you will need to persuade your spouse that your choice is better than the alternative they want.",
+   "samples": {
+    "weak": "I think we should use Paws and Claws Mobile Salon for Barnaby. It cost eighty five dollars and they use organic shampoo. My spouse want Rover Express because it is cheaper, but I think organic shampoo is very good for dog skin. Also the van is climate controlled so Barnaby will be comfortable. Rover Express is seventy five dollars and include teeth brushing, but I prefer the organic products from Paws and Claws.",
+    "normal": "I strongly believe we should choose Paws & Claws Mobile Salon for Barnaby's grooming needs. Although it's slightly more expensive at eighty-five dollars per session, it offers superior care with certified organic shampoos and a fully climate-controlled van. My partner prefers Rover's Express Grooming because it's ten dollars cheaper and includes teeth brushing, but I think Barnaby's sensitive skin requires the gentle, premium products that Paws & Claws provides.",
+    "top": "When looking at our options for Barnaby, I am thoroughly convinced that Paws & Claws Mobile Salon is the superior choice. While it comes in at eighty-five dollars per session—ten dollars more than Rover's Express—the investment is completely justified by the use of hypoallergenic organic shampoos and a state-of-the-art climate-controlled environment. I know you are leaning toward Rover's Express because of the complimentary teeth brushing and lower price point, but we cannot compromise on Barnaby's comfort and skin health. The specialized care he will receive in a fully regulated mobile suite outweighs the minor savings, ensuring a stress-free grooming experience right in our driveway."
+   },
+   "keywords": [
+    {
+     "phrase": "thoroughly convinced",
+     "meaningKo": "완전히 확신하는"
+    },
+    {
+     "phrase": "superior choice",
+     "meaningKo": "더 우수한 선택"
+    },
+    {
+     "phrase": "completely justified",
+     "meaningKo": "완전히 정당화되는"
+    },
+    {
+     "phrase": "hypoallergenic",
+     "meaningKo": "저자극성의"
+    },
+    {
+     "phrase": "climate-controlled environment",
+     "meaningKo": "온도 조절이 되는 환경"
+    },
+    {
+     "phrase": "skin health",
+     "meaningKo": "피부 건강"
+    },
+    {
+     "phrase": "stress-free",
+     "meaningKo": "스트레스 없는"
+    }
+   ],
+   "tipsKo": [
+    "상대방이 선호하는 제3의 옵션(Rival)의 장점을 먼저 인정하면서 대화를 시작하세요.",
+    "자신이 선택한 옵션이 상대방의 옵션보다 비용 대비 가치나 품질 면에서 왜 더 우수한지 구체적인 이유를 제시하세요.",
+    "반려동물의 건강이나 안전 같은 감정적이면서도 설득력 있는 포인트를 강조하여 상대방의 우려를 잠재우세요."
+   ],
+   "options": [
+    {
+     "title": "Paws & Claws Mobile Salon",
+     "icon": "🚐",
+     "points": [
+      "Price: $85 per grooming session",
+      "Uses 100% organic, hypoallergenic shampoos",
+      "Fully enclosed climate-controlled van",
+      "Includes a complimentary nail trim and bandana"
+     ]
+    },
+    {
+     "title": "Rover's Express Grooming",
+     "icon": "🐕",
+     "points": [
+      "Price: $75 per grooming session",
+      "Faster turnaround time by 15 minutes",
+      "Includes free ultrasonic teeth brushing",
+      "Standard botanical shampoos used"
+     ]
+    }
+   ],
+   "rival": {
+    "title": "Bubble Pup Spa",
+    "icon": "🛁",
+    "points": [
+     "Price: $65 for a basic wash and dry",
+     "Located at a physical storefront downtown",
+     "Includes a free toy with every visit",
+     "Drop-off and pick-up required"
+    ]
+   },
+   "followUp": "Your spouse prefers Bubble Pup Spa because it is the cheapest option and includes a free toy. Persuade your spouse that Paws & Claws Mobile Salon is the better choice for Barnaby.",
+   "glossary": {
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "family": [
+     "가족"
+    ],
+    "wants": [
+     "원한다"
+    ],
+    "to": [
+     "~하기 위해",
+     "~하는 것"
+    ],
+    "hire": [
+     "고용하다",
+     "이용하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "professional": [
+     "전문적인"
+    ],
+    "mobile": [
+     "이동식의"
+    ],
+    "grooming": [
+     "털 손질",
+     "미용"
+    ],
+    "service": [
+     "서비스"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "golden": [
+     "골든"
+    ],
+    "retriever": [
+     "리트리버"
+    ],
+    "barnaby": [
+     "바나비 (이름)"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "looking": [
+     "보고 있는"
+    ],
+    "at": [
+     "~을 보다"
+    ],
+    "two": [
+     "두 개의"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "services": [
+     "서비스들"
+    ],
+    "that": [
+     "~하는"
+    ],
+    "come": [
+     "오다"
+    ],
+    "house": [
+     "집"
+    ],
+    "option": [
+     "선택 사항"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "paws": [
+     "발들"
+    ],
+    "claws": [
+     "발톱들"
+    ],
+    "salon": [
+     "살롱",
+     "미용실"
+    ],
+    "which": [
+     "~인"
+    ],
+    "costs": [
+     "비용이 들다"
+    ],
+    "per": [
+     "~당",
+     "~마다"
+    ],
+    "session": [
+     "회",
+     "시간"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "uses": [
+     "사용한다"
+    ],
+    "organic": [
+     "유기농의"
+    ],
+    "shampoos": [
+     "샴푸들"
+    ],
+    "with": [
+     "~를 가진",
+     "~와 함께"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "enclosed": [
+     "밀폐된"
+    ],
+    "climate-controlled": [
+     "냉난방이 완비된"
+    ],
+    "van": [
+     "밴 차량"
+    ],
+    "b": [
+     "B"
+    ],
+    "rover's": [
+     "로버의 (이름)"
+    ],
+    "express": [
+     "익스프레스",
+     "신속한"
+    ],
+    "takes": [
+     "걸리다",
+     "소요되다"
+    ],
+    "slightly": [
+     "약간"
+    ],
+    "less": [
+     "더 적은"
+    ],
+    "time": [
+     "시간"
+    ],
+    "includes": [
+     "포함한다"
+    ],
+    "free": [
+     "무료의"
+    ],
+    "teeth": [
+     "치아"
+    ],
+    "brushing": [
+     "양치질"
+    ],
+    "review": [
+     "검토하다"
+    ],
+    "the": [
+     "그"
+    ],
+    "details": [
+     "세부 사항들"
+    ],
+    "of": [
+     "~의"
+    ],
+    "both": [
+     "둘 다의"
+    ],
+    "options": [
+     "선택 사항들"
+    ],
+    "decide": [
+     "결정하다"
+    ],
+    "one": [
+     "하나"
+    ],
+    "prefer": [
+     "선호하다"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "part": [
+     "부분"
+    ],
+    "test": [
+     "시험"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "persuade": [
+     "설득하다"
+    ],
+    "spouse": [
+     "배우자"
+    ],
+    "choice": [
+     "선택"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "alternative": [
+     "대안"
+    ],
+    "they": [
+     "그들"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "prefers": [
+     "선호한다"
+    ],
+    "bubble": [
+     "버블"
+    ],
+    "pup": [
+     "강아지"
+    ],
+    "spa": [
+     "스파"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "it": [
+     "그것"
+    ],
+    "cheapest": [
+     "가장 저렴한"
+    ],
+    "toy": [
+     "장난감"
+    ],
+    "price": [
+     "가격"
+    ],
+    "hypoallergenic": [
+     "저알레르기성의"
+    ],
+    "complimentary": [
+     "무료의",
+     "서비스로 주는"
+    ],
+    "nail": [
+     "발톱"
+    ],
+    "trim": [
+     "다듬기"
+    ],
+    "bandana": [
+     "반다나",
+     "스카프"
+    ],
+    "faster": [
+     "더 빠른"
+    ],
+    "turnaround": [
+     "작업 소요 시간"
+    ],
+    "by": [
+     "~만큼",
+     "~에 의해"
+    ],
+    "minutes": [
+     "분들"
+    ],
+    "ultrasonic": [
+     "초음파의"
+    ],
+    "standard": [
+     "표준의"
+    ],
+    "botanical": [
+     "식물성의"
+    ],
+    "used": [
+     "사용되는"
+    ],
+    "basic": [
+     "기본적인"
+    ],
+    "wash": [
+     "목욕",
+     "세척"
+    ],
+    "dry": [
+     "말리기",
+     "건조"
+    ],
+    "located": [
+     "위치한"
+    ],
+    "physical": [
+     "오프라인의",
+     "실물의"
+    ],
+    "storefront": [
+     "매장"
+    ],
+    "downtown": [
+     "시내에"
+    ],
+    "every": [
+     "모든"
+    ],
+    "visit": [
+     "방문"
+    ],
+    "drop-off": [
+     "데려다 주기",
+     "맡기기"
+    ],
+    "pick-up": [
+     "데려오기",
+     "찾기"
+    ],
+    "required": [
+     "필요한",
+     "필수의"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "use": [
+     "사용하다"
+    ],
+    "cost": [
+     "비용이 들다"
+    ],
+    "eighty": [
+     "여든의",
+     "80의"
+    ],
+    "five": [
+     "다섯의",
+     "5의"
+    ],
+    "dollars": [
+     "달러들"
+    ],
+    "shampoo": [
+     "샴푸"
+    ],
+    "my": [
+     "나의"
+    ],
+    "rover": [
+     "로버 (이름)"
+    ],
+    "cheaper": [
+     "더 저렴한"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "very": [
+     "매우"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "dog": [
+     "개",
+     "강아지"
+    ],
+    "skin": [
+     "피부"
+    ],
+    "also": [
+     "또한"
+    ],
+    "climate": [
+     "기후"
+    ],
+    "controlled": [
+     "제어되는"
+    ],
+    "so": [
+     "그래서"
+    ],
+    "be": [
+     "~이다",
+     "~가 되다"
+    ],
+    "comfortable": [
+     "편안한"
+    ],
+    "seventy": [
+     "일흔의",
+     "70의"
+    ],
+    "include": [
+     "포함하다"
+    ],
+    "products": [
+     "제품들"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "strongly": [
+     "강하게",
+     "극히"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "choose": [
+     "선택하다"
+    ],
+    "barnaby's": [
+     "바나비의 (이름)"
+    ],
+    "needs": [
+     "필요, 요구"
+    ],
+    "although": [
+     "비록 ~이지만"
+    ],
+    "it's": [
+     "그것은 ~이다"
+    ],
+    "more": [
+     "더"
+    ],
+    "expensive": [
+     "비싼"
+    ],
+    "eighty-five": [
+     "85의"
+    ],
+    "offers": [
+     "제공한다"
+    ],
+    "superior": [
+     "우수한",
+     "더 뛰어난"
+    ],
+    "care": [
+     "돌봄",
+     "관리"
+    ],
+    "certified": [
+     "공인된",
+     "증명된"
+    ],
+    "partner": [
+     "배우자",
+     "파트너"
+    ],
+    "ten": [
+     "열",
+     "10"
+    ],
+    "sensitive": [
+     "민감한"
+    ],
+    "requires": [
+     "필요로 하다"
+    ],
+    "gentle": [
+     "부드러운",
+     "순한"
+    ],
+    "premium": [
+     "프리미엄의",
+     "고급의"
+    ],
+    "provides": [
+     "제공하다"
+    ],
+    "when": [
+     "~할 때",
+     "언제"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "thoroughly": [
+     "철저히",
+     "완전히"
+    ],
+    "convinced": [
+     "확신하는"
+    ],
+    "while": [
+     "~인 반면에",
+     "~동안"
+    ],
+    "comes": [
+     "오다",
+     "달하다"
+    ],
+    "session—ten": [
+     "세션-십",
+     "회-십"
+    ],
+    "express—the": [
+     "특급의-그"
+    ],
+    "investment": [
+     "투자"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "justified": [
+     "정당화되는",
+     "타당한"
+    ],
+    "state-of-the-art": [
+     "최첨단의"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "know": [
+     "알다"
+    ],
+    "leaning": [
+     "기울어지는",
+     "마음이 기네"
+    ],
+    "toward": [
+     "~쪽으로"
+    ],
+    "lower": [
+     "더 낮은",
+     "낮추다"
+    ],
+    "point": [
+     "점",
+     "시점"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "compromise": [
+     "타협하다",
+     "양보하다"
+    ],
+    "on": [
+     "~에 관하여",
+     "~위에"
+    ],
+    "comfort": [
+     "편안함"
+    ],
+    "health": [
+     "건강"
+    ],
+    "specialized": [
+     "전문적인",
+     "특화된"
+    ],
+    "he": [
+     "그",
+     "그는"
+    ],
+    "receive": [
+     "받다"
+    ],
+    "regulated": [
+     "조절되는",
+     "규제되는"
+    ],
+    "suite": [
+     "실",
+     "스위트룸"
+    ],
+    "outweighs": [
+     "더 크다",
+     "능가하다"
+    ],
+    "minor": [
+     "사소한",
+     "작은"
+    ],
+    "savings": [
+     "절약",
+     "저축"
+    ],
+    "ensuring": [
+     "보장하는",
+     "확실히 하는"
+    ],
+    "stress-free": [
+     "스트레스 없는"
+    ],
+    "experience": [
+     "경험"
+    ],
+    "right": [
+     "바로",
+     "오른쪽의"
+    ],
+    "driveway": [
+     "진입로",
+     "차도"
+    ],
+    "we": [
+     "우리는",
+     "우리"
+    ]
+   }
+  },
+  {
+   "part": 6,
+   "name": "Dealing with a Difficult Situation",
+   "title": "Resolving a Scheduling Conflict at the Local Bookstore",
+   "topic": "Shopping & Services",
+   "prep": 60,
+   "speak": 60,
+   "prompt": "You are the manager of Maple Leaf Bookstore. Two of your most reliable senior staff members, Sarah and Liam, have both requested the exact same weekend off for completely different personal reasons. Sarah wants to attend her sister's destination wedding in another province, while Liam has already paid for a non-refundable weekend retreat celebrating his parents' golden wedding anniversary. Your store is hosting a major author book-signing event that exact weekend, and you are already severely understaffed. You need to address this dilemma with one of them and explain why granting both requests is simply impossible.",
+   "samples": {
+    "weak": "Hi Sarah. I want to talk about the weekend you asked off. We have a big book signing event that days and we need everyone to work. You want to go to your sister wedding, but Liam also asked for that weekend for his parents anniversary. I cannot give both of you off because the store will be too busy. Can you change your plan or work for half day? Let me know.",
+    "normal": "Hello Sarah, thanks for coming in. I wanted to discuss your vacation request for the upcoming author event weekend. As you know, we are hosting a major book signing and we need all hands on deck. Unfortunately, Liam requested the exact same weekend off for a family anniversary. Since granting both requests would leave the store critically understaffed, I cannot approve your time off right now. Is there any possibility you could adjust your travel plans, or perhaps work the morning shift before you catch your flight?",
+    "top": "Hi Sarah, do you have a few minutes to chat? I wanted to touch base regarding your request for the weekend of the author book-signing event. I completely understand how important your sister's wedding is, and I appreciate how crucial this milestone is for your family. However, we've run into a significant scheduling hurdle because Liam has also requested that exact weekend off for his parents' golden anniversary celebration, which he's already prepaid. Given that we are anticipating our largest foot traffic of the season, it is simply unfeasible for me to grant time off to both of you simultaneously. I'm hoping we can put our heads together to find a viable compromise, perhaps by having you work the early shift or exploring if another part-time staff member might be willing to cover your afternoon hours."
+   },
+   "keywords": [
+    {
+     "phrase": "touch base",
+     "meaningKo": "간단히 이야기하다"
+    },
+    {
+     "phrase": "scheduling hurdle",
+     "meaningKo": "일정상 장애물, 난관"
+    },
+    {
+     "phrase": "milestone",
+     "meaningKo": "중요한 기념일, 이정표"
+    },
+    {
+     "phrase": "prepaid",
+     "meaningKo": "선결제된"
+    },
+    {
+     "phrase": "unfeasible",
+     "meaningKo": "실현 불가능한"
+    },
+    {
+     "phrase": "simultaneously",
+     "meaningKo": "동시에"
+    },
+    {
+     "phrase": "viable compromise",
+     "meaningKo": "실현 가능한 타협안"
+    }
+   ],
+   "tipsKo": [
+    "상대방의 개인적인 사유(결혼식 등)에 대해 깊은 공감과 이해를 먼저 표현하세요.",
+    "매장 운영의 현실적인 어려움과 다른 직원(리암)의 상황을 객관적이고 부드럽게 설명하세요.",
+    "일방적인 거절보다는 반차 근무나 대안을 찾는 등 상생할 수 있는 타협안을 제시하세요."
+   ],
+   "choices": [
+    "Talk to Sarah and explain why her time-off request cannot be approved as submitted.",
+    "Talk to Liam and explain why his time-off request cannot be approved as submitted."
+   ],
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "the": [
+     "그"
+    ],
+    "manager": [
+     "매니저",
+     "점장",
+     "관리자"
+    ],
+    "of": [
+     "~의"
+    ],
+    "maple": [
+     "단풍나무"
+    ],
+    "leaf": [
+     "나뭇잎"
+    ],
+    "bookstore": [
+     "서점"
+    ],
+    "two": [
+     "둘",
+     "두 사람"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "most": [
+     "가장",
+     "대부분의"
+    ],
+    "reliable": [
+     "믿을 만한",
+     "신뢰할 수 있는"
+    ],
+    "senior": [
+     "선임의",
+     "연상의"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "members": [
+     "구성원들",
+     "원들"
+    ],
+    "sarah": [
+     "사람 이름 (사라)"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "liam": [
+     "사람 이름 (리암)"
+    ],
+    "have": [
+     "가지다",
+     "~한 적이 있다"
+    ],
+    "both": [
+     "둘 다"
+    ],
+    "requested": [
+     "요청했다"
+    ],
+    "exact": [
+     "정확히 같은",
+     "정확한"
+    ],
+    "same": [
+     "같은"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "off": [
+     "쉬는",
+     "휴무인"
+    ],
+    "for": [
+     "~ 때문에",
+     "~를 위해"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "different": [
+     "다른"
+    ],
+    "personal": [
+     "개인적인"
+    ],
+    "reasons": [
+     "이유들"
+    ],
+    "wants": [
+     "원하다"
+    ],
+    "to": [
+     "~하러",
+     "~에"
+    ],
+    "attend": [
+     "참석하다"
+    ],
+    "her": [
+     "그녀의"
+    ],
+    "sister's": [
+     "언니/여동생의"
+    ],
+    "destination": [
+     "여행지의",
+     "목적지"
+    ],
+    "wedding": [
+     "결혼식"
+    ],
+    "in": [
+     "~에서",
+     "~안에"
+    ],
+    "another": [
+     "다른"
+    ],
+    "province": [
+     "다른 주",
+     "지방"
+    ],
+    "while": [
+     "반면에",
+     "~하는 동안"
+    ],
+    "has": [
+     "가지다",
+     "~했다"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "paid": [
+     "지불했다",
+     ",돈을 냈다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "non-refundable": [
+     "환불불가의"
+    ],
+    "retreat": [
+     "휴양 여행",
+     "수련회"
+    ],
+    "celebrating": [
+     "축하하는"
+    ],
+    "his": [
+     "그의"
+    ],
+    "parents": [
+     "부모님"
+    ],
+    "golden": [
+     "결혼 50주년의",
+     "황금의"
+    ],
+    "anniversary": [
+     "기념일"
+    ],
+    "store": [
+     "가게",
+     "매장"
+    ],
+    "is": [
+     "~이다",
+     "하고 있다"
+    ],
+    "hosting": [
+     "주최하고 있다",
+     "개최하는"
+    ],
+    "major": [
+     "주요한",
+     "큰"
+    ],
+    "author": [
+     "작가"
+    ],
+    "book-signing": [
+     "저자 사인회"
+    ],
+    "event": [
+     "행사",
+     "이벤트"
+    ],
+    "that": [
+     "그",
+     "저"
+    ],
+    "severely": [
+     "심각하게"
+    ],
+    "understaffed": [
+     "일손이 턱없이 부족한"
+    ],
+    "need": [
+     "필요가 있다",
+     "~해야 한다"
+    ],
+    "address": [
+     "다루다",
+     "해결하다"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "dilemma": [
+     "진퇴양난",
+     "딜레마"
+    ],
+    "with": [
+     "~와 함께",
+     "~에게"
+    ],
+    "one": [
+     "한 사람",
+     "하나"
+    ],
+    "them": [
+     "그들"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "why": [
+     "왜"
+    ],
+    "granting": [
+     "승인해 주는 것",
+     "들어주는 것"
+    ],
+    "requests": [
+     "요청들"
+    ],
+    "simply": [
+     "단순히",
+     "정말"
+    ],
+    "impossible": [
+     "불가능한"
+    ],
+    "talk": [
+     "이야기하다",
+     "대화하다"
+    ],
+    "time-off": [
+     "휴가",
+     "휴무"
+    ],
+    "request": [
+     "요청"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "be": [
+     "~되다",
+     "이다"
+    ],
+    "approved": [
+     "승인된"
+    ],
+    "as": [
+     "~대로",
+     "~로서"
+    ],
+    "submitted": [
+     "제출된"
+    ],
+    "hi": [
+     "안녕"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "asked": [
+     "요청했다",
+     "물었다"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "big": [
+     "큰"
+    ],
+    "book": [
+     "책"
+    ],
+    "signing": [
+     "사인회"
+    ],
+    "days": [
+     "날들",
+     "기간"
+    ],
+    "everyone": [
+     "모두"
+    ],
+    "work": [
+     "일하다"
+    ],
+    "go": [
+     "가다"
+    ],
+    "sister": [
+     "자매",
+     "언니/여동생"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "also": [
+     "또한"
+    ],
+    "give": [
+     "주다"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "will": [
+     "~일 것이다"
+    ],
+    "too": [
+     "너무"
+    ],
+    "busy": [
+     "바쁜"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "change": [
+     "바꾸다"
+    ],
+    "plan": [
+     "계획"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "half": [
+     "절반의",
+     "반나절의"
+    ],
+    "day": [
+     "하루",
+     "날"
+    ],
+    "let": [
+     "알려주다",
+     "~하게 하다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "know": [
+     "알다"
+    ],
+    "hello": [
+     "안녕하세요"
+    ],
+    "thanks": [
+     "고마워요",
+     "감사"
+    ],
+    "coming": [
+     "와 준",
+     "오는"
+    ],
+    "wanted": [
+     "원했다"
+    ],
+    "discuss": [
+     "논의하다",
+     "상의하다"
+    ],
+    "vacation": [
+     "휴가"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "all": [
+     "모든"
+    ],
+    "hands": [
+     "손",
+     "일꾼"
+    ],
+    "on": [
+     "~에"
+    ],
+    "deck": [
+     "갑판",
+     "근무조"
+    ],
+    "unfortunately": [
+     "불행히도"
+    ],
+    "family": [
+     "가족"
+    ],
+    "since": [
+     "~이기 때문에",
+     "~ 이후로"
+    ],
+    "would": [
+     "~할 것이다",
+     "~곤 했다"
+    ],
+    "leave": [
+     "남겨두다",
+     "떠나다"
+    ],
+    "critically": [
+     "치명적으로",
+     "심각하게"
+    ],
+    "approve": [
+     "승인하다"
+    ],
+    "time": [
+     "시간"
+    ],
+    "right": [
+     "바로",
+     "권리"
+    ],
+    "now": [
+     "지금"
+    ],
+    "there": [
+     "거기에",
+     "유도부사"
+    ],
+    "any": [
+     "어떤",
+     "조금의"
+    ],
+    "possibility": [
+     "가능성"
+    ],
+    "could": [
+     "~할 수 있었다",
+     "~할 수도 있다"
+    ],
+    "adjust": [
+     "조정하다"
+    ],
+    "travel": [
+     "여행"
+    ],
+    "plans": [
+     "계획들"
+    ],
+    "perhaps": [
+     "어쩌면",
+     "아마도"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "shift": [
+     "근무조",
+     "근무 시간"
+    ],
+    "before": [
+     "~ 전에"
+    ],
+    "catch": [
+     "타다",
+     "잡다"
+    ],
+    "flight": [
+     "비행기편",
+     "항공편"
+    ],
+    "do": [
+     "하다",
+     "조금"
+    ],
+    "few": [
+     "소수의",
+     "몇몇의"
+    ],
+    "minutes": [
+     "분"
+    ],
+    "chat": [
+     "이야기하다",
+     "대화하다"
+    ],
+    "touch": [
+     "접촉하다",
+     "연락하다"
+    ],
+    "base": [
+     "기초",
+     "근거"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "how": [
+     "어떻게",
+     "얼마나"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "appreciate": [
+     "고맙게 여기다",
+     "진가를 알아보다"
+    ],
+    "crucial": [
+     "중대한",
+     "결정적인"
+    ],
+    "milestone": [
+     "중대 시점",
+     "이정표"
+    ],
+    "however": [
+     "하지만",
+     "그러나"
+    ],
+    "we've": [
+     "우리는 ~했다"
+    ],
+    "run": [
+     "달리다",
+     "운영하다"
+    ],
+    "into": [
+     "~안으로",
+     "~에 부딪히다"
+    ],
+    "significant": [
+     "중대한",
+     "의미 있는"
+    ],
+    "scheduling": [
+     "일정 편성"
+    ],
+    "hurdle": [
+     "장애물"
+    ],
+    "celebration": [
+     "축하",
+     "기념행사"
+    ],
+    "which": [
+     "어떤",
+     "~것"
+    ],
+    "he's": [
+     "그는 ~이다",
+     "그는 ~했다"
+    ],
+    "prepaid": [
+     "선불된"
+    ],
+    "given": [
+     "~을 고려하여",
+     "주어진"
+    ],
+    "anticipating": [
+     "예상하는",
+     "기대하는"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "largest": [
+     "가장 큰"
+    ],
+    "foot": [
+     "발"
+    ],
+    "traffic": [
+     "통행량",
+     "교통"
+    ],
+    "season": [
+     "시즌",
+     "계절"
+    ],
+    "it": [
+     "그것"
+    ],
+    "unfeasible": [
+     "실현 불가능한"
+    ],
+    "grant": [
+     "승인하다",
+     "수여하다"
+    ],
+    "simultaneously": [
+     "동시에"
+    ],
+    "i'm": [
+     "나는 ~이다"
+    ],
+    "hoping": [
+     "바라는"
+    ],
+    "put": [
+     "놓다",
+     "모으다"
+    ],
+    "heads": [
+     "머리들"
+    ],
+    "together": [
+     "함께"
+    ],
+    "find": [
+     "찾다"
+    ],
+    "viable": [
+     "실행 가능한"
+    ],
+    "compromise": [
+     "타협안",
+     "타협하다"
+    ],
+    "by": [
+     "~함으로써",
+     "~에 의해"
+    ],
+    "having": [
+     "가지기",
+     "시키는"
+    ],
+    "early": [
+     "이른"
+    ],
+    "exploring": [
+     "탐색하는",
+     "모색하는"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "part-time": [
+     "시간제의",
+     "파트타임의"
+    ],
+    "member": [
+     "구성원",
+     "회원"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "willing": [
+     "기꺼이 하는"
+    ],
+    "cover": [
+     "대체하다",
+     "덮다"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "hours": [
+     "근무 시간",
+     "시간들"
+    ]
+   }
+  },
+  {
+   "part": 7,
+   "name": "Expressing Opinions",
+   "title": "Implementing Mandatory Neighborhood Quiet Hours",
+   "topic": "Home",
+   "prep": 30,
+   "speak": 90,
+   "prompt": "Your local community association is considering implementing mandatory neighborhood quiet hours from 9 PM to 7 AM every day, which would restrict loud outdoor activities, power tools, and excessive noise. Do you think this policy should be adopted? Explain your reasons and provide specific details to support your viewpoint.",
+   "samples": {
+    "weak": "I think the quiet hours policy is a good idea. Many people need sleep after work. If someone uses a lawnmower late at night, it is very noisy and annoying. Also, children need to sleep early for school. Some neighbors have parties on weekdays and play loud music. This makes me angry because I cannot sleep. Therefore, the community should make a strict rule from 9 PM to 7 AM. However, some people might finish work late and need to do chores. But I still believe quiet is more important for everyone in the neighborhood.",
+    "normal": "I strongly support the implementation of mandatory neighborhood quiet hours from 9 PM to 7 AM. Nowadays, urban living is quite stressful, and our homes should be peaceful sanctuaries where we can properly recharge. When individuals conduct loud yard work or host late-night gatherings during weekdays, it significantly disrupts the rest and well-being of surrounding residents. While I understand that certain homeowners have demanding schedules and limited time for maintenance, these activities can easily be rescheduled to weekends. Establishing clear boundaries fosters a more harmonious and respectful community atmosphere for everyone involved.",
+    "top": "I wholeheartedly endorse the proposal to institute mandatory neighborhood quiet hours from 9 PM to 7 AM. In our increasingly fast-paced society, residential areas must remain tranquil refuges that prioritize the collective well-being and psychological health of all inhabitants. Unrestricted late-night noise, ranging from aggressive landscaping equipment to boisterous outdoor socializing, severely undermines the fundamental right to peaceful enjoyment of one's property. Although some residents might argue that this policy unduly curtails personal freedom, particularly for those with unconventional work hours, individual convenience must never supersede community harmony. By enforcing standardized quiet times, the neighborhood association can proactively mitigate potential friction between neighbors, cultivate mutual accountability, and ensure that every resident enjoys a restorative environment."
+   },
+   "keywords": [
+    {
+     "phrase": "wholeheartedly endorse",
+     "meaningKo": "전적으로 지지하다"
+    },
+    {
+     "phrase": "tranquil refuges",
+     "meaningKo": "평온한 안식처"
+    },
+    {
+     "phrase": "collective well-being",
+     "meaningKo": "공동체의 안녕"
+    },
+    {
+     "phrase": "unduly curtails",
+     "meaningKo": "부당하게 침해하다"
+    },
+    {
+     "phrase": "supersede",
+     "meaningKo": "우선하다, 대체하다"
+    },
+    {
+     "phrase": "proactively mitigate",
+     "meaningKo": "선제적으로 완화하다"
+    },
+    {
+     "phrase": "restorative environment",
+     "meaningKo": "회복을 돕는 환경"
+    }
+   ],
+   "tipsKo": [
+    "도입부에서 명확한 입장을 밝히고 전체 답변의 방향성을 설정하세요.",
+    "소음이 주민에게 미치는 부정적 영향과 공동체 조화라는 두 가지 이상의 핵심 근거를 제시하세요.",
+    "반대 의견을 예상하고 이에 대한 반박이나 절충안을 짧게 덧붙여 주장의 설득력을 높이세요."
+   ],
+   "glossary": {
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "community": [
+     "지역 사회",
+     "공동체"
+    ],
+    "association": [
+     "협회",
+     "단체"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "considering": [
+     "고려하는",
+     "생각하는"
+    ],
+    "implementing": [
+     "시행하는",
+     "실행하는"
+    ],
+    "mandatory": [
+     "의무적인",
+     "필수적인"
+    ],
+    "neighborhood": [
+     "이웃",
+     "동네"
+    ],
+    "quiet": [
+     "조용한",
+     "적막한"
+    ],
+    "hours": [
+     "시간",
+     "시간대"
+    ],
+    "from": [
+     "~로부터",
+     "~에서"
+    ],
+    "pm": [
+     "오후"
+    ],
+    "to": [
+     "~까지",
+     "~에게"
+    ],
+    "am": [
+     "오전"
+    ],
+    "every": [
+     "모든",
+     "매~"
+    ],
+    "day": [
+     "날",
+     "하루"
+    ],
+    "which": [
+     "~하는 것",
+     "어떤"
+    ],
+    "would": [
+     "~하곤 했다",
+     "~일 것이다"
+    ],
+    "restrict": [
+     "제한하다",
+     "금지하다"
+    ],
+    "loud": [
+     "시끄러운",
+     "소리가 큰"
+    ],
+    "outdoor": [
+     "야외의",
+     "옥외의"
+    ],
+    "activities": [
+     "활동들"
+    ],
+    "power": [
+     "전동의",
+     "힘"
+    ],
+    "tools": [
+     "도구들",
+     "공구들"
+    ],
+    "and": [
+     "그리고",
+     "~와/과"
+    ],
+    "excessive": [
+     "지나친",
+     "과도한"
+    ],
+    "noise": [
+     "소음",
+     "시끄러운 소리"
+    ],
+    "do": [
+     "하다",
+     "일반동사 의문문 조동사"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "think": [
+     "생각하다",
+     "~라고 여기다"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "policy": [
+     "정책",
+     "방침"
+    ],
+    "should": [
+     "~해야 한다",
+     "~하는 것이 마땅하다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "adopted": [
+     "채택된",
+     "입양된"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "reasons": [
+     "이유들",
+     "근거들"
+    ],
+    "provide": [
+     "제공하다",
+     "주다"
+    ],
+    "specific": [
+     "구체적인",
+     "특정한"
+    ],
+    "details": [
+     "세부 사항",
+     "상세한 내용"
+    ],
+    "support": [
+     "지지하다",
+     "뒷받침하다"
+    ],
+    "viewpoint": [
+     "관점",
+     "견해"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "the": [
+     "그",
+     "특정한"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "good": [
+     "좋은",
+     "훌륭한"
+    ],
+    "idea": [
+     "생각",
+     "아이디어"
+    ],
+    "many": [
+     "많은"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "need": [
+     "필요로 하다",
+     "필요"
+    ],
+    "sleep": [
+     "잠",
+     "잠을 자다"
+    ],
+    "after": [
+     "~후에",
+     "~뒤에"
+    ],
+    "work": [
+     "일",
+     "직장",
+     "일하다"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "someone": [
+     "누군가",
+     "어떤 사람"
+    ],
+    "uses": [
+     "사용한다"
+    ],
+    "lawnmower": [
+     "잔디깎이 기계"
+    ],
+    "late": [
+     "늦은",
+     "늦게"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "night": [
+     "밤"
+    ],
+    "it": [
+     "그것",
+     "비인칭 주어"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "noisy": [
+     "시끄러운"
+    ],
+    "annoying": [
+     "짜증나게 하는",
+     "성가신"
+    ],
+    "also": [
+     "또한",
+     "게다가"
+    ],
+    "children": [
+     "아이들",
+     "어린이들"
+    ],
+    "early": [
+     "이른",
+     "일찍"
+    ],
+    "for": [
+     "~를 위해",
+     "~동안"
+    ],
+    "school": [
+     "학교"
+    ],
+    "some": [
+     "몇몇의",
+     "일부의"
+    ],
+    "neighbors": [
+     "이웃들"
+    ],
+    "have": [
+     "가지다",
+     "하다"
+    ],
+    "parties": [
+     "파티들",
+     "모임들"
+    ],
+    "on": [
+     "~에",
+     "~위에"
+    ],
+    "weekdays": [
+     "평일들"
+    ],
+    "play": [
+     "연주하다",
+     "놀다"
+    ],
+    "music": [
+     "음악"
+    ],
+    "makes": [
+     "만든다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "angry": [
+     "화난",
+     "성난"
+    ],
+    "because": [
+     "~이기 때문에",
+     "왜냐하면"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "therefore": [
+     "그러므로",
+     "따라서"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "rule": [
+     "규칙",
+     "규정"
+    ],
+    "however": [
+     "하지만",
+     "그러나"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "finish": [
+     "끝내다",
+     " 마치다"
+    ],
+    "chores": [
+     "집안일들",
+     "드문드문한 일"
+    ],
+    "but": [
+     "그러나",
+     "하지만"
+    ],
+    "still": [
+     "여전히",
+     "아직도"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "more": [
+     "더",
+     "더욱"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "everyone": [
+     "모든 사람",
+     "모두"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "strongly": [
+     "강하게",
+     "강력하게"
+    ],
+    "implementation": [
+     "시행",
+     "실행"
+    ],
+    "of": [
+     "~의"
+    ],
+    "nowadays": [
+     "요즘에",
+     "현재"
+    ],
+    "urban": [
+     "도시의"
+    ],
+    "living": [
+     "생활",
+     "거주"
+    ],
+    "quite": [
+     "꽤",
+     "상당히"
+    ],
+    "stressful": [
+     "스트레스가 많은"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "homes": [
+     "집들",
+     "가정들"
+    ],
+    "peaceful": [
+     "평화로운"
+    ],
+    "sanctuaries": [
+     "피난처들",
+     "안식처들"
+    ],
+    "where": [
+     "~하는 곳",
+     "어디에"
+    ],
+    "we": [
+     "우리는",
+     "우리가"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "properly": [
+     "제대로",
+     "적절히"
+    ],
+    "recharge": [
+     "재충전하다"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "individuals": [
+     "개인들"
+    ],
+    "conduct": [
+     "행하다",
+     "수행하다"
+    ],
+    "yard": [
+     "마당",
+     "뜰"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "host": [
+     "주최하다",
+     "개최하다"
+    ],
+    "late-night": [
+     "심야의",
+     "늦은 밤의"
+    ],
+    "gatherings": [
+     "모임들"
+    ],
+    "during": [
+     "~동안에"
+    ],
+    "significantly": [
+     "상당히",
+     "현저히"
+    ],
+    "disrupts": [
+     "방해한다",
+     "지장을 준다"
+    ],
+    "rest": [
+     "휴식",
+     "쉬다"
+    ],
+    "well-being": [
+     "안녕",
+     "복지"
+    ],
+    "surrounding": [
+     "인근의",
+     "주위의"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저것"
+    ],
+    "certain": [
+     "특정한",
+     "확신하는"
+    ],
+    "homeowners": [
+     "주택 소유자들"
+    ],
+    "demanding": [
+     "요구가 많은",
+     "힘든"
+    ],
+    "schedules": [
+     "일정들",
+     "스케줄"
+    ],
+    "limited": [
+     "제한된"
+    ],
+    "time": [
+     "시간"
+    ],
+    "maintenance": [
+     "유지보수",
+     "관리"
+    ],
+    "these": [
+     "이것들"
+    ],
+    "easily": [
+     "쉽게"
+    ],
+    "rescheduled": [
+     "일정이 변경된"
+    ],
+    "weekends": [
+     "주말들"
+    ],
+    "establishing": [
+     "설립하는",
+     "확립하는"
+    ],
+    "clear": [
+     "분명한",
+     "명확한"
+    ],
+    "boundaries": [
+     "경계들",
+     "한계"
+    ],
+    "fosters": [
+     "조성하다",
+     "배양하다"
+    ],
+    "harmonious": [
+     "조화로운"
+    ],
+    "respectful": [
+     "존중하는",
+     "예의 바른"
+    ],
+    "atmosphere": [
+     "분위기",
+     "대기"
+    ],
+    "involved": [
+     "관련된",
+     "연루된"
+    ],
+    "wholeheartedly": [
+     "진심으로",
+     "전적으로"
+    ],
+    "endorse": [
+     "지지하다",
+     "승인하다"
+    ],
+    "proposal": [
+     "제안",
+     "청구"
+    ],
+    "institute": [
+     "도입하다",
+     "기관"
+    ],
+    "increasingly": [
+     "점차",
+     "갈수록"
+    ],
+    "fast-paced": [
+     "속도가 빠른",
+     "바쁘게 돌아가는"
+    ],
+    "society": [
+     "사회"
+    ],
+    "residential": [
+     "주거의",
+     "주택지의"
+    ],
+    "areas": [
+     "지역",
+     "구역"
+    ],
+    "must": [
+     "~해야 한다",
+     "틀림없다"
+    ],
+    "remain": [
+     "유지되다",
+     "남다"
+    ],
+    "tranquil": [
+     "고요한",
+     "평온한"
+    ],
+    "refuges": [
+     "안식처",
+     "피난처"
+    ],
+    "prioritize": [
+     "우선시하다"
+    ],
+    "collective": [
+     "집단의",
+     "공동의"
+    ],
+    "psychological": [
+     "심리적의",
+     "정신적인"
+    ],
+    "health": [
+     "건강",
+     "상태"
+    ],
+    "all": [
+     "모든"
+    ],
+    "inhabitants": [
+     "주민",
+     "거주자"
+    ],
+    "unrestricted": [
+     "제한 없는",
+     "자유로운"
+    ],
+    "ranging": [
+     "비롯하여",
+     "범위에 걸치는"
+    ],
+    "aggressive": [
+     "소음이 심한",
+     "공격적인"
+    ],
+    "landscaping": [
+     "조경",
+     "정원 관리"
+    ],
+    "equipment": [
+     "장비",
+     "기기"
+    ],
+    "boisterous": [
+     "떠들썩한",
+     "활기찬"
+    ],
+    "socializing": [
+     "어울리기",
+     "교제"
+    ],
+    "severely": [
+     "심각하게",
+     "엄격하게"
+    ],
+    "undermines": [
+     "손상시키다",
+     "약화시키다"
+    ],
+    "fundamental": [
+     "근본적인",
+     "기본적인"
+    ],
+    "right": [
+     "권리",
+     "옳은"
+    ],
+    "enjoyment": [
+     "누리기",
+     "즐거움"
+    ],
+    "one's": [
+     "자신의"
+    ],
+    "property": [
+     "재산",
+     "부동산"
+    ],
+    "although": [
+     "비록 ~일지라도"
+    ],
+    "argue": [
+     "주장하다",
+     "논쟁하다"
+    ],
+    "unduly": [
+     "지나치게",
+     "부당하게"
+    ],
+    "curtails": [
+     "제한하다",
+     "축소하다"
+    ],
+    "personal": [
+     "개인의",
+     "사적인"
+    ],
+    "freedom": [
+     "자유"
+    ],
+    "particularly": [
+     "특히"
+    ],
+    "those": [
+     "~한 사람들",
+     "저것들"
+    ],
+    "with": [
+     "~를 가진",
+     "~와 함께"
+    ],
+    "unconventional": [
+     "남다른",
+     "전통에 얽매이지 않는"
+    ],
+    "individual": [
+     "개인의",
+     "개인"
+    ],
+    "convenience": [
+     "편의",
+     "편리함"
+    ],
+    "never": [
+     "결코 ~않다"
+    ],
+    "supersede": [
+     "우선하다",
+     "대체하다"
+    ],
+    "harmony": [
+     "조화"
+    ],
+    "by": [
+     "~함으로써",
+     "~에 의해"
+    ],
+    "enforcing": [
+     "시행하는",
+     "강제하는"
+    ],
+    "standardized": [
+     "기준이 정해진",
+     "표준화된"
+    ],
+    "times": [
+     "시간대",
+     "시대"
+    ],
+    "proactively": [
+     "사전에",
+     "능동적으로"
+    ],
+    "mitigate": [
+     "완화하다",
+     "경감하다"
+    ],
+    "potential": [
+     "잠재적인",
+     "잠재력"
+    ],
+    "friction": [
+     "갈등",
+     "마찰"
+    ],
+    "between": [
+     "사이의",
+     "~ 사이에"
+    ],
+    "cultivate": [
+     "배양하다",
+     "기르다"
+    ],
+    "mutual": [
+     "상호 간의",
+     "공통의"
+    ],
+    "accountability": [
+     "책임감",
+     "책무"
+    ],
+    "ensure": [
+     "보장하다",
+     "확인하다"
+    ],
+    "resident": [
+     "주민",
+     "거주자"
+    ],
+    "enjoys": [
+     "누리다",
+     "즐기다"
+    ],
+    "restorative": [
+     "원기를 회복시키는",
+     "복원의"
+    ],
+    "environment": [
+     "환경"
+    ]
+   }
+  },
+  {
+   "part": 8,
+   "name": "Describing an Unusual Situation",
+   "title": "Encountering a Floating Glass Pavilion in the Park",
+   "topic": "Community",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "You are walking through Maplewood Community Park when you notice a large, completely transparent glass pavilion hovering about two feet above the main lawn. You decide to call Arthur, the head of the municipal parks and recreation department, to report and describe what you see, and to ask what immediate safety measures or investigations are planned.",
+   "samples": {
+    "weak": "Hi Arthur, it is me, Alex. I am calling from Maplewood Park. I saw something very crazy here on the grass. There is a big glass house, but it is floating in the air. It is not touching the ground at all. People are looking at it and taking pictures. Can you tell me what is happening and if it is safe for everyone here?",
+    "normal": "Hello Arthur, this is Alex calling from Maplewood Park. I am contacting you because I just stumbled upon an extraordinary sight near the central fountain. There is a massive, completely transparent glass pavilion hovering roughly two feet above the turf without any visible supports. A crowd has already gathered around it in utter amazement. Could you let me know if your office authorized this installation and what safety protocols are being implemented?",
+    "top": "Good morning Arthur, it is Alex calling from Maplewood Park. I am reaching out to report a rather astounding anomaly on the main lawn. Positioned right in the middle of the grounds is a massive, seamless glass pavilion that appears to be levitating approximately two feet above the grass with zero visible structural support. The entire edifice is completely see-through, reflecting the morning sunlight, and curious onlookers are rapidly gathering to inspect it. Given the obvious public safety concerns and regulatory questions this raises, could you clarify whether the parks department sanctioned this exhibit, and what immediate protocols or investigations are underway to secure the area?"
+   },
+   "keywords": [
+    {
+     "phrase": "astounding anomaly",
+     "meaningKo": "놀라운 이상 현상"
+    },
+    {
+     "phrase": "seamless glass pavilion",
+     "meaningKo": "이음새 없는 유리 파빌리온"
+    },
+    {
+     "phrase": "levitating",
+     "meaningKo": "공중에 떠 있는"
+    },
+    {
+     "phrase": "structural support",
+     "meaningKo": "구조적 지지대"
+    },
+    {
+     "phrase": "curious onlookers",
+     "meaningKo": "호기심 어린 구경꾼들"
+    },
+    {
+     "phrase": "public safety concerns",
+     "meaningKo": "공공 안전 우려"
+    },
+    {
+     "phrase": "protocols",
+     "meaningKo": "절차, 규정"
+    }
+   ],
+   "tipsKo": [
+    "통화 목적을 먼저 밝히고 공원 내에서 발견한 특이한 물체의 위치를 명확히 설명하세요.",
+    "유리 파빌리온의 형태, 공중에 떠 있는 모습, 주변의 반응 등을 생생하게 묘사하세요.",
+    "시민들의 안전과 관련된 우려를 전달하고 담당 부서의 향후 조치에 대해 질문하며 마무리하세요."
+   ],
+   "sceneDescription": "A large, completely transparent glass pavilion hovers about two feet above the green lawn in a public park. The pavilion is modern, sleek, and entirely made of clear glass panels with no visible pillars or supports underneath. In the foreground, a person is holding a smartphone up to their ear while gesturing toward the floating structure with a surprised expression. In the background, several curious park visitors are gathered around the perimeter of the hovering pavilion, pointing and taking photos under bright morning sunlight.",
+   "image": "task8.jpg",
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "walking": [
+     "걷는 중인",
+     "산책하는"
+    ],
+    "through": [
+     "~을 통하여",
+     "~를 지나서"
+    ],
+    "maplewood": [
+     "메이플우드(지명)"
+    ],
+    "community": [
+     "지역사회",
+     "주민"
+    ],
+    "park": [
+     "공원"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "notice": [
+     "알아차리다",
+     "발견하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "large": [
+     "큰",
+     "커다란"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "transparent": [
+     "투명한"
+    ],
+    "glass": [
+     "유리"
+    ],
+    "pavilion": [
+     "파빌리온",
+     "정자",
+     "임시 건물"
+    ],
+    "hovering": [
+     "공중에 떠 있는"
+    ],
+    "about": [
+     "약",
+     "~쯤"
+    ],
+    "two": [
+     "둘",
+     "2"
+    ],
+    "feet": [
+     "피트(길이 단위)"
+    ],
+    "above": [
+     "~ 위에"
+    ],
+    "the": [
+     "그"
+    ],
+    "main": [
+     "메인",
+     "주요한"
+    ],
+    "lawn": [
+     "잔디밭"
+    ],
+    "decide": [
+     "결정하다"
+    ],
+    "to": [
+     "~하기 위해",
+     "~하는 것"
+    ],
+    "call": [
+     "전화하다",
+     "부르다"
+    ],
+    "arthur": [
+     "아서(사람 이름)"
+    ],
+    "head": [
+     "장",
+     "책임자",
+     "우두머리"
+    ],
+    "of": [
+     "~의"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치의"
+    ],
+    "parks": [
+     "공원들"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "recreation": [
+     "레크리에이션",
+     "휴양"
+    ],
+    "department": [
+     "부서",
+     "과"
+    ],
+    "report": [
+     "보고하다",
+     "알리다"
+    ],
+    "describe": [
+     "묘사하다",
+     "설명하다"
+    ],
+    "what": [
+     "~하는 것",
+     "무엇"
+    ],
+    "see": [
+     "보다"
+    ],
+    "ask": [
+     "묻다",
+     "요청하다"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "measures": [
+     "조치들",
+     "대책들"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "investigations": [
+     "조사들"
+    ],
+    "planned": [
+     "계획된"
+    ],
+    "hi": [
+     "안녕",
+     "안녕하세요"
+    ],
+    "it": [
+     "그것"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "me": [
+     "나",
+     "저"
+    ],
+    "alex": [
+     "알렉스(사람 이름)"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "calling": [
+     "전화하는 중인"
+    ],
+    "from": [
+     "~에서 온",
+     "~로부터"
+    ],
+    "saw": [
+     "보았다"
+    ],
+    "something": [
+     "무언가"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "crazy": [
+     "말도 안 되는",
+     "터무니없는",
+     "미친"
+    ],
+    "here": [
+     "여기",
+     "이곳에"
+    ],
+    "on": [
+     "~ 위에"
+    ],
+    "grass": [
+     "잔디"
+    ],
+    "there": [
+     "거기에",
+     "거기서"
+    ],
+    "big": [
+     "큰"
+    ],
+    "house": [
+     "집",
+     "건물"
+    ],
+    "but": [
+     "하지만",
+     "그러나"
+    ],
+    "floating": [
+     "떠 있는"
+    ],
+    "in": [
+     "~ 안에",
+     "~에서"
+    ],
+    "air": [
+     "공기",
+     "공중"
+    ],
+    "not": [
+     "~가 아닌",
+     "아니오"
+    ],
+    "touching": [
+     "닿는",
+     "접촉하는"
+    ],
+    "ground": [
+     "땅"
+    ],
+    "at": [
+     "~에"
+    ],
+    "all": [
+     "전혀",
+     "모두"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "looking": [
+     "바라보는 중인"
+    ],
+    "taking": [
+     "찍는",
+     "가져가는"
+    ],
+    "pictures": [
+     "사진들"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "tell": [
+     "말해 주다",
+     "알려주다"
+    ],
+    "happening": [
+     "일어나는 일"
+    ],
+    "if": [
+     "~인지 아닌지",
+     "만약 ~라면"
+    ],
+    "safe": [
+     "안전한"
+    ],
+    "for": [
+     "~를 위한",
+     "~에게"
+    ],
+    "everyone": [
+     "모든 사람"
+    ],
+    "hello": [
+     "안녕하세요",
+     "여보세요"
+    ],
+    "this": [
+     "이것",
+     "이 사람"
+    ],
+    "contacting": [
+     "연락하는 중인"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "just": [
+     "막",
+     "방금",
+     "단지"
+    ],
+    "stumbled": [
+     "우연히 발견하다",
+     "비틀거리다"
+    ],
+    "upon": [
+     "~을 우연히 만나다/발견하다"
+    ],
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "extraordinary": [
+     "비범한",
+     "놀라운"
+    ],
+    "sight": [
+     "광경",
+     "모습"
+    ],
+    "near": [
+     "~ 근처에"
+    ],
+    "central": [
+     "중앙의"
+    ],
+    "fountain": [
+     "분수"
+    ],
+    "massive": [
+     "거대한"
+    ],
+    "roughly": [
+     "대략",
+     "대충"
+    ],
+    "turf": [
+     "잔디",
+     "잔디밭"
+    ],
+    "without": [
+     "~ 없이"
+    ],
+    "any": [
+     "어떤",
+     "조금의"
+    ],
+    "visible": [
+     "눈에 보이는",
+     "가시적인"
+    ],
+    "supports": [
+     "지지대들",
+     "받침대들"
+    ],
+    "crowd": [
+     "군중",
+     "무리"
+    ],
+    "has": [
+     "가지고 있다",
+     "~한 적이 있다"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "gathered": [
+     "모인"
+    ],
+    "around": [
+     "주위에",
+     "둘러싸고"
+    ],
+    "utter": [
+     "완전한",
+     "전적인"
+    ],
+    "amazement": [
+     "경악",
+     "놀라움"
+    ],
+    "could": [
+     "~해 주실 수 있나요?",
+     "~할 수 있었다"
+    ],
+    "let": [
+     "알려주다",
+     "~하게 하다"
+    ],
+    "know": [
+     "알다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "office": [
+     "사무실",
+     "부서"
+    ],
+    "authorized": [
+     "승인한",
+     "권한을 부여받은"
+    ],
+    "installation": [
+     "설치물",
+     "설치"
+    ],
+    "protocols": [
+     "규칙들",
+     "규정",
+     "의도된 절차"
+    ],
+    "being": [
+     "~되고 있는"
+    ],
+    "implemented": [
+     "시행되는",
+     "적용되는"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "reaching": [
+     "연락하는",
+     "손을 뻗는"
+    ],
+    "out": [
+     "~에 연락하다",
+     "밖으로"
+    ],
+    "rather": [
+     "꽤",
+     "다소"
+    ],
+    "astounding": [
+     "경악스러운",
+     "믿기 힘든"
+    ],
+    "anomaly": [
+     "변칙",
+     "이례적인 것"
+    ],
+    "positioned": [
+     "위치해 있는"
+    ],
+    "right": [
+     "바로",
+     "정확히"
+    ],
+    "middle": [
+     "중앙",
+     "한복판"
+    ],
+    "grounds": [
+     "부지",
+     "운동장"
+    ],
+    "seamless": [
+     "이음새 없는",
+     "매끄러운"
+    ],
+    "that": [
+     "~라는 것",
+     "저",
+     "그"
+    ],
+    "appears": [
+     "~처럼 보이다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "levitating": [
+     "공중에 떠 있는"
+    ],
+    "approximately": [
+     "대략",
+     "약"
+    ],
+    "zero": [
+     "0의",
+     "제로인"
+    ],
+    "structural": [
+     "구조적인"
+    ],
+    "support": [
+     "지지대",
+     "지원"
+    ],
+    "entire": [
+     "전체의",
+     "모든"
+    ],
+    "edifice": [
+     "대형 건축물",
+     "건물"
+    ],
+    "see-through": [
+     "속이 비치는",
+     "투명한"
+    ],
+    "reflecting": [
+     "반사하는"
+    ],
+    "sunlight": [
+     "햇빛"
+    ],
+    "curious": [
+     "호기심 어린",
+     "궁금해하는"
+    ],
+    "onlookers": [
+     "구경꾼들"
+    ],
+    "rapidly": [
+     "빠르게",
+     "순식간에"
+    ],
+    "gathering": [
+     "모여드는",
+     "모임"
+    ],
+    "inspect": [
+     "살펴보다",
+     "검사하다"
+    ],
+    "given": [
+     "감안할 때",
+     "주어진"
+    ],
+    "obvious": [
+     "분명한",
+     "명백한"
+    ],
+    "public": [
+     "공공의",
+     "대중의"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "regulatory": [
+     "규제상의",
+     "단속의"
+    ],
+    "questions": [
+     "의문",
+     "질문"
+    ],
+    "raises": [
+     "제기하다",
+     "들어 올리다"
+    ],
+    "clarify": [
+     "명확히 하다",
+     "해명하다"
+    ],
+    "whether": [
+     "~인지 (아닌지)"
+    ],
+    "sanctioned": [
+     "허가된",
+     "승인된"
+    ],
+    "exhibit": [
+     "전시물",
+     "전시회"
+    ],
+    "underway": [
+     "진행 중인"
+    ],
+    "secure": [
+     "안전하게 하다",
+     "확보하다"
+    ],
+    "area": [
+     "구역",
+     "지역"
+    ],
+    "i": [
+     "나",
+     "내가"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가진"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1938 @@
+{
+ "date": "2026-12-19",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Request for Installation of Covered Bicycle Parking at Oakridge Office Complex",
+   "topic": "Work",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "You recently started commuting to your office job in downtown Vancouver by bicycle to promote a healthy lifestyle. However, the current bike racks are completely exposed to the frequent Vancouver rain and lack adequate security features. You want to request covered and secure bicycle parking facilities from your building management.",
+   "samples": {
+    "weak": "Dear Building Manager, I am writing to talk about the bike parking at Oakridge Office Complex. I started riding my bicycle to work last month because it is good for health and the environment. But the problem is that the bike racks outside are not covered. When it rains heavily, my bike gets very wet and rusty. Also, there are no security cameras, so I am worried about theft. Can you please build a roof over the bike area and add a gate? Many other employees also want this improvement. I hope you can fix this issue soon. Thank you for your time. Best regards, Mark",
+    "normal": "Dear Building Management Team,\n\nI am writing to request an upgrade to the bicycle parking facilities at the Oakridge Office Complex. Over the past few months, I have noticed a significant increase in employees commuting by bicycle, which aligns with our company's green initiative.\n\nHowever, the existing bicycle racks are entirely exposed to the elements. During recent rainy weeks, my bicycle and others have suffered from constant moisture exposure, leading to potential rust and mechanical issues. Furthermore, the current location lacks sufficient security measures, such as surveillance cameras or restricted access, making bike theft a major concern for commuters.\n\nCould you please consider installing a weather-resistant canopy and secure fencing around the parking area? This addition would greatly benefit the daily commuter community in our building.\n\nThank you for your attention to this matter. I look forward to your positive response.\n\nSincerely,\nMark Taylor",
+    "top": "Dear Building Management Team,\n\nI am writing to formally request the installation of a covered and secure bicycle parking structure at the Oakridge Office Complex. As more staff members adopt sustainable commuting habits, the demand for reliable bicycle infrastructure has grown noticeably.\n\nRegrettably, the current outdoor racks offer no shelter against Vancouver's heavy rainfall, resulting in prolonged moisture damage and rust for parked bicycles. Additionally, the open layout lacks adequate security features, leaving commuters anxious about potential theft or vandalism during working hours.\n\nTo resolve these issues, I propose installing a weather-proof canopy over the existing rack footprint alongside electronic key fob access. These enhancements would not only protect our property but also incentivize more employees to embrace eco-friendly transportation.\n\nThank you for considering this practical improvement. I would appreciate the opportunity to discuss this further at your earliest convenience.\n\nBest regards,\nMark Taylor"
+   },
+   "keywords": [
+    {
+     "phrase": "formally request",
+     "meaningKo": "정식으로 요청하다"
+    },
+    {
+     "phrase": "sustainable commuting habits",
+     "meaningKo": "지속 가능한 통근 습관"
+    },
+    {
+     "phrase": "weather-proof canopy",
+     "meaningKo": "방수 캐노피(지붕)"
+    },
+    {
+     "phrase": "prolonged moisture damage",
+     "meaningKo": "장기적인 습기 손상"
+    },
+    {
+     "phrase": "electronic key fob access",
+     "meaningKo": "전자식 열쇠고리(태그) 출입"
+    },
+    {
+     "phrase": "eco-friendly transportation",
+     "meaningKo": "친환경 교통수단"
+    }
+   ],
+   "tipsKo": [
+    "첫 문단에서 자전거 주차 시설 개선을 요청하는 편지의 목적을 명확히 밝히세요.",
+    "현재 야외 주차 시설의 문제점인 비 노출과 보안 취약성을 구체적인 근거와 함께 설명하세요.",
+    "날씨 보호 지붕과 보안 장치 설치 같은 구체적인 해결책을 제안하며 마무리하세요."
+   ],
+   "recipient": "building manager",
+   "instructions": [
+    "Explain why you are writing to the building management regarding the current bike parking.",
+    "Describe the problems caused by the lack of weather protection and security.",
+    "Propose specific improvements to upgrade the bicycle parking facilities."
+   ],
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "started": [
+     "시작했다"
+    ],
+    "commuting": [
+     "통근하는"
+    ],
+    "to": [
+     "~로",
+     "~에게"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "office": [
+     "사무실"
+    ],
+    "job": [
+     "직장",
+     "일"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "downtown": [
+     "도심"
+    ],
+    "vancouver": [
+     "밴쿠버(지명)"
+    ],
+    "by": [
+     "~로",
+     "~에 의해"
+    ],
+    "bicycle": [
+     "자전거"
+    ],
+    "promote": [
+     "장려하다",
+     "홍보하다"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "healthy": [
+     "건강한"
+    ],
+    "lifestyle": [
+     "생활 방식"
+    ],
+    "however": [
+     "하지만"
+    ],
+    "the": [
+     "그"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "bike": [
+     "자전거"
+    ],
+    "racks": [
+     "거치대"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "exposed": [
+     "노출된"
+    ],
+    "frequent": [
+     "잦은"
+    ],
+    "rain": [
+     "비"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "lack": [
+     "부족하다"
+    ],
+    "adequate": [
+     "적절한"
+    ],
+    "security": [
+     "보안"
+    ],
+    "features": [
+     "기능",
+     "특징"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "request": [
+     "요청하다"
+    ],
+    "covered": [
+     "지붕이 있는",
+     "덮여 있는"
+    ],
+    "secure": [
+     "안전한"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "facilities": [
+     "시설"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "building": [
+     "건물"
+    ],
+    "management": [
+     "관리실",
+     "관리 경영"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "why": [
+     "왜"
+    ],
+    "writing": [
+     "글을 쓰는",
+     "작성 중인"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "describe": [
+     "설명하다",
+     "묘사하다"
+    ],
+    "problems": [
+     "문제점들"
+    ],
+    "caused": [
+     "야기된"
+    ],
+    "of": [
+     "~의"
+    ],
+    "weather": [
+     "날씨"
+    ],
+    "protection": [
+     "보호"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "specific": [
+     "구체적인"
+    ],
+    "improvements": [
+     "개선 사항"
+    ],
+    "upgrade": [
+     "업그레이드",
+     "개선"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "manager": [
+     "관리자",
+     "매니저"
+    ],
+    "i": [
+     "나는"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "talk": [
+     "이야기하다"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "oakridge": [
+     "오크리지(지명/건물명)"
+    ],
+    "complex": [
+     "단지"
+    ],
+    "riding": [
+     "타는 것"
+    ],
+    "my": [
+     "나의"
+    ],
+    "work": [
+     "일",
+     "직장"
+    ],
+    "last": [
+     "지난"
+    ],
+    "month": [
+     "달",
+     "한 달"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "it": [
+     "그것"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "for": [
+     "~를 위해"
+    ],
+    "health": [
+     "건강"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "that": [
+     "저것",
+     "~라는 것"
+    ],
+    "outside": [
+     "외부의",
+     "밖에서"
+    ],
+    "not": [
+     "~아니다"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "rains": [
+     "비가 내린다"
+    ],
+    "heavily": [
+     "심하게",
+     "많이"
+    ],
+    "gets": [
+     "되다"
+    ],
+    "very": [
+     "매우"
+    ],
+    "wet": [
+     "젖은"
+    ],
+    "rusty": [
+     "녹슨"
+    ],
+    "also": [
+     "또한"
+    ],
+    "there": [
+     "거기에"
+    ],
+    "no": [
+     "없는"
+    ],
+    "cameras": [
+     "카메라들"
+    ],
+    "so": [
+     "그래서"
+    ],
+    "worried": [
+     "걱정하는"
+    ],
+    "theft": [
+     "절도",
+     "도난"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "build": [
+     "짓다",
+     "설치하다"
+    ],
+    "roof": [
+     "지붕"
+    ],
+    "over": [
+     "~ 위에"
+    ],
+    "area": [
+     "구역",
+     "지역"
+    ],
+    "add": [
+     "추가하다"
+    ],
+    "gate": [
+     "문",
+     "출입문"
+    ],
+    "many": [
+     "많은"
+    ],
+    "other": [
+     "다른"
+    ],
+    "employees": [
+     "직원들"
+    ],
+    "this": [
+     "이것"
+    ],
+    "hope": [
+     "바라다"
+    ],
+    "fix": [
+     "해결하다",
+     "고치다"
+    ],
+    "issue": [
+     "문제"
+    ],
+    "soon": [
+     "곧"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "time": [
+     "시간"
+    ],
+    "best": [
+     "가장 좋은"
+    ],
+    "regards": [
+     "안부",
+     "인사"
+    ],
+    "mark": [
+     "마크(이름)"
+    ],
+    "team": [
+     "팀"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "past": [
+     "지난"
+    ],
+    "few": [
+     "소수의",
+     "몇몇의"
+    ],
+    "months": [
+     "몇 달"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "noticed": [
+     "알아차렸다"
+    ],
+    "significant": [
+     "상당한",
+     "중요한"
+    ],
+    "increase": [
+     "증가"
+    ],
+    "which": [
+     "~하는 것",
+     "어떤"
+    ],
+    "aligns": [
+     "부합하다",
+     "조정하다"
+    ],
+    "with": [
+     "~와 함께"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "company's": [
+     "회사의"
+    ],
+    "green": [
+     "친환경적인",
+     "녹색의"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "existing": [
+     "기존의"
+    ],
+    "entirely": [
+     "전적으로",
+     "완전히"
+    ],
+    "elements": [
+     "악천후",
+     "요소들"
+    ],
+    "during": [
+     "~동안"
+    ],
+    "rainy": [
+     "비가 오는"
+    ],
+    "weeks": [
+     "몇 주"
+    ],
+    "others": [
+     "다른 것들"
+    ],
+    "suffered": [
+     "피해를 입었다",
+     "고통받았다"
+    ],
+    "constant": [
+     "지속적인"
+    ],
+    "moisture": [
+     "습기"
+    ],
+    "exposure": [
+     "노출"
+    ],
+    "leading": [
+     "이어지는",
+     "이끄는"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "rust": [
+     "녹"
+    ],
+    "mechanical": [
+     "기계적인"
+    ],
+    "issues": [
+     "문제점들"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "location": [
+     "위치",
+     "장소"
+    ],
+    "lacks": [
+     "~가 부족하다"
+    ],
+    "sufficient": [
+     "충분한"
+    ],
+    "measures": [
+     "조치",
+     "수단"
+    ],
+    "such": [
+     "그러한",
+     "~와 같은"
+    ],
+    "as": [
+     "~와 같은",
+     "~로서"
+    ],
+    "surveillance": [
+     "감시",
+     "CCTV 감시"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "restricted": [
+     "제한된"
+    ],
+    "access": [
+     "출입",
+     "접근"
+    ],
+    "making": [
+     "~하게 만드는"
+    ],
+    "major": [
+     "주요한",
+     "심각한"
+    ],
+    "concern": [
+     "우려",
+     "걱정거리"
+    ],
+    "commuters": [
+     "통근자들"
+    ],
+    "could": [
+     "~할 수 있다",
+     "~해 주시겠어요?"
+    ],
+    "consider": [
+     "고려하다"
+    ],
+    "installing": [
+     "설치하는 것"
+    ],
+    "weather-resistant": [
+     "날씨에 견디는",
+     "비바람을 막아주는"
+    ],
+    "canopy": [
+     "지붕",
+     "차양"
+    ],
+    "fencing": [
+     "울타리"
+    ],
+    "around": [
+     "주변에",
+     "~주위에"
+    ],
+    "addition": [
+     "추가",
+     "부가 시설"
+    ],
+    "would": [
+     "~할 것이다",
+     "~이면 좋겠다"
+    ],
+    "greatly": [
+     "크게",
+     "매우"
+    ],
+    "benefit": [
+     "도움이 되다",
+     "이익을 주다"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "commuter": [
+     "통근자"
+    ],
+    "community": [
+     "커뮤니티",
+     "공동체"
+    ],
+    "attention": [
+     "관심",
+     "주의"
+    ],
+    "matter": [
+     "문제",
+     "일"
+    ],
+    "look": [
+     "~을 기대하다"
+    ],
+    "forward": [
+     "앞으로",
+     "기대하여"
+    ],
+    "positive": [
+     "긍정적인"
+    ],
+    "response": [
+     "답변",
+     "반응"
+    ],
+    "sincerely": [
+     "진심으로",
+     "진지하게"
+    ],
+    "taylor": [
+     "인명 (성)",
+     "테일러"
+    ],
+    "formally": [
+     "공식적으로"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "structure": [
+     "구조물",
+     "시설"
+    ],
+    "more": [
+     "더 많은",
+     "더"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "members": [
+     "구성원들",
+     "원"
+    ],
+    "adopt": [
+     "채택하다",
+     "도입하다"
+    ],
+    "sustainable": [
+     "지속 가능한"
+    ],
+    "habits": [
+     "습관들"
+    ],
+    "demand": [
+     "수요",
+     "요구"
+    ],
+    "reliable": [
+     "믿을 만한",
+     "안전한"
+    ],
+    "infrastructure": [
+     "기반 시설",
+     "인프라"
+    ],
+    "has": [
+     "~해 왔다"
+    ],
+    "grown": [
+     "성장한",
+     "증가한"
+    ],
+    "noticeably": [
+     "눈에 띄게"
+    ],
+    "regrettably": [
+     "안타깝게도",
+     "유감스럽게도"
+    ],
+    "outdoor": [
+     "야외의"
+    ],
+    "offer": [
+     "제공하다"
+    ],
+    "shelter": [
+     "비바람을 막는 곳",
+     "피난처"
+    ],
+    "against": [
+     "~에 대항하여",
+     "~을 막아 주는"
+    ],
+    "vancouver's": [
+     "밴쿠버의"
+    ],
+    "heavy": [
+     "심한",
+     "많이 내리는"
+    ],
+    "rainfall": [
+     "강우",
+     "강수량"
+    ],
+    "resulting": [
+     "그 결과로 일어나는"
+    ],
+    "prolonged": [
+     "장기적인",
+     "오래 지속되는"
+    ],
+    "damage": [
+     "피해",
+     "손상"
+    ],
+    "parked": [
+     "주차된"
+    ],
+    "bicycles": [
+     "자전거들"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "open": [
+     "개방된",
+     "트인"
+    ],
+    "layout": [
+     "배치",
+     "구조"
+    ],
+    "leaving": [
+     "~한 상태로 두는"
+    ],
+    "anxious": [
+     "불안해하는",
+     "걱정하는"
+    ],
+    "vandalism": [
+     "기물 파손"
+    ],
+    "working": [
+     "근무의",
+     "일하는"
+    ],
+    "hours": [
+     "시간",
+     "근무 시간"
+    ],
+    "resolve": [
+     "해결하다"
+    ],
+    "these": [
+     "이러한",
+     "이"
+    ],
+    "weather-proof": [
+     "비바람을 견디는",
+     "방후의"
+    ],
+    "rack": [
+     "거치대"
+    ],
+    "footprint": [
+     "면적",
+     "공간"
+    ],
+    "alongside": [
+     "~와 함께",
+     "~에 나란히"
+    ],
+    "electronic": [
+     "전자의"
+    ],
+    "key": [
+     "열쇠",
+     "키"
+    ],
+    "fob": [
+     "열쇠고리",
+     "단말기"
+    ],
+    "enhancements": [
+     "개선",
+     "강화"
+    ],
+    "only": [
+     "오직 ~만"
+    ],
+    "protect": [
+     "보호하다"
+    ],
+    "property": [
+     "재산",
+     "소유물"
+    ],
+    "incentivize": [
+     "장려하다",
+     "동기를 부여하다"
+    ],
+    "embrace": [
+     "수용하다",
+     "받아들이다"
+    ],
+    "eco-friendly": [
+     "친환경적인"
+    ],
+    "transportation": [
+     "교통(수단)"
+    ],
+    "considering": [
+     "고려하여",
+     "~을 생각하면"
+    ],
+    "practical": [
+     "실용적인"
+    ],
+    "appreciate": [
+     "고마워하다",
+     "환영하다"
+    ],
+    "opportunity": [
+     "기회"
+    ],
+    "discuss": [
+     "논의하다"
+    ],
+    "further": [
+     "더 자세히",
+     "추가로"
+    ],
+    "earliest": [
+     "가장 빠른"
+    ],
+    "convenience": [
+     "편의",
+     "편리함"
+    ],
+    "problem": [
+     "문제",
+     "골칫거리"
+    ],
+    "improvement": [
+     "개선",
+     "향상"
+    ],
+    "recent": [
+     "최근의"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Proposed Expansion of Pinecrest Community Garden",
+   "topic": "Community",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "The Pinecrest Community Center management is currently reviewing two distinct proposals for the vacant south-facing courtyard. One proposal suggests expanding the community garden to provide more individual plots for local residents, while the alternative is to construct an open-air pavilion for public events and workshops.",
+   "samples": {
+    "weak": "Dear Management Committee,\n\nI am writing to tell you about the survey for the south courtyard. I think we should choose Option A, which is the expansion of the community garden. Many people in our neighborhood like to grow their own vegetables, but the current waiting list is too long.\n\nFirst, having more garden plots will help residents eat healthier fresh food. People can save money on groceries and also learn gardening skills together.\n\nSecond, the garden creates a nice green space in our apartment complex. It brings neighbors together to talk and share ideas. Even though some residents want a pavilion for parties, I think a garden is much better for the environment and daily use.\n\nThank you for reading my opinion.\n\nSincerely,\nMark Taylor",
+    "normal": "Dear Management Committee,\n\nI am writing to share my feedback regarding the recent survey for the vacant south-facing courtyard at Pinecrest Community Center. After carefully considering both proposals, I strongly believe that we should proceed with Option A, the expansion of the community garden.\n\nFirst, the demand for growing spaces has increased significantly over the past two years. Extending the current garden will allow dozens of families on the lengthy waiting list to cultivate their own organic produce, promoting healthier eating habits and sustainable living within our community.\n\nFurthermore, an expanded green space naturally fosters social interaction and neighborly bonds. Residents working side by side in their plots often share tips and build a strong sense of community that a concrete pavilion simply cannot replicate. While I acknowledge that a public pavilion could host larger organized events, those occasions would be infrequent and potentially generate unwanted noise.\n\nTherefore, the community garden expansion is the superior choice for daily enjoyment and community wellness.\n\nSincerely,\nMark Taylor",
+    "top": "Dear Management Committee,\n\nI am writing to offer my perspective on the future use of the vacant south-facing courtyard at Pinecrest Community Center. Having reviewed the survey options, I strongly advocate for Option A, the expansion of the community garden.\n\nFirst and foremost, the current waiting list for garden plots is excessively long, indicating a high demand for sustainable recreational activities. Enlarging the garden area will directly empower dozens of local residents to cultivate organic produce, thereby promoting healthier lifestyles and fostering environmental stewardship right here on the premises.\n\nIn addition, routine maintenance of a vibrant green space consistently enhances neighborhood cohesion. Gardening encourages organic social interactions and intergenerational connections as residents exchange cultivation tips. While I acknowledge that Option B, the open-air pavilion, would accommodate occasional large gatherings, such events risk creating persistent noise disruptions and would remain largely underutilized during weekdays.\n\nConsequently, the community garden expansion represents a more inclusive, tranquil, and beneficial use of our shared space.\n\nSincerely,\nMark Taylor"
+   },
+   "keywords": [
+    {
+     "phrase": "advocate for",
+     "meaningKo": "~을 지지하다"
+    },
+    {
+     "phrase": "environmental stewardship",
+     "meaningKo": "환경 보호 책임 의식"
+    },
+    {
+     "phrase": "neighborhood cohesion",
+     "meaningKo": "이웃 간의 결속력"
+    },
+    {
+     "phrase": "intergenerational connections",
+     "meaningKo": "세대 간의 유대감"
+    },
+    {
+     "phrase": "underutilized",
+     "meaningKo": "활용도가 낮은"
+    },
+    {
+     "phrase": "tranquil",
+     "meaningKo": "평온한"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 명확하게 자신의 선택(Option A 또는 B)을 밝히세요.",
+    "선택한 옵션을 지지하는 두 가지 구체적이고 설득력 있는 이유를 본문에 작성하세요.",
+    "상대 옵션의 장점을 하나 언급한 뒤 반박(양보 구문)하여 주장의 설득력을 높이세요."
+   ],
+   "options": [
+    "The management should expand the community garden to provide more individual plots for local residents.",
+    "The management should construct an open-air pavilion for public events and workshops."
+   ],
+   "glossary": {
+    "the": [
+     "그"
+    ],
+    "pinecrest": [
+     "파인크레스트 (지명/인명)"
+    ],
+    "community": [
+     "지역 사회",
+     "공동체"
+    ],
+    "center": [
+     "센터",
+     "중심지"
+    ],
+    "management": [
+     "운영진",
+     "관리",
+     "경영"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "currently": [
+     "현재",
+     "지금"
+    ],
+    "reviewing": [
+     "검토하고 있는",
+     "재검토하는"
+    ],
+    "two": [
+     "둘",
+     "두 개의"
+    ],
+    "distinct": [
+     "별개의",
+     "뚜렷한"
+    ],
+    "proposals": [
+     "제안들",
+     "기획안들"
+    ],
+    "for": [
+     "~을 위한",
+     "~에 대해"
+    ],
+    "vacant": [
+     "비어 있는",
+     "빈"
+    ],
+    "south-facing": [
+     "남향의"
+    ],
+    "courtyard": [
+     "안뜰",
+     "마당"
+    ],
+    "one": [
+     "하나의",
+     "한"
+    ],
+    "proposal": [
+     "제안",
+     "계획"
+    ],
+    "suggests": [
+     "제안하다",
+     "시사하다"
+    ],
+    "expanding": [
+     "확장하는 것",
+     "넓히는"
+    ],
+    "garden": [
+     "텃밭",
+     "정원"
+    ],
+    "to": [
+     "~하기 위해",
+     "~로"
+    ],
+    "provide": [
+     "제공하다",
+     "공급하다"
+    ],
+    "more": [
+     "더 많은",
+     "더"
+    ],
+    "individual": [
+     "개인의",
+     "개별의"
+    ],
+    "plots": [
+     "(작은) 구획들",
+     "텃밭 터들"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "while": [
+     "반면에",
+     "~하는 동안"
+    ],
+    "alternative": [
+     "대안",
+     "다른 방안"
+    ],
+    "construct": [
+     "짓다",
+     "건설하다"
+    ],
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "open-air": [
+     "야외의",
+     "노천의"
+    ],
+    "pavilion": [
+     "파빌리온",
+     "가설 건물",
+     "정자"
+    ],
+    "public": [
+     "공공의",
+     "대중의"
+    ],
+    "events": [
+     "행사들",
+     "이벤트들"
+    ],
+    "and": [
+     "그리고",
+     "및"
+    ],
+    "workshops": [
+     "워크숍들",
+     "연수들"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "expand": [
+     "확장하다",
+     "넓히다"
+    ],
+    "dear": [
+     "친애하는",
+     "존경하는"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "i": [
+     "나",
+     "저"
+    ],
+    "am": [
+     "~이다",
+     "있다"
+    ],
+    "writing": [
+     "편지를 쓰는",
+     "글을 쓰는"
+    ],
+    "tell": [
+     "전하다",
+     "말하다"
+    ],
+    "you": [
+     "당신",
+     "여러분"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "survey": [
+     "설문 조사"
+    ],
+    "south": [
+     "남쪽의",
+     "남쪽"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "we": [
+     "우리"
+    ],
+    "choose": [
+     "선택하다",
+     "고르다"
+    ],
+    "option": [
+     "선택지",
+     "옵션"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "which": [
+     "그것은",
+     "어느 것"
+    ],
+    "expansion": [
+     "확장",
+     "확대"
+    ],
+    "of": [
+     "~의",
+     "~에 대한"
+    ],
+    "many": [
+     "많은"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "neighborhood": [
+     "동네",
+     "이웃"
+    ],
+    "like": [
+     "좋아하다",
+     "~처럼"
+    ],
+    "grow": [
+     "기르다",
+     "재배하다",
+     "자라다"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "own": [
+     "자신의",
+     "스스로의"
+    ],
+    "vegetables": [
+     "채소들",
+     "야채들"
+    ],
+    "but": [
+     "하지만",
+     "그러나"
+    ],
+    "current": [
+     "현재의",
+     "지금의"
+    ],
+    "waiting": [
+     "대기",
+     "기다림"
+    ],
+    "list": [
+     "명단",
+     "목록"
+    ],
+    "too": [
+     "너무",
+     "지나치게"
+    ],
+    "long": [
+     "긴",
+     "오래 걸리는"
+    ],
+    "first": [
+     "첫째로",
+     "첫 번째"
+    ],
+    "having": [
+     "갖는 것",
+     "가지는"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "help": [
+     "돕다",
+     "도움이 되다"
+    ],
+    "eat": [
+     "먹다"
+    ],
+    "healthier": [
+     "더 건강한"
+    ],
+    "fresh": [
+     "신선한"
+    ],
+    "food": [
+     "음식",
+     "식품"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "save": [
+     "절약하다",
+     "아끼다"
+    ],
+    "money": [
+     "돈",
+     "비용"
+    ],
+    "on": [
+     "~에",
+     "~에서"
+    ],
+    "groceries": [
+     "식료품"
+    ],
+    "also": [
+     "또한",
+     "역시"
+    ],
+    "learn": [
+     "배우다",
+     "익히다"
+    ],
+    "gardening": [
+     "텃밭 가꾸기",
+     "원예"
+    ],
+    "skills": [
+     "기술들",
+     "솜씨들"
+    ],
+    "together": [
+     "함께",
+     "같이"
+    ],
+    "second": [
+     "둘째로",
+     "두 번째로"
+    ],
+    "creates": [
+     "만들다",
+     "조성하다"
+    ],
+    "nice": [
+     "좋은",
+     "멋진"
+    ],
+    "green": [
+     "녹색의",
+     "친환경의"
+    ],
+    "space": [
+     "공간"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "complex": [
+     "단지",
+     "복합 건물"
+    ],
+    "it": [
+     "그것"
+    ],
+    "brings": [
+     "모으다",
+     "가져오다"
+    ],
+    "neighbors": [
+     "이웃들"
+    ],
+    "talk": [
+     "대화하다",
+     "이야기하다"
+    ],
+    "share": [
+     "나누다",
+     "공유하다"
+    ],
+    "ideas": [
+     "생각들",
+     "아이디어들"
+    ],
+    "even": [
+     "심지어",
+     "~조차"
+    ],
+    "though": [
+     "비록 ~일지라도"
+    ],
+    "some": [
+     "몇몇의",
+     "어떤"
+    ],
+    "want": [
+     "원하다",
+     "바라다"
+    ],
+    "parties": [
+     "파티들",
+     "모임들"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "better": [
+     "더 좋은",
+     "더 나은"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "daily": [
+     "일상적인",
+     "매일의"
+    ],
+    "use": [
+     "이용",
+     "사용"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "reading": [
+     "읽어 주는 것",
+     "읽기"
+    ],
+    "my": [
+     "나의",
+     "제"
+    ],
+    "opinion": [
+     "의견",
+     "견해"
+    ],
+    "sincerely": [
+     "진심으로",
+     "올림"
+    ],
+    "mark": [
+     "마크 (인명)"
+    ],
+    "taylor": [
+     "테일러 (인명)"
+    ],
+    "feedback": [
+     "피드백",
+     "의견"
+    ],
+    "regarding": [
+     "~에 관한",
+     "~에 대하여"
+    ],
+    "recent": [
+     "최근의"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "after": [
+     "~한 후에"
+    ],
+    "carefully": [
+     "신중하게",
+     "꼼꼼히"
+    ],
+    "considering": [
+     "고려하여",
+     "숙고하는"
+    ],
+    "both": [
+     "둘 다의",
+     "양쪽의"
+    ],
+    "strongly": [
+     "강력하게",
+     "강하게"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "that": [
+     "~라는 점",
+     "저것"
+    ],
+    "proceed": [
+     "진행하다",
+     "나아가다"
+    ],
+    "with": [
+     "~을 가지고",
+     "~와 함께"
+    ],
+    "demand": [
+     "수요",
+     "요구"
+    ],
+    "growing": [
+     "재배하는",
+     "증가하는"
+    ],
+    "spaces": [
+     "공간들"
+    ],
+    "has": [
+     "가지고 있다",
+     "(~해) 왔다"
+    ],
+    "increased": [
+     "증가했다",
+     "늘어났다"
+    ],
+    "significantly": [
+     "상당히",
+     "크게"
+    ],
+    "over": [
+     "~에 걸쳐",
+     "~동안"
+    ],
+    "past": [
+     "지난",
+     "과거의"
+    ],
+    "years": [
+     "수년",
+     "해들"
+    ],
+    "extending": [
+     "확장하는 것",
+     "늘리는"
+    ],
+    "allow": [
+     "가능하게 하다",
+     "허용하다"
+    ],
+    "dozens": [
+     "수십의",
+     "수십 개"
+    ],
+    "families": [
+     "가족들",
+     "가구들"
+    ],
+    "lengthy": [
+     "매우 긴",
+     "장황한"
+    ],
+    "cultivate": [
+     "재배하다",
+     "경작하다"
+    ],
+    "organic": [
+     "유기농의"
+    ],
+    "produce": [
+     "농산물",
+     "생산하다"
+    ],
+    "promoting": [
+     "증진하는",
+     "촉진하는",
+     "홍보하는"
+    ],
+    "eating": [
+     "식사",
+     "먹기"
+    ],
+    "habits": [
+     "습관",
+     "버릇"
+    ],
+    "sustainable": [
+     "지속 가능한"
+    ],
+    "living": [
+     "생활",
+     "삶",
+     "생계"
+    ],
+    "within": [
+     "~ 내에",
+     "안에"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "expanded": [
+     "확장된",
+     "넓어진"
+    ],
+    "naturally": [
+     "자연스럽게",
+     "당연히"
+    ],
+    "fosters": [
+     "조성하다",
+     "촉진하다",
+     "기르다"
+    ],
+    "social": [
+     "사회적인",
+     "사교적인"
+    ],
+    "interaction": [
+     "상호작용",
+     "교류"
+    ],
+    "neighborly": [
+     "이웃다운",
+     "정다운"
+    ],
+    "bonds": [
+     "유대감",
+     "결속"
+    ],
+    "working": [
+     "일하는",
+     "작업하는"
+    ],
+    "side": [
+     "옆",
+     "측면"
+    ],
+    "by": [
+     "~의 곁에",
+     "~옆에"
+    ],
+    "often": [
+     "자주",
+     "종종"
+    ],
+    "tips": [
+     "조언",
+     "비결",
+     "팁"
+    ],
+    "build": [
+     "구축하다",
+     "형성하다",
+     "짓다"
+    ],
+    "strong": [
+     "끈끈한",
+     "강한"
+    ],
+    "sense": [
+     "의식",
+     "느낌",
+     "감각"
+    ],
+    "concrete": [
+     "콘크리트로 된",
+     "구체적인"
+    ],
+    "simply": [
+     "그저",
+     "단순히"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "replicate": [
+     "재현하다",
+     "모방하다",
+     "복제하다"
+    ],
+    "acknowledge": [
+     "인정하다"
+    ],
+    "could": [
+     "~할 수도 있다",
+     "~할 수 있다"
+    ],
+    "host": [
+     "주최하다",
+     "열다"
+    ],
+    "larger": [
+     "더 큰"
+    ],
+    "organized": [
+     "조직된",
+     "기획된"
+    ],
+    "those": [
+     "그러한",
+     "그들"
+    ],
+    "occasions": [
+     "행사",
+     "경우",
+     "때"
+    ],
+    "would": [
+     "~일 것이다"
+    ],
+    "be": [
+     "되다",
+     "있다"
+    ],
+    "infrequent": [
+     "드문",
+     "잦지 않은"
+    ],
+    "potentially": [
+     "잠재적으로",
+     "어쩌면"
+    ],
+    "generate": [
+     "발생시키다",
+     "만들어내다"
+    ],
+    "unwanted": [
+     "원치 않는"
+    ],
+    "noise": [
+     "소음"
+    ],
+    "therefore": [
+     "그러므로",
+     "따라서"
+    ],
+    "superior": [
+     "더 우수한",
+     "상급의"
+    ],
+    "choice": [
+     "선택"
+    ],
+    "enjoyment": [
+     "즐거움",
+     "향유"
+    ],
+    "wellness": [
+     "건강",
+     "웰빙"
+    ],
+    "offer": [
+     "제시하다",
+     "제공하다"
+    ],
+    "perspective": [
+     "견해",
+     "관점"
+    ],
+    "future": [
+     "향후의",
+     "미래"
+    ],
+    "reviewed": [
+     "검토한",
+     "살펴본"
+    ],
+    "options": [
+     "선택지들",
+     "옵션"
+    ],
+    "advocate": [
+     "지지하다",
+     "옹호하다"
+    ],
+    "foremost": [
+     "가장 중요한",
+     "맨 앞의"
+    ],
+    "excessively": [
+     "지나치게",
+     "과도하게"
+    ],
+    "indicating": [
+     "나타내는",
+     "가리키는"
+    ],
+    "high": [
+     "높은"
+    ],
+    "recreational": [
+     "여가의",
+     "휴양의"
+    ],
+    "activities": [
+     "활동들"
+    ],
+    "enlarging": [
+     "확장하는 것",
+     "넓히는 것"
+    ],
+    "area": [
+     "구역",
+     "면적",
+     "지역"
+    ],
+    "directly": [
+     "직접적으로",
+     "곧바로"
+    ],
+    "empower": [
+     "역량을 북돋우다",
+     "자율권을 주다"
+    ],
+    "thereby": [
+     "그로 인해",
+     "그것에 의하여"
+    ],
+    "lifestyles": [
+     "생활 방식",
+     "라이프스타일"
+    ],
+    "fostering": [
+     "촉진하는 것",
+     "기르는 것"
+    ],
+    "environmental": [
+     "환경의",
+     "환경적인"
+    ],
+    "stewardship": [
+     "관리 책임",
+     "보호 의무"
+    ],
+    "right": [
+     "바로",
+     "오른쪽의",
+     "권리"
+    ],
+    "here": [
+     "여기에",
+     "이곳에"
+    ],
+    "premises": [
+     "부지",
+     "구내"
+    ],
+    "addition": [
+     "추가",
+     "덧셈"
+    ],
+    "routine": [
+     "일상적인",
+     "정기적인"
+    ],
+    "maintenance": [
+     "관리",
+     "유지",
+     "보수"
+    ],
+    "vibrant": [
+     "활기찬",
+     "생생한"
+    ],
+    "consistently": [
+     "지속적으로",
+     "일관되게"
+    ],
+    "enhances": [
+     "향상시키다",
+     "높이다"
+    ],
+    "cohesion": [
+     "화합",
+     "결속"
+    ],
+    "encourages": [
+     "장려하다",
+     "촉진하다"
+    ],
+    "interactions": [
+     "상호작용들",
+     "교류들"
+    ],
+    "intergenerational": [
+     "세대 간의"
+    ],
+    "connections": [
+     "유대",
+     "관계",
+     "연결"
+    ],
+    "as": [
+     "~함에 따라",
+     "~하면서"
+    ],
+    "exchange": [
+     "주고받다",
+     "교환하다"
+    ],
+    "cultivation": [
+     "재배",
+     "경작"
+    ],
+    "b": [
+     "B(선택지 기호)"
+    ],
+    "accommodate": [
+     "수용하다"
+    ],
+    "occasional": [
+     "가끔의",
+     "때때로의"
+    ],
+    "large": [
+     "대규모의",
+     "큰"
+    ],
+    "gatherings": [
+     "모임들"
+    ],
+    "such": [
+     "그러한",
+     "그런"
+    ],
+    "risk": [
+     "위험을 무릅쓰다",
+     "~할 위험이 있다"
+    ],
+    "creating": [
+     "유발하는 것",
+     "만드는 것"
+    ],
+    "persistent": [
+     "지속적인",
+     "끊임없는"
+    ],
+    "disruptions": [
+     "지장",
+     "방해",
+     "혼란"
+    ],
+    "remain": [
+     "남아 있다",
+     "여전히 ~이다"
+    ],
+    "largely": [
+     "주로",
+     "대체로"
+    ],
+    "underutilized": [
+     "충분히 활용되지 않는"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "weekdays": [
+     "평일들"
+    ],
+    "consequently": [
+     "결과적으로",
+     "따라서"
+    ],
+    "represents": [
+     "나타내다",
+     "의미하다"
+    ],
+    "inclusive": [
+     "포용적인",
+     "포괄적인"
+    ],
+    "tranquil": [
+     "평온한",
+     "고요한"
+    ],
+    "beneficial": [
+     "유익한",
+     "이로운"
+    ],
+    "shared": [
+     "공유된",
+     "공동의"
+    ]
+   }
+  }
+ ]
+}
