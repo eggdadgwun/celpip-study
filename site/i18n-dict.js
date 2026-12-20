@@ -1109,5 +1109,30 @@ globalThis.I18N_DICT = {
 "This token has no write access to the repository, so it cannot be Admin.",
 "此令牌对仓库没有写入权限，无法成为管理员。",
 "Ce jeton n'a pas d'accès en écriture au dépôt ; il ne peut pas être admin."
+],
+"기본": [
+"Classic",
+"经典",
+"Classique"
+],
+"다크": [
+"Dark",
+"深色",
+"Sombre"
+],
+"숲": [
+"Forest",
+"森林",
+"Forêt"
+],
+"노을": [
+"Sunset",
+"晚霞",
+"Crépuscule"
+],
+"바다": [
+"Ocean",
+"海洋",
+"Océan"
 ]
 };
