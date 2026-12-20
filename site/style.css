@@ -321,3 +321,5 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 #langsw.open .lmenu{display:block}
 #langsw .lmenu button{display:block;width:100%;text-align:left;border:0;background:#fff;padding:10px 14px;font-size:14px;cursor:pointer}
 #langsw .lmenu button:hover{background:#f3f4f6}#langsw .lmenu button.on{font-weight:700;color:#4338ca}
+.seltip{position:fixed;z-index:60;background:#111827;color:#fff;border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.6;box-shadow:0 8px 24px #0005;max-height:40vh;overflow:auto;pointer-events:auto}
+.seltip .tr{white-space:pre-wrap}.seltip small{opacity:.6}.seltip.load .ld{opacity:.7}.seltip.err{background:#7f1d1d}
