@@ -34,7 +34,7 @@ const skillName = (skill) => SKILLS.find((k) => k.key === skill).name;
 const scoreKey = (skill, date, part) => (skill === 'L' ? `${date}:${part}` : `${skill}:${date}:${part}`);
 const scoreOf = (date, part, skill = nav.skill) => store.get('scores', {})[scoreKey(skill, date, part)];
 // 선택한 Part의 누적 문제. 번호는 오래된 것부터 1번
-const allOf = (part) => [...catalog()].reverse().flatMap((d) => d.parts.filter((p) => p.part === part).map((p) => ({ ...p, date: d.date }))).map((x, i) => ({ ...x, no: i + 1 }));
+const allOf = (part) => [...catalog()].reverse().flatMap((d) => d.parts.filter((p) => p.part === part).map((p) => ({ ...p, date: d.date }))).filter((x) => !globalThis.ADMIN_HIDE?.has(`${nav.skill}|${x.date}|${x.part}`)).map((x, i) => ({ ...x, no: i + 1 }));
 const shownOf = () => allOf(nav.part).filter((x) => (nav.topic === 'All topics' || x.topic === nav.topic) && (!nav.todo || !scoreOf(x.date, x.part) || x.date === nav.date));
 
 function goto(hash) { toggleSide(false); if (location.hash === `#${hash}`) route(); else location.hash = hash; }
@@ -73,7 +73,7 @@ function drawList() {
   <div class="filters"><span>TOPIC</span><select id="topic">${topics.map((t) => `<option ${t === nav.topic ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select><button class="chip ${nav.todo ? 'on' : ''}" id="todo">안 푼 것만</button></div>
   <div class="qs">${list.map((x) => {
     const s = scoreOf(x.date, x.part);
-    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? `<span class="new my">${customTag(x.date)}</span>` : x.date === newest ? '<span class="new">NEW</span>' : ''}</button>`;
+    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? `<span class="new my">${customTag(x.date)}</span>` : x.date === newest ? '<span class="new">NEW</span>' : ''}${globalThis.isAdmin?.() ? `<span class="adel" role="button" title="Delete" data-adel="${esc(x.date)}|${x.part}">🗑</span>` : ''}</button>`;
   }).join('') || '<p class="empty">해당하는 문제가 없습니다.</p>'}</div>
   <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button></div>`;
   const open = (x) => goto(`${nav.skill}${x.part}/${x.date}`);
@@ -86,6 +86,7 @@ function drawList() {
   q.querySelector('#today').onclick = () => goto(dayHash());
   q.querySelector('#vocab').onclick = () => goto('vocab');
   q.querySelectorAll('.q').forEach((b) => (b.onclick = () => goto(`${nav.skill}${nav.part}/${b.dataset.d}`)));
+  q.querySelectorAll('[data-adel]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); const [d, pt] = b.dataset.adel.split('|'); adminDelete(nav.skill, d, +pt); }));
   const box = q.querySelector('.qs'), sel = box.querySelector('.sel');
   box.scrollTop = keep ?? 0;
   if (sel && (sel.offsetTop < box.scrollTop || sel.offsetTop > box.scrollTop + box.clientHeight - 60)) box.scrollTop = sel.offsetTop - 60;

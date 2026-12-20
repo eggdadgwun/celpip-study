@@ -1064,5 +1064,50 @@ globalThis.I18N_DICT = {
 "(default)",
 "（默认）",
 "(par défaut)"
+],
+"🔐 Admin 로그인": [
+"🔐 Admin login",
+"🔐 管理员登录",
+"🔐 Connexion admin"
+],
+"로그인": [
+"Log in",
+"登录",
+"Se connecter"
+],
+"로그아웃": [
+"Log out",
+"退出登录",
+"Se déconnecter"
+],
+"적용": [
+"Apply",
+"应用",
+"Appliquer"
+],
+"적용했습니다. 배포가 끝나면 모든 방문자에게 반영됩니다.": [
+"Applied. Visitors will see it once the deployment finishes.",
+"已应用。部署完成后所有访客都会生效。",
+"Appliqué. Les visiteurs le verront une fois le déploiement terminé."
+],
+"지우는 중…": [
+"Deleting…",
+"正在删除…",
+"Suppression…"
+],
+"지웠습니다.": [
+"Deleted.",
+"已删除。",
+"Supprimé."
+],
+"지웠습니다. 사이트 배포(1~2분) 후 다른 기기에서도 사라집니다.": [
+"Deleted. It will disappear on other devices after the site redeploys (1–2 min).",
+"已删除。网站重新部署（1~2 分钟）后其他设备上也会消失。",
+"Supprimé. Cela disparaîtra des autres appareils après le redéploiement du site (1–2 min)."
+],
+"이 토큰은 저장소에 쓰기 권한이 없어 Admin이 될 수 없습니다.": [
+"This token has no write access to the repository, so it cannot be Admin.",
+"此令牌对仓库没有写入权限，无法成为管理员。",
+"Ce jeton n'a pas d'accès en écriture au dépôt ; il ne peut pas être admin."
 ]
 };

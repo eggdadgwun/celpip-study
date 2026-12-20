@@ -323,3 +323,7 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 #langsw .lmenu button:hover{background:#f3f4f6}#langsw .lmenu button.on{font-weight:700;color:#4338ca}
 .seltip{position:fixed;z-index:60;background:#111827;color:#fff;border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.6;box-shadow:0 8px 24px #0005;max-height:40vh;overflow:auto;pointer-events:auto}
 .seltip .tr{white-space:pre-wrap}.seltip small{opacity:.6}.seltip.load .ld{opacity:.7}.seltip.err{background:#7f1d1d}
+#adminbtn{position:fixed;right:118px;bottom:12px;z-index:50;border:1px solid #ddd;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;box-shadow:0 2px 8px #0002;cursor:pointer}
+#adminbtn.on{background:#111827;color:#fff;border-color:#111827}
+.q .adel{margin-left:6px;opacity:.55;cursor:pointer;padding:2px 4px;border-radius:6px}.q .adel:hover{opacity:1;background:#fee2e2}
+#adminst{position:fixed;left:50%;transform:translateX(-50%);bottom:64px;z-index:70;background:#111827;color:#fff;border-radius:10px;padding:10px 16px;font-size:14px;display:none;max-width:90vw}

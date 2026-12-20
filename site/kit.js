@@ -3,7 +3,8 @@
 const Kit = (() => {
   const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
   const BANDS = ['5-6', '7-8', '9-10', '11-12'];
-  const band = () => { const b = store.get('genLevel', '9-10'); return BANDS.includes(b) ? b : '9-10'; };
+  const siteBand = () => (BANDS.includes(globalThis.SITE_CFG?.level) ? globalThis.SITE_CFG.level : '9-10'); // Admin이 정한 전체 Level
+  const band = () => { const b = store.get('genLevel', ''); return BANDS.includes(b) ? b : siteBand(); };
   const setBand = (b) => store.set('genLevel', BANDS.includes(b) ? b : '9-10');
   // 프롬프트에 들어가는 수준 문구 (호출 시점에 읽는다)
   const LV = () => `CELPIP level ${band()} (CLB ${band()})`;
@@ -399,5 +400,5 @@ Samples all support Option A; the first sentence states the choice. Give at leas
   const dictSchema = obj({ entries: arr(obj({ word: str, meanings: arr(str) })) });
   const dictPrompt = (batch, context) => `You are an English-Korean dictionary for a Korean learner. For EVERY word in the list, give 1-3 short Korean meanings, with the meaning used in the context first. Return "word" exactly as listed. For names, say they are names in Korean.\n\nWords: ${JSON.stringify(batch)}\n\nContext:\n${context}`;
 
-  return { BANDS, band, setBand, LVL: LV, spec, schema, prompt, pack, texts, imageRole, dictSchema, dictPrompt, parts: (skill) => specs[skill].length };
+  return { BANDS, band, siteBand, setBand, LVL: LV, spec, schema, prompt, pack, texts, imageRole, dictSchema, dictPrompt, parts: (skill) => specs[skill].length };
 })();
