@@ -1054,5 +1054,15 @@ globalThis.I18N_DICT = {
 "Paste a screenshot or text of another practice question and a new one is made following its format and level. With nothing, the AI decides on its own.",
 "粘贴其他练习题的截图或文字，将参考其格式和难度生成新题。什么都没有时由 AI 自行生成。",
 "Collez une capture d'écran ou le texte d'un autre exercice : une nouvelle question est créée selon son format et son niveau. Sans rien, l'IA décide seule."
+],
+"수준": [
+"Level",
+"难度",
+"Niveau"
+],
+"(기본)": [
+"(default)",
+"（默认）",
+"(par défaut)"
 ]
 };

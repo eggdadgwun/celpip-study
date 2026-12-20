@@ -410,7 +410,7 @@ function tplPrompt(p, tpl, chosen) {
   const task = [p.prompt, p.options && `Options: ${JSON.stringify(p.options)}`, p.rival && `${p.followUp} Third option: ${JSON.stringify(p.rival)}`,
     p.choices && `Choices: ${p.choices.join(' / ')}`, chosen && `The test-taker chose: ${chosen}`, p.sceneDescription && `Picture shown to the test-taker: ${p.sceneDescription}`].filter(Boolean).join('\n');
   const words = Math.round(p.speak * 2.1);
-  return `You write model answers for the CELPIP-General Speaking test. Target level: CELPIP level 9-10 (CLB 9-10): clear, natural Canadian English with good vocabulary, some idiomatic expressions and varied but not overly complex sentences, easy to say aloud. Do not use rare or overly sophisticated words.
+  return `You write model answers for the CELPIP-General Speaking test. Target level: ${Kit.LVL()}: clear, natural Canadian English with good vocabulary, some idiomatic expressions and varied but not overly complex sentences, easy to say aloud. Do not use rare or overly sophisticated words.
 Task ${p.part}: ${p.name}. Speaking time ${p.speak} seconds, so about ${words} words in total (stay within ${Math.round(words * 0.85)}-${Math.round(words * 1.1)}).
 ${task}
 
@@ -429,7 +429,7 @@ Final check before answering: the TASK is: ${String(p.prompt).slice(0, 400)} —
 function tplHtml() {
   const tpl = tplStore()[sp.part.part] || '', ans = tplAnsStore()[spKey(sp)];
   const out = sp.tplBusy ? '<p class="hint">만드는 중… (몇 초 걸립니다)</p>' : ans ? `<div class="sample tplout">${ans.parts.map((x) => `<p><small class="tlabel">${esc(x.label)}</small><br>${wordify(x.text)}</p>`).join('')}${ans.noteKo ? `<p class="tnote">💡 ${esc(ans.noteKo)}</p>` : ''}<button class="chip" data-readtpl="1">▷ 듣기</button><select id="tplvoice" aria-label="Voice">${[['Kore', '여성 (Kore)'], ['Aoede', '여성 (Aoede)'], ['Puck', '남성 (Puck)'], ['Charon', '남성 (Charon)']].map(([v, l]) => `<option value="${v}" ${v === store.get('tplVoice', 'Kore') ? 'selected' : ''}>${l}</option>`).join('')}</select></div>` : '';
-  return `<div class="tplbox"><p class="hint">Task ${sp.part.part} 용 답변 틀(Template)을 붙여 넣으면, 그 형식 그대로 이 문제의 예문을 CELPIP 9-10 수준으로 만듭니다. Template은 이 브라우저에 저장됩니다.</p>
+  return `<div class="tplbox"><p class="hint">Task ${sp.part.part} 용 답변 틀(Template)을 붙여 넣으면, 그 형식 그대로 이 문제의 예문을 CELPIP ${Kit.band()} 수준(Generation 수준 설정)으로 만듭니다. Template은 이 브라우저에 저장됩니다.</p>
     <textarea id="tpltext" rows="7" placeholder="예) Opening: I'd go with ... / Reason 1: First of all, ... / Example: For instance, ... / Closing: That's why ...">${esc(tpl)}</textarea>
     <div class="tplbar"><button class="chip on" id="tplgo" ${sp.tplBusy ? 'disabled' : ''}>${ans ? '↻ 다시 만들기' : '✨ 예문 만들기'}</button></div>
     ${sp.tplErr ? `<p class="warn">${esc(sp.tplErr)}</p>` : ''}${out}</div>`;

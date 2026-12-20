@@ -2,7 +2,11 @@
 // scripts/generate*.mjs 와 같은 규격이라야 하므로, 한쪽을 고치면 다른 쪽도 맞춰 주세요.
 const Kit = (() => {
   const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
-  const LEVEL = 'CELPIP level 9-10';
+  const BANDS = ['5-6', '7-8', '9-10', '11-12'];
+  const band = () => { const b = store.get('genLevel', '9-10'); return BANDS.includes(b) ? b : '9-10'; };
+  const setBand = (b) => store.set('genLevel', BANDS.includes(b) ? b : '9-10');
+  // 프롬프트에 들어가는 수준 문구 (호출 시점에 읽는다)
+  const LV = () => `CELPIP level ${band()} (CLB ${band()})`;
   const str = { type: 'STRING' };
   const arr = (items) => ({ type: 'ARRAY', items });
   const obj = (properties) => ({ type: 'OBJECT', properties, required: Object.keys(properties) });
@@ -52,7 +56,7 @@ const Kit = (() => {
   const lPrompt = (spec) => `You write original practice material for the CELPIP-General Listening test (Canadian English). Never copy official or published test content.
 Create Part ${spec.part}: ${spec.name}.
 Scenario type: ${spec.brief}
-Difficulty: ${LEVEL}. Natural spoken Canadian English.
+Difficulty: ${LV()}. Natural spoken Canadian English.
 Number of speakers: exactly ${spec.speakers}. ${spec.speakers === 2 ? 'One male and one female.' : ''}
 Sections: exactly ${spec.sections.length}. Questions per section, in order: ${spec.sections.join(', ')}.
 Script length: ${spec.words} words.
@@ -113,7 +117,7 @@ topic: the closest category. title: a short English title. speaker values in tur
   };
   const rPrompt = (spec) => {
     const common = `You write original practice for the CELPIP-General Reading test (Canadian English). Never copy official, published, or previously seen test content. Use fictional people, businesses and places.
-Difficulty: ${LEVEL}. Write so a strong intermediate reader can finish, with a few harder inference items.
+Difficulty: ${LV()}. Write so a strong intermediate reader can finish, with a few harder inference items.
 topic: the closest category. title: a short English title.
 Every question has exactly 4 options and one correct answer (answerIndex 0-3) unless stated otherwise.
 explanationKo: 1-2 Korean sentences. Quote the key English phrase. Do not call options A/B/C/D.
@@ -258,7 +262,7 @@ tipsKo: 3 short Korean tips on how to organize an answer to this prompt.`;
   };
   const sPrompt = (spec) => {
     const common = `You write original practice for the CELPIP-General Speaking test (Canadian English). Never copy official or published test content. Use fictional people, businesses and places.
-Target level: ${LEVEL}.
+Target level: ${LV()}.
 title: a short English title. topic: the closest category.
 ${lines()}`;
     if (spec.scene) {
@@ -317,7 +321,7 @@ prompt: the dilemma only, without the choices. choices: exactly 2, each an instr
   const wSchema = (spec) => obj(spec.part === 1 ? { ...wBase, recipient: str, instructions: arr(str) } : { ...wBase, optionA: str, optionB: str });
   const wPrompt = (spec) => {
     const common = `You write original practice for the CELPIP-General Writing test (Canadian English). Never copy official or published test content. Use fictional people, businesses and places.
-Target level: ${LEVEL}.
+Target level: ${LV()}.
 Create Writing Task ${spec.part}: ${spec.name}. ${spec.brief}
 title: a short English title. topic: the closest category.
 situation: 2-4 plain sentences describing the scenario (no instructions about what to write).
@@ -395,5 +399,5 @@ Samples all support Option A; the first sentence states the choice. Give at leas
   const dictSchema = obj({ entries: arr(obj({ word: str, meanings: arr(str) })) });
   const dictPrompt = (batch, context) => `You are an English-Korean dictionary for a Korean learner. For EVERY word in the list, give 1-3 short Korean meanings, with the meaning used in the context first. Return "word" exactly as listed. For names, say they are names in Korean.\n\nWords: ${JSON.stringify(batch)}\n\nContext:\n${context}`;
 
-  return { spec, schema, prompt, pack, texts, imageRole, dictSchema, dictPrompt, parts: (skill) => specs[skill].length };
+  return { BANDS, band, setBand, LVL: LV, spec, schema, prompt, pack, texts, imageRole, dictSchema, dictPrompt, parts: (skill) => specs[skill].length };
 })();
