@@ -15,6 +15,8 @@ const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash'
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelText, levelBand } from './level.mjs';
+import { pickSeed, seedRule } from './seeds.mjs';
+let CUR_SEED = '';
 const LEVEL = levelText(env);
 const BAND = levelBand(env);
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
@@ -118,6 +120,7 @@ CRITICAL QUESTION DESIGN RULES:
 2. Plausible Distractors: Do NOT write obviously absurd wrong options. At least 2 wrong options per question must reuse real words or details from the passage, but subtly distort the subject, tense, condition, cause-and-effect, or scope (too extreme, reversed, or true for a different person/time).
 3. Every question has exactly 4 options and one unambiguously correct answer (answerIndex 0-3) unless stated otherwise. Options in one question must be distinct and similar in length and grammar.
 topic: the closest category. title: a short English title, different from: ${avoid}.
+${seedRule(CUR_SEED)}
 explanationKo: 1-2 Korean sentences. Quote the key English phrase. Do not call options A/B/C/D.
 optionNotesKo: one Korean sentence per option, same order as options, saying why it is right or wrong.
 evidence: a short phrase copied EXACTLY from the passage (same words, same order). It must prove the answer.`;
@@ -395,6 +398,7 @@ async function main() {
   const lesson = await readJson(file, { date, parts: [] });
   const index = await readJson(path.join(DATA, 'index.json'), []);
   const recent = index.flatMap((d) => (d.parts || []).map((p) => p.title)).slice(0, 40);
+  const usedSeeds = index.flatMap((d) => (d.parts || []).map((p) => p.seed)).filter(Boolean);
   const save = () => writeFile(file, JSON.stringify(lesson, null, 1));
   const errors = [];
 
@@ -402,7 +406,9 @@ async function main() {
     if (lesson.parts.some((p) => p.part === spec.part)) continue;
     console.log(`[${date}] Reading Part ${spec.part} 작성 중...`);
     try {
+      CUR_SEED = pickSeed(`${date}|R|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const p = await writePart(spec, [...recent, ...lesson.parts.map((x) => x.title)], date);
+      p.seed = CUR_SEED;
       if (spec.layout === 'diagram') { console.log(`[${date}] Reading Part ${spec.part} 그림 생성 중...`); await addDiagramImages(p, dir, errors); }
       lesson.parts.push(p);
       lesson.parts.sort((a, b) => a.part - b.part);
@@ -422,7 +428,7 @@ async function main() {
     const l = await readJson(path.join(DATA, d, 'lesson.json'));
     if (!l?.parts?.length) continue;
     if (next.length >= KEEP_LESSONS) { await rm(path.join(DATA, d), { recursive: true, force: true }); continue; }
-    next.push({ date: d, parts: l.parts.map((p) => ({ part: p.part, title: p.title, topic: p.topic || 'Other' })) });
+    next.push({ date: d, parts: l.parts.map((p) => ({ part: p.part, title: p.title, topic: p.topic || 'Other', ...(p.seed ? { seed: p.seed } : {}) })) });
   }
   const sample = index.find((d) => d.date === 'sample');
   if (sample && !next.length) next.push(sample);

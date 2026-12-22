@@ -19,6 +19,8 @@ const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash'
 const TTS_MODELS = (env.TTS_MODELS || 'gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelText } from './level.mjs';
+import { pickSeed, seedRule } from './seeds.mjs';
+let CUR_SEED = '';
 const LEVEL = levelText(env);
 // 최근 50일치만 보관 (Part마다 최대 50개). 넘치면 가장 오래된 것부터 삭제
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
@@ -101,7 +103,8 @@ evidence: one sentence or phrase copied EXACTLY from a single turn of the script
 instructions: 1-2 English sentences shown to the test-taker, in the style "You will hear a conversation between ... ". Say who the speakers are and the setting without revealing any answers.
 topic: the closest category. title: a short English title. speaker values in turns must exactly match speakers[].name. Turns contain only spoken words.
 ${spec.speakers === 3 ? 'sceneEn: one English sentence describing the room where the three people are sitting around a table (for example "a bright office meeting room with a whiteboard" or "a community centre meeting room"), matching the discussion. No text or signs.\nSpeaker names must be short, common first names (one word each).\n' : ''}
-Pick a fresh topic, different from these recent titles: ${recent.join('; ') || '(none)'}.`;
+${seedRule(CUR_SEED)}
+Also make it clearly different from these recent titles: ${recent.join('; ') || '(none)'}.`;
 }
 
 function validate(p, spec) {
@@ -304,6 +307,7 @@ async function main() {
   const lesson = await readJson(file, { date, parts: [] });
   const index = await readJson(path.join(DATA, 'index.json'), []);
   const recent = index.flatMap((d) => (d.parts || []).map((p) => p.title)).slice(0, 60);
+  const usedSeeds = index.flatMap((d) => (d.parts || []).map((p) => p.seed)).filter(Boolean);
   const save = () => writeFile(file, JSON.stringify(lesson, null, 1));
   const errors = [];
 
@@ -312,7 +316,9 @@ async function main() {
     if (lesson.parts.some((p) => p.part === spec.part)) continue;
     console.log(`[${date}] Part ${spec.part} 작성 중...`);
     try {
+      CUR_SEED = pickSeed(`${date}|L|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const p = await writePart(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
+      p.seed = CUR_SEED;
       lesson.parts.push(p);
       lesson.parts.sort((a, b) => a.part - b.part);
       await save();
@@ -354,7 +360,7 @@ async function main() {
     const l = await readJson(path.join(DATA, d, 'lesson.json'));
     if (!l?.parts.length) continue;
     if (next.length >= KEEP_LESSONS) { await rm(path.join(DATA, d), { recursive: true, force: true }); continue; }
-    next.push({ date: d, parts: l.parts.map((p) => ({ part: p.part, title: p.title, topic: p.topic || 'Other' })) });
+    next.push({ date: d, parts: l.parts.map((p) => ({ part: p.part, title: p.title, topic: p.topic || 'Other', ...(p.seed ? { seed: p.seed } : {}) })) });
   }
   const sample = index.find((d) => d.date === 'sample');
   if (sample && !next.length) next.push(sample);

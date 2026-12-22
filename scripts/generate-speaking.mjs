@@ -18,6 +18,8 @@ const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash'
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelText } from './level.mjs';
+import { pickSeed, seedRule } from './seeds.mjs';
+let CUR_SEED = '';
 const LEVEL = levelText(env);
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const DATA = path.join(env.DATA_DIR || path.join(ROOT, 'site', 'data'), 'speaking');
@@ -68,6 +70,7 @@ function prompt(spec, recent) {
   const common = `You write original practice for the CELPIP-General Speaking test (Canadian English). Never copy official or published test content. Use fictional people, businesses and places.
 Target level: ${LEVEL}.
 title: a short English title, different from: ${recent.join('; ') || '(none)'}. topic: the closest category.
+${seedRule(CUR_SEED)}
 samples: three spoken answers to the same prompt. weak is about CELPIP level 5, with simple language and a few natural learner mistakes. normal is about level 7-8. top is about level 10-11. Each must be speakable within the time limit (about 2 words per second). Plain text, paragraphs separated by \\n.
 keywords: 6-8 useful words or phrases that appear in the top sample, each with a short Korean meaning.
 tipsKo: 3 short Korean tips on how to organize an answer to this prompt.`;
@@ -298,6 +301,7 @@ async function main() {
   const lesson = await readJson(file, { date, parts: [] });
   const index = await readJson(path.join(DATA, 'index.json'), []);
   const recent = index.flatMap((d) => (d.parts || []).map((p) => p.title)).slice(0, 60);
+  const usedSeeds = index.flatMap((d) => (d.parts || []).map((p) => p.seed)).filter(Boolean);
   const save = () => writeFile(file, JSON.stringify(lesson, null, 1));
   const errors = [];
   const has = (n) => lesson.parts.some((p) => p.part === n);
@@ -308,7 +312,9 @@ async function main() {
     const label = spec.part === 3 ? '3·4' : spec.part;
     console.log(`[${date}] Speaking Task ${label} 작성 중...`);
     try {
+      CUR_SEED = pickSeed(`${date}|S|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const made = await write(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
+      for (const m of made) m.seed = CUR_SEED;
       if (spec.scene === 'shared' || spec.scene === 'unusual') {
         const imgName = spec.scene === 'shared' ? 'task34.jpg' : 'task8.jpg';
         console.log(`[${date}] Speaking Task ${label} 그림 생성 중...`);
@@ -340,7 +346,7 @@ async function main() {
     const l = await readJson(path.join(DATA, d, 'lesson.json'));
     if (!l?.parts?.length) continue;
     if (next.length >= KEEP_LESSONS) { await rm(path.join(DATA, d), { recursive: true, force: true }); continue; }
-    next.push({ date: d, parts: l.parts.map((p) => ({ part: p.part, title: p.title, topic: p.topic || 'Other' })) });
+    next.push({ date: d, parts: l.parts.map((p) => ({ part: p.part, title: p.title, topic: p.topic || 'Other', ...(p.seed ? { seed: p.seed } : {}) })) });
   }
   const sample = index.find((d) => d.date === 'sample');
   if (sample && !next.length) next.push(sample);
