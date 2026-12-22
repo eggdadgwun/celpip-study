@@ -1,7 +1,7 @@
 // Generation 탭: 다른 곳에서 가져온 그림·문제·글을 참고해 본인 Gemini 키로 새 문제를 만든다.
 // 만든 문제는 이 브라우저(IndexedDB)에만 저장된다. app.js의 공용 함수를 실행 시점에 사용한다.
 const MK_API = 'https://generativelanguage.googleapis.com/v1beta';
-const MK_TEXT = ['gemini-3.5-flash-lite'];
+const MK_TEXT = ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.1-flash-lite'];
 const MK_TTS = ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'];
 let MK_TTS_GAP = 21000;
 const mkSleep = (ms) => new Promise((r) => setTimeout(r, ms));

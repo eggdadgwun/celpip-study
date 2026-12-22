@@ -11,8 +11,8 @@ try { process.loadEnvFile(path.join(ROOT, '.env')); } catch {}
 const env = process.env;
 const KEY = env.GEMINI_API_KEY;
 const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta';
-const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
-const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash').split(',');
+const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
+const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelText } from './level.mjs';
 import { pickSeed, seedRule } from './seeds.mjs';
