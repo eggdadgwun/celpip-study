@@ -17,10 +17,10 @@ const API = env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1
 const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
-import { levelText } from './level.mjs';
+import { levelFor } from './level.mjs';
 import { pickSeed, seedRule } from './seeds.mjs';
-let CUR_SEED = '';
-const LEVEL = levelText(env);
+let CUR_SEED = '', CUR_LV = '';
+let LEVEL = levelFor('init', env).text;
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const DATA = path.join(env.DATA_DIR || path.join(ROOT, 'site', 'data'), 'speaking');
 
@@ -313,9 +313,10 @@ async function main() {
     const label = spec.part === 3 ? '3·4' : spec.part;
     console.log(`[${date}] Speaking Task ${label} 작성 중...`);
     try {
+      { const lv = levelFor(`${date}|S|${spec.part}`, env); LEVEL = lv.text; CUR_LV = lv.label; }
       CUR_SEED = pickSeed(`${date}|S|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const made = await write(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
-      for (const m of made) m.seed = CUR_SEED;
+      for (const m of made) { m.seed = CUR_SEED; if (CUR_LV) m.level = CUR_LV; }
       if (spec.scene === 'shared' || spec.scene === 'unusual') {
         const imgName = spec.scene === 'shared' ? 'task34.jpg' : 'task8.jpg';
         console.log(`[${date}] Speaking Task ${label} 그림 생성 중...`);

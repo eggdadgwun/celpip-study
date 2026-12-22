@@ -63,7 +63,7 @@ function speakStart(part) {
   sp = { part, date: lesson.date, phase: 'idle', pick: null, open: null, urls: [] };
   const list = allOf(part.part), n = list.findIndex((x) => x.date === lesson.date);
   const next = list[n + 1];
-  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Task ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}</div></div>
+  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Task ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}${part.level ? ` · ${esc(part.level)}` : ''}</div></div>
     <button class="btn" id="keybtn">🔑 API 키</button><button class="btn" id="menu" aria-label="Today">🏠</button><button class="btn green" id="nextq2">${next ? 'Next question' : '목록으로'} →</button></header><div class="bar"></div>
     <div class="split speak"><div class="left" id="task"></div><div class="right"><div id="stage"></div><div id="history"></div><div id="detail"></div></div></div>`;
   $('.burger').onclick = () => toggleSide(true);

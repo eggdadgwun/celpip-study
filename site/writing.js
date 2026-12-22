@@ -33,7 +33,7 @@ function writeStart(part) {
   const d = wrDrafts()[`${lesson.date}:${part.part}`] || {};
   wr = { part, date: lesson.date, pick: d.pick ?? null, text: d.text || '', open: null, view: null, left: part.minutes * 60, started: false };
   const list = allOf(part.part), n = list.findIndex((x) => x.date === lesson.date), next = list[n + 1];
-  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Task ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}</div></div>
+  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Task ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}${part.level ? ` · ${esc(part.level)}` : ''}</div></div>
     <div class="timer">Time remaining: <b id="time"></b></div><button class="btn" id="keybtn">🔑 API 키</button><button class="btn" id="menu" aria-label="Today">🏠</button><button class="btn green" id="nextq2">${next ? 'Next question' : '목록으로'} →</button></header><div class="bar"></div>
     <div class="split write"><div class="left" id="wleft"></div><div class="right" id="wright"></div></div>`;
   $('.burger').onclick = () => toggleSide(true);

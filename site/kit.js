@@ -2,12 +2,12 @@
 // scripts/generate*.mjs 와 같은 규격이라야 하므로, 한쪽을 고치면 다른 쪽도 맞춰 주세요.
 const Kit = (() => {
   const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
-  const BANDS = ['5-6', '7-8', '9-10', '11-12'];
+  const BANDS = ['5-6', '7-8', '9-10', '11-12', '8-12']; // '8-12' = 문제마다 8~12 중 무작위
   const siteBand = () => (BANDS.includes(globalThis.SITE_CFG?.level) ? globalThis.SITE_CFG.level : '9-10'); // Admin이 정한 전체 Level
   const band = () => { const b = store.get('genLevel', ''); return BANDS.includes(b) ? b : siteBand(); };
   const setBand = (b) => store.set('genLevel', BANDS.includes(b) ? b : '9-10');
   // 프롬프트에 들어가는 수준 문구 (호출 시점에 읽는다)
-  const LV = () => `CELPIP level ${band()} (CLB ${band()})`;
+  const LV = () => { const b = band(), n = b === '8-12' ? String(8 + Math.floor(Math.random() * 5)) : b; return `CELPIP level ${n} (CLB ${n})`; };
   const str = { type: 'STRING' };
   const arr = (items) => ({ type: 'ARRAY', items });
   const obj = (properties) => ({ type: 'OBJECT', properties, required: Object.keys(properties) });

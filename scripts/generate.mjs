@@ -18,10 +18,10 @@ const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
 const TTS_MODELS = (env.TTS_MODELS || 'gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
-import { levelText } from './level.mjs';
+import { levelFor } from './level.mjs';
 import { pickSeed, seedRule } from './seeds.mjs';
-let CUR_SEED = '';
-const LEVEL = levelText(env);
+let CUR_SEED = '', CUR_LV = '';
+let LEVEL = levelFor('init', env).text;
 // 최근 50일치만 보관 (Part마다 최대 50개). 넘치면 가장 오래된 것부터 삭제
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
 const TTS_GAP = Number(env.TTS_GAP_MS ?? 21000); // 무료 등급 분당 요청 제한 대비
@@ -317,9 +317,10 @@ async function main() {
     if (lesson.parts.some((p) => p.part === spec.part)) continue;
     console.log(`[${date}] Part ${spec.part} 작성 중...`);
     try {
+      { const lv = levelFor(`${date}|L|${spec.part}`, env); LEVEL = lv.text; CUR_LV = lv.label; }
       CUR_SEED = pickSeed(`${date}|L|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const p = await writePart(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
-      p.seed = CUR_SEED;
+      p.seed = CUR_SEED; if (CUR_LV) p.level = CUR_LV;
       lesson.parts.push(p);
       lesson.parts.sort((a, b) => a.part - b.part);
       await save();

@@ -433,7 +433,7 @@ function go(d) { run.i = Math.max(0, Math.min(run.steps.length - 1, run.i + d));
 function shell(body, timed) {
   const { part, steps, i } = run;
   const keyStep = steps[i].type === 'all' || steps[i].type === 'read';
-  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Part ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}</div></div>
+  app.innerHTML = `<header><button class="btn burger" aria-label="Question list">☰</button><div class="t"><h1>${esc(part.title)}</h1><div class="sub">Part ${part.part} · ${esc(part.name)} · ${esc(dlabel(lesson.date))}${part.level ? ` · ${esc(part.level)}` : ''}</div></div>
   ${timed ? '<div class="timer">Time remaining: <b id="time"></b></div>' : ''}
   ${i < steps.length - 1
     ? `<button class="btn" id="back" aria-label="Back" ${exam ? 'hidden' : ''}>←</button>${keyStep ? '' : '<button class="btn" id="menu" aria-label="Today">🏠</button>'}${keyStep ? '<button class="btn green" id="next">☑ Answers Key</button>' : '<button class="btn primary" id="next">Next →</button>'}`

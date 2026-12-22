@@ -5,7 +5,7 @@
 (() => {
   globalThis.SITE_CFG = {};
   globalThis.ADMIN_HIDE = new Set();
-  const BANDS = ['5-6', '7-8', '9-10', '11-12'];
+  const BANDS = ['5-6', '7-8', '9-10', '11-12', '8-12'];
   const isAdmin = () => !!store.get('admin', null) && !!store.get('ghToken', '');
   globalThis.isAdmin = isAdmin;
   fetch('data/config.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : {})).then((c) => { if (c && BANDS.includes(c.level)) globalThis.SITE_CFG = c; }).catch(() => {});
@@ -122,10 +122,10 @@
     };
   }
   function panelDialog() {
-    const a = store.get('admin', {}), cur = (globalThis.SITE_CFG.level) || '9-10';
+    const a = store.get('admin', {}), cur = (globalThis.SITE_CFG.level) || '8-12';
     const d = dlg(`<form method="dialog"><h3>🔐 Admin ${a.login ? `· ${esc(a.login)}` : ''}</h3>
       <p><b>전체 Level</b> — 자동 생성(매일)과 모든 방문자의 Generation 기본 수준이 됩니다. 이미 만들어진 문제는 바뀌지 않습니다.</p>
-      <div class="tabs"><select id="alv">${BANDS.map((b) => `<option value="${b}" ${b === cur ? 'selected' : ''}>CELPIP ${b}</option>`).join('')}</select><button class="btn primary" id="aapply" value="x">적용</button></div>
+      <div class="tabs"><select id="alv">${BANDS.map((b) => `<option value="${b}" ${b === cur ? 'selected' : ''}>CELPIP ${b === '8-12' ? '8–12 (다양)' : b}</option>`).join('')}</select><button class="btn primary" id="aapply" value="x">적용</button></div>
       <p id="ast" class="hint"></p>
       <p><b>문제 지우기</b> — 왼쪽 문제 목록의 각 문제 오른쪽에 있는 🗑 버튼을 누르세요.</p>
       <div class="tabs"><button class="btn" id="alogout" value="x">로그아웃</button><button class="btn" value="cancel">닫기</button></div></form>`);
