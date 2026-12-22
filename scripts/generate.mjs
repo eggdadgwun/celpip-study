@@ -41,9 +41,10 @@ const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, 'ut
 const down = new Set();
 async function callGemini(models, body) {
   let last;
+  const allDown = models.every((m) => down.has(m.trim())); // 전부 503이면 모델마다 한 번씩만 시도한다(오래 기다리지 않음)
   for (const model of models) {
-    if (down.has(model.trim()) && models.length > 1) continue; // 이번 실행에서 계속 503이던 모델은 건너뛴다
-    for (let i = 0; i < 5; i++) {
+    if (down.has(model.trim()) && models.some((m) => !down.has(m.trim()))) continue; // 이번 실행에서 계속 503이던 모델은 건너뛴다
+    for (let i = 0; i < (allDown ? 1 : 5); i++) {
       let res;
       try {
         res = await fetch(`${API}/models/${model.trim()}:generateContent`, {
@@ -61,11 +62,11 @@ async function callGemini(models, body) {
       if (/PerDay/i.test(text)) break; // 일일 한도 소진
       // 429는 한도 문제라 4번까지만, 서버 혼잡(503 등)은 기다리는 시간을 두 배씩 늘려 5번까지 시도한다.
       if (res.status === 429 && i >= 3) break;
-      if (i < 4) await sleep(Math.min(300000, Number(env.RETRY_MS ?? 35000) * (res.status === 429 ? 1 : 2 ** i)));
+      if (i < 4 && !allDown) await sleep(Math.min(300000, Number(env.RETRY_MS ?? 35000) * (res.status === 429 ? 1 : 2 ** i)));
     }
     if (/HTTP 5\d\d/.test(String(last?.message))) down.add(model.trim());
   }
-  throw last;
+  throw last ?? new Error('Gemini 호출 실패(원인 불명)');
 }
 
 const str = { type: 'STRING' };
@@ -151,9 +152,9 @@ async function writePart(spec, recent) {
         sections: p.sections.map((s) => ({ turns: s.turns, questions: s.questions.map(shuffle), audio: null })),
         ...(spec.speakers === 3 ? { sceneEn: p.sceneEn.trim() } : {}),
       };
-    } catch (e) { last = e; console.warn(e.message); }
+    } catch (e) { last = e; console.warn(e?.message); }
   }
-  throw last;
+  throw last ?? new Error('Gemini 호출 실패(원인 불명)');
 }
 
 // TTS는 요청당 화자 2명까지라, 화자가 2명 이하인 연속 구간으로 나눈다.
@@ -265,11 +266,11 @@ async function generateImageCF(promptText, outPath) {
       return;
     } catch (e) {
       last = e;
-      console.warn(`Cloudflare 이미지 생성 재시도 (${i + 1}/3): ${e.message}`);
+      console.warn(`Cloudflare 이미지 생성 재시도 (${i + 1}/3): ${e?.message}`);
       if (i < 2) await sleep(5000);
     }
   }
-  throw last;
+  throw last ?? new Error('Gemini 호출 실패(원인 불명)');
 }
 
 // Part 5: 세 사람이 탁자에 앉은 사진을 만들고, 사진 속 얼굴 위치를 찾아 화면의 이름표 위치로 쓴다.
@@ -288,7 +289,7 @@ async function addStage(p, dir, save) {
     const found = JSON.parse(res.candidates[0].content.parts.map((x) => x.text || '').join('')).people;
     const ok = Array.isArray(found) && found.length === 3 && found.every((f) => f.x > 0.02 && f.x < 0.98 && f.y >= 0 && f.y < 0.9);
     if (ok) people = [...found].sort((a, b) => a.x - b.x);
-  } catch (e) { console.warn(`얼굴 위치 찾기 실패, 기본 위치 사용: ${e.message}`); }
+  } catch (e) { console.warn(`얼굴 위치 찾기 실패, 기본 위치 사용: ${e?.message}`); }
   if (!people) people = [{ x: 0.17, y: 0.2, gender: null }, { x: 0.5, y: 0.2, gender: null }, { x: 0.83, y: 0.2, gender: null }];
   // 목소리 성별이 같은 사람에게 말하는 사람을 맞춘다. 맞는 사람이 없으면 왼쪽부터 순서대로.
   const free = people.map((_, i) => i), place = new Array(3);
@@ -322,7 +323,7 @@ async function main() {
       lesson.parts.push(p);
       lesson.parts.sort((a, b) => a.part - b.part);
       await save();
-    } catch (e) { errors.push(`Part ${spec.part} 대본: ${e.message}`); }
+    } catch (e) { errors.push(`Part ${spec.part} 대본: ${e?.message}`); }
   }
   if (!lesson.parts.length) throw new Error(errors.join('\n'));
 
@@ -330,7 +331,7 @@ async function main() {
   for (const p of lesson.parts) {
     if (p.sceneEn === undefined) continue;
     console.log(`[${date}] Part ${p.part} 사진 생성 중...`);
-    try { await addStage(p, dir, save); } catch (e) { errors.push(`Part ${p.part} 사진: ${e.message}`); }
+    try { await addStage(p, dir, save); } catch (e) { errors.push(`Part ${p.part} 사진: ${e?.message}`); }
   }
 
   // 2) 음성 (실패해도 앱은 브라우저 음성으로 대체한다)
@@ -340,7 +341,7 @@ async function main() {
       if (s.audio && (await exists(path.join(dir, name)))) continue;
       console.log(`[${date}] ${name} 음성 생성 중...`);
       try { await makeAudio(s, p.speakers, path.join(dir, name)); s.audio = name; delete s.times; await save(); }
-      catch (e) { s.audio = null; errors.push(`${name}: ${e.message}`); }
+      catch (e) { s.audio = null; errors.push(`${name}: ${e?.message}`); }
     }
   }
   for (const p of lesson.parts)
@@ -350,7 +351,7 @@ async function main() {
   // 3) 단어 뜻 (실패해도 문제 풀이는 가능)
   for (const p of lesson.parts) {
     console.log(`[${date}] Part ${p.part} 단어 뜻 생성 중...`);
-    try { await addGlossary(p, save); } catch (e) { errors.push(`Part ${p.part} 단어 뜻: ${e.message}`); }
+    try { await addGlossary(p, save); } catch (e) { errors.push(`Part ${p.part} 단어 뜻: ${e?.message}`); }
   }
 
   // 4) 목록 갱신, 한도를 넘는 오래된 날짜 삭제
@@ -370,4 +371,4 @@ async function main() {
   if (errors.length) { console.warn('일부 실패:\n' + errors.join('\n')); if (lesson.parts.length < 6) process.exitCode = 1; }
 }
 
-main().catch((e) => { console.error(e.message); process.exit(1); });
+main().catch((e) => { console.error(e?.message ?? e); process.exit(1); });
