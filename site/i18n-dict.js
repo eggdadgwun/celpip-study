@@ -1134,5 +1134,30 @@ globalThis.I18N_DICT = {
 "Ocean",
 "海洋",
 "Océan"
+],
+"업데이트": [
+"Update",
+"更新",
+"Mettre à jour"
+],
+"최신": [
+"Up to date",
+"最新",
+"À jour"
+],
+"새 업데이트가 있습니다.": [
+"A new update is available.",
+"有新的更新。",
+"Une mise à jour est disponible."
+],
+"새 업데이트가 있습니다. 눌러서 새로고침": [
+"A new update is available. Click to refresh.",
+"有新的更新。点击刷新。",
+"Une mise à jour est disponible. Cliquez pour actualiser."
+],
+"최신 상태입니다": [
+"You are up to date.",
+"已是最新。",
+"Vous êtes à jour."
 ]
 };

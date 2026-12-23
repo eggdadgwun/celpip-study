@@ -345,3 +345,10 @@ dialog.key::backdrop{background:#0006}dialog.key input{width:100%;padding:12px;b
 .tmenu button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;color:var(--ink);padding:8px 10px;border-radius:8px;font-size:14px;text-align:left}
 .tmenu button:hover{background:var(--soft)}.tmenu button.on{font-weight:700;background:var(--pri-soft)}
 .tmenu i{width:16px;height:16px;border-radius:50%;flex:none}.tmenu .tn{flex:1}
+#updbtn{position:fixed;right:300px;bottom:12px;z-index:50;border:1px solid var(--line2);background:var(--card);color:var(--mute);border-radius:999px;padding:6px 12px;font-size:13px;box-shadow:0 2px 8px #0002;cursor:default;opacity:.8}
+#updbtn.on{background:var(--pri);border-color:var(--pri);color:#fff;cursor:pointer;opacity:1;animation:updpulse 1.6s ease-in-out infinite}
+@keyframes updpulse{50%{box-shadow:0 0 0 6px #2563eb33}}
+#updtoast{position:fixed;left:50%;transform:translateX(-50%);top:14px;z-index:80;background:#111827;color:#fff;border-radius:12px;padding:10px 14px;font-size:14px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px #0005}
+#updtoast button{border:0;background:#3b82f6;color:#fff;border-radius:8px;padding:5px 12px;font-weight:700;cursor:pointer}
+#updtoast i{cursor:pointer;opacity:.7;font-style:normal;padding:0 4px}
+@media(max-width:760px){#updbtn{right:auto;left:12px}}
