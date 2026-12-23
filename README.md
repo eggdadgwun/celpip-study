@@ -1,6 +1,6 @@
 # CELPIP Study — Listening · Reading · Speaking · Writing
 
-Listening Part 1~6, Speaking Task 1~8, Reading Part 1~4, Writing Task 1~2를 Gemini API로 새로 만들고, 웹에서 풉니다. 월·수·금에는 Listening과 Speaking, 화·목·토에는 Reading과 Writing을 만들고 일요일은 쉽니다. 토론토 시간 4:26에 생성하고 6:23에 빠진 부분을 보충합니다.
+Listening Part 1~6, Speaking Task 1~8, Reading Part 1~4, Writing Task 1~2를 Gemini API로 새로 만들고, 웹에서 풉니다. 요일마다 한 분야씩 만듭니다: 월·목 Listening, 화·금 Writing, 수·토 Speaking, 일 Reading. 토론토 시간 2:43에 생성하고 6:23에 빠진 부분을 보충합니다.
 
 ## Speaking
 월·수·금 토론토 시간 4:26에 Task 1~8을 1문제씩 만듭니다. 6:23 실행에서 빠진 Task를 보충합니다.
@@ -85,18 +85,19 @@ Node 22 이상과 ffmpeg가 필요합니다.
 
 | 요일 | 생성 |
 |---|---|
-| 월·수·금 | Listening, Speaking |
-| 화·목·토 | Reading, Writing |
-| 일 | 쉼 |
+| 월·목 | Listening |
+| 화·금 | Writing |
+| 수·토 | Speaking |
+| 일 | Reading |
 
 cron-job.org 설정:
 - 주소: `https://api.github.com/repos/eggdadgwun/celpip-study/actions/workflows/daily.yml/dispatches`, 방식 POST
 - 헤더: `Authorization: Bearer <토큰>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
 - 본문: `{"ref":"main"}` (성공하면 204)
 - 토큰: Fine-grained token, 이 저장소만 선택, **Actions: Read and write** 권한
-- 시각: 월~토 4:26 (생성)과 6:23 (보충), cron-job.org의 시간대를 America/Toronto로 두면 서머타임이 자동으로 맞춰집니다. 일요일은 호출하지 않아도 워크플로가 쉽니다.
+- 시각: **매일** 2:43 (생성)과 6:23 (보충), cron-job.org의 시간대를 America/Toronto로 두면 서머타임이 자동으로 맞춰집니다. 일요일(Reading)도 호출해야 합니다.
 
-수동 실행(Actions → Run workflow)에서는 `groups`로 묶음을 직접 고를 수 있고, 코드를 push하면 오늘 요일에 맞는 묶음이 실행됩니다. `.github/workflows/daily.yml`에서 바꿀 수 있습니다.
+수동 실행(Actions → Run workflow)에서는 `groups`로 분야(auto / listening / speaking / reading / writing / all)를 직접 고를 수 있습니다. `.github/workflows/daily.yml`에서 바꿀 수 있습니다.
 
 ## 대본 기능
 - 재생 중인 화자와 단어가 표시됩니다.
