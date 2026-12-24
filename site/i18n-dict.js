@@ -1159,5 +1159,35 @@ globalThis.I18N_DICT = {
 "You are up to date.",
 "已是最新。",
 "Vous êtes à jour."
+],
+"Podcast 만들기": [
+"Create podcast",
+"生成播客",
+"Créer le podcast"
+],
+"한국어 번역 보기": [
+"Show Korean translation",
+"显示韩语翻译",
+"Afficher la traduction coréenne"
+],
+"음성 만들기": [
+"Create audio",
+"生成音频",
+"Créer l'audio"
+],
+"대본 만드는 중…": [
+"Writing the script…",
+"正在撰写脚本…",
+"Rédaction du script…"
+],
+"음성 불러오는 중…": [
+"Loading audio…",
+"正在加载音频…",
+"Chargement de l'audio…"
+],
+"🎙️ Podcast · 두 사람이 들려주는 핵심 정리": [
+"🎙️ Podcast · Key points told by two hosts",
+"🎙️ 播客 · 两位主持人讲解要点",
+"🎙️ Podcast · L'essentiel raconté par deux animateurs"
 ]
 };
