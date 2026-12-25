@@ -1,6 +1,6 @@
 # CELPIP Study — Listening · Reading · Speaking · Writing
 
-Listening Part 1~6, Speaking Task 1~8, Reading Part 1~4, Writing Task 1~2를 Gemini API로 새로 만들고, 웹에서 풉니다. 요일마다 한 분야씩 만듭니다: 월·목 Listening, 화·금 Writing, 수·토 Speaking, 일 Reading. 토론토 시간 2:43에 생성하고 6:23에 빠진 부분을 보충합니다.
+Listening Part 1~6, Speaking Task 1~8, Reading Part 1~4, Writing Task 1~2를 Gemini API로 새로 만들고, 웹에서 풉니다. 요일마다 한 분야씩 만듭니다: 월·목 Listening, 화·금 Reading, 수·토 Speaking, 일 Writing. 토론토 시간 2:43에 생성하고 6:23에 빠진 부분을 보충합니다.
 
 ## Speaking
 월·수·금 토론토 시간 4:26에 Task 1~8을 1문제씩 만듭니다. 6:23 실행에서 빠진 Task를 보충합니다.
@@ -89,9 +89,9 @@ Node 22 이상과 ffmpeg가 필요합니다.
 | 요일 | 생성 |
 |---|---|
 | 월·목 | Listening |
-| 화·금 | Writing |
+| 화·금 | Reading |
 | 수·토 | Speaking |
-| 일 | Reading |
+| 일 | Writing |
 
 cron-job.org 설정:
 - 주소: `https://api.github.com/repos/eggdadgwun/celpip-study/actions/workflows/daily.yml/dispatches`, 방식 POST

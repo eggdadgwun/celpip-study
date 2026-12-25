@@ -40,7 +40,7 @@ jobs:
       - name: Decide what to generate today
         id: plan
         run: |
-          # 월·목 = Listening, 화·금 = Writing, 수·토 = Speaking, 일 = Reading
+          # 월·목 = Listening, 화·금 = Reading, 수·토 = Speaking, 일 = Writing
           dow=$(TZ=America/Toronto date +%u)
           l=false; s=false; r=false; w=false
           case "${{ inputs.groups }}" in
@@ -52,9 +52,9 @@ jobs:
             *)
               case "$dow" in
                 1|4) l=true ;;
-                2|5) w=true ;;
+                2|5) r=true ;;
                 3|6) s=true ;;
-                7) r=true ;;
+                7) w=true ;;
               esac ;;
           esac
           echo "l=$l" >> "$GITHUB_OUTPUT"
