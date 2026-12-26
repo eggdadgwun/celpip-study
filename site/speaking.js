@@ -46,7 +46,7 @@ function writeAttempts(k, list) {
 const svgUrl = (svg) => `data:image/svg+xml;charset=utf-8,${encodeURIComponent(/<svg[^>]*\swidth=/.test(svg) ? svg : svg.replace('<svg', '<svg width="800" height="600"'))}`;
 const sceneImgUrl = (img, date) => (/^(https?:|data:|blob:)/.test(img) ? img : `data/speaking/${date}/${img}`);
 const paras = (t) => String(t).split(/\n+/).filter(Boolean).map((x) => `<p>${wordify(x)}</p>`).join('');
-const optionCard = (o, label, i) => `<${i === undefined ? 'div' : 'button'} class="sopt" ${i === undefined ? '' : `data-pick="${i}"`}>${o.img ? `<img class="oimg" alt="" src="${esc(o.img)}">` : `<span class="emo">${esc(o.icon || '•')}</span>`}<small>${esc(label)}</small><b>${esc(o.title)}</b><ul>${o.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></${i === undefined ? 'div' : 'button'}>`;
+const optionCard = (o, label, i) => `<${i === undefined ? 'div' : 'button'} class="sopt" ${i === undefined ? '' : `data-pick="${i}"`}>${o.img ? `<img class="oimg" alt="" src="${esc(o.img)}">` : o.image ? `<img class="oimg" alt="${esc(o.title)}" src="${esc(sceneImgUrl(o.image, sp.date))}">` : `<span class="emo">${esc(o.icon || '•')}</span>`}<small>${esc(label)}</small><b>${esc(o.title)}</b><ul>${o.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></${i === undefined ? 'div' : 'button'}>`;
 
 function speakStop() {
   if (!sp) return;
@@ -82,6 +82,7 @@ function chosenText() {
   return '';
 }
 
+const optCredits = (list) => list.filter((o) => o && o.image && o.credit).map((o) => creditHtml({ ...o.credit, caption: o.title })).join('');
 const AI_SVG_CREDIT = 'AI-generated illustration: drawn by Google Gemini';
 function creditHtml(c) {
   if (!c || !(c.text || c.caption)) return '';
@@ -96,8 +97,8 @@ function drawTask() {
   else if (p.svg) extra = `<img class="scene" alt="Scene picture" src="${esc(svgUrl(p.svg))}">${creditHtml({ text: AI_SVG_CREDIT })}`;
   if (p.options) {
     extra = comparing
-      ? `<p class="prompt">${wordify(p.followUp)}</p><div class="sopts">${optionCard(p.options[sp.pick], 'Your choice')}${optionCard(p.rival, 'The other idea')}</div>`
-      : `<div class="sopts">${p.options.map((o, i) => optionCard(o, `Option ${i + 1}`, sp.phase === 'choose' || sp.phase === 'idle' ? i : undefined)).join('')}</div>${p.options.some((x) => x.img) ? creditHtml(p.credit) : ''}`;
+      ? `<p class="prompt">${wordify(p.followUp)}</p><div class="sopts">${optionCard(p.options[sp.pick], 'Your choice')}${optionCard(p.rival, 'The other idea')}</div>${optCredits([p.options[sp.pick], p.rival])}`
+      : `<div class="sopts">${p.options.map((o, i) => optionCard(o, `Option ${i + 1}`, sp.phase === 'choose' || sp.phase === 'idle' ? i : undefined)).join('')}</div>${p.options.some((x) => x.img) ? creditHtml(p.credit) : ''}${optCredits(p.options)}`;
   }
   if (p.choices) extra = `<p><b>Choose ONE:</b></p><div class="choices2">${p.choices.map((c, i) => `<button class="chip ${sp.pick === i ? 'on' : ''}" data-choice="${i}">${i ? 'OR' : 'EITHER'}: ${esc(c)}</button>`).join('')}</div>`;
   const quiet = ['prep', 'rec', 'choose'].includes(sp.phase);

@@ -47,7 +47,7 @@ const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, 'ut
 const str = { type: 'STRING' };
 const arr = (items) => ({ type: 'ARRAY', items });
 const obj = (properties) => ({ type: 'OBJECT', properties, required: Object.keys(properties) });
-const option = obj({ title: str, icon: str, points: arr(str) });
+const option = obj({ title: str, icon: str, photoQuery: str, imagePrompt: str, points: arr(str) });
 const base = {
   title: str,
   topic: { type: 'STRING', enum: TOPICS },
@@ -91,7 +91,7 @@ ${spec.brief}`;
 ${imgRules}
 The unusual object must be large and central. prompt: the situation, who to call, and what to ask. Do not describe the object's appearance in the prompt.`;
   if (spec.part === 5) return `${head}
-prompt: the situation and the instruction to choose one of two options. options: exactly 2, each with a title, one emoji in icon, and 4 short bullet points including a price or practical fact. rival: a third option in the same format, preferred by the other person. followUp: 1-2 sentences saying who prefers the third option and asking the test-taker to persuade them that the chosen option is better.
+prompt: the situation and the instruction to choose one of two options. options: exactly 2, each with a title, one emoji in icon, photoQuery (a 3-6 word English search phrase, no names or brands, for a REAL photo that clearly shows that option, e.g. "cozy neighborhood cafe interior"), imagePrompt (a 1-2 sentence English prompt for a realistic photo-style picture of that option, no text), and 4 short bullet points including a price or practical fact. rival: a third option in the same format (also with photoQuery and imagePrompt), preferred by the other person. followUp: 1-2 sentences saying who prefers the third option and asking the test-taker to persuade them that the chosen option is better.
 Samples: assume the test-taker chose the first option.`;
   if (spec.part === 6) return `${head}
 prompt: the dilemma only, without the choices. choices: exactly 2, each an instruction beginning "Talk to". Samples answer the first choice.`;
@@ -329,6 +329,20 @@ async function main() {
           if (seen) { m.sceneDescription = seen.sceneDescription; m.credit = { caption: seen.caption, ...stock.credit }; }
           else m.credit = { text: 'AI-generated image: FLUX.1 [schnell] (Black Forest Labs) via Cloudflare Workers AI' };
           delete m.imagePrompt; delete m.photoQuery;
+        }
+      }
+      if (spec.part === 5) {
+        const m = made[0];
+        console.log(`[${date}] Speaking Task 5 선택지 사진 생성 중...`);
+        for (const [o, nm] of [[m.options[0], 'task5-a.jpg'], [m.options[1], 'task5-b.jpg'], [m.rival, 'task5-c.jpg']]) {
+          try {
+            const stock = await fetchStockPhoto(o.photoQuery || o.title, path.join(dir, nm));
+            if (stock) o.credit = { text: stock.credit.text, url: stock.credit.url, by: stock.credit.by, byUrl: stock.credit.byUrl };
+            else if (o.imagePrompt) { await generateImageCF(o.imagePrompt, path.join(dir, nm)); o.credit = { text: 'AI-generated image: FLUX.1 [schnell] (Black Forest Labs) via Cloudflare Workers AI' }; }
+            else continue;
+            o.image = nm;
+          } catch (e) { console.warn(`Task 5 선택지 사진 실패(아이콘 유지): ${e?.message}`); }
+          delete o.photoQuery; delete o.imagePrompt;
         }
       }
       lesson.parts = [...lesson.parts.filter((p) => !made.some((m) => m.part === p.part)), ...made].sort((a, b) => a.part - b.part);
