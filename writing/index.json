@@ -1,0 +1,156 @@
+[
+ {
+  "date": "2026-12-25",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Extended Hours at the Local Cooling Centre",
+    "topic": "Community",
+    "seed": "a heat wave and cooling centres"
+   },
+   {
+    "part": 2,
+    "title": "Township Citizenship Ceremony and Preparation Program Survey",
+    "topic": "Community",
+    "seed": "a citizenship ceremony and preparation"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Donation and Setup for Annual Charity Auction",
+    "topic": "Community",
+    "seed": "a charity auction"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Residential Composting Pilot at Maplewood Towers",
+    "topic": "Home",
+    "seed": "a composting pilot in an apartment building"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Installation of Covered Bicycle Parking at Oakridge Office Complex",
+    "topic": "Work"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Expansion of Pinecrest Community Garden",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Community Composting Bin Installation",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Employee Flexible Remote Work Policy",
+    "topic": "Work"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Installation of Acoustic Fencing in Westwood Park",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Installation of Rooftop Solar Panels at Oakridge Condominiums",
+    "topic": "Home"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Installation of Speed Bumps on Maple Street",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Downtown Public Library Expansion",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Balcony Garden Safety Compliance Review",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Neighborhood Green Alley Conversion",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Inquiry Regarding Neighborhood Noise Levels",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Community Fitness Center Equipment Upgrade",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request for Extended Library Study Room Booking",
+    "topic": "Education"
+   },
+   {
+    "part": 2,
+    "title": "Proposed Office Cafeteria Upgrade",
+    "topic": "Work"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Request to Adjust In-Office Schedule",
+    "topic": "Work"
+   },
+   {
+    "part": 2,
+    "title": "Community Park Renovation Plans",
+    "topic": "Community"
+   }
+  ]
+ }
+]

@@ -1,0 +1,464 @@
+[
+ {
+  "date": "2026-12-24",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Finding the Maple Leaf Street Festival",
+    "topic": "Travel & Transport",
+    "seed": "a tourist asking for directions to a festival"
+   },
+   {
+    "part": 2,
+    "title": "Applying for a Barista Position at Maple Leaf Café",
+    "topic": "Shopping & Services",
+    "seed": "a teenager asking for a part-time job"
+   },
+   {
+    "part": 3,
+    "title": "Grand Reopening of the Centennial Aquatic Centre",
+    "topic": "Leisure",
+    "seed": "a city pool reopening after repairs"
+   },
+   {
+    "part": 4,
+    "title": "Flight Chaos at Northwind Terminal",
+    "topic": "Travel & Transport",
+    "seed": "a delayed flight and a rebooking counter"
+   },
+   {
+    "part": 5,
+    "title": "Planning an International Office Potluck",
+    "topic": "Work",
+    "seed": "a potluck for coworkers from different countries"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Gym Membership Cancellation Policies",
+    "topic": "Health",
+    "seed": "a gym membership cancellation"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Navigating the New Downtown Bike-Lane Network",
+    "topic": "Travel & Transport",
+    "seed": "a new bike-lane network downtown"
+   },
+   {
+    "part": 2,
+    "title": "A Mix-up at The Style Loft",
+    "topic": "Shopping & Services",
+    "seed": "a hair salon booking mistake"
+   },
+   {
+    "part": 3,
+    "title": "Inquiry Regarding the Lost Cat Poster",
+    "topic": "Community",
+    "seed": "a lost cat poster in the neighbourhood"
+   },
+   {
+    "part": 4,
+    "title": "Conflict at the Oakwood Heights Laundry Facility",
+    "topic": "Community",
+    "seed": "a shared laundry room schedule dispute"
+   },
+   {
+    "part": 5,
+    "title": "Lobby Renovation at The Westgate Complex",
+    "topic": "Home",
+    "seed": "a condo board deciding on a lobby renovation"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over the Mandatory Neighbourhood Cleanup Day",
+    "topic": "Community",
+    "seed": "a neighbourhood cleanup day"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Choosing an Ergonomic Office Chair for Remote Work",
+    "topic": "Work"
+   },
+   {
+    "part": 2,
+    "title": "Choosing a Winter Tire Set for Alberta Driving",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 3,
+    "title": "Registering for the Riverdale Community Microgreens Workshop",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Oakridge District Micro-Forest Initiative",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Debate Over Implementing a Municipal Tool Lending Library Program",
+    "topic": "Community"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Implementing a Municipal Floating Wetland Pilot Program in Kingston",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Choosing a Portable Dehumidifier for the Basement",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "Choosing a Noise-Cancelling Headset for Remote Work",
+    "topic": "Work"
+   },
+   {
+    "part": 3,
+    "title": "Registering for the Interprovincial Heritage Railway Volunteer Docent Program",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Municipal Autonomous Shuttle Pilot in Riverdale",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 5,
+    "title": "Debate Over Implementing a Municipal Tool Library Program",
+    "topic": "Community"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Implementing a Municipal Autonomous Delivery Robot Permit Program",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Registering for the Municipal Tree Canopy Expansion Program",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Booking a Slot for Bulk Electronic Waste Drop-off",
+    "topic": "Community"
+   },
+   {
+    "part": 3,
+    "title": "Registering for the Coastal Wetland Conservation Stewardship Program",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Kelso Valley Wildfire Buffer Restoration",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Debate Over Municipal Dark-Sky Lighting Standards in Crestview",
+    "topic": "Community"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Implementing a Waterfront Cruise Ship Shore Power Mandate in Victoria",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Registering for the Waterfront Winter Ice Skating Rink Volunteer Program",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Choosing a Portable Air Purifier for the Living Room",
+    "topic": "Home"
+   },
+   {
+    "part": 3,
+    "title": "Registering for the Heritage Textile Conservation Workshop",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Establishing a Municipal Food Waste Composting Facility in Mill Creek",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Implementing a Downtown Artisan Market",
+    "topic": "Community"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Implementing a Commercial Urban Beekeeping Zoning Bylaw",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Registering for the Pine Valley Heritage Home Energy Retrofit Rebate",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "Choosing a Camping Stove for Vancouver Island",
+    "topic": "Leisure"
+   },
+   {
+    "part": 3,
+    "title": "Applying for the Heritage Home Exterior Restoration Grant",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Greenview Municipal Library Solar Expansion Project",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Implementing a Downtown Electric Scooter Share Program",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Implementing a Municipal Nighttime Construction Noise Bylaw",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Registering for the Sunset Beach Community Garden Plot",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Choosing a Smart Thermostat Installation",
+    "topic": "Home"
+   },
+   {
+    "part": 3,
+    "title": "Registering for the Cedar Creek Heritage Walking Tour Volunteer Program",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Maritime Heritage Museum Restoration Project",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Implementing a Mandatory Bicycle Helmet Ordinance for Adults",
+    "topic": "Community"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Implementing a Nighttime Curfew for Downtown Commercial Delivery Trucks",
+    "topic": "Travel & Transport"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Applying for the Municipal Backyard Compost Rebate",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "Choosing a New Coffee Maker for the Breakroom",
+    "topic": "Work"
+   },
+   {
+    "part": 3,
+    "title": "Registering for the Maple Ridge Tool Lending Library",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "New Public Transit Routes in Oakville",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 5,
+    "title": "Implementing a Four-Day Workweek Pilot Program",
+    "topic": "Work"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Converting Maplewood Park into a Community Orchard",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Submitting a Late Parking Permit Renewal",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Choosing a Paint Color for the Living Room",
+    "topic": "Home"
+   },
+   {
+    "part": 3,
+    "title": "Registering for the Community Solar Garden Initiative",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Clearwater Harbour Expansion Project",
+    "topic": "Community"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over the Pinecrest Municipal Fireworks Display",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Registering for the Riverdale Winter Craft Fair",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Planning the Annual Block Party",
+    "topic": "Community"
+   },
+   {
+    "part": 3,
+    "title": "Applying for the Municipal Heritage Property Grant",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "New Downtown Cycling Lanes in Westview",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 5,
+    "title": "Establishing a Rooftop Apiary at Westgate Complex",
+    "topic": "Work"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Mandatory Organic Waste Separation in Riverbend",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Repairing a Broken Suitcase Handle",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 2,
+    "title": "Borrowing Camping Gear for Algonquin",
+    "topic": "Leisure"
+   },
+   {
+    "part": 3,
+    "title": "Joining the Community Kitchen Incubator Program",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Winter Sidewalk Clearing Pilot in Mapleton",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Revising Core Collaboration Hours",
+    "topic": "Work"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Wood-Burning Stoves in Northport",
+    "topic": "Health"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Community Centre Room Booking",
+    "topic": "Community"
+   },
+   {
+    "part": 2,
+    "title": "Neighborhood Garage Sale",
+    "topic": "Home"
+   },
+   {
+    "part": 3,
+    "title": "Inquiring About the Rain Barrel Rebate Program",
+    "topic": "Home"
+   },
+   {
+    "part": 4,
+    "title": "Blackwood Township's On-Demand Shuttle Pilot",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 5,
+    "title": "Upgrading the Inspection Fleet",
+    "topic": "Work"
+   },
+   {
+    "part": 6,
+    "title": "Debate Over Synthetic Turf in Oakridge",
+    "topic": "Community"
+   }
+  ]
+ }
+]

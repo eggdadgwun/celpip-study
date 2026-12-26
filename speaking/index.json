@@ -1,0 +1,503 @@
+[
+ {
+  "date": "2026-12-26",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Navigating Alternative Commutes During a Transit Strike",
+    "topic": "Travel & Transport",
+    "seed": "a train strike and commuting alternatives"
+   },
+   {
+    "part": 2,
+    "title": "A Memorable Hiking Club Trip to Pinecone Ridge",
+    "topic": "Leisure",
+    "seed": "a hiking club planning a trail trip"
+   },
+   {
+    "part": 3,
+    "title": "A Book Club Meeting at the Bookstore",
+    "topic": "Education",
+    "seed": "a book club picking its next novel"
+   },
+   {
+    "part": 4,
+    "title": "Anticipating Mishaps at the Bookstore",
+    "topic": "Education",
+    "seed": "a book club picking its next novel"
+   },
+   {
+    "part": 5,
+    "title": "Choosing a High School No-Phone Policy Strategy",
+    "topic": "Education",
+    "seed": "a high school introducing a no-phone policy"
+   },
+   {
+    "part": 6,
+    "title": "Applying for the Vanguard Arts Scholarship",
+    "topic": "Education",
+    "seed": "applying for a scholarship"
+   },
+   {
+    "part": 7,
+    "title": "Organizing a Campus-Wide Mental Health Awareness Week",
+    "topic": "Education",
+    "seed": "a mental health awareness week at a college"
+   },
+   {
+    "part": 8,
+    "title": "Adopting a Dog from the Whispering Pines Shelter",
+    "topic": "Community",
+    "seed": "adopting a dog from a shelter"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Colleague on Adopting Artificial Intelligence Tools in the Classroom",
+    "topic": "Education",
+    "seed": "artificial intelligence tools in the classroom"
+   },
+   {
+    "part": 2,
+    "title": "Supporting the Silver Creek Heritage Museum",
+    "topic": "Community",
+    "seed": "a local museum asking for donations"
+   },
+   {
+    "part": 3,
+    "title": "A Family Discussing a Grandparent Moving Closer",
+    "topic": "Home",
+    "seed": "a family discussing a grandparent moving closer"
+   },
+   {
+    "part": 4,
+    "title": "Anticipating Mishaps During the Move",
+    "topic": "Home",
+    "seed": "a family discussing a grandparent moving closer"
+   },
+   {
+    "part": 5,
+    "title": "Establishing Screen Time Rules for Teenagers",
+    "topic": "Home",
+    "seed": "screen time rules for teenagers"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Study Group Schedule Conflict",
+    "topic": "Education",
+    "seed": "a university study group before exams"
+   },
+   {
+    "part": 7,
+    "title": "Using a Drone for Wedding Photography and Videography",
+    "topic": "Leisure",
+    "seed": "a drone used for wedding photos"
+   },
+   {
+    "part": 8,
+    "title": "A Local Newspaper Moving Online",
+    "topic": "Work",
+    "seed": "a local newspaper moving online"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Friend on Enrolling in a Specialized Glassblowing Apprenticeship",
+    "topic": "Education"
+   },
+   {
+    "part": 2,
+    "title": "A Surprising Encounter with a Street Musician",
+    "topic": "Leisure"
+   },
+   {
+    "part": 3,
+    "title": "A Chaotic Afternoon at the Veterinary Clinic",
+    "topic": "Health"
+   },
+   {
+    "part": 4,
+    "title": "Anticipating Mishaps at the Veterinary Clinic",
+    "topic": "Health"
+   },
+   {
+    "part": 5,
+    "title": "Choosing a Weekend Landscape Photography Tour",
+    "topic": "Leisure"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Studio Key Conflict with a Coworker",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Implementing Mandatory EV Charging Stations in Apartment Buildings",
+    "topic": "Home"
+   },
+   {
+    "part": 8,
+    "title": "Encountering a Giant Neon Holographic Dragonfly in the City Park",
+    "topic": "Leisure"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Friend on Enrolling in a Specialized Woodworking Apprenticeship",
+    "topic": "Education"
+   },
+   {
+    "part": 2,
+    "title": "A Memorable Visit to the Local Heritage Museum",
+    "topic": "Leisure"
+   },
+   {
+    "part": 3,
+    "title": "A Busy Afternoon at the Silver Maple Cafe",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Anticipating Mishaps at the Cafe",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Selecting a Home Office Standing Desk",
+    "topic": "Home"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Studio Access Dilemma",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Implementing Mandatory Electric Vehicle Charging Stations in Residential Complexes",
+    "topic": "Home"
+   },
+   {
+    "part": 8,
+    "title": "Encountering a Giant Neon Holographic Turtle in the Town Square",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Friend on Selecting a Continuing Education Course",
+    "topic": "Education"
+   },
+   {
+    "part": 2,
+    "title": "A Memorable Weekend Volunteering at the Animal Shelter",
+    "topic": "Community"
+   },
+   {
+    "part": 3,
+    "title": "A Chaotic Afternoon at the Oakridge Community Centre",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Anticipating Mishaps at the Community Centre",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Selecting a Weekend Pottery Workshop",
+    "topic": "Leisure"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Studio Space Conflict with a Collaborator",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Implementing Mandatory Weekend Quiet Hours in Suburban Neighborhoods",
+    "topic": "Community"
+   },
+   {
+    "part": 8,
+    "title": "Encountering a Giant Neon Holographic Owl in the Town Square",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Friend on Enrolling in a Culinary Apprenticeship",
+    "topic": "Education"
+   },
+   {
+    "part": 2,
+    "title": "A Memorable Visit to the Local Botanical Conservatory",
+    "topic": "Leisure"
+   },
+   {
+    "part": 3,
+    "title": "A Rainy Afternoon at the Maplewood Library",
+    "topic": "Community"
+   },
+   {
+    "part": 4,
+    "title": "Anticipating Library Mishaps",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Selecting a Family Pet Grooming Service",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Creative Clash in the Design Studio",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Implementing Mandatory Neighborhood Composting",
+    "topic": "Home"
+   },
+   {
+    "part": 8,
+    "title": "Encountering a Massive Inflatable Origami Swan in the Courtyard",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Friend on Launching an Eco-Friendly Boutique",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 2,
+    "title": "Participating in a Historic Town Preservation Project",
+    "topic": "Community"
+   },
+   {
+    "part": 3,
+    "title": "A Chaotic Afternoon at the Pine Ridge Cafe",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 4,
+    "title": "Anticipating Mishaps at the Pine Ridge Cafe",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 5,
+    "title": "Choosing a Weekend Carpentry Workshop",
+    "topic": "Leisure"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Creative Difference with a Co-Worker",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Implementing Mandatory Organic Composting in Residential Buildings",
+    "topic": "Community"
+   },
+   {
+    "part": 8,
+    "title": "Encountering a Floating Glass Pavilion in the Park",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Friend on Joining a Community Choir",
+    "topic": "Leisure"
+   },
+   {
+    "part": 2,
+    "title": "A Memorable Visit to an Open-Air Farmers Market",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 3,
+    "title": "A Chaotic Morning at the Maple Leaf Cafe",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 4,
+    "title": "Impending Mishaps at the Cafe",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 5,
+    "title": "Selecting a Family Pet Grooming Service",
+    "topic": "Home"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Scheduling Conflict at the Local Bookstore",
+    "topic": "Shopping & Services"
+   },
+   {
+    "part": 7,
+    "title": "Implementing Mandatory Neighborhood Quiet Hours",
+    "topic": "Home"
+   },
+   {
+    "part": 8,
+    "title": "Encountering a Floating Glass Pavilion in the Park",
+    "topic": "Community"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Advising a Friend on Starting a Home Garden",
+    "topic": "Home"
+   },
+   {
+    "part": 2,
+    "title": "A Memorable Culinary Class Experience",
+    "topic": "Leisure"
+   },
+   {
+    "part": 5,
+    "title": "Selecting a Weekend Photography Workshop",
+    "topic": "Leisure"
+   },
+   {
+    "part": 6,
+    "title": "Addressing an Overdue Project Milestone with a Colleague",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Adopting a Four-Day Workweek",
+    "topic": "Work"
+   },
+   {
+    "part": 8,
+    "title": "Discovering a Giant Kinetic Sculpture",
+    "topic": "Home"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "parts": [
+   {
+    "part": 2,
+    "title": "Participating in a Local Art Workshop",
+    "topic": "Leisure"
+   },
+   {
+    "part": 5,
+    "title": "Choosing a Venue for the Annual Staff Gala",
+    "topic": "Work"
+   },
+   {
+    "part": 6,
+    "title": "Resolving a Noise Complaint with a Neighbor",
+    "topic": "Home"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Setting Up a Commuter Carpool",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 2,
+    "title": "Taking Part in a Community Project",
+    "topic": "Community"
+   },
+   {
+    "part": 5,
+    "title": "Selecting a Local Fitness Club",
+    "topic": "Health"
+   },
+   {
+    "part": 6,
+    "title": "Double-Booked Gymnasium at the Rec Centre",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Implementing a Remote Work Policy",
+    "topic": "Work"
+   },
+   {
+    "part": 8,
+    "title": "Discovering a Giant Clockwork Pumpkin",
+    "topic": "Home"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "parts": [
+   {
+    "part": 1,
+    "title": "Relocating for a Career Promotion",
+    "topic": "Work"
+   },
+   {
+    "part": 2,
+    "title": "A Disrupted Travel Experience",
+    "topic": "Travel & Transport"
+   },
+   {
+    "part": 5,
+    "title": "Choosing a Storage Facility",
+    "topic": "Home"
+   },
+   {
+    "part": 6,
+    "title": "A Shift Dilemma at the Clinic",
+    "topic": "Work"
+   },
+   {
+    "part": 7,
+    "title": "Pedestrian-Only Weekends in Downtown",
+    "topic": "Community"
+   },
+   {
+    "part": 8,
+    "title": "A Whimsical Backyard Oven",
+    "topic": "Home"
+   }
+  ]
+ }
+]

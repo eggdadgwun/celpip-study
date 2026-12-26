@@ -1,0 +1,1323 @@
+{
+ "date": "2026-12-07",
+ "parts": [
+  {
+   "part": 2,
+   "name": "Talking about a Personal Experience",
+   "title": "Participating in a Local Art Workshop",
+   "topic": "Leisure",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "Talk about a memorable art or craft workshop you attended in your community. Perhaps you took a pottery class, a painting session, or a woodworking seminar. Describe what you made, how the experience went, and explain why it was memorable for you.",
+   "samples": {
+    "weak": "Last month I go to a pottery class with my friend. We make a small clay cup in the studio. The teacher help us when we are confused. It was difficult because my hands got very dirty and the clay moved too much. But I feel happy when I finish the cup because I never make pottery before. I keep it on my desk now.",
+    "normal": "A few months ago, I decided to sign up for a weekend watercolor painting workshop at the community centre. I painted a landscape of a local park during autumn. The instructor was very patient and gave us step-by-step guidance on blending colors. At first, I was worried my painting would look messy, but as the session progressed, I became more confident. It was a memorable experience because it helped me unwind from my busy work schedule and discover a new creative hobby.",
+    "top": "Last autumn, I participated in an immersive woodworking seminar at a local artisan studio where we crafted a small oak bookshelf. Initially, I felt rather intimidated by the heavy machinery and precise measurements required, but the master carpenter provided thorough safety demonstrations and hands-on supervision. The process was both physically demanding and immensely rewarding as I carefully sanded and assembled each piece of timber. What made the experience truly unforgettable was the profound sense of accomplishment I felt upon seeing the finished piece, which now stands proudly in my living room as a testament to my newly acquired craftsmanship."
+   },
+   "keywords": [
+    {
+     "phrase": "immersive woodworking seminar",
+     "meaningKo": "몰입형 목공 세미나"
+    },
+    {
+     "phrase": "intimidated by",
+     "meaningKo": "~에 기가 주눅 든, 겁을 먹은"
+    },
+    {
+     "phrase": "hands-on supervision",
+     "meaningKo": "실습 위주의 지도"
+    },
+    {
+     "phrase": "immensely rewarding",
+     "meaningKo": "대단히 보람 있는"
+    },
+    {
+     "phrase": "profound sense of accomplishment",
+     "meaningKo": "깊은 성취감"
+    },
+    {
+     "phrase": "testament to",
+     "meaningKo": "~의 증거"
+    },
+    {
+     "phrase": "craftsmanship",
+     "meaningKo": "장인 정신, 솜씨"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 어떤 워크숍에 참여했는지 장소와 함께 명확히 밝히세요.",
+    "중간 부분에서는 배운 과정이나 제작한 물건, 그리고 겪었던 어려움을 구체적으로 서술하세요.",
+    "마지막에는 그 경험이 왜 자신에게 특별하고 기억에 남는지 감정을 담아 마무리하세요."
+   ],
+   "glossary": {}
+  },
+  {
+   "part": 5,
+   "name": "Comparing and Persuading",
+   "title": "Choosing a Venue for the Annual Staff Gala",
+   "topic": "Work",
+   "prep": 60,
+   "speak": 60,
+   "choose": 60,
+   "prompt": "Your company committee is selecting a venue for the upcoming annual staff gala. You need to choose between Option A: The Grand Maple Ballroom and Option B: The Lakeside Glass Pavilion, and explain why your choice is the best for the entire team.",
+   "samples": {
+    "weak": "Hi Mark, I think we should pick the Grand Maple Ballroom for our gala. It is located right in downtown so everyone can take the subway easily. Also it has a big dance floor which is very fun for dancing. The cost is seventy dollars per person and the food is buffet style. I know you like the Mountain View Lodge, but that place is too far away and people will get lost. The ballroom is much better for everyone.",
+    "normal": "Hey Mark, I really think we should go with the Grand Maple Ballroom for the annual staff gala instead of the Mountain View Lodge you suggested. First of all, its downtown location makes it extremely convenient for everyone to commute after work. It also features a spacious dance floor and a customizable buffet dinner for seventy dollars per person. While the lodge has scenic views, it is too remote and transportation would be a huge hassle. The ballroom is definitely the practical and fun choice for our team.",
+    "top": "Mark, I completely understand why the Mountain View Lodge caught your eye with its rustic charm, but I strongly believe the Grand Maple Ballroom is the superior choice for our upcoming gala. Located right downtown, it offers unbeatable accessibility via public transit, ensuring no one struggles with a long late-night commute. Furthermore, it boasts an expansive dance floor and a versatile catering menu at just seventy dollars per head, accommodating all dietary needs seamlessly. The lodge might offer a picturesque backdrop, but its isolated setting and complicated logistics would likely dampen attendance. Let us stick with the ballroom to guarantee a smooth, highly engaging evening for the entire staff."
+   },
+   "keywords": [
+    {
+     "phrase": "superior choice",
+     "meaningKo": "더 우수한 선택"
+    },
+    {
+     "phrase": "unbeatable accessibility",
+     "meaningKo": "탁월한 접근성"
+    },
+    {
+     "phrase": "late-night commute",
+     "meaningKo": "심야 귀가길"
+    },
+    {
+     "phrase": "expansive dance floor",
+     "meaningKo": "넓은 댄스 플로어"
+    },
+    {
+     "phrase": "dietary needs",
+     "meaningKo": "식단 요구사항"
+    },
+    {
+     "phrase": "isolated setting",
+     "meaningKo": "고립된 환경"
+    },
+    {
+     "phrase": "complicated logistics",
+     "meaningKo": "복잡한 물류/이동 계획"
+    }
+   ],
+   "tipsKo": [
+    "상대방이 선호하는 제3의 옵션(Rival)의 장점을 먼저 인정하면서 대화를 시작하세요.",
+    "자신이 선택한 옵션의 구체적인 장점(위치, 가격, 편의시설 등)을 비교하며 강조하세요.",
+    "상대방 옵션의 단점(거리, 교통 불편 등)이 전체 팀에게 미칠 부정적 영향을 지적하세요."
+   ],
+   "options": [
+    {
+     "title": "Option A: The Grand Maple Ballroom",
+     "icon": "🏢",
+     "points": [
+      "Located in downtown with direct subway access",
+      "Spacious dance floor and live band setup included",
+      "Flexible catering options at $70 per person",
+      "Accommodates up to 200 guests comfortably"
+     ]
+    },
+    {
+     "title": "Option B: The Lakeside Glass Pavilion",
+     "icon": "🌊",
+     "points": [
+      "Stunning panoramic views of the water",
+      "Outdoor terrace available for evening mingling",
+      "Plated three-course dinner at $85 per person",
+      "Free parking on-site for all attendees"
+     ]
+    }
+   ],
+   "rival": {
+    "title": "Mountain View Lodge",
+    "icon": "🏔️",
+    "points": [
+     "Rustic cabin atmosphere with a cozy fireplace",
+     "Inclusive of a bonfire pit and marshmallow roasting",
+     "Buffet dinner priced at $65 per person",
+     "Located 45 minutes outside the city center"
+    ]
+   },
+   "followUp": "Mark prefers the Mountain View Lodge because of the cozy fireplace and lower price. Persuade him that the Grand Maple Ballroom is a much better choice for the company gala.",
+   "glossary": {
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "company": [
+     "회사",
+     "동료"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "selecting": [
+     "선택하는"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "venue": [
+     "장소"
+    ],
+    "for": [
+     "~를 위한",
+     "동안"
+    ],
+    "the": [
+     "그"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "annual": [
+     "연례의"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "gala": [
+     "축제",
+     "행사"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "need": [
+     "~할 필요가 있다"
+    ],
+    "to": [
+     "~하기 위해",
+     "~로"
+    ],
+    "choose": [
+     "선택하다"
+    ],
+    "between": [
+     "~ 사이에"
+    ],
+    "option": [
+     "선택지",
+     "옵션"
+    ],
+    "grand": [
+     "웅장한"
+    ],
+    "maple": [
+     "단풍나무"
+    ],
+    "ballroom": [
+     "무도회장",
+     "연회장"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "b": [
+     "B"
+    ],
+    "lakeside": [
+     "호수가의"
+    ],
+    "glass": [
+     "유리"
+    ],
+    "pavilion": [
+     "파빌리온",
+     "건물"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "why": [
+     "왜"
+    ],
+    "choice": [
+     "선택"
+    ],
+    "best": [
+     "최고의"
+    ],
+    "entire": [
+     "전체의"
+    ],
+    "team": [
+     "팀"
+    ],
+    "mark": [
+     "마크 (인명)"
+    ],
+    "prefers": [
+     "선호하다"
+    ],
+    "mountain": [
+     "산"
+    ],
+    "view": [
+     "전망"
+    ],
+    "lodge": [
+     "산장"
+    ],
+    "because": [
+     "~때문에"
+    ],
+    "of": [
+     "~의"
+    ],
+    "cozy": [
+     "아늑한"
+    ],
+    "fireplace": [
+     "벽난로"
+    ],
+    "lower": [
+     "더 낮은"
+    ],
+    "price": [
+     "가격"
+    ],
+    "persuade": [
+     "설득하다"
+    ],
+    "him": [
+     "그를"
+    ],
+    "that": [
+     "~라는 것"
+    ],
+    "much": [
+     "훨씬"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "located": [
+     "위치한"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "downtown": [
+     "도심"
+    ],
+    "with": [
+     "~와 함께",
+     "가진"
+    ],
+    "direct": [
+     "직통의",
+     "직접적인"
+    ],
+    "subway": [
+     "지하철"
+    ],
+    "access": [
+     "접근성",
+     "이용"
+    ],
+    "spacious": [
+     "넓은"
+    ],
+    "dance": [
+     "춤",
+     "댄스"
+    ],
+    "floor": [
+     "바닥",
+     "무대"
+    ],
+    "live": [
+     "라이브의",
+     "생생한"
+    ],
+    "band": [
+     "밴드"
+    ],
+    "setup": [
+     "설정",
+     "준비"
+    ],
+    "included": [
+     "포함된"
+    ],
+    "flexible": [
+     "유연한"
+    ],
+    "catering": [
+     "케이터링",
+     "음식 공급"
+    ],
+    "options": [
+     "선택 사항들"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "per": [
+     "~당"
+    ],
+    "person": [
+     "사람"
+    ],
+    "accommodates": [
+     "수용하다"
+    ],
+    "up": [
+     "위로",
+     "최대"
+    ],
+    "guests": [
+     "손님들"
+    ],
+    "comfortably": [
+     "편안하게"
+    ],
+    "stunning": [
+     "근사한",
+     "멋진"
+    ],
+    "panoramic": [
+     "파노라마의"
+    ],
+    "views": [
+     "전망들"
+    ],
+    "water": [
+     "물"
+    ],
+    "outdoor": [
+     "야외의"
+    ],
+    "terrace": [
+     "테라스"
+    ],
+    "available": [
+     "이용 가능한"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "mingling": [
+     "어울림",
+     "교류"
+    ],
+    "plated": [
+     "접시에 담아 나오는"
+    ],
+    "three-course": [
+     "3코스의"
+    ],
+    "dinner": [
+     "저녁 식사"
+    ],
+    "free": [
+     "무료의"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "on-site": [
+     "구내의",
+     "현장의"
+    ],
+    "all": [
+     "모든"
+    ],
+    "attendees": [
+     "참석자들"
+    ],
+    "rustic": [
+     "소박한",
+     "전원풍의"
+    ],
+    "cabin": [
+     "오두막"
+    ],
+    "atmosphere": [
+     "분위기"
+    ],
+    "inclusive": [
+     "포함하는"
+    ],
+    "bonfire": [
+     "모닥불"
+    ],
+    "pit": [
+     "구덩이"
+    ],
+    "marshmallow": [
+     "마시멜로"
+    ],
+    "roasting": [
+     "굽기"
+    ],
+    "buffet": [
+     "뷔페"
+    ],
+    "priced": [
+     "가격이 매겨진"
+    ],
+    "minutes": [
+     "분"
+    ],
+    "outside": [
+     "~밖으로",
+     "외곽에"
+    ],
+    "city": [
+     "도시"
+    ],
+    "center": [
+     "중심지"
+    ],
+    "hi": [
+     "안녕"
+    ],
+    "i": [
+     "나는"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "pick": [
+     "고르다"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "it": [
+     "그것"
+    ],
+    "right": [
+     "바로",
+     "맞는"
+    ],
+    "so": [
+     "그래서",
+     "매우"
+    ],
+    "everyone": [
+     "모든 사람"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "take": [
+     "타다",
+     "가져가다"
+    ],
+    "easily": [
+     "쉽게"
+    ],
+    "also": [
+     "또한"
+    ],
+    "has": [
+     "가지고 있다"
+    ],
+    "big": [
+     "큰"
+    ],
+    "which": [
+     "~하는 것",
+     "어떤"
+    ],
+    "very": [
+     "매우"
+    ],
+    "fun": [
+     "재미있는"
+    ],
+    "dancing": [
+     "춤추기"
+    ],
+    "cost": [
+     "비용"
+    ],
+    "seventy": [
+     "70의"
+    ],
+    "dollars": [
+     "달러"
+    ],
+    "food": [
+     "음식"
+    ],
+    "style": [
+     "방식",
+     "스타일"
+    ],
+    "know": [
+     "알다"
+    ],
+    "like": [
+     "좋아하다",
+     "~처럼"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "place": [
+     "장소"
+    ],
+    "too": [
+     "너무"
+    ],
+    "far": [
+     "먼"
+    ],
+    "away": [
+     "떨어져서"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "get": [
+     "되다",
+     "얻다"
+    ],
+    "lost": [
+     "길을 잃은"
+    ],
+    "hey": [
+     "이봐",
+     "어이"
+    ],
+    "really": [
+     "정말"
+    ],
+    "go": [
+     "가다"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "suggested": [
+     "제안된"
+    ],
+    "first": [
+     "첫째로",
+     "처음의"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "location": [
+     "위치"
+    ],
+    "makes": [
+     "만들다"
+    ]
+   }
+  },
+  {
+   "part": 6,
+   "name": "Dealing with a Difficult Situation",
+   "title": "Resolving a Noise Complaint with a Neighbor",
+   "topic": "Home",
+   "prep": 60,
+   "speak": 60,
+   "prompt": "You live in an apartment building and your next-door neighbor, Arthur, frequently plays loud music late at night, which prevents you from sleeping before your early morning shifts. Alternatively, you could talk to the building manager, Brenda, to issue a formal warning, which might strain your neighborly relations.",
+   "samples": {
+    "weak": "Hi Arthur. I am your neighbor from next door. I want to talk to you about the music. You play it too loud at night. I need to sleep because I go to work early in the morning. Sometimes it is very noisy and I am tired all day. Can you please turn it down after ten o'clock? Thank you.",
+    "normal": "Hi Arthur, do you have a quick minute to chat? I wanted to bring up something regarding the noise levels late at night. As you know, our walls are quite thin, and lately, the music has been quite loud past midnight. Since I have to be up by six for work, it has been a bit challenging to get enough rest. I really appreciate your understanding and cooperation on this.",
+    "top": "Good evening, Arthur. Do you have a quick moment? I wanted to chat with you about something rather delicate regarding our shared wall. Lately, the volume of your evening music has been quite noticeable during the late hours, typically around midnight. Because I have an early start at the office every morning, finding uninterrupted sleep has become quite a challenge for me. I completely understand that you enjoy listening to music to unwind after your long days, but I was hoping we could perhaps agree on a reasonable cutoff time, say around ten o'clock on weekdays. I truly value our friendly neighborhood dynamic and wanted to address this directly with you rather than involving management. Thank you so much for your time and understanding."
+   },
+   "keywords": [
+    {
+     "phrase": "delicate",
+     "meaningKo": "민감한, 조심스러운"
+    },
+    {
+     "phrase": "shared wall",
+     "meaningKo": "공동 벽 (방음이 잘 안 되는 벽)"
+    },
+    {
+     "phrase": "uninterrupted sleep",
+     "meaningKo": "방해받지 않는 숙면"
+    },
+    {
+     "phrase": "unwind",
+     "meaningKo": "긴장을 풀다, 휴식을 취하다"
+    },
+    {
+     "phrase": "cutoff time",
+     "meaningKo": "마감 시간, 제한 시간"
+    },
+    {
+     "phrase": "neighborhood dynamic",
+     "meaningKo": "이웃간의 관계"
+    },
+    {
+     "phrase": "address this directly",
+     "meaningKo": "직접 이 문제를 해결하다"
+    }
+   ],
+   "tipsKo": [
+    "부드러운 인사와 함께 대화의 목적을 정중하게 밝히며 시작하세요.",
+    "상대방의 입장을 이해하는 태도를 보이면서 본인의 어려움을 객관적으로 설명하세요.",
+    "상대방이 기분 나쁘지 않게 구체적인 해결책이나 타협점을 제안하며 마무리하세요."
+   ],
+   "choices": [
+    "Talk to Arthur, your neighbor, explaining how the late-night noise affects you and suggesting a reasonable solution.",
+    "Talk to Brenda, the building manager, requesting a formal warning to be issued to your neighbor about the noise."
+   ],
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "live": [
+     "살다",
+     "거주하다"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "building": [
+     "건물"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "next-door": [
+     "이웃의",
+     "옆집의"
+    ],
+    "neighbor": [
+     "이웃"
+    ],
+    "arthur": [
+     "사람 이름 (아서)"
+    ],
+    "frequently": [
+     "자주",
+     "빈번히"
+    ],
+    "plays": [
+     "틀다",
+     "연주하다",
+     "놀다"
+    ],
+    "loud": [
+     "시끄러운",
+     "큰 소리의"
+    ],
+    "music": [
+     "음악"
+    ],
+    "late": [
+     "늦은"
+    ],
+    "at": [
+     "~에"
+    ],
+    "night": [
+     "밤"
+    ],
+    "which": [
+     "~하는 것",
+     "어떤"
+    ],
+    "prevents": [
+     "방해하다",
+     "막다"
+    ],
+    "from": [
+     "~로부터",
+     "~하는 것을"
+    ],
+    "sleeping": [
+     "잠자기",
+     "자는 것"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "early": [
+     "이른"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "shifts": [
+     "근무 시간",
+     "교대 근무"
+    ],
+    "alternatively": [
+     "대안으로",
+     "그렇지 않으면"
+    ],
+    "could": [
+     "~할 수 있다",
+     "~할 수도 있다"
+    ],
+    "talk": [
+     "이야기하다",
+     "말하다"
+    ],
+    "to": [
+     "~에게",
+     "~로"
+    ],
+    "the": [
+     "그"
+    ],
+    "manager": [
+     "관리자",
+     "관리소장"
+    ],
+    "brenda": [
+     "사람 이름 (브렌다)"
+    ],
+    "issue": [
+     "발령하다",
+     " 발행하다",
+     "문제"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "formal": [
+     "공식적인",
+     "정식의"
+    ],
+    "warning": [
+     "경고"
+    ],
+    "might": [
+     "~지도 모른다"
+    ],
+    "strain": [
+     "해치다",
+     "긴장시키다",
+     "부담을 주다"
+    ],
+    "neighborly": [
+     "이웃 간의",
+     "친절한"
+    ],
+    "relations": [
+     "관계"
+    ],
+    "explaining": [
+     "설명하기",
+     "설명하는"
+    ],
+    "how": [
+     "어떻게",
+     "~하는 방식"
+    ],
+    "late-night": [
+     "심야의",
+     "늦은 밤의"
+    ],
+    "noise": [
+     "소음"
+    ],
+    "affects": [
+     "영향을 미치다"
+    ],
+    "suggesting": [
+     "제안하기",
+     "제안하는"
+    ],
+    "reasonable": [
+     "합리적인",
+     "적당한"
+    ],
+    "solution": [
+     "해결책"
+    ],
+    "requesting": [
+     "요청하기",
+     "요청하는"
+    ],
+    "be": [
+     "~되다",
+     "있다"
+    ],
+    "issued": [
+     "발령된",
+     "발행된"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "hi": [
+     "안녕",
+     "안녕하세요"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "next": [
+     "옆의",
+     "다음의"
+    ],
+    "door": [
+     "문",
+     "옆집"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "play": [
+     "틀다",
+     "연주하다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "too": [
+     "너무",
+     "너무 많이",
+     "또한"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "sleep": [
+     "잠자다",
+     "잠"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "go": [
+     "가다"
+    ],
+    "work": [
+     "일하러 가다",
+     "일",
+     "직장"
+    ],
+    "sometimes": [
+     "가끔",
+     "때때로"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "noisy": [
+     "시끄러운"
+    ],
+    "tired": [
+     "피곤한"
+    ],
+    "all": [
+     "모든",
+     "온종일"
+    ],
+    "day": [
+     "하루",
+     "낮"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "turn": [
+     "돌리다",
+     "바꾸다"
+    ],
+    "down": [
+     "낮추다",
+     "아래로"
+    ],
+    "after": [
+     "~ 후에"
+    ],
+    "ten": [
+     "열",
+     "10"
+    ],
+    "o'clock": [
+     "~시 정각"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "do": [
+     "하다",
+     "조동사"
+    ],
+    "have": [
+     "가지다",
+     "~해야 하다"
+    ],
+    "quick": [
+     "잠깐의",
+     "빠른"
+    ],
+    "minute": [
+     "분",
+     "잠깐"
+    ],
+    "chat": [
+     "이야기하다",
+     "담소"
+    ],
+    "wanted": [
+     "원했다"
+    ],
+    "bring": [
+     "꺼내다",
+     "가져오다"
+    ],
+    "up": [
+     "제기하다",
+     "위로"
+    ],
+    "something": [
+     "무엇인가",
+     "어떤 것"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "levels": [
+     "수준",
+     "정도"
+    ],
+    "as": [
+     "~처럼",
+     "~로서",
+     "~할 때"
+    ],
+    "know": [
+     "알다"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "walls": [
+     "벽"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "quite": [
+     "꽤",
+     ", 상당히"
+    ],
+    "thin": [
+     "얇은"
+    ],
+    "lately": [
+     "최근에"
+    ],
+    "has": [
+     "가지다",
+     "~해왔다"
+    ],
+    "been": [
+     "~이었다",
+     "~해왔다"
+    ],
+    "past": [
+     "지나서",
+     "~를 지나"
+    ],
+    "midnight": [
+     "자정",
+     "밤 12시"
+    ],
+    "since": [
+     "~이므로",
+     "~이후로"
+    ],
+    "by": [
+     "~까지",
+     "~에 의해"
+    ],
+    "six": [
+     "여섯",
+     "6"
+    ],
+    "for": [
+     "~동안",
+     "~을 위해"
+    ],
+    "bit": [
+     "조금"
+    ],
+    "challenging": [
+     "힘든",
+     "어려운"
+    ],
+    "get": [
+     "취하다",
+     "얻다",
+     "가지다"
+    ],
+    "enough": [
+     "충분한"
+    ],
+    "rest": [
+     "휴식",
+     "쉬다"
+    ],
+    "really": [
+     "정말",
+     "진짜로"
+    ],
+    "appreciate": [
+     "감사하다",
+     "고맙게 여기다"
+    ],
+    "understanding": [
+     "이해",
+     "이해심"
+    ],
+    "cooperation": [
+     "협조",
+     "협력"
+    ],
+    "on": [
+     "~에 대해",
+     "~위에"
+    ],
+    "this": [
+     "이것",
+     "이"
+    ],
+    "good": [
+     "좋은",
+     "안녕한"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "moment": [
+     "순간",
+     "잠깐"
+    ],
+    "with": [
+     "~와 함께",
+     "~를 가지고"
+    ],
+    "rather": [
+     "다소",
+     "꽤"
+    ],
+    "delicate": [
+     "민감한",
+     "까다로운"
+    ],
+    "shared": [
+     "공유하는",
+     "함께 쓰는"
+    ],
+    "wall": [
+     "벽"
+    ],
+    "volume": [
+     "음량",
+     "소리 크기"
+    ],
+    "of": [
+     "~의"
+    ],
+    "noticeable": [
+     "눈에 띄는",
+     "두드러진"
+    ],
+    "during": [
+     "~ 동안"
+    ],
+    "hours": [
+     "시간대",
+     "시간"
+    ],
+    "typically": [
+     "보통",
+     "전형적으로"
+    ],
+    "around": [
+     "대략",
+     "즈음에",
+     "주변에"
+    ],
+    "start": [
+     "시작",
+     "시작하다"
+    ],
+    "office": [
+     "사무실",
+     "회사"
+    ],
+    "every": [
+     "매우",
+     "모든"
+    ],
+    "finding": [
+     "찾기",
+     "발견하기"
+    ],
+    "uninterrupted": [
+     "방해받지 않는",
+     "중단 없는"
+    ],
+    "become": [
+     "되다"
+    ],
+    "challenge": [
+     "난제",
+     "어려운 일"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "that": [
+     "~라는 것",
+     "그것"
+    ],
+    "enjoy": [
+     "즐기다"
+    ],
+    "listening": [
+     "듣기"
+    ],
+    "unwind": [
+     "긴장을 풀다",
+     "쉬다"
+    ],
+    "long": [
+     "긴",
+     "오랜"
+    ],
+    "days": [
+     "날",
+     "하루",
+     "낮"
+    ],
+    "but": [
+     "하지만",
+     "그러나"
+    ],
+    "was": [
+     "이었다",
+     "였다"
+    ],
+    "hoping": [
+     "바라다",
+     "기대하다"
+    ],
+    "we": [
+     "우리"
+    ],
+    "perhaps": [
+     "어쩌면",
+     "아마도"
+    ],
+    "agree": [
+     "합의하다",
+     "동의하다"
+    ],
+    "cutoff": [
+     "마감 시간",
+     "한계선"
+    ],
+    "time": [
+     "시간"
+    ],
+    "say": [
+     "말하다",
+     "가령"
+    ],
+    "weekdays": [
+     "평일"
+    ],
+    "truly": [
+     "정말로",
+     "진심으로"
+    ],
+    "value": [
+     "소중히 여기다",
+     "가치"
+    ],
+    "friendly": [
+     "친근한",
+     "다정한"
+    ],
+    "neighborhood": [
+     "이웃의",
+     "동네"
+    ],
+    "dynamic": [
+     "관계",
+     "역동성"
+    ],
+    "address": [
+     "다루다",
+     "주소"
+    ],
+    "directly": [
+     "직접"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "involving": [
+     "관여하게 하다",
+     "개입시키다"
+    ],
+    "management": [
+     "관리실",
+     "경영"
+    ],
+    "so": [
+     "정말",
+     "매우"
+    ],
+    "much": [
+     "많이"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ]
+   }
+  }
+ ]
+}

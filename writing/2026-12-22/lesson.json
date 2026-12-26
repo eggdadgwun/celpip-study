@@ -1,0 +1,1663 @@
+{
+ "date": "2026-12-22",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Donation and Setup for Annual Charity Auction",
+   "topic": "Community",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "You are organizing a charity auction to raise funds for the local youth center. You need to contact the manager of a local business to request item donations and discuss event logistics.",
+   "samples": {
+    "weak": "Dear Mr. Davis,\n\nI write this email because I am organizing a charity auction for the youth center in our town. We need many items to sell so we can raise money for kids. I want to ask if your store can give some items for free to our auction. You have very good products and people will like to buy them.\n\nAlso, we need help with setting up the tables on Friday evening before the event starts. Can you or someone from your shop come to help us for two hours? It will be very helpful for our team.\n\nPlease let me know your answer soon so we can print the program brochure before next week. Thank you for your time.\n\nBest regards,\nTom",
+    "normal": "Dear Mr. Davis,\n\nI hope this email finds you well. I am writing to you on behalf of the Riverdale Youth Center committee. We are currently organizing our annual charity auction to raise funds for after-school programs, and we would be thrilled if Maple Valley Goods could contribute an item for our live bidding.\n\nGiven the popularity of your handcrafted home goods, we believe your products would attract significant interest from our attendees and help us maximize our fundraising goal.\n\nAdditionally, since you have experience with large community events, I would appreciate your advice on arranging the display tables effectively to ensure smooth guest flow. Could we perhaps schedule a brief phone call this Thursday to discuss this further?\n\nThank you for considering our request and supporting local youth.\n\nSincerely,\nThomas",
+    "top": "Dear Mr. Davis,\n\nI trust this email finds you well. I am writing to formally invite Maple Valley Goods to participate as a premier donor in the upcoming Riverdale Youth Center charity auction, scheduled for next month.\n\nOur primary objective is to raise essential funds for our expanded after-school educational initiatives. Given the exceptional quality of your artisanal home goods, your contribution would undoubtedly generate enthusiastic bidding and significantly elevate our fundraising potential.\n\nFurthermore, as we finalize our venue layout, I would greatly value your insights on optimal product display strategies to enhance attendee engagement. Would you be available for a brief fifteen-minute phone consultation this Thursday afternoon to discuss potential donation items and logistical coordination?\n\nThank you for your ongoing community leadership and consideration of our request. I look forward to your positive response.\n\nWarm regards,\nThomas Wright"
+   },
+   "keywords": [
+    {
+     "phrase": "premier donor",
+     "meaningKo": "주요 기부자"
+    },
+    {
+     "phrase": "artisanal home goods",
+     "meaningKo": "수공예 가정용품"
+    },
+    {
+     "phrase": "enthusiastic bidding",
+     "meaningKo": "열정적인 입찰"
+    },
+    {
+     "phrase": "fundraising potential",
+     "meaningKo": "모금 잠재력"
+    },
+    {
+     "phrase": "optimal product display",
+     "meaningKo": "최적의 상품 진열"
+    },
+    {
+     "phrase": "attendee engagement",
+     "meaningKo": "참석자 참여도"
+    },
+    {
+     "phrase": "logistical coordination",
+     "meaningKo": "물류 및 행사 조율"
+    }
+   ],
+   "tipsKo": [
+    "자선 경매의 목적과 기부 요청 물품의 연관성을 명확히 설명하세요.",
+    "상대방의 전문성을 활용할 수 있는 추가적인 요청이나 조언을 정중하게 덧붙이세요.",
+    "후속 조치를 위한 구체적인 만남이나 통화 일정을 제안하며 마무리하세요."
+   ],
+   "recipient": "local business manager",
+   "instructions": [
+    "Explain the purpose of the charity auction and why their specific business is being approached.",
+    "Request a specific item or type of donation for the auction.",
+    "Propose a brief meeting or phone call to discuss logistics and potential collaboration."
+   ],
+   "seed": "a charity auction",
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "are": [
+     "이다",
+     "있다"
+    ],
+    "organizing": [
+     "조직하고 있는",
+     "준비하고 있는"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "charity": [
+     "자선",
+     "자선 단체"
+    ],
+    "auction": [
+     "경매"
+    ],
+    "to": [
+     "~하기 위하여",
+     "~에게"
+    ],
+    "raise": [
+     "모으다",
+     "올리다"
+    ],
+    "funds": [
+     "기금",
+     "자금"
+    ],
+    "for": [
+     "~을 위해",
+     "~동안"
+    ],
+    "the": [
+     "그"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "youth": [
+     "청소년"
+    ],
+    "center": [
+     "센터",
+     "회관"
+    ],
+    "need": [
+     "필요하다",
+     "필요"
+    ],
+    "contact": [
+     "연락하다",
+     "접촉하다"
+    ],
+    "manager": [
+     "매니저",
+     "관리자",
+     "점장"
+    ],
+    "of": [
+     "~의"
+    ],
+    "business": [
+     "사업",
+     "업체",
+     "가게"
+    ],
+    "request": [
+     "요청하다",
+     "부탁하다"
+    ],
+    "item": [
+     "품목",
+     "물품",
+     "아이템"
+    ],
+    "donations": [
+     "기부",
+     "기증품"
+    ],
+    "and": [
+     "그리고",
+     "~와"
+    ],
+    "discuss": [
+     "논의하다",
+     "의논하다"
+    ],
+    "event": [
+     "행사",
+     "이벤트"
+    ],
+    "logistics": [
+     "진행 세부 사항",
+     "물류",
+     "실행 계획"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "purpose": [
+     "목적",
+     "취지"
+    ],
+    "why": [
+     "왜",
+     "이유"
+    ],
+    "their": [
+     "그들의",
+     "당신의"
+    ],
+    "specific": [
+     "구체적인",
+     "특정한"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "being": [
+     "~되고 있는"
+    ],
+    "approached": [
+     "접촉되는",
+     "다가가지고 있는"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "type": [
+     "유형",
+     "종류"
+    ],
+    "donation": [
+     "기부",
+     "기증"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "brief": [
+     "간단한",
+     "짧은"
+    ],
+    "meeting": [
+     "회의",
+     "만남"
+    ],
+    "phone": [
+     "전화"
+    ],
+    "call": [
+     "통화",
+     "전화하다"
+    ],
+    "potential": [
+     "잠재적인",
+     "가능성 있는"
+    ],
+    "collaboration": [
+     "협력",
+     "공동 작업"
+    ],
+    "dear": [
+     "~에게 (편지 인사말)",
+     "소중한"
+    ],
+    "mr": [
+     "~씨 (남성 경칭)"
+    ],
+    "davis": [
+     "데이비스 (사람 이름)"
+    ],
+    "i": [
+     "나는",
+     "제가"
+    ],
+    "write": [
+     "쓰다",
+     "작성하다"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "in": [
+     "~안에",
+     "~에"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "town": [
+     "동네",
+     "마을"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "many": [
+     "많은"
+    ],
+    "items": [
+     "물품들",
+     "품목들"
+    ],
+    "sell": [
+     "팔다",
+     "판매하다"
+    ],
+    "so": [
+     "그래서",
+     "~하도록"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "money": [
+     "돈",
+     "기금"
+    ],
+    "kids": [
+     "아이들"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "ask": [
+     "요청하다",
+     "묻다"
+    ],
+    "if": [
+     "~인지 아닌지",
+     "만약 ~라면"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "store": [
+     "가게",
+     "상점"
+    ],
+    "give": [
+     "주다",
+     "기부하다"
+    ],
+    "some": [
+     "약간의",
+     "몇몇의"
+    ],
+    "free": [
+     "무료로",
+     "자유로운"
+    ],
+    "have": [
+     "가지다",
+     "있다"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "good": [
+     "좋은",
+     "훌륭한"
+    ],
+    "products": [
+     "상품",
+     "제품"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "like": [
+     "좋아하다",
+     "~처럼"
+    ],
+    "buy": [
+     "사다",
+     "구매하다"
+    ],
+    "them": [
+     "그들을",
+     "그것들을"
+    ],
+    "also": [
+     "또한",
+     "게다가"
+    ],
+    "help": [
+     "돕다",
+     "도움"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가지고"
+    ],
+    "setting": [
+     "세팅",
+     "설치"
+    ],
+    "up": [
+     "위로",
+     "준비하다"
+    ],
+    "tables": [
+     "탁자들",
+     "테이블"
+    ],
+    "on": [
+     "~에 (요일 등)",
+     "~위에"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "starts": [
+     "시작하다",
+     "시작된다"
+    ],
+    "someone": [
+     "누군가"
+    ],
+    "from": [
+     "~로부터",
+     "~출신의"
+    ],
+    "shop": [
+     "가게",
+     "상점"
+    ],
+    "come": [
+     "오다"
+    ],
+    "us": [
+     "우리를",
+     "우리에게"
+    ],
+    "two": [
+     "둘의",
+     "2개의"
+    ],
+    "hours": [
+     "시간 (동안)"
+    ],
+    "it": [
+     "그것"
+    ],
+    "be": [
+     "~이다",
+     "되다"
+    ],
+    "helpful": [
+     "도움이 되는"
+    ],
+    "team": [
+     "팀"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "let": [
+     "~하게 하다",
+     "알려주다"
+    ],
+    "know": [
+     "알다"
+    ],
+    "answer": [
+     "답변",
+     "대답"
+    ],
+    "soon": [
+     "곧",
+     "조만간"
+    ],
+    "print": [
+     "인쇄하다"
+    ],
+    "program": [
+     "프로그램",
+     "순서지"
+    ],
+    "brochure": [
+     "안내 책자",
+     "브로슈어"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "week": [
+     "주",
+     "다음 주"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "time": [
+     "시간",
+     "번"
+    ],
+    "best": [
+     "최고의",
+     "가장 잘"
+    ],
+    "regards": [
+     "안부",
+     "인사말"
+    ],
+    "tom": [
+     "톰 (사람 이름)"
+    ],
+    "hope": [
+     "바라다",
+     "희망하다"
+    ],
+    "finds": [
+     "발견하다",
+     "(상태에) 이르다"
+    ],
+    "well": [
+     "잘",
+     "건강하게"
+    ],
+    "writing": [
+     "쓰고 있는",
+     "작성 중인"
+    ],
+    "behalf": [
+     "대표하여",
+     "대신하여"
+    ],
+    "riverdale": [
+     "리버데일 (지명 또는 단체 이름)"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "currently": [
+     "현재"
+    ],
+    "annual": [
+     "연례의",
+     "매년의"
+    ],
+    "after-school": [
+     "방과 후의"
+    ],
+    "programs": [
+     "프로그램들"
+    ],
+    "would": [
+     "~일 것이다",
+     "~하고 싶다"
+    ],
+    "thrilled": [
+     "매우 기뻐하는",
+     "신난"
+    ],
+    "maple": [
+     "메이플 (상호명 등의 일부)"
+    ],
+    "valley": [
+     "밸리 (상호명 등의 일부)"
+    ],
+    "goods": [
+     "상품",
+     "제품",
+     "물품"
+    ],
+    "could": [
+     "~할 수 있다",
+     "~할 수 있을 것이다"
+    ],
+    "contribute": [
+     "기부하다",
+     "기여하다"
+    ],
+    "an": [
+     "하나의 (모음 앞)"
+    ],
+    "live": [
+     "라이브의",
+     "실시간의",
+     "현장의"
+    ],
+    "bidding": [
+     "입찰",
+     "경매 응찰"
+    ],
+    "given": [
+     "~을 고려하여",
+     "주어진"
+    ],
+    "popularity": [
+     "인기"
+    ],
+    "handcrafted": [
+     "수공예의",
+     "손으로 만든"
+    ],
+    "home": [
+     "집의",
+     "가정용의"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "attract": [
+     "끌어들이다",
+     "유치하다"
+    ],
+    "significant": [
+     "상당한",
+     "중요한"
+    ],
+    "interest": [
+     "관심",
+     "흥미"
+    ],
+    "attendees": [
+     "참석자들"
+    ],
+    "maximize": [
+     "극대화하다"
+    ],
+    "fundraising": [
+     "모금",
+     "자선 모금"
+    ],
+    "goal": [
+     "목표",
+     "목적"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "since": [
+     "~때문에",
+     "~이후로"
+    ],
+    "experience": [
+     "경험",
+     "경력"
+    ],
+    "large": [
+     "대규모의",
+     "큰"
+    ],
+    "community": [
+     "지역 사회",
+     "공동체"
+    ],
+    "events": [
+     "행사",
+     "이벤트"
+    ],
+    "appreciate": [
+     "고맙게 생각하다",
+     "진가를 알아보다"
+    ],
+    "advice": [
+     "조언",
+     "충고"
+    ],
+    "arranging": [
+     "배치하는",
+     "정리하는"
+    ],
+    "display": [
+     "진열",
+     "전시"
+    ],
+    "effectively": [
+     "효과적으로"
+    ],
+    "ensure": [
+     "확실히 하다",
+     "보장하다"
+    ],
+    "smooth": [
+     "원활한",
+     "매끄러운"
+    ],
+    "guest": [
+     "손님",
+     "하객"
+    ],
+    "flow": [
+     "흐름",
+     "이동"
+    ],
+    "perhaps": [
+     "혹시",
+     "어쩌면"
+    ],
+    "schedule": [
+     "일정을 잡다",
+     "일정"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "further": [
+     "더 자세히",
+     "추가의"
+    ],
+    "considering": [
+     "고려하여",
+     "~을 생각하면"
+    ],
+    "supporting": [
+     "지원하는",
+     "후원하는"
+    ],
+    "sincerely": [
+     "진심으로",
+     "올림"
+    ],
+    "thomas": [
+     "사람 이름 (토마스)"
+    ],
+    "trust": [
+     "믿다",
+     "신뢰하다"
+    ],
+    "formally": [
+     "공식적으로"
+    ],
+    "invite": [
+     "초대하다"
+    ],
+    "participate": [
+     "참여하다"
+    ],
+    "as": [
+     "~로서",
+     "~만큼"
+    ],
+    "premier": [
+     "최고의",
+     "으뜸가는"
+    ],
+    "donor": [
+     "기부자",
+     "후원자"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "scheduled": [
+     "예정된"
+    ],
+    "month": [
+     "달",
+     "한 달"
+    ],
+    "primary": [
+     "주요한",
+     "우선적인"
+    ],
+    "objective": [
+     "목표",
+     "목적"
+    ],
+    "essential": [
+     "필수적인",
+     "없어서는 안 될"
+    ],
+    "expanded": [
+     "확대된",
+     "확장된"
+    ],
+    "educational": [
+     "교육의",
+     "교육적인"
+    ],
+    "initiatives": [
+     "계획",
+     "주도권"
+    ],
+    "exceptional": [
+     "뛰어난",
+     "탁월한"
+    ],
+    "quality": [
+     "품질",
+     "질"
+    ],
+    "artisanal": [
+     "장인이 만든",
+     "수공예의"
+    ],
+    "contribution": [
+     "기부금",
+     "기여"
+    ],
+    "undoubtedly": [
+     "틀림없이",
+     "의심할 여지 없이"
+    ],
+    "generate": [
+     "불러일으키다",
+     "생성하다"
+    ],
+    "enthusiastic": [
+     "열성적인",
+     "열렬한"
+    ],
+    "significantly": [
+     "상당히",
+     "크게"
+    ],
+    "elevate": [
+     "높이다",
+     "상승시키다"
+    ],
+    "furthermore": [
+     "더욱이",
+     "게다가"
+    ],
+    "finalize": [
+     "마무리하다",
+     "확정하다"
+    ],
+    "venue": [
+     "장소"
+    ],
+    "layout": [
+     "배치",
+     "구조"
+    ],
+    "greatly": [
+     "대단히",
+     "매우"
+    ],
+    "value": [
+     "소중히 여기다",
+     "가치"
+    ],
+    "insights": [
+     "식견",
+     "통찰력"
+    ],
+    "optimal": [
+     "최적의"
+    ],
+    "product": [
+     "상품",
+     "제품"
+    ],
+    "strategies": [
+     "전략"
+    ],
+    "enhance": [
+     "높이다",
+     "향상시키다"
+    ],
+    "attendee": [
+     "참석자"
+    ],
+    "engagement": [
+     "참여",
+     "관여"
+    ],
+    "available": [
+     "시간이 되는",
+     "이용 가능한"
+    ],
+    "fifteen-minute": [
+     "15분의"
+    ],
+    "consultation": [
+     "상담",
+     "협의"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "logistical": [
+     "물류의",
+     "진행상의"
+    ],
+    "coordination": [
+     "조율",
+     "조정"
+    ],
+    "ongoing": [
+     "계속 진행 중인"
+    ],
+    "leadership": [
+     "지도력",
+     "리더십"
+    ],
+    "consideration": [
+     "고려",
+     "배려"
+    ],
+    "look": [
+     "기대하다",
+     "보다"
+    ],
+    "forward": [
+     "앞으로",
+     "고대하여"
+    ],
+    "positive": [
+     "긍정적인"
+    ],
+    "response": [
+     "응답",
+     "답변"
+    ],
+    "warm": [
+     "따뜻한"
+    ],
+    "wright": [
+     "성 이름 (라이트)"
+    ],
+    "me": [
+     "나",
+     "저"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Proposed Residential Composting Pilot at Maplewood Towers",
+   "topic": "Home",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "The property management of Maplewood Towers is surveying tenants to decide how to handle organic waste reduction. They are considering whether to implement a centralized basement composting machine or distribute individual countertop bins for weekly green bin collection.",
+   "samples": {
+    "weak": "I am writing this survey to tell you about the composting pilot at Maplewood Towers. I think we should go with option A, which is the centralized basement composting machine. First, it is very good for the environment because we can make soil right here in the building. Second, it reduces the smell of garbage in the hallway. Some people might say option B is easier because of countertop bins, but I think basement machine is better for everyone. Thank you for reading my survey answer. I hope you choose option A for our building.",
+    "normal": "I am writing to share my feedback regarding the proposed residential composting pilot at Maplewood Towers. I strongly support Option A, which is the installation of a centralized basement composting machine. Having an on-site system significantly reduces our daily household waste and eliminates the need to manage messy individual countertop bins that can attract fruit flies. Furthermore, processing organic waste directly within the building fosters a strong sense of community sustainability among residents. While I understand that Option B, the weekly green bin collection, might seem more familiar to some tenants, it often leads to unsightly clutter in the hallways and unpleasant odors on collection days. Therefore, the basement machine is clearly the superior choice for our modern apartment complex.",
+    "top": "I am writing to express my strong support for Option A regarding the proposed composting pilot at Maplewood Towers. Implementing a centralized basement composting machine is by far the most efficient and sanitary approach for our multi-family residential building. First, an on-site system drastically cuts down our overall carbon footprint while allowing residents to actively contribute to local urban agriculture projects through nutrient-rich soil production. Second, it eliminates the inconvenience and hygiene concerns associated with overflowing countertop bins and hallway green bin clutter. Although Option B, which involves weekly green bin collection, requires less initial resident participation, it frequently results in persistent pest issues and corridor odors during warmer months. In contrast, a well-maintained basement facility offers a seamless, odor-free experience for everyone. Thank you for considering my recommendation."
+   },
+   "keywords": [
+    {
+     "phrase": "centralized basement composting machine",
+     "meaningKo": "중앙 집중식 지하실 퇴비화 기계"
+    },
+    {
+     "phrase": "multi-family residential building",
+     "meaningKo": "다세대 주거용 건물"
+    },
+    {
+     "phrase": "carbon footprint",
+     "meaningKo": "탄소 발자국"
+    },
+    {
+     "phrase": "nutrient-rich soil",
+     "meaningKo": "영양분이 풍부한 토양"
+    },
+    {
+     "phrase": "hygiene concerns",
+     "meaningKo": "위생 우려"
+    },
+    {
+     "phrase": "pest issues",
+     "meaningKo": "해충 문제"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 선호하는 옵션을 명확하게 선택하고 입장을 밝히세요.",
+    "선택한 옵션을 뒷받침하는 구체적인 이유 두 가지 이상을 상세히 설명하세요.",
+    "반대 옵션의 잠재적 단점을 언급하며 자신의 선택이 더 나은 이유를 논리적으로 설득하세요."
+   ],
+   "options": [
+    "The building should install a centralized basement composting machine for on-site organic waste processing.",
+    "The building should distribute individual countertop bins for weekly green bin collection."
+   ],
+   "seed": "a composting pilot in an apartment building",
+   "glossary": {
+    "the": [
+     "그",
+     "저"
+    ],
+    "property": [
+     "건물",
+     "부동산",
+     "재산"
+    ],
+    "management": [
+     "관리",
+     "경영"
+    ],
+    "of": [
+     "~의"
+    ],
+    "maplewood": [
+     "메이플우드(이름)"
+    ],
+    "towers": [
+     "타워스(이름)"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "surveying": [
+     "조사하는",
+     "설문조사하는"
+    ],
+    "tenants": [
+     "세입자",
+     "입주자"
+    ],
+    "to": [
+     "~하기 위해",
+     "~에"
+    ],
+    "decide": [
+     "결정하다"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "handle": [
+     "처리하다",
+     "다루다"
+    ],
+    "organic": [
+     "유기농의",
+     "유기"
+    ],
+    "waste": [
+     "폐기물",
+     "쓰레기"
+    ],
+    "reduction": [
+     "감축",
+     "감소"
+    ],
+    "they": [
+     "그들"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "considering": [
+     "고려하는"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "implement": [
+     "시행하다",
+     "도입하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "centralized": [
+     "중앙 집중식의"
+    ],
+    "basement": [
+     "지하의",
+     "지하"
+    ],
+    "composting": [
+     "퇴비화"
+    ],
+    "machine": [
+     "기계"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "distribute": [
+     "배포하다",
+     "나누어 주다"
+    ],
+    "individual": [
+     "개인의",
+     "개별의"
+    ],
+    "countertop": [
+     "조리대 위"
+    ],
+    "bins": [
+     "통",
+     "함"
+    ],
+    "for": [
+     "~를 위한",
+     "동안"
+    ],
+    "weekly": [
+     "매주 의",
+     "주간의"
+    ],
+    "green": [
+     "초록색의",
+     "친환경의"
+    ],
+    "bin": [
+     "통",
+     "쓰레기통"
+    ],
+    "collection": [
+     "수거",
+     "수집"
+    ],
+    "building": [
+     "건물"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "install": [
+     "설치하다"
+    ],
+    "on-site": [
+     "현장의",
+     "구내의"
+    ],
+    "processing": [
+     "처리"
+    ],
+    "i": [
+     "나"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있는",
+     "작성 중인"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "survey": [
+     "설문조사"
+    ],
+    "tell": [
+     "말하다"
+    ],
+    "you": [
+     "너",
+     "당신"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "pilot": [
+     "시범 사업",
+     "파일럿"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "we": [
+     "우리"
+    ],
+    "go": [
+     "가다",
+     "선택하다"
+    ],
+    "with": [
+     "~와 함께",
+     "~로"
+    ],
+    "option": [
+     "선택지",
+     "옵션"
+    ],
+    "which": [
+     "어떤",
+     "~하는 것"
+    ],
+    "first": [
+     "첫째로",
+     "처음의"
+    ],
+    "it": [
+     "그것"
+    ],
+    "very": [
+     "매우"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "soil": [
+     "흙",
+     "토양"
+    ],
+    "right": [
+     "바로",
+     "옳은"
+    ],
+    "here": [
+     "여기서",
+     "여기에"
+    ],
+    "in": [
+     "~안에"
+    ],
+    "second": [
+     "둘째로",
+     "두 번째의"
+    ],
+    "reduces": [
+     "줄인다",
+     "감소시킨다"
+    ],
+    "smell": [
+     "냄새"
+    ],
+    "garbage": [
+     "쓰레기"
+    ],
+    "hallway": [
+     "복도"
+    ],
+    "some": [
+     "몇몇의",
+     "어떤"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "might": [
+     "~지도 모른다"
+    ],
+    "say": [
+     "말하다"
+    ],
+    "b": [
+     "B(옵션)"
+    ],
+    "easier": [
+     "더 쉬운"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "everyone": [
+     "모든 사람"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "reading": [
+     "읽는 것"
+    ],
+    "my": [
+     "나의"
+    ],
+    "answer": [
+     "답변"
+    ],
+    "hope": [
+     "바라다"
+    ],
+    "choose": [
+     "선택하다"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "share": [
+     "공유하다"
+    ],
+    "feedback": [
+     "의견",
+     "피드백"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "proposed": [
+     "제안된"
+    ],
+    "residential": [
+     "주거의"
+    ],
+    "strongly": [
+     "강하게",
+     "극도로"
+    ],
+    "support": [
+     "지지하다",
+     "지원하다"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "having": [
+     "가지고 있는"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "system": [
+     "시스템",
+     "체제"
+    ],
+    "significantly": [
+     "상당히"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "household": [
+     "가계의",
+     "가정의"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "eliminates": [
+     "제거한다"
+    ],
+    "need": [
+     "필요성"
+    ],
+    "manage": [
+     "관리하다"
+    ],
+    "messy": [
+     "지저분한"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "attract": [
+     "끌어들이다"
+    ],
+    "fruit": [
+     "과일"
+    ],
+    "flies": [
+     "파리들"
+    ],
+    "furthermore": [
+     "더 나아가",
+     "게다가"
+    ],
+    "directly": [
+     "직접적으로"
+    ],
+    "within": [
+     "~내에"
+    ],
+    "fosters": [
+     "조성하다",
+     "배양하다"
+    ],
+    "strong": [
+     "강한"
+    ],
+    "sense": [
+     "의식",
+     "감각"
+    ],
+    "community": [
+     "공동체"
+    ],
+    "sustainability": [
+     "지속 가능성"
+    ],
+    "among": [
+     "~ 사이에서"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "while": [
+     "~인 반면",
+     "~동안"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "seem": [
+     "~처럼 보이다"
+    ],
+    "more": [
+     "더"
+    ],
+    "familiar": [
+     "친숙한"
+    ],
+    "often": [
+     "종종"
+    ],
+    "leads": [
+     "이어지다",
+     "이끌다"
+    ],
+    "unsightly": [
+     "보기 흉한"
+    ],
+    "clutter": [
+     "어수선함",
+     "잡동사니"
+    ],
+    "hallways": [
+     "복도들"
+    ],
+    "unpleasant": [
+     "불쾌한"
+    ],
+    "odors": [
+     "냄새들",
+     "악취"
+    ],
+    "on": [
+     "~에"
+    ],
+    "days": [
+     "날들"
+    ],
+    "therefore": [
+     "그러므로"
+    ],
+    "clearly": [
+     "분명히"
+    ],
+    "superior": [
+     "우수한",
+     "더 나은"
+    ],
+    "choice": [
+     "선택"
+    ],
+    "modern": [
+     "현대의"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "complex": [
+     "단지",
+     "복합 건물"
+    ],
+    "express": [
+     "표현하다"
+    ],
+    "implementing": [
+     "시행하는"
+    ],
+    "by": [
+     "~에 의해",
+     "~만큼"
+    ],
+    "far": [
+     "훨씬"
+    ],
+    "most": [
+     "가장"
+    ],
+    "efficient": [
+     "효율적인"
+    ],
+    "sanitary": [
+     "위생적인",
+     "청결한"
+    ],
+    "approach": [
+     "접근법",
+     "방식"
+    ],
+    "multi-family": [
+     "다세대의",
+     "공동 주택의"
+    ],
+    "drastically": [
+     "극적으로",
+     "과감하게"
+    ],
+    "cuts": [
+     "줄이다",
+     "삭감하다"
+    ],
+    "down": [
+     "아래로",
+     "줄여서"
+    ],
+    "overall": [
+     "전반적인",
+     "전체의"
+    ],
+    "carbon": [
+     "탄소"
+    ],
+    "footprint": [
+     "발자국",
+     "탄소 발자국"
+    ],
+    "allowing": [
+     "허용하는",
+     "가능하게 하는"
+    ],
+    "actively": [
+     "적극적으로",
+     "활발히"
+    ],
+    "contribute": [
+     "기여하다",
+     "이바지하다"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "urban": [
+     "도시의"
+    ],
+    "agriculture": [
+     "농업"
+    ],
+    "projects": [
+     "프로젝트",
+     "사업"
+    ],
+    "through": [
+     "~을 통해",
+     "~을 통하여"
+    ],
+    "nutrient-rich": [
+     "영양이 풍부한"
+    ],
+    "production": [
+     "생산",
+     "제조"
+    ],
+    "inconvenience": [
+     "불편",
+     "불편함"
+    ],
+    "hygiene": [
+     "위생",
+     "건강 관리"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "associated": [
+     "관련된",
+     "연관된"
+    ],
+    "overflowing": [
+     "넘쳐흐르는",
+     "가득 찬"
+    ],
+    "although": [
+     "비록 ~일지라도",
+     "~에도 불구하고"
+    ],
+    "involves": [
+     "수반하다",
+     "포함하다"
+    ],
+    "requires": [
+     "요구하다",
+     "필요로 하다"
+    ],
+    "less": [
+     "더 적은",
+     "덜한"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "resident": [
+     "거주자",
+     "주민"
+    ],
+    "participation": [
+     "참여",
+     "참가"
+    ],
+    "frequently": [
+     "자주",
+     "빈번히"
+    ],
+    "results": [
+     "결과",
+     "초래하다"
+    ],
+    "persistent": [
+     "지속적인",
+     "끈질긴"
+    ],
+    "pest": [
+     "해충",
+     "유해 곤충"
+    ],
+    "issues": [
+     "문제",
+     "쟁점"
+    ],
+    "corridor": [
+     "복도",
+     "통로"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "warmer": [
+     "더 따뜻한"
+    ],
+    "months": [
+     "달들",
+     "몇 달간"
+    ],
+    "contrast": [
+     "대조",
+     "대조하다"
+    ],
+    "well-maintained": [
+     "관리가 잘 된",
+     "정비된"
+    ],
+    "facility": [
+     "시설",
+     "기관"
+    ],
+    "offers": [
+     "제공하다",
+     "내놓다"
+    ],
+    "seamless": [
+     "매끄러운",
+     "끊김 없는"
+    ],
+    "odor-free": [
+     "냄새가 안 나는",
+     "무취의"
+    ],
+    "experience": [
+     "경험",
+     "체험"
+    ],
+    "recommendation": [
+     "추천",
+     "권고"
+    ]
+   }
+  }
+ ]
+}
