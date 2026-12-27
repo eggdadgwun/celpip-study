@@ -292,9 +292,13 @@ async function readerEnsure(retry) {
   }
   const a = new Audio(c.url); a.playbackRate = store.get('rdRate', 1);
   rd = { key, a, starts: c.starts, end: c.end, cur: -1 };
-  a.ontimeupdate = () => { let i = rd.starts.length - 1; while (i > 0 && a.currentTime < rd.starts[i] - 0.05) i--; if (i !== rd.cur) { rd.cur = i; readerMark(i); } readerPaint(); };
+  const sync = () => { if (rd?.a !== a) return; let i = rd.starts.length - 1; while (i > 0 && a.currentTime < rd.starts[i] - 0.05) i--; if (i !== rd.cur) { rd.cur = i; readerMark(i); } };
+  // timeupdate는 1초에 4번 정도만 오므로, 재생 중에는 화면을 그릴 때마다 문단 표시를 맞춘다.
+  let raf; const loop = () => { sync(); if (rd?.a === a && !a.paused) raf = requestAnimationFrame(loop); };
+  a.ontimeupdate = () => { sync(); readerPaint(); };
   a.onended = () => { readerPaint(); document.querySelectorAll('.ru-on').forEach((e) => e.classList.remove('ru-on')); };
-  a.onpause = a.onplay = readerPaint;
+  a.onpause = readerPaint;
+  a.onplay = () => { readerPaint(); cancelAnimationFrame(raf); loop(); };
   const msg = $('#rmsg'); if (msg) msg.textContent = '';
   return rd;
 }
@@ -507,6 +511,14 @@ function audioInfo(url) {
   return audioInfos.get(url);
 }
 
+// 브라우저 음성이 1초에 읽는 wordWeight 양(1배속). 처음 값은 실제 음성에서 잰 평균이고, 한 번 읽을 때마다 걸린 시간으로 보정한다.
+const synthPace = () => store.get('synthPace', 22);
+function learnPace(weight, sec, rate) {
+  if (sec < 2) return;   // 너무 짧으면 오차가 크다.
+  const v = weight / sec / rate;
+  if (v > 8 && v < 50) store.set('synthPace', Math.round((synthPace() * 0.4 + v * 0.6) * 10) / 10);
+}
+
 // mp3가 있으면 그대로 재생, 없으면 브라우저 음성(speechSynthesis)으로 읽는다.
 function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
   const { turns } = section;
@@ -583,14 +595,16 @@ function makePlayer(url, section, speakers, onEnd, box = app, strict = exam) {
       u.lang = 'en-CA'; u.rate = rate;
       if (voices.length) u.voice = voices[k % voices.length];
       u.pitch = speakers[k]?.gender === 'male' ? 0.8 : 1.15;
-      let exact = false, spent = 0;
+      let exact = false, began = 0;
+      const pace = synthPace(), uRate = rate;
+      u.onstart = () => { began = performance.now(); };
       const show = () => { if (my === gen) { mark(i, w); up(); } };
       // 브라우저가 단어 위치를 알려주면 그대로, 아니면 시간으로 추정
       u.onboundary = (e) => { if (my !== gen || e.name === 'sentence') return; exact = true; w = first + text.slice(0, e.charIndex).split(' ').length - 1; show(); };
-      u.onend = () => { if (my === gen) { i++; w = 0; speak(); } };
+      u.onend = () => { if (my === gen) { if (began) learnPace(rest.reduce((n, x) => n + wordWeight(x), 0), (performance.now() - began) / 1000, uRate); i++; w = 0; speak(); } };
       tick = setInterval(() => {
-        if (exact) return;
-        spent += 0.1 * rate * 14;
+        if (exact || !began) return;   // 소리가 실제로 시작된 뒤부터 센다.
+        const spent = ((performance.now() - began) / 1000) * uRate * pace;
         let n = 0, sum = 0;
         while (n < rest.length - 1 && (sum += wordWeight(rest[n])) <= spent) n++;
         w = first + n; show();
