@@ -44,37 +44,50 @@ globalThis.findSilences = (f, sr, db = -35, min = 0.15) => {
   }
   return { sil, lastSound };
 };
-// 한 화자 구간 [s, e] 안에서 단어별 시작 시간을 구한다. 문장부호 위치에서 실제 쉼(무음)을 찾아 맞춘다.
-globalThis.alignWords = (words, s, e, silences = []) => {
-  const n = words.length, w = words.map(wordWeight), starts = new Array(n);
-  const strength = (x) => (/[.?!]["')]*$/.test(x) ? 2 : /[,;:]$/.test(x) ? 1 : 0);
-  const extra = (i) => (strength(words[i]) === 2 ? 6 : strength(words[i]) === 1 ? 3 : 0);
-  const sum = (a, b) => { let t = 0; for (let i = a; i <= b; i++) t += w[i]; return t; };
-  const fill = (a, b, t0, t1) => {
-    const ws = w.slice(a, b + 1), tot = ws.reduce((x, y) => x + y, 0) || 1;
-    let acc = 0;
-    for (let i = a; i <= b; i++) { starts[i] = t0 + ((t1 - t0) * acc) / tot; acc += w[i]; }
+// 구간 [s, e] 안에서 단어별 시작 시간을 구한다. silences = 무음 [[시작, 끝], ...], paraEnds = 문단 마지막 단어의 번호.
+// 문장부호와 무음을 앞에서부터 하나씩 맞추면 한 번의 실수가 뒤로 밀리므로, 가능한 짝을 모두 비교해 전체가 가장 자연스러운 것을 고른다.
+globalThis.alignWords = (words, s, e, silences = [], paraEnds = new Set()) => {
+  const n = words.length;
+  const lead = silences.find((x) => x[0] <= s + 0.05 && x[1] < e); if (lead) s = Math.max(s, lead[1]);
+  const sil = silences.filter(([a, b]) => a > s + 0.05 && b < e - 0.05), sums = (xs) => xs.reduce((r, x) => (r.push(r[r.length - 1] + x), r), [0]);
+  // 쉼을 뺀 '소리 나는 시간'은 글자 수에 거의 비례한다.
+  const cum = sums(words.map((w) => w.replace(/[^\p{L}\p{N}]/gu, '').length + 2 + 4 * (w.match(/\d/g) || []).length));
+  const quiet = sums(sil.map(([a, b]) => b - a));
+  const rate = cum[n] / Math.max(0.1, e - s - quiet[sil.length]);
+  // 쉼이 올 만한 자리: 문단 끝 3, 문장 끝 2, 쉼표 1
+  const kind = (i) => (paraEnds.has(i) ? 3 : /[.?!]["')”’]*$/.test(words[i]) ? 2 : /[,;:—]["')”’]*$/.test(words[i]) ? 1 : 0);
+  const pts = []; for (let i = 0; i < n - 1; i++) if (kind(i)) pts.push(i);
+  const P = pts.length, Q = sil.length;
+  const skipped = sums(pts.map((i) => [0, 0.3, 3, 6][kind(i)]));                       // 쉼 없이 지나간 문장부호의 벌점
+  const unused = sums(sil.map(([a, b]) => 4 * Math.max(0, b - a - 0.1)));              // 문장부호가 없는 곳의 긴 쉼의 벌점
+  const said = (p) => (p < 0 ? 0 : p >= P ? cum[n] : cum[pts[p] + 1]);
+  const heard = (q) => (q < 0 ? 0 : q >= Q ? e - s - quiet[Q] : sil[q][0] - s - quiet[q]);
+  const fit = (p, q) => {
+    const len = sil[q][1] - sil[q][0], k = kind(pts[p]);
+    return k === 3 ? 4 * Math.max(0, 0.7 - len) : k === 2 ? 4 * Math.max(0, 0.35 - len) : 2 * Math.max(0, len - 0.5);
   };
-  let c = 0, t0 = s;
-  for (const [a, b] of silences) {
-    if (c >= n - 1) break;
-    if (a < t0 + 0.05 || b > e - 0.05) continue;
-    const W = sum(c, n - 1) || 1;
-    let best = -1, cost = Infinity;
-    for (let i = c; i < n - 1; i++) {
-      const st = strength(words[i]);
-      if (!st) continue;
-      const exp = t0 + ((e - t0) * (sum(c, i) - extra(i))) / W;
-      const v = Math.abs(exp - a) + (st === 1 ? 0.4 : 0);
-      if (v < cost) { cost = v; best = i; }
+  // best[p][q]: p번째 문장부호를 q번째 무음에 맞췄을 때의 가장 낮은 벌점. (-1, -1)은 시작, (P, Q)는 끝.
+  const best = {}, prev = {}; best[-1] = { [-1]: 0 };
+  const visit = (p, q) => {
+    let low = Infinity, from = null;
+    for (let i = p - 1; i >= -1 && i >= p - 14; i--) for (let j = q - 1; j >= -1 && j >= q - 20; j--) {
+      const c = best[i]?.[j]; if (c === undefined) continue;
+      const want = (said(p) - said(i)) / rate, got = heard(q) - heard(j);
+      const v = c + (got - want) ** 2 / (0.1 * (want + 0.3)) + skipped[p] - skipped[i + 1] + unused[q] - unused[j + 1];
+      if (v < low) { low = v; from = [i, j]; }
     }
-    if (best < 0 || cost > 1.5) continue;
-    // 쉼 앞 단어는 [t0, a]에, 쉼이 끝나면 다음 단어가 시작한다.
-    const keep = w[best]; w[best] -= extra(best);
-    fill(c, best, t0, a);
-    w[best] = keep;
-    c = best + 1; t0 = b;
-  }
-  if (c < n) fill(c, n - 1, t0, e);
+    if (from) { (best[p] ||= {})[q] = low + (p < P ? fit(p, q) : 0); (prev[p] ||= {})[q] = from; }
+  };
+  for (let p = 0; p < P; p++) for (let q = 0; q < Q; q++) visit(p, q);
+  visit(P, Q);
+  const cuts = []; for (let k = prev[P]?.[Q]; k && k[0] >= 0; k = prev[k[0]][k[1]]) cuts.unshift(k);
+  const starts = new Array(n); let c = 0, t0 = s, q0 = 0;
+  // 맞춘 쉼과 쉼 사이는 글자 수대로 나누고, 그 안에 남은 쉼은 건너뛴다.
+  const fill = (a, b, t1, q1) => {
+    const inner = sil.slice(q0, q1), total = t1 - t0 - inner.reduce((x, [u, v]) => x + v - u, 0), W = cum[b + 1] - cum[a] || 1;
+    for (let i = a; i <= b; i++) { let t = t0 + (total * (cum[i] - cum[a])) / W; if (i > a) for (const [u, v] of inner) if (u <= t) t += v - u; starts[i] = t; }
+  };
+  for (const [p, q] of cuts) { fill(c, pts[p], sil[q][0], q); c = pts[p] + 1; t0 = sil[q][1]; q0 = q + 1; }
+  if (c < n) fill(c, n - 1, e, Q);
   return starts;
 };

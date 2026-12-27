@@ -284,7 +284,8 @@ async function readerEnsure(retry) {
       const url = URL.createObjectURL(wavOf(pcmOf(buf)));
       const info = await audioInfo(url);
       const words = units.map((u) => splitWords(u)), flat = words.flat(), end = info.lastSound + 0.1;
-      const times = alignWords(flat, 0, end, info.sil);
+      let last = -1; const paraEnds = new Set(words.map((w) => (last += w.length)));
+      const times = alignWords(flat, 0, end, info.sil, paraEnds);
       let at = 0; const starts = words.map((w) => { const t = times[at] ?? 0; at += w.length; return t; });
       c = { url, starts, end }; rdCache.set(key, c);
     } catch (e) { if (msg) msg.textContent = `음성을 만들지 못했습니다. ${e.message || ''}`; return null; }
