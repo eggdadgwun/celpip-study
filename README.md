@@ -118,6 +118,9 @@ Part를 끝내면 점수, Recording별 다시 듣기와 대본, 문제별 해설
 - 왼쪽 위 메뉴에서 Listening, Reading Part 또는 Speaking·Writing Task를 고르면 그동안 쌓인 문제가 번호순으로 나옵니다. 
 - Prev/Next question, 주제 필터, "안 푼 것만", 날짜별 보기를 쓸 수 있습니다.
 
+## 화면 아이콘
+코드와 번역 사전에는 이모지(🏠, ✨ 등)로 적고, 화면에서는 `site/theme.js`가 선 아이콘 글꼴(`site/icons.woff2`)로 바꿔 보여 줍니다. 아이콘은 [Lucide](https://lucide.dev)(ISC License)이며, 분야·단어장·Generation 아이콘은 테마마다 다릅니다. 아이콘을 바꾸거나 더하려면 `scripts/build-icons.py`를 고쳐 다시 실행하고 `theme.js`의 순서를 맞추세요.
+
 ## 알아둘 점
 - 문제는 AI가 만든 연습용이며 공식 문제가 아닙니다. 정답이 이상하면 대본으로 확인하세요.
 - Part 5는 실제 시험에서는 비디오지만 여기서는 음성입니다.

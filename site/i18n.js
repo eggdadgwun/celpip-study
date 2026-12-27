@@ -19,7 +19,7 @@
 
   const numRe = /\d+(?:[.,]\d+)?/g;
   const norm = (s) => (globalThis.unicon ? unicon(s.trim().replace(/\s+/g, ' ')) : s.trim().replace(/\s+/g, ' ')); // 테마 아이콘은 기본 아이콘으로 되돌려 비교
-  const IZ = (s) => (globalThis.iconize ? iconize(s) : s);
+  const IZ = (s, el) => (globalThis.iconize ? iconize(s, el) : s);
   // 숫자를 {n}으로 바꿔 사전에서 찾고, 번역문의 {n}에 원래 숫자를 되돌린다.
   function lookup(ko) {
     if (lang === 'ko') return null;
@@ -42,7 +42,7 @@
     if (lastSet.has(n) && lastSet.get(n) === n.data) { /* 우리가 바꾼 글 */ } else if (HANGUL.test(n.data)) { origText.set(n, n.data); nodes.push(n); } else if (!origText.has(n)) return;
     const ko = origText.get(n);
     if (ko === undefined) return;
-    show(ko, (tr) => { const lead = ko.match(/^\s*/)[0], tail = ko.match(/\s*$/)[0]; const v = IZ(tr == null ? ko : lead + tr + tail); if (n.data !== v) { lastSet.set(n, v); n.data = v; } });
+    show(ko, (tr) => { const lead = ko.match(/^\s*/)[0], tail = ko.match(/\s*$/)[0]; const v = IZ(tr == null ? ko : lead + tr + tail, n.parentElement); if (n.data !== v) { lastSet.set(n, v); n.data = v; } });
   }
   function attrNode(el, a) {
     if (el.closest(SKIP)) return;

@@ -642,7 +642,7 @@ const vEntry = (v) => {
 };
 function sentenceOf(el, key) {
   const box = el.closest('.turn') || el.closest('p, li') || el.parentElement;
-  const text = (box?.textContent || '').replace(/▷/g, '').replace(/\s+/g, ' ').trim();
+  const text = unicon(box?.textContent || '').replace(/▷/g, '').replace(/\s+/g, ' ').trim();
   const sents = text.split(/(?<=[.?!])\s+/);
   return sents.find((s) => wordKey(s).includes(key) || splitWords(s).map(wordKey).includes(key)) || '';
 }

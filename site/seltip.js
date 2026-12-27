@@ -46,7 +46,7 @@
   function check() {
     const sel = getSelection();
     if (!sel || sel.isCollapsed || !sel.rangeCount) return hide();
-    const text = sel.toString().replace(/\s+/g, ' ').trim();
+    const text = (globalThis.unicon ? unicon(sel.toString()) : sel.toString()).replace(/\s+/g, ' ').trim();
     const an = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
     if (!an || an.closest('input,textarea,[contenteditable="true"],#langsw,.seltip,dialog')) return;
     const latin = (text.match(/[A-Za-z]/g) || []).length, hangul = (text.match(/[가-힣]/g) || []).length;
