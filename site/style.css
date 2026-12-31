@@ -378,3 +378,7 @@ button:focus-visible,summary:focus-visible,select:focus-visible{outline:2px soli
 html[data-theme=dark] .btn.primary:not(:disabled):hover,html[data-theme=dark] .play:not(:disabled):hover{background:var(--pri3);border-color:var(--pri3)}
 #langsw{bottom:12px}#langsw .cur,#adminbtn,#themebtn,#updbtn{height:36px;border-color:var(--line);box-shadow:0 2px 10px #00000014}
 @media(prefers-reduced-motion:reduce){.btn,.chip,.item,.q,.play,.current,.sopt{transition:none}}
+/* 앱 설치 버튼 (install.js) */
+.installbtn{display:inline-flex;align-items:center;gap:6px}.installbtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.installed .installbtn{display:none}dialog.key ol{padding-left:22px;margin:12px 0}
+@media(max-width:800px){#side{padding-bottom:60px}}

@@ -11,6 +11,8 @@ let exam = store.get('exam', false);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const getJson = async (u) => { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) throw new Error(u); return r.json(); };
+// 누르면 install.js가 설치 창을 띄운다. 설치한 앱에서는 보이지 않는다.
+const INSTALL_BTN = '<button type="button" class="chip installbtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>앱 설치</button>';
 const $ = (s) => app.querySelector(s);
 const $s = (s) => root.querySelector(s);
 
@@ -75,7 +77,7 @@ function drawList() {
     const s = scoreOf(x.date, x.part);
     return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? `<span class="new my">${customTag(x.date)}</span>` : x.date === newest ? '<span class="new">NEW</span>' : ''}${globalThis.isAdmin?.() ? `<span class="adel" role="button" title="Delete" data-adel="${esc(x.date)}|${x.part}">🗑</span>` : ''}</button>`;
   }).join('') || '<p class="empty">해당하는 문제가 없습니다.</p>'}</div>
-  <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button></div>`;
+  <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button>${INSTALL_BTN}</div>`;
   const open = (x) => goto(`${nav.skill}${x.part}/${x.date}`);
   if (prev) q.querySelector('#prevq').onclick = () => open(prev);
   if (next) q.querySelector('#nextq').onclick = () => open(next);
@@ -199,7 +201,7 @@ function home() {
   const block = (skill, parts) => parts.map((p) => `<button class="item" data-skill="${skill}" data-p="${p.part}"><span><b>${'SW'.includes(skill) ? 'Task' : 'Part'} ${p.part}. ${esc(p.title)}</b><small>${esc(p.name)} · ${count(p)}</small></span><span class="score">${scoreOf(shown, p.part, skill) ?? ''}</span></button>`).join('') || '<p class="empty">아직 없습니다.</p>';
   app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>CELPIP Study</h1><div class="sub">${esc(shown)} · Listening · Reading · Speaking · Writing</div></div></header><div class="bar"></div>
   <div class="center"><div class="opts"><select id="date">${dates.map((d) => `<option ${d === shown ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select>
-  <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (제한 시간, 듣기 1회·대본 숨김)</label></div>
+  <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (제한 시간, 듣기 1회·대본 숨김)</label>${INSTALL_BTN}</div>
   <h2 class="skillhead"><span class="ico L">👂</span> Listening</h2><div class="list">${block('L', lParts)}</div>
   <h2 class="skillhead"><span class="ico R">📖</span> Reading</h2><div class="list">${block('R', rParts)}</div>
   <h2 class="skillhead"><span class="ico S">🎙️</span> Speaking</h2><div class="list">${block('S', sParts)}</div>

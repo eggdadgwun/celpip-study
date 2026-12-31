@@ -1189,5 +1189,70 @@ globalThis.I18N_DICT = {
 "🎙️ Podcast · Key points told by two hosts",
 "🎙️ 播客 · 两位主持人讲解要点",
 "🎙️ Podcast · L'essentiel raconté par deux animateurs"
+],
+"앱 설치": [
+"Install app",
+"安装应用",
+"Installer l'appli"
+],
+"Safari에서 이 사이트를 엽니다.": [
+"Open this site in Safari.",
+"在 Safari 中打开本网站。",
+"Ouvrez ce site dans Safari."
+],
+"공유 버튼을 누릅니다.": [
+"Tap the Share button.",
+"点按“共享”按钮。",
+"Touchez le bouton Partager."
+],
+"\"홈 화면에 추가\"를 누릅니다.": [
+"Tap \"Add to Home Screen\".",
+"点按“添加到主屏幕”。",
+"Touchez « Sur l'écran d'accueil »."
+],
+"Chrome에서 이 사이트를 엽니다.": [
+"Open this site in Chrome.",
+"在 Chrome 中打开本网站。",
+"Ouvrez ce site dans Chrome."
+],
+"오른쪽 위 메뉴(⋮)를 누릅니다.": [
+"Tap the menu (⋮) at the top right.",
+"点按右上角的菜单（⋮）。",
+"Touchez le menu (⋮) en haut à droite."
+],
+"\"앱 설치\" 또는 \"홈 화면에 추가\"를 누릅니다.": [
+"Tap \"Install app\" or \"Add to Home screen\".",
+"点按“安装应用”或“添加到主屏幕”。",
+"Touchez « Installer l'application » ou « Ajouter à l'écran d'accueil »."
+],
+"위쪽 메뉴에서 \"파일\"을 누릅니다.": [
+"Click \"File\" in the menu bar.",
+"点击菜单栏中的“文件”。",
+"Cliquez sur « Fichier » dans la barre des menus."
+],
+"\"Dock에 추가\"를 누릅니다.": [
+"Click \"Add to Dock\".",
+"点击“添加到程序坞”。",
+"Cliquez sur « Ajouter au Dock »."
+],
+"Chrome 또는 Edge에서 이 사이트를 엽니다.": [
+"Open this site in Chrome or Edge.",
+"在 Chrome 或 Edge 中打开本网站。",
+"Ouvrez ce site dans Chrome ou Edge."
+],
+"주소창 오른쪽의 설치 아이콘을 누릅니다.": [
+"Click the install icon at the right of the address bar.",
+"点击地址栏右侧的安装图标。",
+"Cliquez sur l'icône d'installation à droite de la barre d'adresse."
+],
+"\"설치\"를 누릅니다.": [
+"Click \"Install\".",
+"点击“安装”。",
+"Cliquez sur « Installer »."
+],
+"이미 설치했다면 홈 화면이나 시작 메뉴에서 CELPIP Study를 여세요.": [
+"Already installed? Open CELPIP Study from your home screen or Start menu.",
+"如果已经安装，请从主屏幕或开始菜单打开 CELPIP Study。",
+"Déjà installée ? Ouvrez CELPIP Study depuis l'écran d'accueil ou le menu Démarrer."
 ]
 };

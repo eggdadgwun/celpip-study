@@ -197,3 +197,10 @@ Part를 끝내면 점수, Recording별 다시 듣기와 대본, 문제별 해설
 ## Speaking Task 5 선택지 실제 사진
 
 자동 생성되는 Speaking Task 5(Comparing and Persuading)의 두 선택지와 제3의 선택지(rival)에 이모지 대신 **실제 사진**(Pexels, `PEXELS_API_KEY` 시크릿 필요)이 붙습니다. 사진은 `task5-a.jpg`, `task5-b.jpg`, `task5-c.jpg`로 저장되고, 각 사진의 출처(`Photo by … on Pexels`, 링크)는 카드 아래에 표시됩니다. 키가 없거나 사진을 못 찾으면 AI 그림(FLUX, 출처 표시)으로, 그것도 안 되면 기존 이모지로 대체됩니다. 이미 만들어진 Task 5는 이모지 그대로입니다.
+
+## 앱으로 설치
+
+- 첫 화면과 왼쪽 목록 아래의 **앱 설치** 버튼을 누르면 휴대폰·PC에 앱으로 설치되고, 주소창 없는 창으로 열립니다. 설치 창을 띄울 수 없는 브라우저(iPhone Safari 등)에서는 직접 설치하는 방법이 나옵니다.
+- 앱 정보는 `site/manifest.webmanifest`, 아이콘은 `site/icons/`, 버튼 동작은 `site/install.js`, 오프라인 지원은 `site/sw.js`입니다.
+- `sw.js`는 **항상 서버의 새 파일을 먼저** 받고, 인터넷이 안 될 때만 저장해 둔 화면과 열어 본 문제(최근 파일 300개)를 씁니다. 음성 파일은 저장하지 않으므로 서버의 음성은 오프라인에서 재생되지 않습니다.
+- `site/`에 새 js 파일을 추가하면 `sw.js`의 `FILES`에도 넣으세요.
