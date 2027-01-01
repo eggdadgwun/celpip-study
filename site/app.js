@@ -16,7 +16,7 @@ const INSTALL_BTN = '<button type="button" class="chip installbtn"><svg viewBox=
 const $ = (s) => app.querySelector(s);
 const $s = (s) => root.querySelector(s);
 
-function stop() { readerStop(true); speakStop(); writeStop(); closePop(); players.forEach((p) => p.destroy()); players = []; clearInterval(clock); window.speechSynthesis?.cancel(); }
+function stop() { gameStop(); readerStop(true); speakStop(); writeStop(); closePop(); players.forEach((p) => p.destroy()); players = []; clearInterval(clock); window.speechSynthesis?.cancel(); }
 
 const SKILLS = [
   { key: 'L', name: 'Listening', icon: '👂', parts: ['Problem Solving', 'Daily Life Conversation', 'Information', 'News Item', 'Discussion', 'Viewpoints'], ready: true },
@@ -77,7 +77,7 @@ function drawList() {
     const s = scoreOf(x.date, x.part);
     return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? `<span class="new my">${customTag(x.date)}</span>` : x.date === newest ? '<span class="new">NEW</span>' : ''}${globalThis.isAdmin?.() ? `<span class="adel" role="button" title="Delete" data-adel="${esc(x.date)}|${x.part}">🗑</span>` : ''}</button>`;
   }).join('') || '<p class="empty">해당하는 문제가 없습니다.</p>'}</div>
-  <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button>${INSTALL_BTN}</div>`;
+  <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button>${GAMES_BTN}${INSTALL_BTN}</div>`;
   const open = (x) => goto(`${nav.skill}${x.part}/${x.date}`);
   if (prev) q.querySelector('#prevq').onclick = () => open(prev);
   if (next) q.querySelector('#nextq').onclick = () => open(next);
@@ -95,7 +95,7 @@ function drawList() {
 }
 function drawNav() { drawPicker(); drawList(); }
 
-// 주소: #L1/2026-12-04, #day/2026-12-04, #vocab  (새로고침·뒤로 가기 가능)
+// 주소: #L1/2026-12-04, #day/2026-12-04, #vocab, #games  (새로고침·뒤로 가기 가능)
 let ticket = 0;
 async function loadLesson(skill, date) {
   if (!date || !catalogOf(skill).some((d) => d.date === date)) return null;
@@ -124,7 +124,8 @@ async function showDay(date, my) {
 async function route() {
   const my = ++ticket;
   const [view, date] = location.hash.slice(1).split('/');
-  if (view !== 'vocab') lastNonVocab = location.hash;
+  const side = view === 'vocab' || view === 'games';   // 풀던 문제로 돌아갈 수 있는 화면
+  if (!side) lastNonVocab = location.hash;
   const m = /^([LRSW])([1-8])$/.exec(view || '');
   const g = view === 'gen' && /^([LRSW])([1-8])$/.exec(date || '');
   nav.gen = !!g;
@@ -145,12 +146,12 @@ async function route() {
       }
       nav.date = null; genView(); drawNav(); return;
     }
-    if (view === 'vocab') {
+    if (side) {
       // 풀던 화면(Listening/Reading)의 진행 상태를 기억해 두었다가 돌아가면 그대로 이어 간다.
       if (run && (run.skill === 'R' || run.steps) && lesson) resume = { date: lesson.date, skill: run.skill === 'R' ? 'R' : 'L', part: run.part.part, run };
       if (!lesson) lesson = (await loadLesson('L', index[0]?.date)) || (await loadLesson('R', readingIndex[0]?.date)) || (await loadLesson('S', speakingIndex[0]?.date)) || (await loadLesson('W', writingIndex[0]?.date));
       if (my !== ticket) return;
-      nav.date = null; vocab(); drawNav(); return;
+      nav.date = null; if (view === 'games') games(); else vocab(); drawNav(); return;
     }
     if (view === 'day' && date) { await showDay(date, my); if (my === ticket) drawNav(); return; }
     const cat = catalog();
@@ -171,7 +172,7 @@ async function route() {
     } else await showDay(useDate, my);
     if (my === ticket) drawNav();
   } catch { app.innerHTML = '<div class="center">문제를 불러오지 못했습니다.</div>'; }
-  finally { if (view !== 'vocab' && my === ticket) resume = null; }
+  finally { if (!side && my === ticket) resume = null; }
 }
 
 async function boot() {
@@ -201,7 +202,7 @@ function home() {
   const block = (skill, parts) => parts.map((p) => `<button class="item" data-skill="${skill}" data-p="${p.part}"><span><b>${'SW'.includes(skill) ? 'Task' : 'Part'} ${p.part}. ${esc(p.title)}</b><small>${esc(p.name)} · ${count(p)}</small></span><span class="score">${scoreOf(shown, p.part, skill) ?? ''}</span></button>`).join('') || '<p class="empty">아직 없습니다.</p>';
   app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>CELPIP Study</h1><div class="sub">${esc(shown)} · Listening · Reading · Speaking · Writing</div></div></header><div class="bar"></div>
   <div class="center"><div class="opts"><select id="date">${dates.map((d) => `<option ${d === shown ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select>
-  <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (제한 시간, 듣기 1회·대본 숨김)</label>${INSTALL_BTN}</div>
+  <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (제한 시간, 듣기 1회·대본 숨김)</label>${GAMES_BTN}${INSTALL_BTN}</div>
   <h2 class="skillhead"><span class="ico L">👂</span> Listening</h2><div class="list">${block('L', lParts)}</div>
   <h2 class="skillhead"><span class="ico R">📖</span> Reading</h2><div class="list">${block('R', rParts)}</div>
   <h2 class="skillhead"><span class="ico S">🎙️</span> Speaking</h2><div class="list">${block('S', sParts)}</div>
@@ -926,7 +927,7 @@ function vocab() {
       <div class="fc-tools"><button class="chip" id="fshuf">🔀 섞기</button><button class="chip" id="fdel">🗑 이 카드 삭제</button></div>`;
   }
   app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button>${lastNonVocab ? '<button class="btn" id="vback">← 돌아가기</button>' : ''}<div class="t"><h1>⭐ 단어장</h1><div class="sub">${list.length}개${missing.length ? ` · 상세 설명 없음 ${missing.length}개` : ''}</div></div><button class="btn" id="home">🏠</button></header><div class="bar"></div>
-    <div class="center vocab"><div class="vmodes"><button class="chip ${mode === 'card' ? 'on' : ''}" data-vmode="card">🃏 카드</button><button class="chip ${mode === 'list' ? 'on' : ''}" data-vmode="list">☰ 목록</button><button class="chip ${mode === 'story' ? 'on' : ''}" data-vmode="story">📖 Story</button></div>
+    <div class="center vocab"><div class="vmodes"><button class="chip ${mode === 'card' ? 'on' : ''}" data-vmode="card">🃏 카드</button><button class="chip ${mode === 'list' ? 'on' : ''}" data-vmode="list">☰ 목록</button><button class="chip ${mode === 'story' ? 'on' : ''}" data-vmode="story">📖 Story</button>${GAMES_BTN}</div>
     ${mode === 'story' ? '' : missing.length ? `<div class="vbar"><button class="btn primary" id="vall">✨ 상세 설명 없는 ${missing.length}개 모두 만들기</button><span id="vst"></span></div><div class="err" id="verr" hidden></div>` : ''}
     ${mode === 'story' ? (list.length ? storyHtml() : '<p class="empty">대본에서 단어를 누르고 Save 하면 이야기를 만들 수 있습니다.</p>') : list.length ? (mode === 'card' ? cardHtml : listHtml) : '<p class="empty">대본에서 단어를 누르고 Save 하면 여기에 모입니다.</p>'}</div>`;
   $('#home').onclick = () => goto(dayHash());

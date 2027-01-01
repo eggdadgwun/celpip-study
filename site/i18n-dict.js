@@ -1254,5 +1254,210 @@ globalThis.I18N_DICT = {
 "Already installed? Open CELPIP Study from your home screen or Start menu.",
 "如果已经安装，请从主屏幕或开始菜单打开 CELPIP Study。",
 "Déjà installée ? Ouvrez CELPIP Study depuis l'écran d'accueil ou le menu Démarrer."
+],
+"단어 게임": [
+"Word games",
+"单词游戏",
+"Jeux de mots"
+],
+"모든 단어": [
+"All words",
+"全部单词",
+"Tous les mots"
+],
+"생활·서비스": [
+"Daily life & services",
+"生活与服务",
+"Vie quotidienne et services"
+],
+"직장·업무": [
+"Work",
+"职场",
+"Travail"
+],
+"의견·사회": [
+"Opinions & society",
+"观点与社会",
+"Opinions et société"
+],
+"자연·과학·역사": [
+"Nature, science & history",
+"自然·科学·历史",
+"Nature, science et histoire"
+],
+"감정·묘사": [
+"Feelings & description",
+"情感与描写",
+"Émotions et description"
+],
+"⭐ 내 단어장": [
+"⭐ My vocabulary",
+"⭐ 我的单词本",
+"⭐ Mon vocabulaire"
+],
+"단어장에 뜻이 있는 단어가 {n}개 모이면 내 단어로도 할 수 있어요.": [
+"Save {n} words with meanings to play with your own vocabulary.",
+"单词本里有{n}个带释义的单词后，也可以用自己的单词来玩。",
+"Enregistrez {n} mots avec leur sens pour jouer avec votre propre vocabulaire."
+],
+"번개 퀴즈": [
+"Lightning quiz",
+"闪电测验",
+"Quiz éclair"
+],
+"{n}초 동안 뜻 맞히기. 연속으로 맞히면 점수가 커져요": [
+"{n} seconds of meanings. Streaks score more",
+"限时{n}秒选词义，连续答对得分更高",
+"{n} secondes pour trouver les sens. Les séries rapportent plus"
+],
+"짝 맞추기": [
+"Memory match",
+"配对",
+"Jeu de mémoire"
+],
+"뒤집힌 카드에서 단어와 뜻의 짝을 찾아요": [
+"Flip cards to pair each word with its meaning",
+"翻开卡片，找出单词与释义的配对",
+"Retournez les cartes pour associer chaque mot à son sens"
+],
+"글자 맞추기": [
+"Spelling scramble",
+"拼写",
+"Lettres mêlées"
+],
+"뜻을 보고 흩어진 글자를 순서대로 눌러요": [
+"See the meaning, then tap the letters in order",
+"看释义，按顺序点击打乱的字母",
+"Lisez le sens, puis touchez les lettres dans l'ordre"
+],
+"단어 시험": [
+"Word test",
+"单词考试",
+"Test de vocabulaire"
+],
+"{n}문제. 틀린 단어는 단어장에 저장할 수 있어요": [
+"{n} questions. Save the words you miss to your vocabulary",
+"共{n}题，答错的单词可以存入单词本",
+"{n} questions. Enregistrez les mots manqués dans votre vocabulaire"
+],
+"{n}점": [
+"{n} pts",
+"{n}分",
+"{n} pts"
+],
+"{n}번 만에": [
+"{n} tries",
+"{n}次完成",
+"{n} essais"
+],
+"첫 도전!": [
+"Try it!",
+"首次挑战！",
+"À vous de jouer !"
+],
+"최고 기록": [
+"Best",
+"最高纪录",
+"Record"
+],
+"단어 먼저 보기 ({n})": [
+"See the words first ({n})",
+"先看单词 ({n})",
+"Voir d'abord les mots ({n})"
+],
+"게임을 골라 CELPIP 단어를 익혀 보세요": [
+"Pick a game and learn CELPIP words",
+"选择一个游戏，学习 CELPIP 单词",
+"Choisissez un jeu pour apprendre des mots du CELPIP"
+],
+"✕ 그만하기": [
+"✕ Quit",
+"✕ 退出",
+"✕ Quitter"
+],
+"새 최고 기록!": [
+"New best!",
+"新纪录！",
+"Nouveau record !"
+],
+"↻ 한 판 더": [
+"↻ Play again",
+"↻ 再来一局",
+"↻ Rejouer"
+],
+"다른 게임": [
+"Other games",
+"其他游戏",
+"Autres jeux"
+],
+"다시 볼 단어": [
+"Words to review",
+"需要复习的单词",
+"Mots à revoir"
+],
+"단어장에 저장했어요": [
+"Saved to your vocabulary",
+"已存入单词本",
+"Enregistré dans votre vocabulaire"
+],
+"☆ 모두 단어장에 저장": [
+"☆ Save all to vocabulary",
+"☆ 全部存入单词本",
+"☆ Tout enregistrer"
+],
+"어떤 단어일까요?": [
+"Which word is it?",
+"是哪个单词？",
+"Quel est ce mot ?"
+],
+"빈칸의 뜻:": [
+"Missing word:",
+"空格处的意思：",
+"Mot manquant :"
+],
+"맞힌 단어 {n}개 · 최고 연속 {n}개": [
+"{n} correct · best streak {n}",
+"答对{n}个 · 最长连对{n}个",
+"{n} bonnes réponses · meilleure série {n}"
+],
+"뒤집은 횟수": [
+"Tries",
+"翻牌次数",
+"Essais"
+],
+"단어와 뜻이 짝이에요. 자리를 잘 기억하세요!": [
+"Pair each word with its meaning. Remember where they are!",
+"单词和释义是一对，记住它们的位置！",
+"Associez chaque mot à son sens. Retenez leur place !"
+],
+"여섯 짝을 모두 찾았어요!": [
+"You found all six pairs!",
+"六对全部找到了！",
+"Vous avez trouvé les six paires !"
+],
+"도움 없이 한 번에 맞힌 단어 수예요.": [
+"Words spelled first try, with no help.",
+"不用提示、一次拼对的单词数。",
+"Mots épelés du premier coup, sans aide."
+],
+"← 지우기": [
+"← Undo",
+"← 撤销",
+"← Annuler"
+],
+"💡 한 글자": [
+"💡 One letter",
+"💡 提示一个字母",
+"💡 Une lettre"
+],
+"목표에 도착! 정말 잘 외웠어요.": [
+"You reached the goal! You know these words well.",
+"到达终点！这些单词你掌握得很好。",
+"Objectif atteint ! Vous connaissez bien ces mots."
+],
+"아래 단어를 다시 보고 한 번 더 도전해 보세요.": [
+"Review the words below and try again.",
+"复习下面的单词，再挑战一次吧。",
+"Revoyez les mots ci-dessous et réessayez."
 ]
 };
