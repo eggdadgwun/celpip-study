@@ -19,7 +19,7 @@ const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,
 const TTS_MODELS = (env.TTS_MODELS || 'gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelFor } from './level.mjs';
-import { pickSeed, seedRule } from './seeds.mjs';
+import { pickSeed, seedRule, trendNote, peopleRule, TOPICS } from './seeds.mjs';
 let CUR_SEED = '', CUR_LV = '';
 let LEVEL = levelFor('init', env).text;
 // 최근 50일치만 보관 (Part마다 최대 50개). 넘치면 가장 오래된 것부터 삭제
@@ -72,7 +72,6 @@ async function callGemini(models, body) {
 const str = { type: 'STRING' };
 const arr = (items) => ({ type: 'ARRAY', items });
 const obj = (properties) => ({ type: 'OBJECT', properties, required: Object.keys(properties) });
-const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
 const SCHEMA = obj({
   title: str,
   instructions: str,
@@ -104,7 +103,8 @@ evidence: one sentence or phrase copied EXACTLY from a single turn of the script
 instructions: 1-2 English sentences shown to the test-taker, in the style "You will hear a conversation between ... ". Say who the speakers are and the setting without revealing any answers.
 topic: the closest category. title: a short English title. speaker values in turns must exactly match speakers[].name. Turns contain only spoken words.
 ${spec.speakers === 3 ? 'sceneEn: one English sentence describing the room where the three people are sitting around a table (for example "a bright office meeting room with a whiteboard" or "a community centre meeting room"), matching the discussion. No text or signs.\nSpeaker names must be short, common first names (one word each).\n' : ''}
-${seedRule(CUR_SEED)}
+${trendNote(`L${spec.part}`)}
+${seedRule(`L${spec.part}`, CUR_SEED)}
 Also make it clearly different from these recent titles: ${recent.join('; ') || '(none)'}.`;
 }
 
@@ -318,7 +318,7 @@ async function main() {
     console.log(`[${date}] Part ${spec.part} 작성 중...`);
     try {
       { const lv = levelFor(`${date}|L|${spec.part}`, env); LEVEL = lv.text; CUR_LV = lv.label; }
-      CUR_SEED = pickSeed(`${date}|L|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
+      CUR_SEED = pickSeed(`L${spec.part}`, `${date}|L|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const p = await writePart(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
       p.seed = CUR_SEED; if (CUR_LV) p.level = CUR_LV;
       lesson.parts.push(p);

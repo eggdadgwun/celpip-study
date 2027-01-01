@@ -15,7 +15,7 @@ const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelFor } from './level.mjs';
-import { pickSeed, seedRule } from './seeds.mjs';
+import { pickSeed, seedRule, trendNote, peopleRule, TOPICS } from './seeds.mjs';
 let CUR_SEED = '', CUR_LV = '';
 let LEVEL = levelFor('init', env).text;
 let BAND = levelFor('init', env).band;
@@ -27,21 +27,22 @@ const DATA = path.join(env.DATA_DIR || path.join(ROOT, 'site', 'data'), 'reading
 
 export const READ_PARTS = [
   { part: 1, name: 'Reading Correspondence', minutes: 11, layout: 'correspondence',
-    brief: 'An email or letter about an everyday Canadian situation (a favour, a service problem, a community request). The reader then completes a short reply.' },
+    brief: 'An email or letter about an everyday social, community, customer or work situation in Canada. The reader then completes a short reply.' },
   { part: 2, name: 'Reading to Apply a Diagram', minutes: 9, layout: 'diagram',
-    brief: 'A text diagram the reader must USE to complete an email. It may be a comparison flyer, an advertisement, a schedule, a public notice, or a simple labeled site map. Not a picture: headings and short lines only.' },
+    brief: 'A text diagram the reader must USE to complete an email. It may be a comparison flyer, an advertisement, a schedule, an event or attraction brochure, a how-to guide, a public notice, or a simple labeled site map. Not a picture: headings and short lines only.' },
   { part: 3, name: 'Reading for Information', minutes: 10, layout: 'information',
-    brief: 'One factual passage in four paragraphs labeled A, B, C and D. Statements are matched to the paragraph that contains the idea, or E if the idea is not in the passage.' },
+    brief: 'One factual, educational passage for general readers (nature, science, geography, history, biography, culture or how something works) in four paragraphs labeled A, B, C and D. Statements are matched to the paragraph that contains the idea, or E if the idea is not in the passage.' },
   { part: 4, name: 'Reading for Viewpoints', minutes: 13, layout: 'viewpoints',
     brief: 'An article that presents at least two opposing viewpoints on a public issue, with reasons. Then a reader comment with blanks.' },
 ];
 
 const BLANK_RULE = `Blank design (very important, like the real CELPIP test): each marker sits INSIDE a sentence of the writer's own text, so the blank is completed by a phrase or clause that fits that sentence grammatically. The words before the marker must be a lead-in that cannot stand alone (for example "I would like to know whether", "Since the class costs", "I plan to bring"), and the words after the marker must finish the same sentence or continue it naturally (end punctuation comes after the blank). Never place a marker after a complete sentence, and never make an option a standalone answer sentence that starts with Yes or No or its own capital letter. The 4 options are parallel in grammar, start in lowercase (unless a proper noun or I), do not end with a period, and all fit the sentence grammatically; exactly one is correct according to the source, the other three are plausible but wrong (a fact from a different block, a wrong number, a wrong condition).`;
-const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
 const DIAGRAM_KINDS = [
   { kind: 'comparison', hint: 'A side-by-side flyer comparing exactly 4 local businesses or services, with names, addresses or locations, prices, hours and one restriction each. Advertisement style.' },
   { kind: 'advertisement', hint: 'One main advertisement plus 3 smaller related offers. Include prices, conditions, what is included, and a fine-print note. Clearly an ad, not a news story.' },
   { kind: 'schedule', hint: 'A weekly timetable (classes, ferries, clinics or a recreation centre) with days, times, places and notes. Text only.' },
+  { kind: 'brochure', hint: 'A visitor or program brochure for one attraction, event or service, split into 4 sections (for example what to see, tickets, getting there, rules) with times, prices and conditions.' },
+  { kind: 'guide', hint: 'A how-to guide for a community task, split into 4 sections or steps with what is accepted or required, deadlines, fees, exceptions and a contact line.' },
   { kind: 'notice', hint: 'A public notice or poster from a library, city hall or community centre, split into 4 sections with rules, dates and a contact line.' },
   { kind: 'diagram', hint: 'A simple labeled site map or floor plan written as 4 text blocks (for example Entrance, Main Hall, Cafe, Info Desk) with hours or rules. Not an image.' },
 ];
@@ -113,14 +114,15 @@ function dayKind(date) {
 
 function prompt(spec, recent, date) {
   const avoid = recent.join('; ') || '(none)';
-  const common = `You write authentic, challenging practice for the CELPIP-General Reading test (Canadian English). Never copy official, published, or previously seen test content. Use fictional people, businesses and places.
+  const common = `You write authentic, challenging practice for the CELPIP-General Reading test (Canadian English). Never copy official, published, or previously seen test content. ${peopleRule(`R${spec.part}`)}
 Difficulty: ${LEVEL} (CLB ${BAND}: not too hard). Use natural Canadian English with some nuanced vocabulary and idioms, but mostly clear sentences and common words. Avoid rare or academic words and avoid very long, complex sentence structures.
 CRITICAL QUESTION DESIGN RULES:
 1. Heavy Paraphrasing: NEVER copy key content words from the passage directly into the correct option. Express the correct answer using synonyms, conceptual rephrasing, or logical inference.
 2. Plausible Distractors: Do NOT write obviously absurd wrong options. At least 2 wrong options per question must reuse real words or details from the passage, but subtly distort the subject, tense, condition, cause-and-effect, or scope (too extreme, reversed, or true for a different person/time).
 3. Every question has exactly 4 options and one unambiguously correct answer (answerIndex 0-3) unless stated otherwise. Options in one question must be distinct and similar in length and grammar.
 topic: the closest category. title: a short English title, different from: ${avoid}.
-${seedRule(CUR_SEED)}
+${trendNote(`R${spec.part}`)}
+${seedRule(`R${spec.part}`, CUR_SEED)}
 explanationKo: 1-2 Korean sentences. Quote the key English phrase. Do not call options A/B/C/D.
 optionNotesKo: one Korean sentence per option, same order as options, saying why it is right or wrong.
 evidence: a short phrase copied EXACTLY from the passage (same words, same order). It must prove the answer.`;
@@ -147,7 +149,7 @@ questions: exactly 3 direct questions (with a question mark) requiring inference
   if (spec.layout === 'information') return `${common}
 Create Part 3, Reading for Information.
 ${spec.brief}
-paragraphs: exactly 4, labels A, B, C, D in that order. Together 450-580 words. One continuous, information-dense factual account (an event, policy, scientific/historical topic, or community initiative) written in educated journalistic Canadian English. Do not mention that this is a test.
+paragraphs: exactly 4, labels A, B, C, D in that order. Together 450-580 words. One continuous, information-dense factual article written in educated, clear Canadian English. Do not mention that this is a test.
 statements: exactly 9. "question" is a statement, not a question. answer is the paragraph letter, or E when that idea is not stated anywhere.
 Use each of A, B, C and D at least once, and use E at least twice.
 Heavily paraphrase every statement using different vocabulary and sentence structure so keyword-scanning fails. For E (not given) statements, create clever traps that mention real entities or concepts from the passage but assert a comparison, cause, or detail that is never actually stated.
@@ -408,7 +410,7 @@ async function main() {
     console.log(`[${date}] Reading Part ${spec.part} 작성 중...`);
     try {
       { const lv = levelFor(`${date}|R|${spec.part}`, env); LEVEL = lv.text; BAND = lv.band || '9-10'; CUR_LV = lv.label; }
-      CUR_SEED = pickSeed(`${date}|R|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
+      CUR_SEED = pickSeed(`R${spec.part}`, `${date}|R|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const p = await writePart(spec, [...recent, ...lesson.parts.map((x) => x.title)], date);
       p.seed = CUR_SEED; if (CUR_LV) p.level = CUR_LV;
       if (spec.layout === 'diagram') { console.log(`[${date}] Reading Part ${spec.part} 그림 생성 중...`); await addDiagramImages(p, dir, errors); }

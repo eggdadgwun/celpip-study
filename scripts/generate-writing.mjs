@@ -15,7 +15,7 @@ const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelFor } from './level.mjs';
-import { pickSeed, seedRule } from './seeds.mjs';
+import { pickSeed, seedRule, trendNote, peopleRule, TOPICS } from './seeds.mjs';
 let CUR_SEED = '', CUR_LV = '';
 let LEVEL = levelFor('init', env).text;
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
@@ -28,7 +28,6 @@ export const WRITE_TASKS = [
     brief: 'A building manager, school, employer, city or community group is surveying people about a decision with two reasonable options. The test-taker chooses one option and explains why in writing.' },
 ];
 
-const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch { return d; } };
 const str = { type: 'STRING' };
@@ -48,11 +47,12 @@ const schemaOf = (spec) => obj(spec.part === 1
   : { ...base, optionA: str, optionB: str });
 
 function prompt(spec, recent) {
-  const common = `You write original practice for the CELPIP-General Writing test (Canadian English). Never copy official or published test content. Use fictional people, businesses and places.
+  const common = `You write original practice for the CELPIP-General Writing test (Canadian English). Never copy official or published test content. ${peopleRule(`W${spec.part}`)}
 Target level: ${LEVEL}.
 Create Writing Task ${spec.part}: ${spec.name}. ${spec.brief}
 title: a short English title, different from: ${recent.join('; ') || '(none)'}. topic: the closest category.
-${seedRule(CUR_SEED)}
+${trendNote(`W${spec.part}`)}
+${seedRule(`W${spec.part}`, CUR_SEED)}
 situation: 2-4 plain sentences describing the scenario (no instructions about what to write).
 samples: three answers of the same task. weak is about CELPIP level 5: 100-140 words, simple language, a few natural learner errors, weak organization. normal is about level 7-8: 150-185 words. top is about level 10-11: 170-200 words, well organized, natural and precise. Plain text, paragraphs separated by \\n.
 keywords: 6-8 useful words or phrases from the top sample, each with a short Korean meaning.
@@ -181,7 +181,7 @@ async function main() {
     console.log(`[${date}] Writing Task ${spec.part} 작성 중...`);
     try {
       { const lv = levelFor(`${date}|W|${spec.part}`, env); LEVEL = lv.text; CUR_LV = lv.label; }
-      CUR_SEED = pickSeed(`${date}|W|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
+      CUR_SEED = pickSeed(`W${spec.part}`, `${date}|W|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const made = await write(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
       made.seed = CUR_SEED; if (CUR_LV) made.level = CUR_LV;
       lesson.parts.push(made);

@@ -18,7 +18,7 @@ const TEXT_MODELS = (env.TEXT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,
 const DICT_MODELS = (env.DICT_MODELS || 'gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-3.1-flash-lite').split(',');
 const TZ = env.APP_TIMEZONE || 'America/Toronto';
 import { levelFor } from './level.mjs';
-import { pickSeed, seedRule } from './seeds.mjs';
+import { pickSeed, seedRule, trendNote, peopleRule, TOPICS } from './seeds.mjs';
 let CUR_SEED = '', CUR_LV = '';
 let LEVEL = levelFor('init', env).text;
 const KEEP_LESSONS = Number(env.KEEP_LESSONS || 50);
@@ -38,10 +38,9 @@ export const SPEAK_TASKS = [
   { part: 7, name: 'Expressing Opinions', prep: 30, speak: 90,
     brief: 'A yes/no opinion question on an everyday social, school, work or community issue. Ask for the opinion with reasons and details.' },
   { part: 8, name: 'Describing an Unusual Situation', prep: 30, speak: 60, scene: 'unusual',
-    brief: 'The test-taker sees one very unusual object and phones a specific person to describe it in detail, for a stated reason, ending with a request or question.' },
+    brief: 'The test-taker sees one unusual object or scene and phones a specific person to describe it in detail, for a stated reason, ending with a request or question.' },
 ];
 
-const TOPICS = ['Shopping & Services', 'Work', 'Health', 'Education', 'Home', 'Travel & Transport', 'Community', 'Leisure'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const readJson = async (p, d) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch { return d; } };
 const str = { type: 'STRING' };
@@ -67,10 +66,11 @@ function schemaOf(spec) {
 }
 
 function prompt(spec, recent) {
-  const common = `You write original practice for the CELPIP-General Speaking test (Canadian English). Never copy official or published test content. Use fictional people, businesses and places.
+  const common = `You write original practice for the CELPIP-General Speaking test (Canadian English). Never copy official or published test content. ${peopleRule(`S${spec.part}`)}
 Target level: ${LEVEL}.
 title: a short English title, different from: ${recent.join('; ') || '(none)'}. topic: the closest category.
-${seedRule(CUR_SEED)}
+${trendNote(`S${spec.part}`)}
+${seedRule(`S${spec.part}`, CUR_SEED)}
 samples: three spoken answers to the same prompt. weak is about CELPIP level 5, with simple language and a few natural learner mistakes. normal is about level 7-8. top is about level 10-11. Each must be speakable within the time limit (about 2 words per second). Plain text, paragraphs separated by \\n.
 keywords: 6-8 useful words or phrases that appear in the top sample, each with a short Korean meaning.
 tipsKo: 3 short Korean tips on how to organize an answer to this prompt.`;
@@ -89,7 +89,7 @@ Create Task ${spec.part}: ${spec.name}. Preparation ${spec.prep} seconds, speaki
 ${spec.brief}`;
   if (spec.scene === 'unusual') return `${head}
 ${imgRules}
-The unusual object must be large and central. prompt: the situation, who to call, and what to ask. Do not describe the object's appearance in the prompt.`;
+The unusual object or scene must be the clear centre of the picture and easy to see, and the picture must show exactly what the samples describe. prompt: the situation, who to call, and what to ask. Do not describe the object's appearance in the prompt.`;
   if (spec.part === 5) return `${head}
 prompt: the situation and the instruction to choose one of two options. options: exactly 2, each with a title, one emoji in icon, photoQuery (a 3-6 word English search phrase, no names or brands, for a REAL photo that clearly shows that option, e.g. "cozy neighborhood cafe interior"), imagePrompt (a 1-2 sentence English prompt for a realistic photo-style picture of that option, no text), and 4 short bullet points including a price or practical fact. rival: a third option in the same format (also with photoQuery and imagePrompt), preferred by the other person. followUp: 1-2 sentences saying who prefers the third option and asking the test-taker to persuade them that the chosen option is better.
 Samples: assume the test-taker chose the first option.`;
@@ -314,7 +314,7 @@ async function main() {
     console.log(`[${date}] Speaking Task ${label} 작성 중...`);
     try {
       { const lv = levelFor(`${date}|S|${spec.part}`, env); LEVEL = lv.text; CUR_LV = lv.label; }
-      CUR_SEED = pickSeed(`${date}|S|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
+      CUR_SEED = pickSeed(`S${spec.part}`, `${date}|S|${spec.part}`, [...lesson.parts.map((x) => x.seed).filter(Boolean), ...usedSeeds]);
       const made = await write(spec, [...recent, ...lesson.parts.map((x) => x.title)]);
       for (const m of made) { m.seed = CUR_SEED; if (CUR_LV) m.level = CUR_LV; }
       if (spec.scene === 'shared' || spec.scene === 'unusual') {
