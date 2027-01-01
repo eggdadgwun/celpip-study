@@ -118,6 +118,11 @@ Part를 끝내면 점수, Recording별 다시 듣기와 대본, 문제별 해설
 - 왼쪽 위 메뉴에서 Listening, Reading Part 또는 Speaking·Writing Task를 고르면 그동안 쌓인 문제가 번호순으로 나옵니다. 
 - Prev/Next question, 주제 필터, "안 푼 것만", 날짜별 보기를 쓸 수 있습니다.
 
+## 화면 디자인
+- 색은 `site/style.css` 맨 위의 테마별 변수로 정합니다. 바탕은 조용하게 두고 강조색(`--pri`)은 하나만 쓰며, 큰 색면(`--hero`, `--pop`)은 첫 화면과 점수, 단어 카드에만 씁니다.
+- PC는 왼쪽 메뉴 + 둥근 본문 판, 휴대폰은 아래쪽 탭(홈 · 문제 · 단어장 · 단어 게임)으로 이동합니다. 테마·언어·Admin·업데이트 버튼은 왼쪽 메뉴 아래에 모여 있습니다.
+- 글꼴은 [Pretendard](https://github.com/orioncactus/pretendard)(SIL OFL 1.1)이며 `site/fonts/`에 들어 있습니다. 화면에 나온 글자에 필요한 조각만 내려받습니다.
+
 ## 화면 아이콘
 코드와 번역 사전에는 이모지(🏠, ✨ 등)로 적고, 화면에서는 `site/theme.js`가 선 아이콘 글꼴(`site/icons.woff2`)로 바꿔 보여 줍니다. 아이콘은 [Lucide](https://lucide.dev)(ISC License)이며, 분야·단어장·Generation 아이콘은 테마마다 다릅니다. 아이콘을 바꾸거나 더하려면 `scripts/build-icons.py`를 고쳐 다시 실행하고 `theme.js`의 순서를 맞추세요.
 

@@ -1459,5 +1459,60 @@ globalThis.I18N_DICT = {
 "Review the words below and try again.",
 "复习下面的单词，再挑战一次吧。",
 "Revoyez les mots ci-dessous et réessayez."
+],
+"홈": [
+"Home",
+"首页",
+"Accueil"
+],
+"단어장": [
+"Vocabulary",
+"单词本",
+"Vocabulaire"
+],
+"실전 모드": [
+"Exam mode",
+"实战模式",
+"Mode examen"
+],
+"제한 시간, 듣기 {n}회·대본 숨김": [
+"Time limits, audio plays {n} time, transcript hidden",
+"限时、音频只播放 {n} 次、隐藏原文",
+"Temps limité, audio joué {n} fois, transcription masquée"
+],
+"{n}개 남았어요": [
+"{n} left",
+"还剩 {n} 个",
+"Il en reste {n}"
+],
+"모두 풀었어요": [
+"All done",
+"全部完成",
+"Tout est terminé"
+],
+"이어서 풀기 →": [
+"Continue →",
+"继续练习 →",
+"Continuer →"
+],
+"다시 보기 →": [
+"Review →",
+"再看一遍 →",
+"Revoir →"
+],
+"이 날의 문제": [
+"Questions for this day",
+"当天的题目",
+"Questions du jour"
+],
+"분야별 진행": [
+"Progress by skill",
+"各项进度",
+"Progression par compétence"
+],
+"번개 퀴즈 · 짝 맞추기 · 글자 맞추기 · 단어 시험": [
+"Lightning quiz · Match · Spelling · Word test",
+"闪电问答 · 配对 · 拼字 · 单词测试",
+"Quiz éclair · Paires · Orthographe · Test"
 ]
 };

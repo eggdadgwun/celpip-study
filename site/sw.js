@@ -1,7 +1,7 @@
 // 설치한 앱의 오프라인 지원. 항상 서버의 새 파일을 먼저 받고, 인터넷이 안 될 때만 저장해 둔 것을 쓴다.
 // 그래서 설치한 앱이 예전 버전에 멈추지 않는다.
 const SHELL = 'celpip-shell-v1', DATA = 'celpip-data-v1', DATA_MAX = 300;
-const FILES = ['./', 'style.css', 'icons.woff2', 'manifest.webmanifest', 'icons/icon-192.png', 'theme.js', 'install.js', 'words.js', 'trends.js', 'kit.js', 'make.js', 'speaking.js', 'writing.js', 'summary.js', 'gamewords.js', 'games.js', 'app.js', 'admin.js', 'update.js', 'i18n-dict.js', 'i18n.js', 'seltip.js'];
+const FILES = ['./', 'style.css', 'fonts/pretendard.css', 'icons.woff2', 'manifest.webmanifest', 'icons/icon-192.png', 'theme.js', 'install.js', 'words.js', 'trends.js', 'kit.js', 'make.js', 'speaking.js', 'writing.js', 'summary.js', 'gamewords.js', 'games.js', 'app.js', 'admin.js', 'update.js', 'i18n-dict.js', 'i18n.js', 'seltip.js'];
 const INDEXES = ['data/index.json', 'data/reading/index.json', 'data/speaking/index.json', 'data/writing/index.json'];
 const base = new URL('./', self.location).pathname;
 const isData = (url) => url.pathname.startsWith(`${base}data/`);

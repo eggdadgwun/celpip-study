@@ -1,5 +1,6 @@
 const root = document.getElementById('app');
-root.innerHTML = '<aside id="side"><div id="picker"></div><div id="qlist"></div></aside><div id="shade"></div><main id="main"></main>';
+root.innerHTML = `<aside id="side"><button class="brand" id="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10"/><path d="M9 13v6M13.7 9v14M18.4 12v8M23 14.5v3"/></svg><b>CELPIP Study</b></button><div id="picker"></div><div id="qlist"></div><div id="dock"></div></aside><div id="shade"></div><main id="main"></main>
+<nav id="tabs"><button data-tab="home"><i>🏠</i><span>홈</span></button><button data-tab="list"><i>☰</i><span>문제</span></button><button data-tab="vocab"><i>⭐</i><span>단어장</span></button><button data-tab="games"><i>${gIcon('pad')}</i><span>단어 게임</span></button></nav>`;
 const app = document.getElementById('main');
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -42,12 +43,15 @@ const shownOf = () => allOf(nav.part).filter((x) => (nav.topic === 'All topics' 
 function goto(hash) { toggleSide(false); if (location.hash === `#${hash}`) route(); else location.hash = hash; }
 function toggleSide(on) { root.classList.toggle('side-open', on); }
 
+// 분야마다 마지막으로 본 Part로 간다.
+const partOf = (key) => { const n = store.get('partOf', {})[key] || 1; return n <= SKILLS.find((k) => k.key === key).parts.length ? n : 1; };
 function drawPicker() {
   const skill = SKILLS.find((k) => k.key === nav.skill) || SKILLS[0];
+  const unit = (k) => ('SW'.includes(k) ? 'Task' : 'Part');
   const q = $s('#picker');
-  q.innerHTML = `<button class="current" aria-expanded="${nav.menu}"><span class="ico ${skill.key}">${skill.icon}</span><span><small>${skill.name} · ${'SW'.includes(skill.key) ? 'Task' : 'Part'} ${nav.part}</small><b>${skill.parts[nav.part - 1] || ''}</b></span><i>${nav.menu ? '▴' : '▾'}</i></button>
-  ${nav.menu ? `<div class="mega">${SKILLS.map((k) => `<div class="col ${k.key}"><h3><span class="ico ${k.key}">${k.icon}</span>${k.name}${k.ready ? '' : '<em>준비 중</em>'}</h3>
-    ${k.parts.map((p, i) => `<button data-skill="${k.key}" data-p="${i + 1}" ${k.ready ? '' : 'disabled'} class="${k.ready && nav.skill === k.key && nav.part === i + 1 ? 'sel' : ''}"><span class="tag">${k.key}${i + 1}</span>${p}</button>`).join('')}</div>`).join('')}</div>` : ''}`;
+  q.innerHTML = `<div class="skills">${SKILLS.map((k) => `<button class="${k.key} ${k.key === skill.key ? 'on' : ''}" data-skill="${k.key}" data-p="${partOf(k.key)}" ${k.ready ? '' : 'disabled'} aria-pressed="${k.key === skill.key}"><i>${k.icon}</i><span>${k.name}</span></button>`).join('')}</div>
+  <button class="current" aria-expanded="${nav.menu}"><span class="tag ${skill.key}">${unit(skill.key)} ${nav.part}</span><b>${skill.parts[nav.part - 1] || ''}</b><i>${nav.menu ? '▴' : '▾'}</i></button>
+  ${nav.menu ? `<div class="mega ${skill.key}">${skill.parts.map((p, i) => `<button data-skill="${skill.key}" data-p="${i + 1}" class="${nav.part === i + 1 ? 'sel' : ''}"><span class="tag">${i + 1}</span>${p}</button>`).join('')}</div>` : ''}`;
   q.querySelector('.current').onclick = () => { nav.menu = !nav.menu; drawPicker(); };
   q.querySelectorAll('[data-p]').forEach((b) => (b.onclick = () => {
     if (b.disabled) return;
@@ -70,12 +74,11 @@ function drawList() {
   const newest = pubOf(nav.skill)[0]?.date;
   const keep = q.querySelector('.qs')?.scrollTop;
   q.innerHTML = `<div class="gtabs"><button class="${nav.gen ? '' : 'on'}" id="tabq">문제</button><button class="${nav.gen ? 'on' : ''}" id="tabg">✨ Generation</button></div>
-  <div class="qhead"><span>QUESTIONS</span><b>${done} / ${all.length} done</b></div>
-  <div class="pn"><button class="btn" id="prevq" ${prev ? '' : 'disabled'}>← Prev question</button><button class="btn" id="nextq" ${next ? '' : 'disabled'}>Next question →</button></div>
-  <div class="filters"><span>TOPIC</span><select id="topic">${topics.map((t) => `<option ${t === nav.topic ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select><button class="chip ${nav.todo ? 'on' : ''}" id="todo">안 푼 것만</button></div>
+  <div class="qhead"><span><b>${done}</b> / ${all.length} done</span><span class="pn"><button id="prevq" ${prev ? '' : 'disabled'} aria-label="Prev question" title="Prev question">←</button><button id="nextq" ${next ? '' : 'disabled'} aria-label="Next question" title="Next question">→</button></span><div class="qbar"><i style="width:${all.length ? (done / all.length) * 100 : 0}%"></i></div></div>
+  <div class="filters"><select id="topic">${topics.map((t) => `<option ${t === nav.topic ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select><button class="chip ${nav.todo ? 'on' : ''}" id="todo">안 푼 것만</button></div>
   <div class="qs">${list.map((x) => {
     const s = scoreOf(x.date, x.part);
-    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : ''}</span><span class="nm">${x.no}. ${esc(x.title)}<small>${esc(dlabel(x.date))}${s ? ` · ${s}` : ''}</small></span>${isCustom(x.date) ? `<span class="new my">${customTag(x.date)}</span>` : x.date === newest ? '<span class="new">NEW</span>' : ''}${globalThis.isAdmin?.() ? `<span class="adel" role="button" title="Delete" data-adel="${esc(x.date)}|${x.part}">🗑</span>` : ''}</button>`;
+    return `<button class="q ${x.date === nav.date ? 'sel' : ''}" data-d="${esc(x.date)}"><span class="ck ${s ? 'done' : ''}">${s ? '✓' : x.no}</span><span class="nm"><span class="qt">${esc(x.title)}</span><small>${s ? `${x.no} · ` : ''}${esc(dlabel(x.date))}</small></span>${s ? `<span class="qsc">${esc(s)}</span>` : ''}${isCustom(x.date) ? `<span class="new my">${customTag(x.date)}</span>` : x.date === newest ? '<span class="new">NEW</span>' : ''}${globalThis.isAdmin?.() ? `<span class="adel" role="button" title="Delete" data-adel="${esc(x.date)}|${x.part}">🗑</span>` : ''}</button>`;
   }).join('') || '<p class="empty">해당하는 문제가 없습니다.</p>'}</div>
   <div class="foot"><button class="chip" id="today">📅 날짜별 보기</button><button class="chip" id="vocab">⭐ 단어장 (${Object.keys(saved()).length})</button>${GAMES_BTN}${INSTALL_BTN}</div>`;
   const open = (x) => goto(`${nav.skill}${x.part}/${x.date}`);
@@ -124,6 +127,7 @@ async function showDay(date, my) {
 async function route() {
   const my = ++ticket;
   const [view, date] = location.hash.slice(1).split('/');
+  root.dataset.view = ['vocab', 'games', 'day'].includes(view) ? view : 'list';
   const side = view === 'vocab' || view === 'games';   // 풀던 문제로 돌아갈 수 있는 화면
   if (!side) lastNonVocab = location.hash;
   const m = /^([LRSW])([1-8])$/.exec(view || '');
@@ -134,7 +138,7 @@ async function route() {
     if (m) {
       nav.skill = m[1]; nav.part = +m[2];
       if (nav.skill === 'R' && nav.part > 4) nav.part = 1;
-      store.set('skill', nav.skill); store.set('part', nav.part);
+      store.set('skill', nav.skill); store.set('part', nav.part); store.set('partOf', { ...store.get('partOf', {}), [nav.skill]: nav.part });
     }
     if (g) {
       nav.skill = g[1]; nav.part = Math.min(+g[2], SKILLS.find((k) => k.key === g[1]).parts.length);
@@ -165,6 +169,7 @@ async function route() {
     if (my !== ticket || !loaded) return;
     lesson = loaded;
     if (nav.skill === 'R') readLesson = loaded; else if (nav.skill === 'S') speakLesson = loaded; else if (nav.skill === 'W') writeLesson = loaded; else listenLesson = loaded;
+    if (!known) root.dataset.view = 'day';
     if (known) {
       const target = lesson.parts.find((p) => p.part === nav.part);
       if (target) { nav.date = lesson.date; start(target); }
@@ -191,7 +196,7 @@ document.addEventListener('click', (e) => { if (nav.menu && !e.composedPath().so
 function home() {
   stop();
   run = null;
-  const shown = lesson.date;
+  const shown = lesson.date, words = Object.keys(saved()).length;
   const dates = [...new Set([...index, ...readingIndex, ...speakingIndex, ...writingIndex].map((d) => d.date))]
     .sort((a, b) => (a === 'sample') - (b === 'sample') || (a < b ? 1 : a > b ? -1 : 0));
   const lParts = listenLesson?.date === shown ? listenLesson.parts : [];
@@ -199,15 +204,26 @@ function home() {
   const sParts = speakLesson?.date === shown ? speakLesson.parts : [];
   const wParts = writeLesson?.date === shown ? writeLesson.parts : [];
   const count = (p) => (p.speak ? `말하기 ${p.speak}초` : p.situation ? `${p.minutes}분 · ${p.minWords}–${p.maxWords} 단어` : `${p.items?.length || p.sections.reduce((n, x) => n + x.questions.length, 0)}문제`);
-  const block = (skill, parts) => parts.map((p) => `<button class="item" data-skill="${skill}" data-p="${p.part}"><span><b>${'SW'.includes(skill) ? 'Task' : 'Part'} ${p.part}. ${esc(p.title)}</b><small>${esc(p.name)} · ${count(p)}</small></span><span class="score">${scoreOf(shown, p.part, skill) ?? ''}</span></button>`).join('') || '<p class="empty">아직 없습니다.</p>';
-  app.innerHTML = `<header><button class="btn burger" aria-label="List">☰</button><div class="t"><h1>CELPIP Study</h1><div class="sub">${esc(shown)} · Listening · Reading · Speaking · Writing</div></div></header><div class="bar"></div>
-  <div class="center"><div class="opts"><select id="date">${dates.map((d) => `<option ${d === shown ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select>
-  <label><input type="checkbox" id="exam" ${exam ? 'checked' : ''}> 실전 모드 (제한 시간, 듣기 1회·대본 숨김)</label>${GAMES_BTN}${INSTALL_BTN}</div>
-  <h2 class="skillhead"><span class="ico L">👂</span> Listening</h2><div class="list">${block('L', lParts)}</div>
-  <h2 class="skillhead"><span class="ico R">📖</span> Reading</h2><div class="list">${block('R', rParts)}</div>
-  <h2 class="skillhead"><span class="ico S">🎙️</span> Speaking</h2><div class="list">${block('S', sParts)}</div>
-  <h2 class="skillhead"><span class="ico W">✏️</span> Writing</h2><div class="list">${block('W', wParts)}</div></div>`;
-  $('.burger').onclick = () => toggleSide(true);
+  const day = [['L', lParts], ['R', rParts], ['S', sParts], ['W', wParts]].flatMap(([skill, parts]) => parts.map((p) => ({ skill, p, score: scoreOf(shown, p.part, skill) })));
+  const done = day.filter((x) => x.score).length, next = day.find((x) => !x.score) || day[0];
+  const prog = SKILLS.map((k) => {
+    const all = catalogOf(k.key).flatMap((d) => d.parts.map((p) => ({ date: d.date, part: p.part }))).filter((x) => !globalThis.ADMIN_HIDE?.has(`${k.key}|${x.date}|${x.part}`));
+    return { k, all: all.length, done: all.filter((x) => scoreOf(x.date, x.part, k.key)).length, to: pubOf(k.key)[0] || catalogOf(k.key)[0] };
+  });
+  app.innerHTML = `<div class="dash">
+  <section class="hero"><div class="hero-top"><select id="date" aria-label="Date">${dates.map((d) => `<option ${d === shown ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select>
+    <label class="switch" title="제한 시간, 듣기 1회·대본 숨김"><input type="checkbox" id="exam" ${exam ? 'checked' : ''}><i></i><span>실전 모드</span></label></div>
+    <div class="hero-main"><h1>${done < day.length ? `${day.length - done}개 남았어요` : '모두 풀었어요'}</h1><p>${[...new Set(day.map((x) => skillName(x.skill)))].join(' · ')}</p>
+    <button class="btn pop-btn" id="gonext">${done < day.length ? '이어서 풀기 →' : '다시 보기 →'}</button></div>
+    <div class="hring" style="--p:${day.length ? (done / day.length) * 100 : 0}"><span><b>${done}</b>/${day.length}</span></div></section>
+  <button class="tile words" id="hvocab"><i>⭐</i><b>${words}</b><span>단어장</span></button>
+  <button class="tile play-tile gamesbtn"><i>${gIcon('pad')}</i><b>단어 게임</b><span>번개 퀴즈 · 짝 맞추기 · 글자 맞추기 · 단어 시험</span></button>
+  <section class="day"><h2>이 날의 문제</h2><div class="parts">${day.map(({ skill, p, score }) => `<button class="item ${skill} ${score ? 'done' : ''}" data-skill="${skill}" data-p="${p.part}"><span class="tag">${'SW'.includes(skill) ? 'Task' : 'Part'} ${p.part}</span><b>${esc(p.title)}</b><small>${esc(p.name)} · ${count(p)}</small>${score ? `<span class="score">${esc(score)}</span>` : ''}</button>`).join('')}</div></section>
+  <section class="prog"><h2>분야별 진행</h2><div>${prog.map((x) => `<button class="sk ${x.k.key}" data-go="${x.to ? `${x.k.key}${x.to.parts[0].part}/${x.to.date}` : ''}" ${x.to ? '' : 'disabled'}><span class="ico ${x.k.key}">${x.k.icon}</span><b>${x.k.name}</b><small>${x.done} / ${x.all}</small><span class="qbar"><i style="width:${x.all ? (x.done / x.all) * 100 : 0}%"></i></span></button>`).join('')}</div></section>
+  <div class="dash-foot">${INSTALL_BTN}</div></div>`;
+  $('#hvocab').onclick = () => goto('vocab');
+  $('#gonext').onclick = () => goto(`${next.skill}${next.p.part}/${shown}`);
+  app.querySelectorAll('.sk').forEach((b) => (b.onclick = () => goto(b.dataset.go)));
   $('#date').onchange = (e) => goto(`day/${e.target.value}`);
   $('#exam').onchange = (e) => { exam = e.target.checked; store.set('exam', exam); };
   app.querySelectorAll('.item').forEach((b) => (b.onclick = () => goto(`${b.dataset.skill}${b.dataset.p}/${shown}`)));
@@ -470,7 +486,7 @@ const playerHtml = (label, body, strict = exam, open = false) => `<div class="ca
   ${strict ? '' : `<details class="script" ${open ? 'open' : ''}><summary>📜 ${label}</summary><div class="lines">${body}</div></details>`}</div>
   ${open === false ? '' : '<div class="note">In the official test, you can\'t rewind or replay the audio, and there\'s no transcript.</div>'}`;
 
-const COLORS = ['#8b5cf6', '#d97706', '#0d9488'];
+const COLORS = ['#4f6ef7', '#d9622b', '#0f8a72'];
 // 세 사람 토론(Part 5)의 사진: 사람마다 이름표를 붙이고, 말하는 사람의 이름표에는 소리 막대가 움직인다.
 const AI_IMG_CREDIT = 'AI-generated image: FLUX.1 [schnell] (Black Forest Labs) via Cloudflare Workers AI';
 const aiCredit = (t = AI_IMG_CREDIT) => `<p class="credit">${esc(t)}</p>`;
@@ -478,7 +494,7 @@ const stageHtml = (p) => (p.stage ? `<div class="stage5"><img alt="Three people 
 // 단어마다 버튼처럼 누를 수 있는 대본
 const transcript = (turns, speakers) => turns.map((t, ti) => {
   const k = Math.max(0, speakers.findIndex((s) => s.name === t.speaker));
-  return `<div class="turn" data-t="${ti}"><span class="face" style="--c:${COLORS[k % 3]}" title="${esc(t.speaker)}">☻</span><p>${splitWords(t.text)
+  return `<div class="turn" data-t="${ti}"><span class="face" style="--c:${COLORS[k % 3]}" title="${esc(t.speaker)}">${esc(String(t.speaker || '?').trim()[0] || '?')}</span><p>${splitWords(t.text)
     .map((w, wi) => `<span class="w" data-w="${wi}" tabindex="0">${esc(w)}</span>`).join(' ')}</p></div>`;
 }).join('');
 
@@ -1149,4 +1165,9 @@ function result() {
 }
 
 $s('#shade').onclick = () => toggleSide(false);
+const latestDay = () => [...index, ...readingIndex, ...speakingIndex, ...writingIndex].map((d) => d.date).filter((d) => d !== 'sample').sort().at(-1) || 'sample';
+$s('#brand').onclick = () => goto(`day/${latestDay()}`);
+root.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => ({ home: () => goto(lesson ? dayHash() : `day/${latestDay()}`), list: () => toggleSide(!root.classList.contains('side-open')), vocab: () => goto('vocab'), games: () => goto('games') })[b.dataset.tab]()));
+// 테마·언어·Admin·업데이트 버튼은 각 파일이 만들고, 여기서 왼쪽 메뉴 아래에 모은다.
+addEventListener('DOMContentLoaded', () => { for (const id of ['themesw', 'langsw', 'adminbtn', 'updbtn']) { const el = document.getElementById(id); if (el) $s('#dock').append(el); } });
 boot();
