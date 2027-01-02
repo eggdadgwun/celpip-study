@@ -1,0 +1,7084 @@
+{
+ "date": "2026-12-22",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Reading Correspondence",
+   "title": "Inquiry Regarding Lost Winter Garment at Sparkle & Shine Cleaners",
+   "topic": "Shopping & Services",
+   "minutes": 11,
+   "layout": "correspondence",
+   "passage": {
+    "heading": "message.",
+    "paragraphs": [
+     "Dear Manager of Sparkle & Shine Cleaners,",
+     "I am writing to formally address an unacceptable oversight regarding my winter coat, which I dropped off at your Queen Street West branch on November 12th. When I presented my claim ticket number 4821 this morning, your counter attendant spent twenty minutes searching the back racks before admitting that the garment could not be located anywhere on the premises.",
+     "The item in question is a charcoal grey wool peacoat manufactured by Mackage, featuring custom tortoiseshell buttons and a quilted navy lining. It holds significant sentimental value as it was a gift from my late father, aside from its substantial monetary replacement cost of six hundred and fifty dollars. Your staff member suggested that another customer might have accidentally walked away with it due to a ticketing mix-up last Tuesday.",
+     "While I appreciate the initial apology offered by the floor supervisor, a simple expression of regret falls far short of resolving this frustrating predicament. I rely heavily on that outerwear during our freezing winter months, and replacing it on short notice causes considerable personal inconvenience. Furthermore, your employee's casual attitude toward the incident was deeply unprofessional and dismissive of my mounting anxiety.",
+     "I expect your management team to conduct a thorough inventory audit and review security camera footage from the pickup counter over the past week. Should the coat fail to surface by Friday afternoon, I will anticipate a full financial reimbursement covering the current retail value of the garment, along with the refund of my initial dry cleaning fee of twenty-four dollars.",
+     "Sincerely,\nArthur Pendelton"
+    ],
+    "segments": [
+     {
+      "text": "Dear Mr. Pendelton, We sincerely apologize for the distressing experience you encountered at our Queen Street West location. Please rest assured that our team is currently reviewing all security footage from last week to ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": ". We recognize how deeply ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": " your Mackage peacoat is to you, especially given its family connection. In the event that our exhaustive search does not recover your garment by Friday, we are fully prepared to ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": " as you outlined. We also want to ensure your cleaning fee of twenty-four dollars is ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": " immediately as a gesture of our goodwill. We hope to ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 11
+     },
+     {
+      "text": " and regain your trust in our cleaning services soon.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "Arthur Pendelton sent this message to",
+     "options": [
+      "request an immediate refund for dry cleaning services rendered poorly",
+      "seek compensation and accountability for a misplaced piece of outerwear",
+      "inquire about the business hours of the Queen Street West branch",
+      "complain about the rude behavior of a specific store employee"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "아더는 코트 분실에 대한 책임을 묻고 보상을 요구하기 위해 이 메시지를 보냈습니다.",
+     "optionNotesKo": [
+      "세탁 요금 환불은 부가적인 요구 사항일 뿐 주된 목적은 분실된 코트 문제입니다.",
+      "의복 분실에 대한 책임을 묻고 보상을 요구하는 본문의 목적과 정확히 일치합니다.",
+      "영업시간에 대해서는 전혀 묻고 있지 않습니다.",
+      "직원의 태도에 불만이 있기는 하나 불친절함 그 자체만을 항의하기 위함은 아닙니다."
+     ],
+     "evidence": "I am writing to formally address an unacceptable oversight regarding my winter coat"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "The missing winter coat is characterized by",
+     "options": [
+      "an unusually high weight and a bright navy exterior",
+      "standard factory buttons and a plain grey lining",
+      "high-end synthetic fleece material and custom stitching",
+      "unique buttons and a contrasting interior fabric"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "코트는 독특한 단추와 대비되는 안감을 특징으로 하고 있습니다.",
+     "optionNotesKo": [
+      "겉감은 차콜 그레이 색상이며 네이비는 안감입니다.",
+      "일반적인 공장 단추와 평범한 회색 안감이 아니라 거북이 등껍질 모양 단추와 네이비 안감이라고 했습니다.",
+      "인조 플리스 소재가 아니라 모직(wool) 소재의 코트입니다.",
+      "맞춤형 거북이 등껍질 모양 단추와 퀼팅 처리된 네이비 안감을 특징으로 한다는 설명과 일치합니다."
+     ],
+     "evidence": "featuring custom tortoiseshell buttons and a quilted navy lining"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "The counter staff member proposed that the garment might have",
+     "options": [
+      "been temporarily relocated to another branch across the city",
+      "been destroyed during an aggressive chemical wash cycle",
+      "been mistakenly handed to the wrong patron during a sorting error",
+      "fallen off the sorting racks into a narrow gap behind the machine"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "직원은 라벨링 착오로 인해 다른 손님이 가져갔을 수 있다고 제안했습니다.",
+     "optionNotesKo": [
+      "다른 지점으로 이동되었다는 이야기는 언급되지 않았습니다.",
+      "화학 세탁 과정에서 파손되었다는 언급은 없습니다.",
+      "라벨링 혼선으로 인해 다른 손님이 들고 갔을 수 있다고 직원이 언급했습니다.",
+      "세탁기 뒤쪽 틈새로 떨어졌다는 내용은 본문에 없습니다."
+     ],
+     "evidence": "another customer might have accidentally walked away with it due to a ticketing mix-up"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "Arthur's emotional attachment to the coat stems from the fact that",
+     "options": [
+      "he designed every single detail of the garment himself",
+      "it was the very first luxury item he ever bought",
+      "he purchased it during a memorable trip with his father",
+      "it was a present given to him by his late parent"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "이 코트는 작고하신 아버지가 선물로 주신 것이기 때문에 감정적 가치가 큽니다.",
+     "optionNotesKo": [
+      "직접 디자인했다는 언급은 없습니다.",
+      "처음 산 명품이라는 언급도 없습니다.",
+      "아버지와 함께 여행 중에 구입했다는 내용은 없습니다.",
+      "돌아가신 아버지께 선물로 받은 것이라는 본문 내용과 정확히 부합합니다."
+     ],
+     "evidence": "it was a gift from my late father"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "Regarding the reaction of the floor supervisor, Arthur felt that",
+     "options": [
+      "the initial expression of remorse was insufficient to solve the dilemma",
+      "the written statement provided by management was misleading",
+      "the formal compensation was paid much faster than anticipated",
+      "the verbal apology was completely adequate to settle the matter"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "아더는 단순한 사과만으로는 이 당혹스러운 상황을 해결하기에 턱없이 부족하다고 느꼈습니다.",
+     "optionNotesKo": [
+      "단순한 사과 표명은 이 좌절스러운 곤경을 해결하기에 턱없이 부족하다고 생각했습니다.",
+      "관리측의 서면 성명에 대한 내용은 본문에 없습니다.",
+      "보상금이 지급되지 않아 금요일까지 기다리겠다고 했습니다.",
+      "사과가 충분하다고 여기지 않았으며 불만을 표명했습니다."
+     ],
+     "evidence": "a simple expression of regret falls far short of resolving this frustrating predicament"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "If the coat is not recovered by the end of the week, Arthur intends to",
+     "options": [
+      "refuse to pick up any future garments from the Queen Street branch",
+      "file a formal lawsuit in the small claims municipal court immediately",
+      "demand a full refund of cleaning fees and financial reimbursement",
+      "donate his remaining clothes to a different local dry cleaner"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "금요일 오후까지 코트가 발견되지 않으면 세탁비 환불과 함께 소매가를 배상하라고 요구할 것입니다.",
+     "optionNotesKo": [
+      "지점을 이용하지 않겠다는 말 대신 구체적인 배상을 요구했습니다.",
+      "소액 재판소에 소송을 제기하겠다는 구체적 언급은 아직 없습니다.",
+      "금요일 오후까지 코트가 나타나지 않으면 세탁비와 소매 가치 배상을 기대하겠다고 했습니다.",
+      "옷을 기부하겠다는 내용은 없습니다."
+     ],
+     "evidence": "I will anticipate a full financial reimbursement covering the current retail value of the garment, along with the refund of my initial dry cleaning fee"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "Please rest assured that our team is currently reviewing all security footage from last week to ______.",
+     "options": [
+      "check the inventory of other branches",
+      "punish the careless counter staff",
+      "verify the exact time of your arrival",
+      "locate the missing winter garment"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "보안 카메라 영상을 검토하는 목적은 분실된 겨울 의류를 찾기 위함입니다.",
+     "optionNotesKo": [
+      "다른 지점 재고를 확인하는 것과 보안 카메라는 관련이 적습니다.",
+      "직원을 처벌하기 위해 영상을 본다는 언급은 없습니다.",
+      "방문 시간을 확인하기 위함이 아니라 코트의 행방을 찾기 위함입니다.",
+      "보안 카메라 검토의 목적인 코트 찾기와 일맥상통합니다."
+     ],
+     "evidence": "review security camera footage from the pickup counter"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "We recognize how deeply ______ your Mackage peacoat is to you, especially given its family connection.",
+     "options": [
+      "valuable and sentimental",
+      "frustrating and annoying",
+      "costly and difficult to replace",
+      "heavy and warm to wear"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "아더가 코트에 대해 느낀 감정적 가치와 소중함을 언급하는 내용입니다.",
+     "optionNotesKo": [
+      "가족과의 연관성을 고려할 때 소중하고 감정적(sentimental)이라는 맥락에 정확히 부합합니다.",
+      "코트 자체가 짜증 난다는 의미가 되므로 문맥에 맞지 않습니다.",
+      "비싸고 교체하기 힘들다는 표현은 감정적 유대감보다는 물질적 측면에 가깝습니다.",
+      "옷의 물리적 무게나 보온성에 대한 이야기가 아닙니다."
+     ],
+     "evidence": "It holds significant sentimental value as it was a gift from my late father"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "In the event that our exhaustive search does not recover your garment by Friday, we are fully prepared to ______ as you outlined.",
+     "options": [
+      "organize a community collection to buy a new jacket",
+      "provide full financial reimbursement for the retail value",
+      "issue a store credit for future cleaning services",
+      "offer a replacement coat of a different brand"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "고객이 언급한 대로 소매 가치에 대한 전액 금전적 배상을 제공할 준비가 되어 있다는 내용입니다.",
+     "optionNotesKo": [
+      "지역사회 모금을 조직하겠다는 것은 사실이 아닙니다.",
+      "아더가 요구한 소매 가치 전액 배상(full financial reimbursement)을 준비하겠다는 내용과 일치합니다.",
+      "매장 크레딧을 발행하겠다고 한 적이 없습니다.",
+      "다른 브랜드의 대체 코트를 제공하겠다고 하지 않았습니다."
+     ],
+     "evidence": "I will anticipate a full financial reimbursement covering the current retail value of the garment"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "We also want to ensure your cleaning fee of twenty-four dollars is ______ immediately as a gesture of our goodwill.",
+     "options": [
+      "refunded to your original payment card",
+      "credited toward your next dry cleaning order",
+      "deducted from the total retail price of the coat",
+      "donated to a local charity in your name"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "세탁 비용 24달러를 원래 결제 카드계좌로 환불해 준다는 맥락입니다.",
+     "optionNotesKo": [
+      "세탁비 24달러를 환불해 주겠다는 원문의 내용과 일치합니다.",
+      "다음 세탁 주문에 적립된다는 내용은 없습니다.",
+      "코트 가격에서 공제한다는 말은 없습니다.",
+      "자선단체에 기부한다는 내용은 없습니다."
+     ],
+     "evidence": "refund of my initial dry cleaning fee of twenty-four dollars"
+    },
+    {
+     "n": 11,
+     "role": "blank",
+     "question": "We hope to ______ and regain your trust in our cleaning services soon.",
+     "options": [
+      "improve our online booking system",
+      "close our Queen Street branch permanently",
+      "correct this unfortunate mistake",
+      "schedule a meeting in person"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "이 유감스러운 실수를 바로잡고 신뢰를 회복하기를 바란다는 내용입니다.",
+     "optionNotesKo": [
+      "온라인 예약 시스템 개선과는 관련이 없습니다.",
+      "지점을 폐쇄한다는 내용은 없습니다.",
+      "이 유감스러운 실수를 바로잡고(correct this unfortunate mistake) 신뢰를 되찾겠다는 의미와 통합니다.",
+      "대면 미팅을 예약한다는 내용은 적절하지 않습니다."
+     ],
+     "evidence": "address an unacceptable oversight regarding my winter coat"
+    }
+   ],
+   "seed": "a dry cleaner who lost a jacket",
+   "glossary": {
+    "dear": [
+     "친애하는",
+     "소중한"
+    ],
+    "manager": [
+     "매니저",
+     "점장",
+     "관리자"
+    ],
+    "of": [
+     "~의"
+    ],
+    "sparkle": [
+     "반짝임",
+     "스파클"
+    ],
+    "shine": [
+     "빛나다",
+     "샤인"
+    ],
+    "cleaners": [
+     "세탁소",
+     "청소부"
+    ],
+    "i": [
+     "나",
+     "저는"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰는 중이다",
+     "편지"
+    ],
+    "to": [
+     "~하기 위하여",
+     "~에게"
+    ],
+    "formally": [
+     "공식적으로"
+    ],
+    "address": [
+     "다루다",
+     "말하다",
+     "주소"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "unacceptable": [
+     "용납할 수 없는",
+     "용인할 수 없는"
+    ],
+    "oversight": [
+     "간과",
+     "실수"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "my": [
+     "나의"
+    ],
+    "winter": [
+     "겨울"
+    ],
+    "coat": [
+     "코트",
+     "외투"
+    ],
+    "which": [
+     "~하는",
+     "어떤 것"
+    ],
+    "dropped": [
+     "맡기다",
+     "떨어뜨리다"
+    ],
+    "off": [
+     "맡기다",
+     "떨어져"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "queen": [
+     "퀸"
+    ],
+    "street": [
+     "거리"
+    ],
+    "west": [
+     "서쪽의"
+    ],
+    "branch": [
+     "지점",
+     "지부"
+    ],
+    "on": [
+     "~에"
+    ],
+    "november": [
+     "11월"
+    ],
+    "12th": [
+     "12일"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "presented": [
+     "제시하다",
+     "보여주다"
+    ],
+    "claim": [
+     "청구",
+     "요청"
+    ],
+    "ticket": [
+     "표",
+     "증표"
+    ],
+    "number": [
+     "번호"
+    ],
+    "this": [
+     "이"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "counter": [
+     "카운터",
+     "계산대"
+    ],
+    "attendant": [
+     "직원",
+     "응대원"
+    ],
+    "spent": [
+     "보내다",
+     "소비하다"
+    ],
+    "twenty": [
+     "20"
+    ],
+    "minutes": [
+     "분"
+    ],
+    "searching": [
+     "찾기",
+     "수색하기"
+    ],
+    "the": [
+     "그"
+    ],
+    "back": [
+     "뒤쪽의",
+     "등"
+    ],
+    "racks": [
+     "선반",
+     "옷걸이"
+    ],
+    "before": [
+     "~하기 전에"
+    ],
+    "admitting": [
+     "인정하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "garment": [
+     "의류",
+     "옷"
+    ],
+    "could": [
+     "~할 수 있었다"
+    ],
+    "not": [
+     "아니다",
+     "못하다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "located": [
+     "위치하다",
+     "발견되다"
+    ],
+    "anywhere": [
+     "어디에도"
+    ],
+    "premises": [
+     "부지",
+     "경내"
+    ],
+    "item": [
+     "물품",
+     "항목"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "question": [
+     "문제의",
+     "질문"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "charcoal": [
+     "진회색의",
+     "숯"
+    ],
+    "grey": [
+     "회색의"
+    ],
+    "wool": [
+     "모직의",
+     "양모"
+    ],
+    "peacoat": [
+     "피코트"
+    ],
+    "manufactured": [
+     "제조된",
+     "생산된"
+    ],
+    "by": [
+     "~에 의해"
+    ],
+    "mackage": [
+     "맥케이지(브랜드 이름)"
+    ],
+    "featuring": [
+     "특징으로 하는"
+    ],
+    "custom": [
+     "맞춤의",
+     "주문제산의"
+    ],
+    "tortoiseshell": [
+     "거북이 껍질 무늬의"
+    ],
+    "buttons": [
+     "단추"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "quilted": [
+     "누비 처리된"
+    ],
+    "navy": [
+     "남색의"
+    ],
+    "lining": [
+     "안감"
+    ],
+    "it": [
+     "그것"
+    ],
+    "holds": [
+     "지니고 있다",
+     "담고 있다"
+    ],
+    "significant": [
+     "중요한",
+     "의미 있는"
+    ],
+    "sentimental": [
+     "감성적인",
+     "정서적인"
+    ],
+    "value": [
+     "가치"
+    ],
+    "as": [
+     "~로서",
+     "~이기 때문에"
+    ],
+    "was": [
+     "~이었다"
+    ],
+    "gift": [
+     "선물"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "late": [
+     "돌아가신",
+     "고(故)"
+    ],
+    "father": [
+     "아버지"
+    ],
+    "aside": [
+     "~는 별도로 하고",
+     "옆에"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "substantial": [
+     "상당한"
+    ],
+    "monetary": [
+     "금전적인"
+    ],
+    "replacement": [
+     "대체품",
+     "교체"
+    ],
+    "cost": [
+     "비용"
+    ],
+    "six": [
+     "여섯",
+     "6"
+    ],
+    "hundred": [
+     "백"
+    ],
+    "fifty": [
+     "50"
+    ],
+    "dollars": [
+     "달러"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "member": [
+     "구성원",
+     "직원"
+    ],
+    "suggested": [
+     "시사했다",
+     "제안했다"
+    ],
+    "another": [
+     "또 다른"
+    ],
+    "customer": [
+     "고객"
+    ],
+    "might": [
+     "~였지도 모른다"
+    ],
+    "have": [
+     "가지다",
+     "~한 적이 있다"
+    ],
+    "accidentally": [
+     "우연히",
+     "실수로"
+    ],
+    "walked": [
+     "걸어가다"
+    ],
+    "away": [
+     "떠나서"
+    ],
+    "with": [
+     "~와 함께",
+     "~를 가지고"
+    ],
+    "due": [
+     "~로 인한",
+     "예정된"
+    ],
+    "ticketing": [
+     "표 발급",
+     "태그 부착"
+    ],
+    "mix-up": [
+     "혼란",
+     "착오"
+    ],
+    "last": [
+     "지난",
+     "마지막의"
+    ],
+    "tuesday": [
+     "화요일"
+    ],
+    "while": [
+     "~이지만",
+     "~하는 동안"
+    ],
+    "appreciate": [
+     "감사하다",
+     "진가를 알아보다"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "apology": [
+     "사과"
+    ],
+    "offered": [
+     "제공된",
+     "표한"
+    ],
+    "floor": [
+     "매장",
+     "바닥"
+    ],
+    "supervisor": [
+     "관리자",
+     "감독관"
+    ],
+    "simple": [
+     "단순한",
+     "간단한"
+    ],
+    "expression": [
+     "표현",
+     "표정"
+    ],
+    "regret": [
+     "유감",
+     "후회"
+    ],
+    "falls": [
+     "떨어지다",
+     "빠지다"
+    ],
+    "far": [
+     "훨씬",
+     "멀리"
+    ],
+    "short": [
+     "미치지 못하는",
+     "부족한",
+     "짧은"
+    ],
+    "resolving": [
+     "해결하는",
+     "결심하는"
+    ],
+    "frustrating": [
+     "답답한",
+     "좌절감을 주는"
+    ],
+    "predicament": [
+     "곤경",
+     "궁지"
+    ],
+    "rely": [
+     "의지하다",
+     "의존하다"
+    ],
+    "heavily": [
+     "크게",
+     "심하게",
+     "무겁게"
+    ],
+    "outerwear": [
+     "겉옷",
+     "외투"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "freezing": [
+     "몹시 추운",
+     "얼어붙는"
+    ],
+    "months": [
+     "달들",
+     "개월들"
+    ],
+    "replacing": [
+     "대체하는 것",
+     "교체하는 것"
+    ],
+    "notice": [
+     "통지",
+     "예고",
+     "알아차림"
+    ],
+    "causes": [
+     "야기하다",
+     "초래하다",
+     "원인"
+    ],
+    "considerable": [
+     "상당한",
+     "많은"
+    ],
+    "personal": [
+     "개인적인",
+     "사적인"
+    ],
+    "inconvenience": [
+     "불편",
+     "불편하게 하다"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "employee's": [
+     "직원의"
+    ],
+    "casual": [
+     "무성의한",
+     "태평한",
+     "격식 없는"
+    ],
+    "attitude": [
+     "태도",
+     "자세"
+    ],
+    "toward": [
+     "~에 대한",
+     "향하여"
+    ],
+    "incident": [
+     "사건",
+     "일"
+    ],
+    "deeply": [
+     "매우",
+     "깊이"
+    ],
+    "unprofessional": [
+     "전문적이지 못한",
+     "비전문적인"
+    ],
+    "dismissive": [
+     "무성의한",
+     "묵살하는"
+    ],
+    "mounting": [
+     "커져가는",
+     "증가하는"
+    ],
+    "anxiety": [
+     "불안",
+     "걱정"
+    ],
+    "expect": [
+     "기대하다",
+     "요구하다",
+     "예상하다"
+    ],
+    "management": [
+     "경영진",
+     "관리"
+    ],
+    "team": [
+     "팀",
+     "무리"
+    ],
+    "conduct": [
+     "실시하다",
+     "수행하다",
+     "행동"
+    ],
+    "thorough": [
+     "철저한",
+     "완전한"
+    ],
+    "inventory": [
+     "재고",
+     "재고 목록"
+    ],
+    "audit": [
+     "점검",
+     "감사",
+     "조사"
+    ],
+    "review": [
+     "확인하다",
+     "검토하다",
+     "복습"
+    ],
+    "security": [
+     "보안",
+     "안전"
+    ],
+    "camera": [
+     "카메라"
+    ],
+    "footage": [
+     "영상",
+     "화면"
+    ],
+    "pickup": [
+     "수령",
+     "픽업"
+    ],
+    "over": [
+     "~에 걸쳐",
+     "너머에"
+    ],
+    "past": [
+     "지난",
+     "과거의",
+     "과거"
+    ],
+    "week": [
+     "주",
+     "일주일"
+    ],
+    "should": [
+     "만약 ~하면",
+     "~해야 한다"
+    ],
+    "fail": [
+     "실패하다",
+     "~하지 못하다"
+    ],
+    "surface": [
+     "드러나다",
+     "나타나다",
+     "표면"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "anticipate": [
+     "예상하다",
+     "기대하다"
+    ],
+    "full": [
+     "전액의",
+     "완전한",
+     "가득 찬"
+    ],
+    "financial": [
+     "금전적인",
+     "재정의"
+    ],
+    "reimbursement": [
+     "배상",
+     "환급",
+     "변제"
+    ],
+    "covering": [
+     "보상하는",
+     "덮는"
+    ],
+    "current": [
+     "현재의",
+     "지금의"
+    ],
+    "retail": [
+     "소매의",
+     "소매"
+    ],
+    "along": [
+     "~와 함께",
+     "따라서"
+    ],
+    "refund": [
+     "환불",
+     "환불하다"
+    ],
+    "dry": [
+     "드라이클리닝의",
+     "마른"
+    ],
+    "cleaning": [
+     "세탁",
+     "청소"
+    ],
+    "fee": [
+     "요금",
+     "수수료"
+    ],
+    "twenty-four": [
+     "24",
+     "스물넷"
+    ],
+    "sincerely": [
+     "진심으로 (편지 맺음말)"
+    ],
+    "arthur": [
+     "아서 (인명)"
+    ],
+    "pendelton": [
+     "펜들턴 (성씨)"
+    ],
+    "mr": [
+     "~씨 (남성 경칭)"
+    ],
+    "we": [
+     "우리",
+     "저희"
+    ],
+    "apologize": [
+     "사과하다",
+     "사죄하다"
+    ],
+    "for": [
+     "~에 대해",
+     "~를 위해"
+    ],
+    "distressing": [
+     "고통스러운",
+     "괴로운"
+    ],
+    "experience": [
+     "경험",
+     "겪다"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "encountered": [
+     "겪었던",
+     "마주쳤던"
+    ],
+    "location": [
+     "지점",
+     "위치"
+    ],
+    "please": [
+     "부디",
+     "제발"
+    ],
+    "rest": [
+     "안심하다",
+     "쉬다"
+    ],
+    "assured": [
+     "확신하는",
+     "자신 있는"
+    ],
+    "currently": [
+     "현재",
+     "지금"
+    ],
+    "reviewing": [
+     "검토하고 있는",
+     "확인하고 있는"
+    ],
+    "all": [
+     "모든",
+     "모두"
+    ],
+    "recognize": [
+     "인식하다",
+     "알아차리다",
+     "인정하다"
+    ],
+    "how": [
+     "얼마나",
+     "어떻게"
+    ],
+    "especially": [
+     "특히",
+     "특별히"
+    ],
+    "given": [
+     "~을 고려할 때",
+     "주어진"
+    ],
+    "family": [
+     "가족의",
+     "가족"
+    ],
+    "connection": [
+     "연관",
+     "유대",
+     "연결"
+    ],
+    "event": [
+     "경우",
+     "사건",
+     "행사"
+    ],
+    "exhaustive": [
+     "철저한",
+     "완전한"
+    ],
+    "search": [
+     "수색",
+     "찾기",
+     "검색하다"
+    ],
+    "does": [
+     "하다 (3인칭 단수)"
+    ],
+    "recover": [
+     "되찾다",
+     "회수하다",
+     "회복하다"
+    ],
+    "are": [
+     "이다",
+     "있다"
+    ],
+    "fully": [
+     "완전히",
+     "충분히"
+    ],
+    "prepared": [
+     "준비가 된"
+    ],
+    "outlined": [
+     "언급한",
+     "개요를 서술한"
+    ],
+    "also": [
+     "또한",
+     "역시"
+    ],
+    "want": [
+     "원하다",
+     "바라다"
+    ],
+    "ensure": [
+     "확실히 하다",
+     "보장하다"
+    ],
+    "immediately": [
+     "즉시",
+     "곧바로"
+    ],
+    "gesture": [
+     "표시",
+     "제스처",
+     "몸짓"
+    ],
+    "goodwill": [
+     "호의",
+     "선의"
+    ],
+    "hope": [
+     "희망하다",
+     "바라다",
+     "희망"
+    ],
+    "regain": [
+     "되찾다",
+     "회복하다"
+    ],
+    "trust": [
+     "신뢰",
+     "신용",
+     "믿다"
+    ],
+    "services": [
+     "서비스",
+     "용역"
+    ],
+    "soon": [
+     "곧",
+     "머지않아"
+    ],
+    "sent": [
+     "보냈다",
+     "보낸"
+    ],
+    "message": [
+     "메시지",
+     "서신"
+    ],
+    "request": [
+     "요청하다",
+     "요구하다",
+     "요청"
+    ],
+    "immediate": [
+     "즉각적인",
+     "직접적인"
+    ],
+    "rendered": [
+     "제공된",
+     "이행된"
+    ],
+    "poorly": [
+     "형편없이",
+     "미흡하게"
+    ],
+    "seek": [
+     "구하다",
+     "요구하다",
+     "추구하다"
+    ],
+    "compensation": [
+     "보상",
+     "보상금"
+    ],
+    "accountability": [
+     "책임",
+     "의무"
+    ],
+    "misplaced": [
+     "분실된",
+     "잘못 둔"
+    ],
+    "piece": [
+     "(의류 등의) 한 벌",
+     "조각"
+    ],
+    "inquire": [
+     "문의하다",
+     "묻다"
+    ],
+    "about": [
+     "~에 대하여",
+     "약"
+    ],
+    "business": [
+     "영업",
+     "사업"
+    ],
+    "hours": [
+     "시간",
+     "영업시간"
+    ],
+    "complain": [
+     "불평하다",
+     "항의하다"
+    ],
+    "rude": [
+     "무례한",
+     "버릇없는"
+    ],
+    "behavior": [
+     "행동",
+     "태도"
+    ],
+    "specific": [
+     "특정한",
+     "구체적인"
+    ],
+    "store": [
+     "매장",
+     "가게"
+    ],
+    "employee": [
+     "직원",
+     "종업원"
+    ],
+    "missing": [
+     "분실된",
+     "없어진"
+    ],
+    "characterized": [
+     "특징지어지는",
+     "특징을 지닌"
+    ],
+    "unusually": [
+     "이례적으로",
+     "유난히"
+    ],
+    "high": [
+     "높은"
+    ],
+    "weight": [
+     "무게",
+     "중량"
+    ],
+    "bright": [
+     "밝은",
+     "눈부신"
+    ],
+    "exterior": [
+     "겉감",
+     "외부",
+     "외관"
+    ],
+    "standard": [
+     "일반적인",
+     "표준의"
+    ],
+    "factory": [
+     "공장의",
+     "공장"
+    ],
+    "plain": [
+     "무늬 없는",
+     "수수한"
+    ],
+    "high-end": [
+     "고급의",
+     "최고급의"
+    ],
+    "synthetic": [
+     "합성의",
+     "인조의"
+    ],
+    "fleece": [
+     "플리스",
+     "양털"
+    ],
+    "material": [
+     "원단",
+     "소재",
+     "물질"
+    ],
+    "stitching": [
+     "바느질",
+     "스티치"
+    ],
+    "unique": [
+     "독특한",
+     "특별한"
+    ],
+    "contrasting": [
+     "대비되는",
+     "대조적인"
+    ],
+    "interior": [
+     "안감",
+     "내부"
+    ],
+    "fabric": [
+     "천",
+     "직물"
+    ],
+    "proposed": [
+     "제시했다",
+     "제안했다"
+    ],
+    "been": [
+     "있었다",
+     "되었다"
+    ],
+    "temporarily": [
+     "일시적으로",
+     "임시로"
+    ],
+    "relocated": [
+     "이전된",
+     "옮겨진"
+    ],
+    "across": [
+     "전역에",
+     "가로질러"
+    ],
+    "city": [
+     "도시"
+    ],
+    "destroyed": [
+     "망가진",
+     "파괴된"
+    ],
+    "aggressive": [
+     "강한",
+     "공격적인"
+    ],
+    "chemical": [
+     "화학 약품의",
+     "화학적인"
+    ],
+    "wash": [
+     "세탁",
+     "씻다"
+    ],
+    "cycle": [
+     "코스",
+     "주기"
+    ],
+    "mistakenly": [
+     "실수로",
+     "잘못하여"
+    ],
+    "handed": [
+     "건네진",
+     "건넸다"
+    ],
+    "wrong": [
+     "잘못된",
+     "다른"
+    ],
+    "patron": [
+     "고객",
+     "손님"
+    ],
+    "sorting": [
+     "분류",
+     "구분"
+    ],
+    "error": [
+     "오류",
+     "실수"
+    ],
+    "fallen": [
+     "떨어진"
+    ],
+    "into": [
+     "~안으로"
+    ],
+    "narrow": [
+     "좁은"
+    ],
+    "gap": [
+     "틈",
+     "간격"
+    ],
+    "behind": [
+     "~뒤에"
+    ],
+    "machine": [
+     "기계"
+    ],
+    "arthur's": [
+     "아서의 (인명 소유격)"
+    ],
+    "emotional": [
+     "정서적인",
+     "감정적인"
+    ],
+    "attachment": [
+     "애착",
+     "부착"
+    ],
+    "stems": [
+     "기인하다",
+     "비롯되다"
+    ],
+    "fact": [
+     "사실"
+    ],
+    "he": [
+     "그는",
+     "그가"
+    ],
+    "designed": [
+     "디자인했다",
+     "설계했다"
+    ],
+    "every": [
+     "모든"
+    ],
+    "single": [
+     "단 하나의",
+     "개별적인"
+    ],
+    "detail": [
+     "세부사항",
+     "디테일"
+    ],
+    "himself": [
+     "자신이",
+     "직접"
+    ],
+    "very": [
+     "바로 그",
+     "매우"
+    ],
+    "first": [
+     "첫 번째의",
+     "처음의"
+    ],
+    "luxury": [
+     "명품의",
+     "고급의"
+    ],
+    "ever": [
+     "지금까지",
+     "이전에"
+    ],
+    "bought": [
+     "샀다",
+     "구매했다"
+    ],
+    "purchased": [
+     "구입했다",
+     "구매했다"
+    ],
+    "memorable": [
+     "기억에 남는",
+     "잊지 못할"
+    ],
+    "trip": [
+     "여행"
+    ],
+    "his": [
+     "그의"
+    ],
+    "present": [
+     "선물"
+    ],
+    "him": [
+     "그에게",
+     "그를"
+    ],
+    "parent": [
+     "부모"
+    ],
+    "reaction": [
+     "반응"
+    ],
+    "felt": [
+     "느꼈다"
+    ],
+    "remorse": [
+     "반성",
+     "후회"
+    ],
+    "insufficient": [
+     "불충분한",
+     "부족한"
+    ],
+    "solve": [
+     "해결하다",
+     "풀다"
+    ],
+    "dilemma": [
+     "난제",
+     "딜레마"
+    ],
+    "written": [
+     "서면의",
+     "쓰인"
+    ],
+    "statement": [
+     "설명서",
+     "진술",
+     "성명"
+    ],
+    "provided": [
+     "제공된",
+     "제공했다"
+    ],
+    "misleading": [
+     "오도하는",
+     "잘못된 정보를 주는"
+    ],
+    "formal": [
+     "공식적인",
+     "격식 있는"
+    ],
+    "paid": [
+     "지급된",
+     "지불했다"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "faster": [
+     "더 빠르게"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "anticipated": [
+     "예상된",
+     "기대된"
+    ],
+    "verbal": [
+     "구두의",
+     "말의"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "adequate": [
+     "충분한",
+     "적절한"
+    ],
+    "settle": [
+     "해결하다",
+     "정리하다"
+    ],
+    "matter": [
+     "문제",
+     "일"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "recovered": [
+     "되찾은",
+     "회수된"
+    ],
+    "end": [
+     "끝",
+     "마무리"
+    ],
+    "intends": [
+     "의도하다",
+     "~할 작정이다"
+    ],
+    "refuse": [
+     "거부하다",
+     "거절하다"
+    ],
+    "pick": [
+     "찾다",
+     "집다"
+    ],
+    "up": [
+     "(pick up 형태로) 찾다"
+    ],
+    "any": [
+     "어떤",
+     "어떠한"
+    ],
+    "future": [
+     "향후의",
+     "미래의"
+    ],
+    "garments": [
+     "의류",
+     "옷들"
+    ],
+    "file": [
+     "제기하다",
+     "제출하다"
+    ],
+    "lawsuit": [
+     "소송"
+    ],
+    "small": [
+     "소액의",
+     "작은"
+    ],
+    "claims": [
+     "청구 (소액 재판 청구)"
+    ],
+    "municipal": [
+     "시의",
+     "지방자치의"
+    ],
+    "court": [
+     "법원",
+     "법정"
+    ],
+    "demand": [
+     "요구하다",
+     "청구하다"
+    ],
+    "fees": [
+     "요금",
+     "수수료"
+    ],
+    "donate": [
+     "기부하다"
+    ],
+    "remaining": [
+     "남은"
+    ],
+    "clothes": [
+     "옷",
+     "의류"
+    ],
+    "different": [
+     "다른",
+     "색다른"
+    ],
+    "local": [
+     "현지의",
+     "지역의"
+    ],
+    "cleaner": [
+     "세탁소",
+     "청소부"
+    ],
+    "check": [
+     "확인하다",
+     "점검하다"
+    ],
+    "other": [
+     "다른",
+     "기타의"
+    ],
+    "branches": [
+     "지점들",
+     "나뭇가지들"
+    ],
+    "punish": [
+     "처벌하다",
+     "벌주다"
+    ],
+    "careless": [
+     "부주의한",
+     "경솔한"
+    ],
+    "verify": [
+     "확인하다",
+     "증명하다"
+    ],
+    "exact": [
+     "정확한",
+     "정밀한"
+    ],
+    "time": [
+     "시간",
+     "시각"
+    ],
+    "arrival": [
+     "도착",
+     "도달"
+    ],
+    "locate": [
+     "찾아내다",
+     "위치시키다"
+    ],
+    "valuable": [
+     "소중한",
+     "귀중한"
+    ],
+    "annoying": [
+     "짜증스러운",
+     "귀찮은"
+    ],
+    "costly": [
+     "비싼",
+     "대가가 큰"
+    ],
+    "difficult": [
+     "어려운",
+     "힘든"
+    ],
+    "replace": [
+     "대체하다",
+     "제자리에 놓다"
+    ],
+    "heavy": [
+     "무거운",
+     "심한"
+    ],
+    "warm": [
+     "따뜻한",
+     "온화한"
+    ],
+    "wear": [
+     "입다",
+     "착용하다"
+    ],
+    "organize": [
+     "조직하다",
+     "준비하다"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "collection": [
+     "모금",
+     "수집품"
+    ],
+    "buy": [
+     "사다",
+     "구매하다"
+    ],
+    "new": [
+     "새로운",
+     "신형의"
+    ],
+    "jacket": [
+     "재킷",
+     "외투"
+    ],
+    "provide": [
+     "제공하다",
+     "공급하다"
+    ],
+    "issue": [
+     "발행하다",
+     "문제"
+    ],
+    "credit": [
+     "입금하다",
+     "신용"
+    ],
+    "offer": [
+     "제안하다",
+     "제공하다"
+    ],
+    "brand": [
+     "브랜드",
+     "상표"
+    ],
+    "refunded": [
+     "환불된"
+    ],
+    "original": [
+     "원래의",
+     "독창적인"
+    ],
+    "payment": [
+     "결제",
+     "지불"
+    ],
+    "card": [
+     "카드"
+    ],
+    "credited": [
+     "입금된",
+     "기인한 것으로 인정된"
+    ],
+    "next": [
+     "다음의",
+     "그 다음"
+    ],
+    "order": [
+     "주문",
+     "순서"
+    ],
+    "deducted": [
+     "공제된",
+     "차감된"
+    ],
+    "total": [
+     "총",
+     "전체의"
+    ],
+    "price": [
+     "가격",
+     "값"
+    ],
+    "donated": [
+     "기부된"
+    ],
+    "charity": [
+     "자선 단체",
+     "자선"
+    ],
+    "name": [
+     "이름",
+     "이름(사람 이름)"
+    ],
+    "improve": [
+     "개선하다",
+     "향상시키다"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "booking": [
+     "예약"
+    ],
+    "system": [
+     "시스템",
+     "체계"
+    ],
+    "close": [
+     "닫다",
+     "가까운"
+    ],
+    "permanently": [
+     "영구히",
+     "영원히"
+    ],
+    "correct": [
+     "바로잡다",
+     "올바른"
+    ],
+    "unfortunate": [
+     "유감스러운",
+     "불행한"
+    ],
+    "mistake": [
+     "실수",
+     "오류"
+    ],
+    "schedule": [
+     "일정을 잡다",
+     "일정"
+    ],
+    "meeting": [
+     "회의",
+     "모임"
+    ],
+    "person": [
+     "사람",
+     "개인"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Reading to Apply a Diagram",
+   "title": "Navigating a Mid-Lease Roommate Departure",
+   "topic": "Home",
+   "minutes": 9,
+   "layout": "diagram",
+   "passage": {
+    "diagram": {
+     "kind": "schedule",
+     "title": "Harborview Apartment Complex Lease Transfer and Sublet Schedule",
+     "subtitle": "Weekly operational hours, administrative review windows, and tenant policy guidelines for unit modifications",
+     "blocks": [
+      {
+       "title": "Sublet Application Intake",
+       "badge": "MON-WED",
+       "lines": [
+        "Hours: Monday to Wednesday, 9:00 AM - 1:00 PM",
+        "Location: Leasing Office, Main Lobby",
+        "Administrative review fee: $50 non-refundable processing charge",
+        "Required documents: Photo ID, proof of income, and current credit report",
+        "Processing duration: Exactly three business days from submission",
+        "Restriction: Original primary tenant must be present during initial drop-off"
+       ],
+       "img": "r2-b1.jpg"
+      },
+      {
+       "title": "Tenant Replacement & Addition",
+       "badge": "THU-FRI",
+       "lines": [
+        "Hours: Thursday and Friday, 2:00 PM - 7:00 PM",
+        "Location: Suite 302 Administrative Annex",
+        "Administrative review fee: $75 combined lease amendment charge",
+        "Required documents: Signed roommate release form and new occupant application",
+        "Processing duration: Five business days due to background checks",
+        "Restriction: Both departing and incoming individuals must sign simultaneously"
+       ],
+       "img": "r2-b2.jpg"
+      },
+      {
+       "title": "Emergency Lease Termination",
+       "badge": "WEEKEND",
+       "lines": [
+        "Hours: Saturday and Sunday, 10:00 AM - 3:00 PM",
+        "Location: Central Management Suite B",
+        "Administrative review fee: $150 emergency override fee",
+        "Required documents: Notarized departure agreement and utility clearance letter",
+        "Processing duration: Immediate same-day approval upon payment",
+        "Restriction: Applicable only when all remaining leaseholders provide written consent"
+       ],
+       "img": "r2-b3.jpg"
+      },
+      {
+       "title": "Key Deposit & Fob Handover",
+       "badge": "DAILY",
+       "lines": [
+        "Hours: Monday to Sunday, 8:00 AM - 8:00 PM",
+        "Location: Security Desk, Ground Floor",
+        "Administrative review fee: $25 security fob reprogramming fee",
+        "Required documents: Approved transfer certificate and tenant authorization slip",
+        "Processing duration: Completed instantly within ten minutes",
+        "Restriction: Maximum of two active electronic access fobs per registered resident"
+       ],
+       "img": "r2-b4.jpg"
+      }
+     ],
+     "note": "Please note that any paperwork submitted after 5:00 PM on Friday will incur an additional weekend processing surcharge of $40 regardless of the original department's standard fees."
+    },
+    "segments": [
+     {
+      "text": "Dear Management Team, I am writing to handle a sudden change in my household since my co-tenant has decided to move out before our agreement ends. I need to know the proper procedure for my situation. Since we need to finalize the paperwork quickly, I want to find out if ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 1
+     },
+     {
+      "text": ". We will also need to pay the required fee, and I understand that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 2
+     },
+     {
+      "text": ". My roommate can only make it during the first half of the week, so I plan to submit our documents ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 3
+     },
+     {
+      "text": ". Furthermore, we want to ensure the new person can access the building right away, so we will handle the access devices ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 4
+     },
+     {
+      "text": ". Finally, because we might miss the weekday deadlines, I am wondering if we submit our final paperwork on Friday evening, ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 5
+     },
+     {
+      "text": ". Thank you for your guidance.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "blank",
+     "question": "I want to find out if {1}.",
+     "options": [
+      "processing duration takes exactly ten minutes for approval",
+      "original primary tenant must be present during initial drop-off",
+      "both departing and incoming individuals must sign simultaneously",
+      "notarized departure agreement is the only required document"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "원래 주 임차인은 초기 서류 제출 시 동행해야 합니다.",
+     "optionNotesKo": [
+      "처리 시간은 세 영업일이 소요됩니다.",
+      "정답입니다. Sublet Application Intake 블록에 따르면 원주민(primary tenant)의 참석이 필수입니다.",
+      "이 항목은 목요일과 금요일 블록에 해당합니다.",
+      "주거 이탈 합의서만 필요한 것이 아닙니다."
+     ],
+     "evidence": "Original primary tenant must be present during initial drop-off"
+    },
+    {
+     "n": 2,
+     "role": "blank",
+     "question": "I understand that {2}.",
+     "options": [
+      "security fob reprogramming fee is waived for new residents",
+      "the administrative review fee for a lease amendment is seventy-five dollars",
+      "emergency override fee is fifty dollars for weekend requests",
+      "processing charges are fully refundable after review"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "임대차 계약 수정에 대한 행정 수수료는 75달러입니다.",
+     "optionNotesKo": [
+      "열쇠 고리 재프로그래밍 비용은 면제되지 않습니다.",
+      "정답입니다. Tenant Replacement & Addition 블록에 명시된 금액과 일치합니다.",
+      "긴급 무단 변경 수수료는 150달러입니다.",
+      "행정 처리비는 환불되지 않습니다."
+     ],
+     "evidence": "Administrative review fee: $75 combined lease amendment charge"
+    },
+    {
+     "n": 3,
+     "role": "blank",
+     "question": "I plan to submit our documents {1}",
+     "options": [
+      "at the Central Management Suite B on the weekend",
+      "at the Security Desk on Sunday morning",
+      "at the Leasing Office between Monday and Wednesday",
+      "at Suite 302 Administrative Annex on Thursday evening"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "룸메이트가 주초에만 방문할 수 있으므로 월요일에서 수요일 사이에 제출합니다.",
+     "optionNotesKo": [
+      "주말은 다른 부서에서 처리합니다.",
+      "보안 데스크는 열쇠와 파브 담당입니다.",
+      "정답입니다. Sublet Application Intake 블록의 요일 및 장소와 일치합니다.",
+      "목요일 저녁은 해당 운영 시간에 맞지 않습니다."
+     ],
+     "evidence": "Hours: Monday to Wednesday, 9:00 AM - 1:00 PM"
+    },
+    {
+     "n": 4,
+     "role": "blank",
+     "question": "we will handle the access devices {4}.",
+     "options": [
+      "at the Suite 302 Annex on Friday afternoon",
+      "at the Leasing Office during morning hours",
+      "at the Security Desk on the ground floor",
+      "at Central Management Suite B on Saturday"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "출입 장치는 1층 보안 데스크에서 처리합니다.",
+     "optionNotesKo": [
+      "행정 별관은 다른 용도입니다.",
+      "리스 오피스는 서류 접수처입니다.",
+      "정답입니다. Key Deposit & Fob Handover 블록의 장소와 일치합니다.",
+      "중앙 관리실은 주말 비상용입니다."
+     ],
+     "evidence": "Location: Security Desk, Ground Floor"
+    },
+    {
+     "n": 5,
+     "role": "blank",
+     "question": "if we submit our final paperwork on Friday evening, {5}.",
+     "options": [
+      "the application will be automatically rejected until Monday",
+      "we will receive a twenty percent discount on administrative fees",
+      "it will be processed instantly without extra cost",
+      "it will incur an additional weekend processing surcharge of forty dollars"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "금요일 오후 5시 이후에 제출하면 40달러의 추가 주말 수수료가 부과됩니다.",
+     "optionNotesKo": [
+      "서류가 자동 거절되지는 않습니다.",
+      "할인 규정은 존재하지 않습니다.",
+      "즉시 무료로 처리되지 않습니다.",
+      "정답입니다. 참고 사항(Note)에 명시된 조건과 정확히 일치합니다."
+     ],
+     "evidence": "any paperwork submitted after 5:00 PM on Friday will incur an additional weekend processing surcharge of $40"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "Why might the writer choose the weekend management suite instead of the weekday leasing office?",
+     "options": [
+      "To avoid paying the $40 late submission penalty",
+      "To obtain more than two active electronic access fobs",
+      "To take advantage of lower administrative processing fees",
+      "To receive instant same-day approval with notarized documents"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "주말 관리실은 공증된 서류와 함께 당일 즉시 승인을 제공합니다.",
+     "optionNotesKo": [
+      "오히려 주말에는 추가 비용이나 기본 수수료가 높습니다.",
+      "열쇠 고리는 최대 2개로 제한됩니다.",
+      "주말 수수료는 더 비쌉니다.",
+      "정답입니다. Emergency Lease Termination 블록에 당일 승인 조건이 명시되어 있습니다."
+     ],
+     "evidence": "Processing duration: Immediate same-day approval upon payment"
+    },
+    {
+     "n": 7,
+     "role": "q",
+     "question": "What is implied about the tenant replacement process on Thursdays and Fridays?",
+     "options": [
+      "It takes longer than initial sublet applications because of background verification",
+      "It waives all administrative fees for departing roommates",
+      "It requires the approval of the building security team instead of administration",
+      "It can be completed entirely online without visiting the annex"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "목요일과 금요일의 세입자 교체는 신원 조회 때문에 더 오래 걸립니다.",
+     "optionNotesKo": [
+      "정답입니다. Tenant Replacement 블록의 소요 기간(5일)이 Sublet 블록(3일)보다 깁니다.",
+      "수수료가 면제되지 않습니다.",
+      "보안팀이 아닌 행정 별관에서 처리합니다.",
+      "온라인 처리에 대한 언급이 없습니다."
+     ],
+     "evidence": "Processing duration: Five business days due to background checks"
+    },
+    {
+     "n": 8,
+     "role": "q",
+     "question": "How does the email sender view the constraints regarding the roommate's departure?",
+     "options": [
+      "As an opportunity to upgrade their apartment unit for free",
+      "As flexible guidelines that can be ignored if payments are made",
+      "As an administrative error that management will quickly waive",
+      "As a strict set of bureaucratic hurdles requiring careful timing"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "작성자는 시간대를 신중히 맞춰야 하는 까다로운 절차로 인식하고 있습니다.",
+     "optionNotesKo": [
+      "무료 업그레이드와는 관련이 없습니다.",
+      "규정을 무시할 수 있다고 보지 않습니다.",
+      "행정 오류로 여기지 않습니다.",
+      "정답입니다. 이메일에서 요일, 시간, 서류 조건을 철저히 확인하려는 태도를 반영합니다."
+     ],
+     "evidence": "Since we need to finalize the paperwork quickly, I want to find out if"
+    }
+   ],
+   "seed": "a roommate leaving mid-lease",
+   "glossary": {
+    "harborview": [
+     "하버뷰 (이름)"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "complex": [
+     "단지",
+     "복합 건물"
+    ],
+    "lease": [
+     "임대차",
+     "임대하다",
+     "계약"
+    ],
+    "transfer": [
+     "양도",
+     "이전하다"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "sublet": [
+     "전대",
+     "재임대하다"
+    ],
+    "schedule": [
+     "일정",
+     "시간표"
+    ],
+    "weekly": [
+     "매주",
+     "주간의"
+    ],
+    "operational": [
+     "운영의",
+     "작동하는"
+    ],
+    "hours": [
+     "시간",
+     "근무 시간"
+    ],
+    "administrative": [
+     "행정의",
+     "관리의"
+    ],
+    "review": [
+     "검토",
+     "심사"
+    ],
+    "windows": [
+     "창구",
+     "시간대",
+     "창문"
+    ],
+    "tenant": [
+     "입주자",
+     "세입자"
+    ],
+    "policy": [
+     "규정",
+     "정책"
+    ],
+    "guidelines": [
+     "지침",
+     "가이드라인"
+    ],
+    "for": [
+     "위한",
+     "동안"
+    ],
+    "unit": [
+     "세대",
+     "호실"
+    ],
+    "modifications": [
+     "수정",
+     "변경"
+    ],
+    "please": [
+     "제발",
+     "즐겁게 하다"
+    ],
+    "note": [
+     "참고하다",
+     "메모"
+    ],
+    "that": [
+     "~라는 것",
+     "저것"
+    ],
+    "any": [
+     "어떤",
+     "모든"
+    ],
+    "paperwork": [
+     "서류 작업"
+    ],
+    "submitted": [
+     "제출된"
+    ],
+    "after": [
+     "후에"
+    ],
+    "pm": [
+     "오후"
+    ],
+    "on": [
+     "에"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "incur": [
+     "발생시키다",
+     "부과되다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "additional": [
+     "추가의"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "processing": [
+     "처리"
+    ],
+    "surcharge": [
+     "추가 요금"
+    ],
+    "of": [
+     "~의"
+    ],
+    "regardless": [
+     "관계없이"
+    ],
+    "the": [
+     "그"
+    ],
+    "original": [
+     "원래의"
+    ],
+    "department's": [
+     "부서의"
+    ],
+    "standard": [
+     "표준의"
+    ],
+    "fees": [
+     "요금",
+     "수수료"
+    ],
+    "application": [
+     "신청서"
+    ],
+    "intake": [
+     "접수"
+    ],
+    "mon-wed": [
+     "월요일부터 수요일까지"
+    ],
+    "monday": [
+     "월요일"
+    ],
+    "to": [
+     "~까지"
+    ],
+    "wednesday": [
+     "수요일"
+    ],
+    "am": [
+     "오전"
+    ],
+    "location": [
+     "위치"
+    ],
+    "leasing": [
+     "임대"
+    ],
+    "office": [
+     "사무실"
+    ],
+    "main": [
+     "메인",
+     "주요한"
+    ],
+    "lobby": [
+     "로비"
+    ],
+    "fee": [
+     "수수료"
+    ],
+    "non-refundable": [
+     "환불 불가의"
+    ],
+    "charge": [
+     "요금",
+     "청구하다"
+    ],
+    "required": [
+     "필요한",
+     "필수의"
+    ],
+    "documents": [
+     "서류"
+    ],
+    "photo": [
+     "사진"
+    ],
+    "id": [
+     "신분증"
+    ],
+    "proof": [
+     "증거",
+     "증명서"
+    ],
+    "income": [
+     "소득"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "credit": [
+     "신용"
+    ],
+    "report": [
+     "보고서"
+    ],
+    "duration": [
+     "기간"
+    ],
+    "exactly": [
+     "정확히"
+    ],
+    "three": [
+     "셋",
+     "3"
+    ],
+    "business": [
+     "영업일",
+     "사업"
+    ],
+    "days": [
+     "일",
+     "날들"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "submission": [
+     "제출"
+    ],
+    "restriction": [
+     "제한 사항"
+    ],
+    "primary": [
+     "주된",
+     "주요한"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "present": [
+     "참석하는",
+     "현재의"
+    ],
+    "during": [
+     "동안에"
+    ],
+    "initial": [
+     "최초의",
+     "처음의"
+    ],
+    "drop-off": [
+     "제출",
+     "맡기기"
+    ],
+    "replacement": [
+     "교체"
+    ],
+    "addition": [
+     "추가"
+    ],
+    "thu-fri": [
+     "목요일부터 금요일까지"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "suite": [
+     "스위트룸",
+     "호실"
+    ],
+    "annex": [
+     "별관"
+    ],
+    "combined": [
+     "통합된",
+     "결합된"
+    ],
+    "amendment": [
+     "개정",
+     "수정"
+    ],
+    "signed": [
+     "서명된"
+    ],
+    "roommate": [
+     "룸메이트",
+     "방 친구"
+    ],
+    "release": [
+     "면제",
+     "해제"
+    ],
+    "form": [
+     "양식",
+     "서식"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "occupant": [
+     "입주자",
+     "거주자"
+    ],
+    "five": [
+     "다섯",
+     "5"
+    ],
+    "due": [
+     "~로 인한",
+     "예정된"
+    ],
+    "background": [
+     "신원",
+     "배경"
+    ],
+    "checks": [
+     "조사",
+     "확인"
+    ],
+    "both": [
+     "둘 다"
+    ],
+    "departing": [
+     "떠나는"
+    ],
+    "incoming": [
+     "들어오는",
+     "새로 오는"
+    ],
+    "individuals": [
+     "개인들"
+    ],
+    "sign": [
+     "서명하다"
+    ],
+    "simultaneously": [
+     "동시에"
+    ],
+    "emergency": [
+     "비상",
+     "응급"
+    ],
+    "termination": [
+     "해지",
+     "종료"
+    ],
+    "saturday": [
+     "토요일"
+    ],
+    "sunday": [
+     "일요일"
+    ],
+    "central": [
+     "중앙의"
+    ],
+    "management": [
+     "관리실",
+     "경영"
+    ],
+    "b": [
+     "B (이름 또는 등급)"
+    ],
+    "override": [
+     "우선시하다",
+     "수동 조작"
+    ],
+    "notarized": [
+     "공증된"
+    ],
+    "departure": [
+     "출발",
+     "퇴거"
+    ],
+    "agreement": [
+     "합의서",
+     "계약"
+    ],
+    "utility": [
+     "공과금",
+     "유틸리티"
+    ],
+    "clearance": [
+     "정산",
+     "승인"
+    ],
+    "letter": [
+     "편지",
+     "글자"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "same-day": [
+     "당일의"
+    ],
+    "approval": [
+     "승인"
+    ],
+    "upon": [
+     "~하자마자",
+     "~시에"
+    ],
+    "payment": [
+     "지불",
+     "납부"
+    ],
+    "applicable": [
+     "해당되는",
+     "적용할 수 있는"
+    ],
+    "only": [
+     "오직",
+     "~만"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "all": [
+     "모든"
+    ],
+    "remaining": [
+     "남은"
+    ],
+    "leaseholders": [
+     "임차인들",
+     "계약자들"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "written": [
+     "서면의"
+    ],
+    "consent": [
+     "동의"
+    ],
+    "key": [
+     "열쇠"
+    ],
+    "deposit": [
+     "보증금"
+    ],
+    "fob": [
+     "전자키",
+     "열쇠고리"
+    ],
+    "handover": [
+     "인계",
+     "양도"
+    ],
+    "daily": [
+     "매일의"
+    ],
+    "security": [
+     "보안",
+     "경비"
+    ],
+    "desk": [
+     "데스크",
+     "안내데스크"
+    ],
+    "ground": [
+     "지상의",
+     "기반"
+    ],
+    "floor": [
+     "층"
+    ],
+    "reprogramming": [
+     "재프로그래밍",
+     "재설정"
+    ],
+    "approved": [
+     "승인된"
+    ],
+    "certificate": [
+     "증명서"
+    ],
+    "authorization": [
+     "허가",
+     "승인"
+    ],
+    "slip": [
+     "전표",
+     "쪽지"
+    ],
+    "completed": [
+     "완료된"
+    ],
+    "instantly": [
+     "즉시"
+    ],
+    "within": [
+     "~ 이내에"
+    ],
+    "ten": [
+     "열",
+     "10"
+    ],
+    "minutes": [
+     "분"
+    ],
+    "maximum": [
+     "최대의"
+    ],
+    "two": [
+     "둘",
+     "2"
+    ],
+    "active": [
+     "유효한",
+     "활성 상태의"
+    ],
+    "electronic": [
+     "전자의"
+    ],
+    "access": [
+     "출입",
+     "접근"
+    ],
+    "fobs": [
+     "전자키들"
+    ],
+    "per": [
+     "~당",
+     "~마다"
+    ],
+    "registered": [
+     "등록된"
+    ],
+    "resident": [
+     "거주자",
+     "입주민"
+    ],
+    "dear": [
+     "~에게 (편지 호칭)"
+    ],
+    "team": [
+     "팀"
+    ],
+    "i": [
+     "나"
+    ],
+    "writing": [
+     "쓰는 중인",
+     "글"
+    ],
+    "handle": [
+     "처리하다",
+     "다루다"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "sudden": [
+     "갑작스러운"
+    ],
+    "change": [
+     "변화"
+    ],
+    "in": [
+     "~안에",
+     "~의"
+    ],
+    "my": [
+     "나의"
+    ],
+    "household": [
+     "가구",
+     "세대"
+    ],
+    "since": [
+     "~이므로",
+     "~이후로"
+    ],
+    "co-tenant": [
+     "공동 임차인",
+     "룸메이트"
+    ],
+    "has": [
+     "가지다",
+     "~이다 (완료형 조동사)"
+    ],
+    "decided": [
+     "결정했다"
+    ],
+    "move": [
+     "이사하다"
+    ],
+    "out": [
+     "나가다"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "ends": [
+     "끝나다"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "know": [
+     "알다"
+    ],
+    "proper": [
+     "적절한"
+    ],
+    "procedure": [
+     "절차"
+    ],
+    "situation": [
+     "상황"
+    ],
+    "we": [
+     "우리"
+    ],
+    "finalize": [
+     "마무리하다",
+     "확정하다"
+    ],
+    "quickly": [
+     "빨리"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "find": [
+     "찾다",
+     "알아내다"
+    ],
+    "if": [
+     "만약 ~라면",
+     "~인지 아닌지"
+    ],
+    "also": [
+     "또한"
+    ],
+    "pay": [
+     "지불하다"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "make": [
+     "만들다",
+     "시간을 맞추어 오다"
+    ],
+    "it": [
+     " 그것"
+    ],
+    "first": [
+     "첫 번째의",
+     "처음의"
+    ],
+    "half": [
+     "절반"
+    ],
+    "week": [
+     "주"
+    ],
+    "so": [
+     "그래서",
+     "너무"
+    ],
+    "plan": [
+     "계획하다"
+    ],
+    "submit": [
+     "제출하다"
+    ],
+    "furthermore": [
+     "게다가"
+    ],
+    "ensure": [
+     "보장하다",
+     "확실히 하다"
+    ],
+    "person": [
+     "사람"
+    ],
+    "building": [
+     "건물"
+    ],
+    "right": [
+     "바로",
+     "권리"
+    ],
+    "away": [
+     "떨어져",
+     "즉시"
+    ],
+    "devices": [
+     "기기들"
+    ],
+    "finally": [
+     "마침내"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "miss": [
+     "놓치다"
+    ],
+    "weekday": [
+     "평일"
+    ],
+    "deadlines": [
+     "마감일들"
+    ],
+    "wondering": [
+     "궁금해하는"
+    ],
+    "final": [
+     "최종의"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "guidance": [
+     "안내",
+     "지도"
+    ],
+    "takes": [
+     "걸리다",
+     "시간이 소요되다"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "document": [
+     "서류",
+     "문서"
+    ],
+    "waived": [
+     "면제된"
+    ],
+    "residents": [
+     "거주자들",
+     "입주민들"
+    ],
+    "seventy-five": [
+     "칠십오",
+     "75"
+    ],
+    "dollars": [
+     "달러들"
+    ],
+    "fifty": [
+     "오십",
+     "50"
+    ],
+    "requests": [
+     "요청들"
+    ],
+    "charges": [
+     "요금들"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "refundable": [
+     "환불 가능한"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "between": [
+     "사이에",
+     "동안"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "automatically": [
+     "자동으로"
+    ],
+    "rejected": [
+     "거부된",
+     "반려된"
+    ],
+    "until": [
+     "~까지"
+    ],
+    "receive": [
+     "받다",
+     "수령하다"
+    ],
+    "twenty": [
+     "이십",
+     "20"
+    ],
+    "percent": [
+     "퍼센트",
+     "%"
+    ],
+    "discount": [
+     "할인"
+    ],
+    "processed": [
+     "처리된"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "extra": [
+     "추가의",
+     "여분의"
+    ],
+    "cost": [
+     "비용",
+     "요금"
+    ],
+    "forty": [
+     "사십",
+     "40"
+    ],
+    "why": [
+     "왜"
+    ],
+    "writer": [
+     "작성자",
+     "필자"
+    ],
+    "choose": [
+     "선택하다"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "avoid": [
+     "피하다"
+    ],
+    "paying": [
+     "지불하는",
+     "납부"
+    ],
+    "late": [
+     "늦은",
+     "지연된"
+    ],
+    "penalty": [
+     "벌칙",
+     "위약금",
+     "가산금"
+    ],
+    "obtain": [
+     "얻다",
+     "획득하다"
+    ],
+    "more": [
+     "더",
+     "더 많은"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "take": [
+     "취하다",
+     "누리다"
+    ],
+    "advantage": [
+     "이점",
+     "유리함"
+    ],
+    "lower": [
+     "더 낮은",
+     "낮추다"
+    ],
+    "instant": [
+     "즉각적인"
+    ],
+    "with": [
+     "~와 함께",
+     "~를 가지고"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "implied": [
+     "암시된",
+     "시사된"
+    ],
+    "about": [
+     "~에 관하여",
+     "대략"
+    ],
+    "process": [
+     "과정",
+     "처리하다"
+    ],
+    "thursdays": [
+     "목요일들",
+     "매주 목요일"
+    ],
+    "fridays": [
+     "금요일들",
+     "매주 금요일"
+    ],
+    "longer": [
+     "더 긴",
+     "더 오래"
+    ],
+    "applications": [
+     "신청서들"
+    ],
+    "verification": [
+     "확인",
+     "검증"
+    ],
+    "waives": [
+     "면제하다"
+    ],
+    "roommates": [
+     "룸메이트",
+     "동거인"
+    ],
+    "requires": [
+     "요구하다"
+    ],
+    "administration": [
+     "관리부",
+     "행정부"
+    ],
+    "entirely": [
+     "전적으로",
+     "완전히"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "visiting": [
+     "방문하는"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "does": [
+     "하다 (조동사/동사)"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "sender": [
+     "발신자"
+    ],
+    "view": [
+     "여기다",
+     "견해",
+     "보다"
+    ],
+    "constraints": [
+     "제약사항",
+     "제한"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "roommate's": [
+     "룸메이트의"
+    ],
+    "as": [
+     "~로서",
+     "~처럼"
+    ],
+    "opportunity": [
+     "기회"
+    ],
+    "upgrade": [
+     "업그레이드하다",
+     "개선하다"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "free": [
+     "무료의",
+     "자유로운"
+    ],
+    "flexible": [
+     "융통성 있는"
+    ],
+    "ignored": [
+     "무시된"
+    ],
+    "payments": [
+     "지불금",
+     "납부"
+    ],
+    "made": [
+     "만들어진",
+     "행해진"
+    ],
+    "error": [
+     "오류",
+     "실수"
+    ],
+    "waive": [
+     "면제하다"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "set": [
+     "세트",
+     "일련의",
+     "설정하다"
+    ],
+    "bureaucratic": [
+     "관료적인",
+     "까다로운 행정상의"
+    ],
+    "hurdles": [
+     "장애물"
+    ],
+    "requiring": [
+     "요구하는"
+    ],
+    "careful": [
+     "주의 깊은",
+     "신중한"
+    ],
+    "timing": [
+     "시기",
+     "타이밍"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ]
+   }
+  },
+  {
+   "part": 3,
+   "name": "Reading for Information",
+   "title": "Restructuring the Shift Roster at Apex Logistics",
+   "topic": "Work",
+   "minutes": 10,
+   "layout": "information",
+   "passage": {
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Apex Logistics recently announced a comprehensive overhaul of its warehouse operations schedule to better align with fluctuating carrier arrival times and burgeoning e-commerce demands. Effective the first of next month, the traditional fixed morning and afternoon shifts will be replaced by a flexible rotating roster. Management asserts that this transition aims to eliminate the persistent bottleneck issues experienced during peak dispatch hours over the past two quarters. Staff members have expressed mixed reactions, balancing the desire for operational efficiency against personal routine stability. To facilitate a smooth transition, department heads have scheduled individual consultation sessions with all affected personnel throughout the upcoming week to discuss personal constraints and preferences."
+     },
+     {
+      "label": "B",
+      "text": "The newly proposed schedule introduces three distinct operational bands: an early morning intake block, a midday sorting window, and a late evening dispatch cycle. Employees will rotate through these bands on a three-week cycle, ensuring that every team member experiences each shift type equitably. Under the previous arrangement, senior staff routinely claimed the most desirable morning hours, leaving newer recruits to absorb the less favorable evening schedules. Leadership believes this mandatory rotation will foster greater team cohesion and skill development across all departments. Furthermore, workers assigned to the late evening cycle will receive a specialized shift differential bonus of fifteen percent added to their standard hourly wage."
+     },
+     {
+      "label": "C",
+      "text": "Recognizing that sudden schedule changes can severely disrupt personal lives and domestic responsibilities, the human resources department has rolled out several supportive accommodation policies. Employees can formally request temporary exemptions for documented educational pursuits, medical treatments, or formal caregiving duties by submitting a hardship waiver form at least fourteen days in advance. Additionally, a peer-to-peer shift swapping platform has been integrated into the corporate intranet, allowing colleagues to trade assigned slots seamlessly without requiring managerial sign-off, provided the replacements possess equivalent equipment certifications and safety credentials."
+     },
+     {
+      "label": "D",
+      "text": "Initial feedback gathered during the mandatory consultation phase indicates that transportation logistics remain a primary concern for workers relying on municipal transit. Because the late evening cycle concludes after midnight, when local bus frequencies drop significantly, several employees residing in suburban neighborhoods worry about their nightly commutes. In response to these valid concerns, operations management is currently exploring a subsidized corporate shuttle service or formalized carpooling incentives to bridge the transit gap. A final committee review is scheduled for Friday afternoon to evaluate employee adjustment requests before the new roster officially goes live."
+     }
+    ],
+    "segments": []
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "statement",
+     "question": "The primary catalyst for revising the workplace timetable is the need to manage shifting delivery schedules and rising online shopping volumes.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "배송 시간대의 변동과 온라인 쇼핑 수요 증가에 대응하기 위해 일정을 개편한다고 언급되었습니다.",
+     "optionNotesKo": [
+      "지문에서 운송업체 도착 시간 변동과 전자상거래 수요 증가에 맞추기 위함이라고 명시되어 있습니다.",
+      "오래된 오전 및 오후 교대 근무를 폐지한다는 언급은 있으나 그것이 주된 이유는 아닙니다.",
+      "직원 간의 결속력 증대는 다른 문단에 나오는 도입 목적 중 하나입니다.",
+      "야간 근무 수당 지급은 도입 배경이 아니라 새로운 일정의 세부 사항입니다.",
+      "이 진술은 지문에 명확하게 사실로 언급되어 있습니다."
+     ],
+     "evidence": "better align with fluctuating carrier arrival times and burgeoning e-commerce demands"
+    },
+    {
+     "n": 2,
+     "role": "statement",
+     "question": "Before the upcoming policy change, veteran employees consistently secured preferred morning hours while newer hires were relegated to evening slots.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "기존 체제에서는 선임 직원들이 선호하는 아침 시간을 차지하고 신규 직원들이 저녁 근무를 맡았다고 설명합니다.",
+     "optionNotesKo": [
+      "직원들이 회사 인트라넷을 통해 근무를 교환할 수 있다는 내용은 다른 문단에 있습니다.",
+      "이전 제도에서 선임 직원들이 선호하는 아침 시간을 차지했다고 명시되어 있습니다.",
+      "야간 교대 근무자에 대한 15퍼센트 보너스 지급은 사실이지만 이 질문의 근거는 아닙니다.",
+      "교통 보조금에 대한 내용은 다른 문단에 언급된 내용과 관련이 있습니다.",
+      "이 진술은 지문의 내용과 일치합니다."
+     ],
+     "evidence": "senior staff routinely claimed the most desirable morning hours, leaving newer recruits to absorb the less favorable evening schedules"
+    },
+    {
+     "n": 3,
+     "role": "statement",
+     "question": "Workers who take on the late-night operational band will obtain a significant hourly wage enhancement.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "늦은 저녁 근무조에 배정된 근로자들은 기본 시급에 15퍼센트의 특별수당을 받게 된다고 합니다.",
+     "optionNotesKo": [
+      "개인 상담 세션은 일정 조정을 원활하게 하기 위한 것입니다.",
+      "늦은 저녁 근무조 직원들이 시간당 임금에 15퍼센트의 특별 수당을 받는다고 명시되어 있습니다.",
+      "직원들의 대중교통 이용 우려는 다른 문단에서 다루고 있습니다.",
+      "경력직 직원들이 기존에 아침 근무를 선호했다는 내용입니다.",
+      "이 진술은 지문의 설명과 일치합니다."
+     ],
+     "evidence": "workers assigned to the late evening cycle will receive a specialized shift differential bonus of fifteen percent added to their standard hourly wage"
+    },
+    {
+     "n": 4,
+     "role": "statement",
+     "question": "To qualify for a schedule exemption, staff members must submit their formal hardship waiver documents at least two weeks prior.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "면제 신청을 하려면 최소 14일 전에 양식을 제출해야 한다고 설명합니다.",
+     "optionNotesKo": [
+      "개인 상담은 인사부의 지원 정책이 아니라 전체적인 전환을 돕기 위한 것입니다.",
+      "면제 신청을 위해 최소 14일 전에 서류를 제출해야 한다고 명시되어 있습니다.",
+      "근무 교환 플랫폼 사용 시 관리자의 승인이 필요 없다는 내용이 있습니다.",
+      "교통 문제에 대한 논의는 마지막 문단에 기술되어 있습니다.",
+      "이 진술은 지문에 사실로 뒷받침됩니다."
+     ],
+     "evidence": "submitting a hardship waiver form at least fourteen days in advance"
+    },
+    {
+     "n": 5,
+     "role": "statement",
+     "question": "Colleagues are permitted to trade assigned shifts independently through an intranet portal without requiring prior managerial approval.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "자격을 갖춘 경우 관리자의 승인 없이 인트라넷을 통해 근무를 서로 바꿀 수 있습니다.",
+     "optionNotesKo": [
+      "사내 인트라넷을 통한 근무 교환 시 관리자 승인이 불필요하다고 명시되어 있습니다.",
+      "근무조가 3주 주기로 순환한다는 내용은 다른 문단에 있습니다.",
+      "교통 편의를 위한 셔틀버스는 운영 관리부에서 검토 중인 사항입니다.",
+      "금요일 오후에 위원회 검토가 예정되어 있다는 내용입니다.",
+      "이 진술은 지문의 내용과 정확히 부합합니다."
+     ],
+     "evidence": "allowing colleagues to trade assigned slots seamlessly without requiring managerial sign-off"
+    },
+    {
+     "n": 6,
+     "role": "statement",
+     "question": "Suburban employees expressed concerns primarily because the new schedule eliminates weekend holiday entitlements.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "직원들의 우려는 심야 대중교통 부족 때문이며, 주말 휴일 수당 폐지와는 무관합니다.",
+     "optionNotesKo": [
+      "지문에서는 물류 센터의 운영 시간 개편을 다루고 있습니다.",
+      "새로운 순환 근무제가 적용된다는 내용입니다.",
+      "인사부가 면제 신청 절차를 마련했다는 설명입니다.",
+      "직원들이 교통편 문제로 우려를 표명한 것은 사실이나 주말 휴일 수당 때문은 아닙니다.",
+      "지문 어디에도 주말 휴일 수당 폐지에 대한 언급이 없습니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 7,
+     "role": "statement",
+     "question": "The human resources department decided to cancel the rotation policy entirely after receiving complaints about evening commutes.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "인사부가 순환 근무 정책을 전면 취소했다는 내용은 지문에 없으며, 대책을 강구 중입니다.",
+     "optionNotesKo": [
+      "근무조 개편의 배경을 설명하는 내용입니다.",
+      "세 가지 운영 대역에 대한 설명이 포함되어 있습니다.",
+      "지원 정책과 면제 신청에 관한 설명입니다.",
+      "교통 문제로 인해 셔틀버스 등을 검토 중이라는 내용이지 제도가 취소되지는 않았습니다.",
+      "정책을 전면 취소했다는 주장은 지문에 전혀 언급되지 않았습니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 8,
+     "role": "statement",
+     "question": "Management plans to implement a mandatory overtime policy for all workers who fail to participate in the shift rotation.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "근무 순환에 참여하지 않는 직원들에게 강제 초과 근무를 부과한다는 내용은 지어낸 함정입니다.",
+     "optionNotesKo": [
+      "운영 일정 개편에 대한 도입부 내용입니다.",
+      "모든 팀원이 공평하게 근무를 순환한다는 설명입니다.",
+      "면제 사유가 있을 경우 예외 신청이 가능하다고 명시되어 있습니다.",
+      "출퇴근 교통 문제에 대한 우려와 대책 검토 내용입니다.",
+      "강제 초과 근무 정책에 대한 내용은 지문에 존재하지 않습니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 9,
+     "role": "statement",
+     "question": "Operations management is currently investigating alternative transit solutions, such as corporate shuttles or carpool incentives, to assist workers with late commutes.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "늦은 퇴근길을 돕기 위해 회사 셔틀버스나 카풀 장려책 같은 대안을 모색 중이라고 언급됩니다.",
+     "optionNotesKo": [
+      "개인 상담 세션에 대한 내용입니다.",
+      "근무조 순환 방식에 대한 설명입니다.",
+      "근무 교환 플랫폼에 대한 설명입니다.",
+      "회사 셔틀버스나 카풀 장려책을 모색하고 있다고 명시되어 있습니다.",
+      "이 진술은 지문의 내용과 정확히 일치합니다."
+     ],
+     "evidence": "operations management is currently exploring a subsidized corporate shuttle service or formalized carpooling incentives"
+    }
+   ],
+   "seed": "a manager changing the team’s shift schedule",
+   "glossary": {
+    "apex": [
+     "에이펙스",
+     "정점"
+    ],
+    "logistics": [
+     "물류",
+     "유통"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "announced": [
+     "발표했다",
+     "알렸다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "comprehensive": [
+     "종합적인",
+     "포괄적인"
+    ],
+    "overhaul": [
+     "대수선",
+     "전면 개편"
+    ],
+    "of": [
+     "~의"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "warehouse": [
+     "창고"
+    ],
+    "operations": [
+     "운영",
+     "작업"
+    ],
+    "schedule": [
+     "일정"
+    ],
+    "to": [
+     "~하기 위해",
+     "~에"
+    ],
+    "better": [
+     "더 잘",
+     "더 나은"
+    ],
+    "align": [
+     "조율하다",
+     "맞추다"
+    ],
+    "with": [
+     "~와 함께",
+     "~에 맞춰"
+    ],
+    "fluctuating": [
+     "변동하는",
+     "오르내리는"
+    ],
+    "carrier": [
+     "운송업체",
+     "배송사"
+    ],
+    "arrival": [
+     "도착"
+    ],
+    "times": [
+     "시간들"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "burgeoning": [
+     "급증하는",
+     "급성장하는"
+    ],
+    "e-commerce": [
+     "전자상거래"
+    ],
+    "demands": [
+     "수요",
+     "요구"
+    ],
+    "effective": [
+     "시행되는",
+     "효과적인"
+    ],
+    "the": [
+     "그"
+    ],
+    "first": [
+     "첫째 날",
+     "첫 번째의"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "month": [
+     "달",
+     "이번 달/다음 달"
+    ],
+    "traditional": [
+     "전통적인"
+    ],
+    "fixed": [
+     "고정된"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "shifts": [
+     "근무 조",
+     "교대근무"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "be": [
+     "~되다",
+     "이다"
+    ],
+    "replaced": [
+     "교체된",
+     "대체된"
+    ],
+    "by": [
+     "~에 의해",
+     "~로"
+    ],
+    "flexible": [
+     "유연한"
+    ],
+    "rotating": [
+     "순환하는",
+     "교대의"
+    ],
+    "roster": [
+     "근무자 명부",
+     "당직표"
+    ],
+    "management": [
+     "경영진",
+     "관리"
+    ],
+    "asserts": [
+     "주장한다",
+     "단언한다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "transition": [
+     "전환",
+     "이행"
+    ],
+    "aims": [
+     "목표로 하다"
+    ],
+    "eliminate": [
+     "없애다",
+     "제거하다"
+    ],
+    "persistent": [
+     "고질적인",
+     "지속되는"
+    ],
+    "bottleneck": [
+     "병목",
+     "정체"
+    ],
+    "issues": [
+     "문제들"
+    ],
+    "experienced": [
+     "경험된",
+     "경험이 있는"
+    ],
+    "during": [
+     "~동안에"
+    ],
+    "peak": [
+     "절정의",
+     "최성기의"
+    ],
+    "dispatch": [
+     "발송",
+     "출하"
+    ],
+    "hours": [
+     "시간대"
+    ],
+    "over": [
+     "~동안",
+     "~에 걸쳐"
+    ],
+    "past": [
+     "지난"
+    ],
+    "two": [
+     "둘",
+     "2"
+    ],
+    "quarters": [
+     "분기들"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "members": [
+     "구성원들"
+    ],
+    "have": [
+     "~해왔다",
+     "가지다"
+    ],
+    "expressed": [
+     "표명했다",
+     "나타냈다"
+    ],
+    "mixed": [
+     "복잡한",
+     "엇갈린"
+    ],
+    "reactions": [
+     "반응들"
+    ],
+    "balancing": [
+     "균형을 잡는"
+    ],
+    "desire": [
+     "바람",
+     "욕구"
+    ],
+    "for": [
+     "~을 위한",
+     "~에 대한"
+    ],
+    "operational": [
+     "운영상의"
+    ],
+    "efficiency": [
+     "효율성"
+    ],
+    "against": [
+     "~와 대비하여",
+     "~에 대항하여"
+    ],
+    "personal": [
+     "개인적인"
+    ],
+    "routine": [
+     "일과",
+     "일상"
+    ],
+    "stability": [
+     "안정성"
+    ],
+    "facilitate": [
+     "원활하게 하다",
+     "촉진하다"
+    ],
+    "smooth": [
+     "원활한",
+     "매끄러운"
+    ],
+    "department": [
+     "부서"
+    ],
+    "heads": [
+     "장들",
+     "책임자들"
+    ],
+    "scheduled": [
+     "일정을 잡았다",
+     "예정된"
+    ],
+    "individual": [
+     "개인별의",
+     "개인의"
+    ],
+    "consultation": [
+     "상담"
+    ],
+    "sessions": [
+     "세션",
+     "시간"
+    ],
+    "all": [
+     "모든"
+    ],
+    "affected": [
+     "영향을 받는"
+    ],
+    "personnel": [
+     "인력",
+     "직원들"
+    ],
+    "throughout": [
+     "~내내",
+     "전반에 걸쳐"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "week": [
+     "주"
+    ],
+    "discuss": [
+     "논의하다"
+    ],
+    "constraints": [
+     "제약 사항들"
+    ],
+    "preferences": [
+     "선호 사항들"
+    ],
+    "newly": [
+     "새롭게"
+    ],
+    "proposed": [
+     "제안된"
+    ],
+    "introduces": [
+     "도입한다",
+     "소개한다"
+    ],
+    "three": [
+     "셋",
+     "3"
+    ],
+    "distinct": [
+     "뚜렷한",
+     "별개의"
+    ],
+    "bands": [
+     "대역",
+     "시간대"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "early": [
+     "이른"
+    ],
+    "intake": [
+     "입고",
+     "섭취"
+    ],
+    "block": [
+     "블록",
+     "구간"
+    ],
+    "midday": [
+     "한낮",
+     "정오"
+    ],
+    "sorting": [
+     "분류"
+    ],
+    "window": [
+     "시간 창",
+     "창문"
+    ],
+    "late": [
+     "늦은"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "cycle": [
+     "주기"
+    ],
+    "employees": [
+     "직원들"
+    ],
+    "rotate": [
+     "순환 근무를 하다",
+     "회전하다"
+    ],
+    "through": [
+     "~을 통과하여",
+     "~를 거쳐"
+    ],
+    "these": [
+     "이들"
+    ],
+    "on": [
+     "~에",
+     "~단위로"
+    ],
+    "three-week": [
+     "3주의"
+    ],
+    "ensuring": [
+     "보장하는",
+     "확인하는"
+    ],
+    "every": [
+     "모든"
+    ],
+    "team": [
+     "팀"
+    ],
+    "member": [
+     "구성원"
+    ],
+    "experiences": [
+     "경험한다"
+    ],
+    "each": [
+     "각각의"
+    ],
+    "shift": [
+     "근무 조",
+     "변화",
+     "옮기다"
+    ],
+    "type": [
+     "유형",
+     "종류",
+     "타자 치다"
+    ],
+    "equitably": [
+     "공평하게",
+     "공정하게"
+    ],
+    "under": [
+     "~하에",
+     "~밑에",
+     "~중인"
+    ],
+    "previous": [
+     "이전의",
+     "사전의"
+    ],
+    "arrangement": [
+     "방식",
+     "배치",
+     "준비"
+    ],
+    "senior": [
+     "연차가 높은",
+     "선배의",
+     "고급의"
+    ],
+    "routinely": [
+     "습관적으로",
+     "정기적으로",
+     "늘"
+    ],
+    "claimed": [
+     "차지하다",
+     "주장하다",
+     "요구하다"
+    ],
+    "most": [
+     "가장",
+     "대부분의"
+    ],
+    "desirable": [
+     "선호되는",
+     "바람직한"
+    ],
+    "leaving": [
+     "남겨두다",
+     "떠나다"
+    ],
+    "newer": [
+     "신입의",
+     "더 새로운"
+    ],
+    "recruits": [
+     "신입 사원",
+     "신병",
+     "모집하다"
+    ],
+    "absorb": [
+     "감당하다",
+     "흡수하다",
+     "받아들이다"
+    ],
+    "less": [
+     "덜",
+     "더 적은"
+    ],
+    "favorable": [
+     "선호되는",
+     "유리한",
+     "호의적인"
+    ],
+    "schedules": [
+     "근무 일정",
+     "스케줄",
+     "예정"
+    ],
+    "leadership": [
+     "경영진",
+     "지도력",
+     "리더십"
+    ],
+    "believes": [
+     "믿다",
+     "생각하다"
+    ],
+    "mandatory": [
+     "의무적인",
+     "필수의"
+    ],
+    "rotation": [
+     "순환 근무",
+     "회전",
+     "교대"
+    ],
+    "foster": [
+     "증진하다",
+     "조성하다",
+     "기르다"
+    ],
+    "greater": [
+     "더 큰",
+     "더 나은"
+    ],
+    "cohesion": [
+     "화합",
+     "결속력"
+    ],
+    "skill": [
+     "기술",
+     "능력"
+    ],
+    "development": [
+     "개발",
+     "발전",
+     "성장"
+    ],
+    "across": [
+     "전반에 걸쳐",
+     "~를 가로질러"
+    ],
+    "departments": [
+     "부서들",
+     "학과들"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "workers": [
+     "근로자들",
+     "직원들"
+    ],
+    "assigned": [
+     "배정된",
+     "할당된"
+    ],
+    "receive": [
+     "받다",
+     "수령하다"
+    ],
+    "specialized": [
+     "특화된",
+     "전문적인"
+    ],
+    "differential": [
+     "수당",
+     "차등의"
+    ],
+    "bonus": [
+     "보너스",
+     "상여금",
+     "특전"
+    ],
+    "fifteen": [
+     "15의",
+     "열다섯"
+    ],
+    "percent": [
+     "퍼센트",
+     "프로"
+    ],
+    "added": [
+     "추가된",
+     "더해진"
+    ],
+    "their": [
+     "그들의",
+     "그것들의"
+    ],
+    "standard": [
+     "기본의",
+     "표준의",
+     "기준"
+    ],
+    "hourly": [
+     "시간당의",
+     "매시간의"
+    ],
+    "wage": [
+     "임금",
+     "급여"
+    ],
+    "recognizing": [
+     "인정하여",
+     "인식하며",
+     "알아채고"
+    ],
+    "sudden": [
+     "갑작스러운",
+     "뜻밖의"
+    ],
+    "changes": [
+     "변경 사항",
+     "변화들"
+    ],
+    "can": [
+     "~할 수 있다",
+     "캔"
+    ],
+    "severely": [
+     "심각하게",
+     "극심하게"
+    ],
+    "disrupt": [
+     "지장을 주다",
+     "방해하다",
+     "와해시키다"
+    ],
+    "lives": [
+     "삶",
+     "생활",
+     "목숨"
+    ],
+    "domestic": [
+     "가정의",
+     "국내의"
+    ],
+    "responsibilities": [
+     "책임",
+     "책무",
+     "의무"
+    ],
+    "human": [
+     "인적",
+     "인간의",
+     "사람"
+    ],
+    "resources": [
+     "자원",
+     "인력"
+    ],
+    "has": [
+     "가지다",
+     "~이다"
+    ],
+    "rolled": [
+     "도입하다",
+     "굴리다",
+     "말다"
+    ],
+    "out": [
+     "출시하다",
+     "밖으로"
+    ],
+    "several": [
+     "몇몇의",
+     "여러"
+    ],
+    "supportive": [
+     "지원하는",
+     "우호적인"
+    ],
+    "accommodation": [
+     "편의 제공",
+     "숙박",
+     "합의"
+    ],
+    "policies": [
+     "정책들",
+     "방침들"
+    ],
+    "formally": [
+     "공식적으로",
+     "형식적으로"
+    ],
+    "request": [
+     "요청하다",
+     "신청하다",
+     "요청"
+    ],
+    "temporary": [
+     "한시적인",
+     "일시적인",
+     "임시의"
+    ],
+    "exemptions": [
+     "면제",
+     "예외"
+    ],
+    "documented": [
+     "증빙된",
+     "기록된",
+     "문서화된"
+    ],
+    "educational": [
+     "교육의",
+     "학업의",
+     "교육적인"
+    ],
+    "pursuits": [
+     "활동",
+     "추구"
+    ],
+    "medical": [
+     "의학의",
+     "의료의",
+     "병원의"
+    ],
+    "treatments": [
+     "치료",
+     "처치"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "formal": [
+     "공식적인",
+     "격식을 차린"
+    ],
+    "caregiving": [
+     "돌봄",
+     "간병"
+    ],
+    "duties": [
+     "임무",
+     "의무",
+     "업무"
+    ],
+    "submitting": [
+     "제출함으로써",
+     "제출하기"
+    ],
+    "hardship": [
+     "고충",
+     "곤난",
+     "역경"
+    ],
+    "waiver": [
+     "면제 신청서",
+     "포기서"
+    ],
+    "form": [
+     "서식",
+     "양식",
+     "형태"
+    ],
+    "at": [
+     "~에",
+     "~에서"
+    ],
+    "least": [
+     "적어도",
+     "최소한"
+    ],
+    "fourteen": [
+     "14의",
+     "열넷"
+    ],
+    "days": [
+     "일",
+     "날들",
+     "기간"
+    ],
+    "in": [
+     "~내에",
+     "~안에",
+     "~에서"
+    ],
+    "advance": [
+     "사전에",
+     "미리",
+     "전진"
+    ],
+    "additionally": [
+     "추가로",
+     "게다가"
+    ],
+    "peer-to-peer": [
+     "동료 간",
+     "P2P의"
+    ],
+    "swapping": [
+     "교환",
+     "맞바꾸기"
+    ],
+    "platform": [
+     "플랫폼",
+     "기반"
+    ],
+    "been": [
+     "~였다",
+     "~되어 왔다"
+    ],
+    "integrated": [
+     "통합된",
+     "융합된"
+    ],
+    "into": [
+     "~안으로",
+     "~에"
+    ],
+    "corporate": [
+     "사내의",
+     "기업의",
+     "법인의"
+    ],
+    "intranet": [
+     "사내망",
+     "인트라넷"
+    ],
+    "allowing": [
+     "허용하여",
+     "할 수 있게 하여"
+    ],
+    "colleagues": [
+     "동료들"
+    ],
+    "trade": [
+     "교환하다",
+     "거래하다",
+     "무역"
+    ],
+    "slots": [
+     "시간대",
+     "슬롯",
+     "자리"
+    ],
+    "seamlessly": [
+     "원활하게",
+     "매끄럽게"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "requiring": [
+     "필요로 하는",
+     "요구하는"
+    ],
+    "managerial": [
+     "관리자의",
+     "경영상의"
+    ],
+    "sign-off": [
+     "승인",
+     "재가"
+    ],
+    "provided": [
+     "~라는 조건하에",
+     "만약 ~라면",
+     "제공된"
+    ],
+    "replacements": [
+     "대체 인력",
+     "교체품"
+    ],
+    "possess": [
+     "갖추고 있다",
+     "소유하다"
+    ],
+    "equivalent": [
+     "동등한",
+     "맞먹는"
+    ],
+    "equipment": [
+     "장비",
+     "용품"
+    ],
+    "certifications": [
+     "자격증",
+     "면허",
+     "증명서"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "credentials": [
+     "자격 증명",
+     "신임장"
+    ],
+    "initial": [
+     "초기의",
+     "처음의"
+    ],
+    "feedback": [
+     "피드백",
+     "의견"
+    ],
+    "gathered": [
+     "수집된",
+     "모인"
+    ],
+    "phase": [
+     "단계",
+     "시기"
+    ],
+    "indicates": [
+     "나타내다",
+     "보여주다"
+    ],
+    "transportation": [
+     "교통",
+     "수송",
+     "교통편"
+    ],
+    "remain": [
+     "남아 있다",
+     "여전히 ~이다"
+    ],
+    "primary": [
+     "주요한",
+     "주된",
+     "최우의"
+    ],
+    "concern": [
+     "우려",
+     "걱정",
+     "관심사"
+    ],
+    "relying": [
+     "의존하는",
+     "기존하는"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치제의"
+    ],
+    "transit": [
+     "대중교통",
+     "수송"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "concludes": [
+     "끝나다",
+     "종결하다"
+    ],
+    "after": [
+     "~ 후에"
+    ],
+    "midnight": [
+     "자정",
+     "밤 12시"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "bus": [
+     "버스"
+    ],
+    "frequencies": [
+     "운행 빈도",
+     "횟수"
+    ],
+    "drop": [
+     "줄어들다",
+     "떨어지다"
+    ],
+    "significantly": [
+     "크게",
+     "상당히"
+    ],
+    "residing": [
+     "거주하는"
+    ],
+    "suburban": [
+     "교외의"
+    ],
+    "neighborhoods": [
+     "동네",
+     "지역"
+    ],
+    "worry": [
+     "걱정하다",
+     "염려하다"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "nightly": [
+     "야간의",
+     "매일 밤의"
+    ],
+    "commutes": [
+     "통근",
+     "통근길"
+    ],
+    "response": [
+     "대응",
+     "응답"
+    ],
+    "valid": [
+     "타당한",
+     "근거 있는"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "currently": [
+     "현재"
+    ],
+    "exploring": [
+     "모색하고 있다",
+     "탐색하는"
+    ],
+    "subsidized": [
+     "보조금을 받는",
+     "지원되는"
+    ],
+    "shuttle": [
+     "셔틀",
+     "왕복 운행 차량"
+    ],
+    "service": [
+     "서비스",
+     "운행"
+    ],
+    "formalized": [
+     "공식화된",
+     "체계화된"
+    ],
+    "carpooling": [
+     "카풀",
+     "합승"
+    ],
+    "incentives": [
+     "장려책",
+     "혜택"
+    ],
+    "bridge": [
+     "메우다",
+     "극복하다"
+    ],
+    "gap": [
+     "격차",
+     "공백"
+    ],
+    "final": [
+     "최종의"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "review": [
+     "검토"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "evaluate": [
+     "평가하다"
+    ],
+    "employee": [
+     "직원"
+    ],
+    "adjustment": [
+     "조정"
+    ],
+    "requests": [
+     "요청"
+    ],
+    "before": [
+     "~ 전에"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "officially": [
+     "공식적으로"
+    ],
+    "goes": [
+     "시행되다",
+     "들어가다"
+    ],
+    "live": [
+     "적용되는",
+     "실행되는"
+    ],
+    "catalyst": [
+     "촉매",
+     "원인"
+    ],
+    "revising": [
+     "수정하는",
+     "개정하는"
+    ],
+    "workplace": [
+     "직장"
+    ],
+    "timetable": [
+     "시간표",
+     "일정표"
+    ],
+    "need": [
+     "필요성",
+     "필요"
+    ],
+    "manage": [
+     "관리하다",
+     "대처하다"
+    ],
+    "shifting": [
+     "변화하는",
+     "옮겨가는"
+    ],
+    "delivery": [
+     "배송",
+     "납품"
+    ],
+    "rising": [
+     "증가하는",
+     "상승하는"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "shopping": [
+     "쇼핑"
+    ],
+    "volumes": [
+     "물량",
+     "양"
+    ],
+    "b": [
+     "선택지 B"
+    ],
+    "c": [
+     "선택지 C"
+    ],
+    "d": [
+     "선택지 D"
+    ],
+    "e": [
+     "선택지 E"
+    ],
+    "not": [
+     "아니다"
+    ],
+    "given": [
+     "주어진"
+    ],
+    "policy": [
+     "정책"
+    ],
+    "change": [
+     "변경",
+     "변화"
+    ],
+    "veteran": [
+     "베테랑의",
+     "경력이 오래된"
+    ],
+    "consistently": [
+     "일관되게",
+     "계속해서"
+    ],
+    "secured": [
+     "확보했다",
+     "따냈다"
+    ],
+    "preferred": [
+     "선호되는"
+    ],
+    "while": [
+     "반면에",
+     "~하는 동안"
+    ],
+    "hires": [
+     "신입 사원",
+     "고용인"
+    ],
+    "were": [
+     "~였다"
+    ],
+    "relegated": [
+     "배치되었다",
+     "강등되었다"
+    ],
+    "who": [
+     "~하는 사람"
+    ],
+    "take": [
+     "맡다",
+     "취하다"
+    ],
+    "late-night": [
+     "심야의"
+    ],
+    "band": [
+     "시간대",
+     "조"
+    ],
+    "obtain": [
+     "얻다",
+     "받다"
+    ],
+    "significant": [
+     "상당한",
+     "중대한"
+    ],
+    "enhancement": [
+     "인상",
+     "향상"
+    ],
+    "qualify": [
+     "자격을 얻다"
+    ],
+    "exemption": [
+     "면제"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "submit": [
+     "제출하다"
+    ],
+    "documents": [
+     "서류",
+     "문서"
+    ],
+    "weeks": [
+     "주"
+    ],
+    "prior": [
+     "전에"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "permitted": [
+     "허용되는"
+    ],
+    "independently": [
+     "독자적으로",
+     "개인적으로"
+    ],
+    "portal": [
+     "포털"
+    ],
+    "approval": [
+     "승인"
+    ],
+    "primarily": [
+     "주로"
+    ],
+    "eliminates": [
+     "없애다",
+     "제거하다"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "holiday": [
+     "휴일"
+    ],
+    "entitlements": [
+     "수당",
+     "권리"
+    ],
+    "decided": [
+     "결정했다"
+    ],
+    "cancel": [
+     "취소하다"
+    ],
+    "entirely": [
+     "완전히"
+    ],
+    "receiving": [
+     "받는"
+    ],
+    "complaints": [
+     "불만",
+     "항의"
+    ],
+    "plans": [
+     "계획하다",
+     "계획"
+    ],
+    "implement": [
+     "시행하다",
+     "실행하다"
+    ],
+    "overtime": [
+     "초과 근무"
+    ],
+    "fail": [
+     "~하지 못하다",
+     "실패하다"
+    ],
+    "participate": [
+     "참여하다"
+    ],
+    "investigating": [
+     "조사하고 있는"
+    ],
+    "alternative": [
+     "대체 가능한",
+     "대안의"
+    ],
+    "solutions": [
+     "해결책"
+    ],
+    "such": [
+     "~와 같은"
+    ],
+    "as": [
+     "~처럼"
+    ],
+    "shuttles": [
+     "셔틀 버스"
+    ],
+    "carpool": [
+     "카풀"
+    ],
+    "assist": [
+     "돕다",
+     "지원하다"
+    ]
+   }
+  },
+  {
+   "part": 4,
+   "name": "Reading for Viewpoints",
+   "title": "Debating Centralized Digital Portals for Primary Care Scheduling",
+   "topic": "Health",
+   "minutes": 13,
+   "layout": "viewpoints",
+   "passage": {
+    "paragraphs": [
+     "As provincial health ministries face mounting public frustration over primary care access, a contentious policy proposal has emerged: establishing a universal, government-run digital clearinghouse for scheduling family physician consultations. Under this model, all primary care practices would surrender their independent booking channels in favour of a centralized provincial portal. Proponents argue that the current fragmented landscape—dominated by engaged signals, inconsistent walk-in schedules, and disparate private software—creates unnecessary friction for citizens attempting to secure timely medical guidance. Conversely, frontline practitioners express deep reservations about relinquishing control over how their daily calendars are assembled.",
+     "Health policy analyst Dr. Aris Thorne maintains that the status quo disproportionately penalizes individuals who cannot dedicate weekday morning hours to continuous phone redialing. Thorne contends that an integrated reservation network would eliminate clerical redundancies, generate transparent regional data on patient demand, and automatically reassign unutilized time slots when cancellations occur. While acknowledging concerns that elderly citizens or marginalized populations might struggle with digital navigation, Thorne asserts that dedicated community service desks could readily assist those lacking internet literacy, ensuring that equity is preserved while overall clinic administrative efficiency is dramatically elevated.",
+     "However, Dr. Clara Varga, a veteran practitioner speaking on behalf of community family doctors, warns that replacing experienced clinic receptionists with automated booking software overlooks a fundamental clinical safeguard: human triage. Varga points out that clerical staff do far more than transcribe dates; they evaluate voice strain, interpret subtle descriptions of worsening symptoms, and leverage long-standing familiarity with a patient’s health trajectory to prioritize urgent consultations. In her view, algorithmic intake forms will inevitably homogenize appointments, inadvertently slotting a potentially critical cardiac symptom into a routine consultation slot while pushing back patients who genuinely require expedited evaluation.",
+     "Thorne counters that clinical triage need not be compromised by technological modernization. He envisions an adaptive intake system equipped with standardized, clinically vetted diagnostic decision trees that can safely redirect acute cases toward emergency departments or prompt immediate physician alerts. Furthermore, Thorne highlights that physician burnout frequently stems from relentless administrative paperwork and poorly optimized daily schedules, problems a centralized automated workflow could alleviate by distributing patient volume more evenly across regional networks.",
+     "Yet Varga remains unconvinced that standardized algorithms can navigate relational medicine. She cautions that impersonal web portals frequently lead to higher rates of missed appointments, as patients casually secure speculative slots across multiple providers without feeling personal accountability. Such behavior, Varga emphasizes, splinters longitudinal continuity—the proven foundation of preventative primary medicine. Instead of imposing a rigid provincial monopoly, she proposes targeted public subsidies that would enable individual clinics to modernize their existing software while allowing clinical teams to retain ultimate scheduling discretion for their unique patient demographics."
+    ],
+    "segments": [
+     {
+      "text": "As a medical office administrator in a busy suburban clinic, I find this debate timely and vital. While Dr. Thorne rightly observes that patients are frustrated by ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 6
+     },
+     {
+      "text": ", I share Dr. Varga's skepticism regarding a single government platform. Our clerical team relies heavily on ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": " to prioritize truly fragile individuals who might underreport their symptoms on a standardized form. Furthermore, if a centralized portal leads to increased absenteeism, practitioners will suffer ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": ", which directly weakens patient-provider relationships. Nevertheless, clinics cannot simply stick to outdated phone trees; providing provincial grants would allow us to ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": " without compromising personalized care. Ultimately, any modernization initiative must recognize that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": " rather than treating clinical access as a simple retail transaction.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "What core deficiency in the existing scheduling system does Dr. Thorne highlight?",
+     "options": [
+      "it prevents administrative coordinators from collecting missed appointment fees",
+      "it routinely directs urgent health complaints to general consultation queues",
+      "it unfairly disadvantages individuals with constrained weekday availability",
+      "it forces medical clinics to operate without electronic health record systems"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "Thorne 박사는 평일 아침에 계속해서 전화를 걸 여유가 없는 사람들에게 현행 제도가 불리하게 작용한다고 비판합니다. 본문의 'cannot dedicate weekday morning hours to continuous phone redialing'이 이를 뒷받침합니다.",
+     "optionNotesKo": [
+      "예약 부도에 대한 수수료 징수 관련 내용은 언급되지 않았습니다.",
+      "응급 증상을 일반 진료로 분류한다는 우려는 Varga 박사의 비판 내용입니다.",
+      "평일 오전에 계속 전화할 수 없는 이들에게 불리하다는 본문 내용을 적절히 재표현했습니다.",
+      "진료 기록 시스템의 부재를 언급한 것이 아니므로 본문 내용과 맞지 않습니다."
+     ],
+     "evidence": "cannot dedicate weekday morning hours to continuous phone redialing"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "Dr. Varga expresses concern that a universal digital clearinghouse would:",
+     "options": [
+      "require medical personnel to manage diagnostic decision trees manually",
+      "eliminate provincial grant eligibility for independent community initiatives",
+      "discourage older community members from seeking basic preventative advice",
+      "strip away the vital clinical assessment performed by frontline desk staff"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "Varga 박사는 숙련된 접수 직원이 목소리의 떨림이나 증상의 미묘한 변화를 감지해 환자를 분류하는 중요한 역할을 담당하고 있다고 강조합니다. 본문의 'clerical staff do far more than transcribe dates; they evaluate voice strain'에서 드러납니다.",
+     "optionNotesKo": [
+      "진단 의사결정 트리를 의사가 수동으로 관리해야 한다는 주장은 아닙니다.",
+      "지자체 보조금 자격 박탈에 관한 언급은 아닙니다.",
+      "디지털 취약 계층의 어려움은 Thorne 박사가 언급한 부분이며 Varga의 핵심 논지가 아닙니다.",
+      "접수 직원의 임상적 선별(트리아지) 기능이 사라진다는 핵심 우려를 정확히 짚었습니다."
+     ],
+     "evidence": "clerical staff do far more than transcribe dates; they evaluate voice strain"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "How does Dr. Thorne suggest the digital platform would manage potentially severe conditions?",
+     "options": [
+      "by mandating that all urgent cases report directly to walk-in clinics",
+      "by employing evidence-based guided protocols to channel urgent cases appropriately",
+      "by scheduling fixed daily emergency triage hours with senior physicians",
+      "by relying exclusively on local community desks to filter high-risk callers"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "Thorne 박사는 임상적으로 검증된 진단 의사결정 트리를 통해 위급 환자를 안전하게 안내할 수 있다고 반박합니다. 본문의 'adaptive intake system equipped with standardized, clinically vetted diagnostic decision trees'가 근거입니다.",
+     "optionNotesKo": [
+      "모든 위급 환자가 워크인 클리닉으로 가도록 의무화한다는 내용은 왜곡된 서술입니다.",
+      "표준화된 의사결정 규칙을 통해 위급 환자를 식별·분류한다는 내용을 정확하게 바꿔 쓴 설명입니다.",
+      "선임 의사가 전담하는 별도 당일 진료 시간을 배정한다는 제안은 나오지 않았습니다.",
+      "지역 서비스 데스크는 디지털 취약 계층을 돕기 위한 보조 수단으로만 제시되었습니다."
+     ],
+     "evidence": "adaptive intake system equipped with standardized, clinically vetted diagnostic decision trees"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "According to Dr. Varga, what undesirable patient habit is exacerbated by online booking hubs?",
+     "options": [
+      "withholding critical chronic symptom records on automated questionnaires",
+      "reserving multiple tentative consultations without following through",
+      "bypassing general practitioners altogether in search of private specialists",
+      "disputing clerical triage decisions through formal administrative appeals"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "Varga 박사는 온라인 플랫폼의 익명성과 간편함 때문에 환자들이 여러 병원에 임의로 중복 예약을 걸고 나타나지 않는 문제가 늘어난다고 경고합니다. 본문의 'patients casually secure speculative slots across multiple providers'가 직접적인 근거입니다.",
+     "optionNotesKo": [
+      "설문지 작성 시 증상을 고의로 숨긴다는 내용은 사실이 아닙니다.",
+      "여러 병원에 가예약을 걸어두고 나타나지 않는 행동을 적절히 재표현했습니다.",
+      "가정의를 건너뛰고 사설 전문의를 찾는다는 주장은 언급되지 않았습니다.",
+      "접수처 결정에 대해 공식적으로 항의한다는 내용은 본문에 없습니다."
+     ],
+     "evidence": "patients casually secure speculative slots across multiple providers"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "What alternative approach does Dr. Varga propose instead of a mandatory provincial platform?",
+     "options": [
+      "establishing shared municipal call centres run by licensed nurse practitioners",
+      "introducing statutory monetary penalties for patients who miss scheduled visits",
+      "requiring all primary care clinics to dedicate set hours exclusively for walk-ins",
+      "providing state financial support for practices to upgrade their own administrative tools"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "Varga 박사는 단일 관영 포털을 강제하는 대신, 개별 병원이 자체 소프트웨어를 현대화할 수 있도록 재정 지원을 제공해야 한다고 제안합니다. 본문의 'proposes targeted public subsidies that would enable individual clinics to modernize their existing software'가 이를 증명합니다.",
+     "optionNotesKo": [
+      "간호사가 상주하는 지자체 콜센터를 신설하자는 내용은 본문에 없습니다.",
+      "노쇼 환자에게 법적 벌금을 부과하자는 대안은 제시하지 않았습니다.",
+      "모든 클리닉에 당일 방문 진료 시간 배정을 강제하자는 제안은 아닙니다.",
+      "개별 의원이 자체 시스템을 개선할 수 있도록 정부 지원금을 지급하자는 대안을 올바르게 반영했습니다."
+     ],
+     "evidence": "proposes targeted public subsidies that would enable individual clinics to modernize their existing software"
+    },
+    {
+     "n": 6,
+     "role": "blank",
+     "question": "While Dr. Thorne rightly observes that patients are frustrated by ______, I share Dr. Varga's skepticism regarding a single government platform.",
+     "options": [
+      "incurring punitive fees for failing to show up at appointments",
+      "competing with private walk-in facilities for medical supplies",
+      "spending hours trying to get through on clinic phone lines",
+      "navigating complex diagnostic decision trees during intake"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "Thorne 박사가 지적한 환자들의 불만은 아침마다 통화 중인 병원에 반복해서 전화를 걸어야 하는 번거로움입니다. 본문의 'cannot dedicate weekday morning hours to continuous phone redialing'에 부합합니다.",
+     "optionNotesKo": [
+      "취소 수수료에 대한 불만은 본문에서 다루지 않았습니다.",
+      "의료용품 수급 경쟁 문제는 본문과 무관합니다.",
+      "전화 연결을 위해 오랜 시간을 허비해야 하는 현실을 바르게 나타냈습니다.",
+      "진단 의사결정 트리는 Thorne이 제안한 기술적 해결책이지 환자의 기존 불만이 아닙니다."
+     ],
+     "evidence": "cannot dedicate weekday morning hours to continuous phone redialing"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "Our clerical team relies heavily on ______ to prioritize truly fragile individuals who might underreport their symptoms on a standardized form.",
+     "options": [
+      "mandatory financial deposits collected before consultations",
+      "automated triage summaries generated by centralized software",
+      "subtle verbal indicators and familiarity with patient backgrounds",
+      "rigid questionnaires supplied by regional health authorities"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "원문에서 접수 직원은 환자의 목소리 떨림이나 기존 진료 이력을 토대로 위급 환자를 선별한다고 설명합니다. 본문의 'evaluate voice strain, interpret subtle descriptions of worsening symptoms'가 근거입니다.",
+     "optionNotesKo": [
+      "예약금 징수 방식은 본문에서 언급된 바 없습니다.",
+      "자동화된 선별 소프트웨어는 댓글 작성자가 우려하는 기술 방식입니다.",
+      "환자의 목소리 단서와 진료 이력에 대한 숙지를 정확히 반영했습니다.",
+      "보건 당국의 획일적 설문지는 오히려 문제가 될 수 있다고 지적된 대상입니다."
+     ],
+     "evidence": "evaluate voice strain, interpret subtle descriptions of worsening symptoms"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "Furthermore, if a centralized portal leads to increased absenteeism, practitioners will suffer ______, which directly weakens patient-provider relationships.",
+     "options": [
+      "an immediate loss of their professional medical licenses",
+      "unmanageable demands to expand weekend emergency shifts",
+      "a breakdown in long-term treatment consistency",
+      "severe administrative sanctions from regulatory ministries"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "Varga 박사는 가예약과 노쇼가 늘어나면 의사와 환자 간의 지속적인 치료 관계가 깨진다고 우려합니다. 본문의 'splinters longitudinal continuity—the proven foundation of preventative primary medicine'에 해당합니다.",
+     "optionNotesKo": [
+      "의사 면허 박탈로 이어진다는 것은 과장된 오답입니다.",
+      "주말 응급 근무 확대에 대한 언급은 없습니다.",
+      "장기적 진료의 연속성이 단절된다는 본문 맥락을 충실히 담고 있습니다.",
+      "정부 부처로부터 행정 제재를 받는다는 내용은 나오지 않았습니다."
+     ],
+     "evidence": "splinters longitudinal continuity—the proven foundation of preventative primary medicine"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "Nevertheless, clinics cannot simply stick to outdated phone trees; providing provincial grants would allow us to ______, without compromising personalized care.",
+     "options": [
+      "replace receptionist staff with automated phone dispatchers",
+      "upgrade our independent digital tools on our own terms",
+      "eliminate walk-in services in favour of speculative bookings",
+      "outsource all scheduling duties to regional public hospitals"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "주정부 보조금을 지원하면 개별 클리닉이 자율적으로 소프트웨어를 개선할 수 있다는 Varga의 주장을 지지하는 문맥입니다. 본문의 'targeted public subsidies that would enable individual clinics to modernize their existing software'와 일치합니다.",
+     "optionNotesKo": [
+      "접수 직원을 자동 응답기로 전면 대체하자는 것은 글쓴이의 의도와 정반대입니다.",
+      "자체적인 방식으로 클리닉의 디지털 환경을 현대화한다는 내용을 잘 반영했습니다.",
+      "당일 방문 진료를 없애자는 내용 또한 제시되지 않았습니다.",
+      "예약 업무를 대형 병원에 외주 준다는 내용은 본문에 없습니다."
+     ],
+     "evidence": "targeted public subsidies that would enable individual clinics to modernize their existing software"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "Ultimately, any modernization initiative must recognize that ______, rather than treating clinical access as a simple retail transaction.",
+     "options": [
+      "centralized reservation portals completely eradicate physician fatigue",
+      "unattended appointment slots cause negligible harm to clinic workflows",
+      "relational familiarity plays an indispensable role in primary healthcare",
+      "standardized intake algorithms ensure flawless clinical triage"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "1차 의료는 단순 거래가 아니라 환자와의 관계적 맥락이 핵심이라는 Varga 박사의 관점을 수용하고 있습니다. 본문의 'Yet Varga remains unconvinced that standardized algorithms can navigate relational medicine.'이 뒷받침합니다.",
+     "optionNotesKo": [
+      "중앙 포털이 의사의 번아웃을 완전히 없앤다는 주장은 과도하며 본문 결론과 다릅니다.",
+      "예약 부도가 병원 업무에 미치는 영향이 미미하다는 진술은 본문 주장과 반대됩니다.",
+      "환자와의 지속적이고 인간적인 유대 관계가 1차 의료의 핵심이라는 점을 올바르게 표현했습니다.",
+      "표준화된 알고리즘이 완벽한 선별을 보장한다는 것은 글쓴이의 시각과 배치됩니다."
+     ],
+     "evidence": "Yet Varga remains unconvinced that standardized algorithms can navigate relational medicine."
+    }
+   ],
+   "seed": "booking a family doctor appointment",
+   "glossary": {
+    "as": [
+     "~할 때",
+     "~로서"
+    ],
+    "provincial": [
+     "지방의",
+     "도의"
+    ],
+    "health": [
+     "보건",
+     "건강"
+    ],
+    "ministries": [
+     "부처들",
+     "장관직"
+    ],
+    "face": [
+     "직면하다",
+     "마주하다"
+    ],
+    "mounting": [
+     "증가하는",
+     "쌓이는"
+    ],
+    "public": [
+     "대중의",
+     "공공의"
+    ],
+    "frustration": [
+     "좌절감",
+     "불만"
+    ],
+    "over": [
+     "~에 대한",
+     "~ 위에"
+    ],
+    "primary": [
+     "1차의",
+     "주요한"
+    ],
+    "care": [
+     "돌봄",
+     "진료"
+    ],
+    "access": [
+     "접근",
+     "이용"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "contentious": [
+     "논란이 많은",
+     "논쟁적인"
+    ],
+    "policy": [
+     "정책"
+    ],
+    "proposal": [
+     "제안"
+    ],
+    "has": [
+     "가지고 있다",
+     "~하였다"
+    ],
+    "emerged": [
+     "나타났다",
+     "부상했다"
+    ],
+    "establishing": [
+     "설립하는",
+     "구축하는"
+    ],
+    "universal": [
+     "보편적인",
+     "전면적인"
+    ],
+    "government-run": [
+     "정부 운영의",
+     "관영의"
+    ],
+    "digital": [
+     "디지털의"
+    ],
+    "clearinghouse": [
+     "정보 교환소",
+     "중앙 처리소"
+    ],
+    "for": [
+     "~을 위한",
+     "~에 대해"
+    ],
+    "scheduling": [
+     "예약",
+     "일정 관리"
+    ],
+    "family": [
+     "가정의",
+     "가족"
+    ],
+    "physician": [
+     "내과 의사",
+     "의사"
+    ],
+    "consultations": [
+     "상담",
+     "진료"
+    ],
+    "under": [
+     "~하에",
+     "~밑에"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "model": [
+     "방식",
+     "모형"
+    ],
+    "all": [
+     "모든"
+    ],
+    "practices": [
+     "진료실",
+     "관행"
+    ],
+    "would": [
+     "~하겠다",
+     "~할 것이다"
+    ],
+    "surrender": [
+     "포기하다",
+     "내주다"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "independent": [
+     "독립적인"
+    ],
+    "booking": [
+     "예약"
+    ],
+    "channels": [
+     "경로",
+     "채널"
+    ],
+    "in": [
+     "~안에",
+     "~로"
+    ],
+    "favour": [
+     "~을 택하여",
+     "지지"
+    ],
+    "of": [
+     "~의"
+    ],
+    "centralized": [
+     "중앙집중식의"
+    ],
+    "portal": [
+     "포털",
+     "사이트"
+    ],
+    "proponents": [
+     "지지자들"
+    ],
+    "argue": [
+     "주장하다"
+    ],
+    "that": [
+     "~라는 것",
+     "그"
+    ],
+    "the": [
+     "그"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "fragmented": [
+     "분절된",
+     "나뉜"
+    ],
+    "landscape—dominated": [
+     "지배되는 환경",
+     "풍경"
+    ],
+    "by": [
+     "~에 의해"
+    ],
+    "engaged": [
+     "통화 중인",
+     "참여하는"
+    ],
+    "signals": [
+     "신호",
+     "신호음"
+    ],
+    "inconsistent": [
+     "일관되지 않은",
+     "들쑥날쑥한"
+    ],
+    "walk-in": [
+     "예약 없는",
+     "방문 진료의"
+    ],
+    "schedules": [
+     "일정",
+     "시간표"
+    ],
+    "and": [
+     "그리고",
+     "및"
+    ],
+    "disparate": [
+     "이질적인",
+     "각기 다른"
+    ],
+    "private": [
+     "민간의",
+     "사적인"
+    ],
+    "software—creates": [
+     "소프트웨어가 생성하는",
+     "만들어내는"
+    ],
+    "unnecessary": [
+     "불필요한"
+    ],
+    "friction": [
+     "마찰",
+     "불화"
+    ],
+    "citizens": [
+     "시민들"
+    ],
+    "attempting": [
+     "시도하는"
+    ],
+    "to": [
+     "~하기 위해",
+     "~에"
+    ],
+    "secure": [
+     "확보하다",
+     "안전한"
+    ],
+    "timely": [
+     "시기에 맞는",
+     "적절한"
+    ],
+    "medical": [
+     "의학의",
+     "의료의"
+    ],
+    "guidance": [
+     "안내",
+     "지도"
+    ],
+    "conversely": [
+     "반대로",
+     "역으로"
+    ],
+    "frontline": [
+     "최일선의",
+     "현장의"
+    ],
+    "practitioners": [
+     "개원의",
+     "실무자들"
+    ],
+    "express": [
+     "표명하다",
+     "나타내다"
+    ],
+    "deep": [
+     "깊은"
+    ],
+    "reservations": [
+     "우려",
+     "유보"
+    ],
+    "about": [
+     "~에 대한",
+     "약"
+    ],
+    "relinquishing": [
+     "포기하는",
+     "내어주는"
+    ],
+    "control": [
+     "통제",
+     "관리"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "daily": [
+     "일일의",
+     "매일의"
+    ],
+    "calendars": [
+     "달력",
+     "일정표"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "assembled": [
+     "짜여지는",
+     "조립되는"
+    ],
+    "analyst": [
+     "분석가"
+    ],
+    "dr": [
+     "박사"
+    ],
+    "aris": [
+     "이름 (아리스)"
+    ],
+    "thorne": [
+     "이름 (손)"
+    ],
+    "maintains": [
+     "주장하다",
+     "유지하다"
+    ],
+    "status": [
+     "상태",
+     "지위"
+    ],
+    "quo": [
+     "현재 상태"
+    ],
+    "disproportionately": [
+     "불균형하게"
+    ],
+    "penalizes": [
+     "불이익을 주다",
+     "처벌하다"
+    ],
+    "individuals": [
+     "개개인들",
+     "사람들"
+    ],
+    "who": [
+     "~하는 사람들",
+     "누가"
+    ],
+    "cannot": [
+     "할 수 없다"
+    ],
+    "dedicate": [
+     "할애하다",
+     "바치다"
+    ],
+    "weekday": [
+     "평일의",
+     "평일"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "hours": [
+     "시간",
+     "시간대"
+    ],
+    "continuous": [
+     "지속적인",
+     "계속되는"
+    ],
+    "phone": [
+     "전화"
+    ],
+    "redialing": [
+     "재다이얼하기",
+     "전화를 계속 다시 걸기"
+    ],
+    "contends": [
+     "주장한다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "integrated": [
+     "통합된"
+    ],
+    "reservation": [
+     "예약"
+    ],
+    "network": [
+     "망",
+     "네트워크"
+    ],
+    "eliminate": [
+     "없애다",
+     "제거하다"
+    ],
+    "clerical": [
+     "행정의",
+     "사무의"
+    ],
+    "redundancies": [
+     "중복",
+     "인력 감축"
+    ],
+    "generate": [
+     "생성하다",
+     "창출하다"
+    ],
+    "transparent": [
+     "투명한"
+    ],
+    "regional": [
+     "지역의"
+    ],
+    "data": [
+     "데이터",
+     "자료"
+    ],
+    "on": [
+     "~에 대한",
+     "~위에"
+    ],
+    "patient": [
+     "환자"
+    ],
+    "demand": [
+     "수요",
+     "요구"
+    ],
+    "automatically": [
+     "자동으로"
+    ],
+    "reassign": [
+     "재할당하다",
+     "다시 배정하다"
+    ],
+    "unutilized": [
+     "사용되지 않는",
+     "유휴의"
+    ],
+    "time": [
+     "시간"
+    ],
+    "slots": [
+     "시간대",
+     "슬롯"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "cancellations": [
+     "취소"
+    ],
+    "occur": [
+     "발생하다"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "acknowledging": [
+     "인정하는"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "elderly": [
+     "고령의",
+     "노인"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "marginalized": [
+     "소외된"
+    ],
+    "populations": [
+     "인구",
+     "집단"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "struggle": [
+     "고군분투하다",
+     "어려움을 겪다"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가지고"
+    ],
+    "navigation": [
+     "이용",
+     "탐색"
+    ],
+    "asserts": [
+     "주장하다"
+    ],
+    "dedicated": [
+     "전담의",
+     "헌신적인"
+    ],
+    "community": [
+     "지역사회"
+    ],
+    "service": [
+     "서비스",
+     "봉사"
+    ],
+    "desks": [
+     "데스크",
+     "안내소"
+    ],
+    "could": [
+     "~할 수 있다"
+    ],
+    "readily": [
+     "쉽게",
+     "기꺼이"
+    ],
+    "assist": [
+     "돕다",
+     "지원하다"
+    ],
+    "those": [
+     "~하는 사람들"
+    ],
+    "lacking": [
+     "부족한"
+    ],
+    "internet": [
+     "인터넷"
+    ],
+    "literacy": [
+     "활용 능력",
+     "문해력"
+    ],
+    "ensuring": [
+     "보장하는"
+    ],
+    "equity": [
+     "공평",
+     "공정성"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "preserved": [
+     "유지되는",
+     "보존된"
+    ],
+    "overall": [
+     "전반적인"
+    ],
+    "clinic": [
+     "병원",
+     "의원"
+    ],
+    "administrative": [
+     "행정의"
+    ],
+    "efficiency": [
+     "효율성"
+    ],
+    "dramatically": [
+     "극적으로",
+     "대폭"
+    ],
+    "elevated": [
+     "높아진",
+     "상승한"
+    ],
+    "however": [
+     "그러나"
+    ],
+    "clara": [
+     "이름 (Clara)"
+    ],
+    "varga": [
+     "이름 (Varga)"
+    ],
+    "veteran": [
+     "베테랑의",
+     "경력이 많은"
+    ],
+    "practitioner": [
+     "개업의",
+     "실무자"
+    ],
+    "speaking": [
+     "말하는"
+    ],
+    "behalf": [
+     "대표하여"
+    ],
+    "doctors": [
+     "의사들"
+    ],
+    "warns": [
+     "경고하다"
+    ],
+    "replacing": [
+     "대체하는"
+    ],
+    "experienced": [
+     "경험이 풍부한"
+    ],
+    "receptionists": [
+     "접수 담당자"
+    ],
+    "automated": [
+     "자동화된"
+    ],
+    "software": [
+     "소프트웨어"
+    ],
+    "overlooks": [
+     "간과하다"
+    ],
+    "fundamental": [
+     "근본적인"
+    ],
+    "clinical": [
+     "임상의",
+     "임상적인"
+    ],
+    "safeguard": [
+     "안전장치",
+     "보호 수단"
+    ],
+    "human": [
+     "인간의",
+     "사람의"
+    ],
+    "triage": [
+     "환자 분류",
+     "중증도 분류"
+    ],
+    "points": [
+     "지적하다"
+    ],
+    "out": [
+     "밖으로",
+     "드러내어"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "do": [
+     "하다"
+    ],
+    "far": [
+     "훨씬"
+    ],
+    "more": [
+     "더 많은"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "transcribe": [
+     "기록하다",
+     "옮겨 적다"
+    ],
+    "dates": [
+     "날짜"
+    ],
+    "they": [
+     "그들"
+    ],
+    "evaluate": [
+     "평가하다"
+    ],
+    "voice": [
+     "목소리"
+    ],
+    "strain": [
+     "긴장",
+     "부담",
+     "무리"
+    ],
+    "interpret": [
+     "판독하다",
+     "해석하다"
+    ],
+    "subtle": [
+     "미세한",
+     "감지하기 힘든"
+    ],
+    "descriptions": [
+     "설명"
+    ],
+    "worsening": [
+     "악화되는"
+    ],
+    "symptoms": [
+     "증상"
+    ],
+    "leverage": [
+     "활용하다",
+     "이용하다"
+    ],
+    "long-standing": [
+     "오랫동안 지속된"
+    ],
+    "familiarity": [
+     "친숙함",
+     "익숙함"
+    ],
+    "patient's": [
+     "환자의"
+    ],
+    "trajectory": [
+     "경과",
+     "궤적"
+    ],
+    "prioritize": [
+     "우선시하다"
+    ],
+    "urgent": [
+     "긴급한"
+    ],
+    "her": [
+     "그녀의"
+    ],
+    "view": [
+     "견해",
+     "관점"
+    ],
+    "algorithmic": [
+     "알고리즘에 의한"
+    ],
+    "intake": [
+     "접수",
+     "섭취"
+    ],
+    "forms": [
+     "양식",
+     "서식"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "inevitably": [
+     "필연적으로",
+     "반드시"
+    ],
+    "homogenize": [
+     "획일화하다"
+    ],
+    "appointments": [
+     "예약"
+    ],
+    "inadvertently": [
+     "부지불식간에",
+     "무심코"
+    ],
+    "slotting": [
+     "배정하는"
+    ],
+    "potentially": [
+     "잠재적으로"
+    ],
+    "critical": [
+     "위중한",
+     "중대한"
+    ],
+    "cardiac": [
+     "심장의"
+    ],
+    "symptom": [
+     "증상"
+    ],
+    "into": [
+     "~ 안으로"
+    ],
+    "routine": [
+     "일반적인",
+     "일상적인"
+    ],
+    "consultation": [
+     "진료",
+     "상담"
+    ],
+    "slot": [
+     "시간대"
+    ],
+    "pushing": [
+     "밀어내는"
+    ],
+    "back": [
+     "뒤로"
+    ],
+    "patients": [
+     "환자들"
+    ],
+    "genuinely": [
+     "진정으로"
+    ],
+    "require": [
+     "필요로 하다"
+    ],
+    "expedited": [
+     "신속 처리되는"
+    ],
+    "evaluation": [
+     "평가"
+    ],
+    "counters": [
+     "반박하다"
+    ],
+    "need": [
+     "필요가 있다"
+    ],
+    "not": [
+     "~가 아닌"
+    ],
+    "be": [
+     "~이다",
+     "되다"
+    ],
+    "compromised": [
+     "손상되다",
+     "타협하다"
+    ],
+    "technological": [
+     "기술적인"
+    ],
+    "modernization": [
+     "현대화"
+    ],
+    "he": [
+     "그"
+    ],
+    "envisions": [
+     "구상하다",
+     "예상하다"
+    ],
+    "adaptive": [
+     "적응형의"
+    ],
+    "system": [
+     "체계",
+     "시스템",
+     "제도"
+    ],
+    "equipped": [
+     "갖춘",
+     "장비된"
+    ],
+    "standardized": [
+     "표준화된"
+    ],
+    "clinically": [
+     "임상적으로"
+    ],
+    "vetted": [
+     "철저히 검증된",
+     "심사를 거친"
+    ],
+    "diagnostic": [
+     "진단의"
+    ],
+    "decision": [
+     "결정",
+     "판단"
+    ],
+    "trees": [
+     "수형도",
+     "나무들"
+    ],
+    "can": [
+     "~할 수 있다",
+     "캔"
+    ],
+    "safely": [
+     "안전하게"
+    ],
+    "redirect": [
+     "재지정하다",
+     "돌리다"
+    ],
+    "acute": [
+     "급성의",
+     "심각한"
+    ],
+    "cases": [
+     "환자 사례",
+     "경우"
+    ],
+    "toward": [
+     "~쪽으로"
+    ],
+    "emergency": [
+     "응급"
+    ],
+    "departments": [
+     "과",
+     "부서"
+    ],
+    "prompt": [
+     "촉발하다",
+     "신속한"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "alerts": [
+     "경고",
+     "알림"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "highlights": [
+     "강조하다",
+     "부각하다"
+    ],
+    "burnout": [
+     "번아웃",
+     "극심한 피로"
+    ],
+    "frequently": [
+     "자주",
+     "빈번히"
+    ],
+    "stems": [
+     "비롯되다",
+     "유래하다"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "relentless": [
+     "끊임없는",
+     "가혹한"
+    ],
+    "paperwork": [
+     "서류 작업",
+     "행정 업무"
+    ],
+    "poorly": [
+     "제대로 못 된",
+     "부실하게"
+    ],
+    "optimized": [
+     "최적화된"
+    ],
+    "problems": [
+     "문제점"
+    ],
+    "workflow": [
+     "업무 흐름",
+     "작업 공정"
+    ],
+    "alleviate": [
+     "완화하다",
+     "덜어주다"
+    ],
+    "distributing": [
+     "분배하는",
+     "나누는"
+    ],
+    "volume": [
+     "양",
+     "물량",
+     "볼륨"
+    ],
+    "evenly": [
+     "고르게",
+     "균등하게"
+    ],
+    "across": [
+     "전걸쳐",
+     "가로질러"
+    ],
+    "networks": [
+     "네트워크",
+     "망"
+    ],
+    "yet": [
+     "그렇지만",
+     "아직"
+    ],
+    "remains": [
+     "~인 상태로 남아 있다"
+    ],
+    "unconvinced": [
+     "확신하지 못하는",
+     "의심하는"
+    ],
+    "algorithms": [
+     "알고리즘"
+    ],
+    "navigate": [
+     "다루다",
+     "길을 찾다"
+    ],
+    "relational": [
+     "관계 중심의",
+     "관의적인"
+    ],
+    "medicine": [
+     "의학",
+     "의술",
+     "약"
+    ],
+    "she": [
+     "그녀"
+    ],
+    "cautions": [
+     "경고하다",
+     "주의를 주다"
+    ],
+    "impersonal": [
+     "인간미 없는",
+     "비인격적인"
+    ],
+    "web": [
+     "웹",
+     "인터넷"
+    ],
+    "portals": [
+     "포털 사이트",
+     "포털"
+    ],
+    "lead": [
+     "이어지다",
+     "이끌다"
+    ],
+    "higher": [
+     "더 높은"
+    ],
+    "rates": [
+     "비율",
+     "요율"
+    ],
+    "missed": [
+     "노쇼의",
+     "놓친"
+    ],
+    "casually": [
+     "가볍게",
+     "무심코"
+    ],
+    "speculative": [
+     "가상의",
+     "투기적인",
+     "확정되지 않은"
+    ],
+    "multiple": [
+     "여러의",
+     "다수의"
+    ],
+    "providers": [
+     "의료 제공자",
+     "공급자"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "feeling": [
+     "느끼다",
+     "감정"
+    ],
+    "personal": [
+     "개인적인"
+    ],
+    "accountability": [
+     "책임감",
+     "책무"
+    ],
+    "such": [
+     "그러한"
+    ],
+    "behavior": [
+     "행동"
+    ],
+    "emphasizes": [
+     "강조하다"
+    ],
+    "splinters": [
+     "산산이 부수다",
+     "와해시키다"
+    ],
+    "longitudinal": [
+     "장기적인",
+     "종단적인"
+    ],
+    "continuity—the": [
+     "지속성"
+    ],
+    "proven": [
+     "입증된"
+    ],
+    "foundation": [
+     "기초",
+     "토대"
+    ],
+    "preventative": [
+     "예방의"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "imposing": [
+     "강요하는",
+     "부과하는"
+    ],
+    "rigid": [
+     "엄격한",
+     "경직된"
+    ],
+    "monopoly": [
+     "독점"
+    ],
+    "proposes": [
+     "제안하다"
+    ],
+    "targeted": [
+     "표적화된",
+     "맞춤형의"
+    ],
+    "subsidies": [
+     "보조금"
+    ],
+    "enable": [
+     "가능하게 하다"
+    ],
+    "individual": [
+     "개별적인",
+     "개인"
+    ],
+    "clinics": [
+     "클리닉",
+     "의원"
+    ],
+    "modernize": [
+     "현대화하다"
+    ],
+    "existing": [
+     "기존의"
+    ],
+    "allowing": [
+     "허용하는"
+    ],
+    "teams": [
+     "팀",
+     "의료진"
+    ],
+    "retain": [
+     "유지하다"
+    ],
+    "ultimate": [
+     "최종적인"
+    ],
+    "discretion": [
+     "재량권",
+     "결정권"
+    ],
+    "unique": [
+     "독특한",
+     "고유한"
+    ],
+    "demographics": [
+     "인구통계학적 특성",
+     "고객층"
+    ],
+    "office": [
+     "사무실",
+     "의원"
+    ],
+    "administrator": [
+     "행정 담당자",
+     "관리자"
+    ],
+    "busy": [
+     "바쁜"
+    ],
+    "suburban": [
+     "교외의"
+    ],
+    "i": [
+     "나"
+    ],
+    "find": [
+     "여기다",
+     "생각하다",
+     "찾다"
+    ],
+    "debate": [
+     "토론",
+     "논쟁"
+    ],
+    "vital": [
+     "필수적인",
+     "중요한"
+    ],
+    "rightly": [
+     "올바르게",
+     "당연히"
+    ],
+    "observes": [
+     "언급하다",
+     "관찰하다"
+    ],
+    "frustrated": [
+     "좌절한",
+     "불만족스러운"
+    ],
+    "share": [
+     "공유하다",
+     "공감하다"
+    ],
+    "varga's": [
+     "바르가의 (인명)",
+     "사람 이름"
+    ],
+    "skepticism": [
+     "회의론",
+     "의심"
+    ],
+    "regarding": [
+     "~에 관한"
+    ],
+    "single": [
+     "단일의"
+    ],
+    "government": [
+     "정부"
+    ],
+    "platform": [
+     "플랫폼"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "team": [
+     "팀"
+    ],
+    "relies": [
+     "의존하다"
+    ],
+    "heavily": [
+     "크게",
+     "많이",
+     "무겁게"
+    ],
+    "truly": [
+     "진정으로"
+    ],
+    "fragile": [
+     "허약한",
+     "취약한"
+    ],
+    "underreport": [
+     "축소하여 보고하다",
+     "제대로 알리지 않다"
+    ],
+    "form": [
+     "양식",
+     "서식"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "leads": [
+     "이어지다",
+     "이끌다"
+    ],
+    "increased": [
+     "증가된"
+    ],
+    "absenteeism": [
+     "결근율",
+     "노쇼율",
+     "결석"
+    ],
+    "suffer": [
+     "피해를 입다",
+     "고통받다"
+    ],
+    "which": [
+     "어떤",
+     "무엇"
+    ],
+    "directly": [
+     "직접적으로"
+    ],
+    "weakens": [
+     "약화시키다"
+    ],
+    "patient-provider": [
+     "환자-의료진"
+    ],
+    "relationships": [
+     "관계"
+    ],
+    "nevertheless": [
+     "그럼에도 불구하고"
+    ],
+    "simply": [
+     "단순히"
+    ],
+    "stick": [
+     "고수하다",
+     "붙어 있다"
+    ],
+    "outdated": [
+     "구식의"
+    ],
+    "providing": [
+     "제공하는"
+    ],
+    "grants": [
+     "보조금"
+    ],
+    "allow": [
+     "허용하다"
+    ],
+    "us": [
+     "우리"
+    ],
+    "compromising": [
+     "손상시키는"
+    ],
+    "personalized": [
+     "개인 맞춤형의"
+    ],
+    "ultimately": [
+     "궁극적으로"
+    ],
+    "any": [
+     "어떤",
+     "모든"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "must": [
+     "해야 한다"
+    ],
+    "recognize": [
+     "인식하다"
+    ],
+    "rather": [
+     "오히려"
+    ],
+    "treating": [
+     "다루는"
+    ],
+    "simple": [
+     "단순한"
+    ],
+    "retail": [
+     "소매의"
+    ],
+    "transaction": [
+     "거래"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "core": [
+     "핵심의"
+    ],
+    "deficiency": [
+     "결함",
+     "부족"
+    ],
+    "does": [
+     "하다"
+    ],
+    "highlight": [
+     "강조하다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "prevents": [
+     "막다",
+     "방지하다"
+    ],
+    "coordinators": [
+     "조정자"
+    ],
+    "collecting": [
+     "수집하는",
+     "받는"
+    ],
+    "appointment": [
+     "예약"
+    ],
+    "fees": [
+     "수수료",
+     "요금"
+    ],
+    "routinely": [
+     "습관적으로",
+     "일상적으로"
+    ],
+    "directs": [
+     "보내다",
+     "향하게 하다"
+    ],
+    "complaints": [
+     "불만"
+    ],
+    "general": [
+     "일반적인"
+    ],
+    "queues": [
+     "대기열"
+    ],
+    "unfairly": [
+     "불공평하게"
+    ],
+    "disadvantages": [
+     "불이익을 주다"
+    ],
+    "constrained": [
+     "제한된"
+    ],
+    "availability": [
+     "시간 가용성",
+     "이용 가능성"
+    ],
+    "forces": [
+     "강제하다"
+    ],
+    "operate": [
+     "운영하다"
+    ],
+    "electronic": [
+     "전자의"
+    ],
+    "record": [
+     "기록"
+    ],
+    "systems": [
+     "시스템"
+    ],
+    "expresses": [
+     "표명하다"
+    ],
+    "concern": [
+     "우려"
+    ],
+    "personnel": [
+     "인력",
+     "직원"
+    ],
+    "manage": [
+     "관리하다"
+    ],
+    "manually": [
+     "수동으로"
+    ],
+    "grant": [
+     "보조금",
+     "승인하다"
+    ],
+    "eligibility": [
+     "자격"
+    ],
+    "initiatives": [
+     "계획"
+    ],
+    "discourage": [
+     "단념시키다",
+     "저해하다"
+    ],
+    "older": [
+     "고령의",
+     "나이가 많은"
+    ],
+    "members": [
+     "구성원"
+    ],
+    "seeking": [
+     "구하는",
+     "찾는"
+    ],
+    "basic": [
+     "기본적인"
+    ],
+    "advice": [
+     "조언"
+    ],
+    "strip": [
+     "빼앗다"
+    ],
+    "away": [
+     "없애다",
+     "떨어져"
+    ],
+    "assessment": [
+     "평가"
+    ],
+    "performed": [
+     "행해지는",
+     "수행되는"
+    ],
+    "desk": [
+     "데스크",
+     "안내 Desk"
+    ],
+    "suggest": [
+     "제안하다"
+    ],
+    "severe": [
+     "심각한"
+    ],
+    "conditions": [
+     "질환",
+     "상태"
+    ],
+    "mandating": [
+     "의무화하는"
+    ],
+    "report": [
+     "보고하다"
+    ],
+    "employing": [
+     "사용하는",
+     "고용하는"
+    ],
+    "evidence-based": [
+     "증거 기반의"
+    ],
+    "guided": [
+     "유도되는",
+     "지침에 따른"
+    ],
+    "protocols": [
+     "프로토콜",
+     "절차"
+    ],
+    "channel": [
+     "보내다",
+     "채널"
+    ],
+    "appropriately": [
+     "적절히"
+    ],
+    "fixed": [
+     "고정된"
+    ],
+    "senior": [
+     "고참의",
+     "연세가 드신"
+    ],
+    "physicians": [
+     "의사"
+    ],
+    "relying": [
+     "의존하는"
+    ],
+    "exclusively": [
+     "배타적으로",
+     "오로지"
+    ],
+    "local": [
+     "지역의"
+    ],
+    "filter": [
+     "걸러내다"
+    ],
+    "high-risk": [
+     "고위험의"
+    ],
+    "callers": [
+     "전화 걸기"
+    ],
+    "according": [
+     "따라"
+    ],
+    "undesirable": [
+     "바람직하지 않은"
+    ],
+    "habit": [
+     "습관"
+    ],
+    "exacerbated": [
+     "악화된"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "hubs": [
+     "허브"
+    ],
+    "withholding": [
+     "보류하는",
+     "숨기는"
+    ],
+    "chronic": [
+     "만성의"
+    ],
+    "records": [
+     "기록"
+    ],
+    "questionnaires": [
+     "설문지"
+    ],
+    "reserving": [
+     "예약하는"
+    ],
+    "tentative": [
+     "잠정적인"
+    ],
+    "following": [
+     "따르는",
+     "이행하는"
+    ],
+    "through": [
+     "완수하여"
+    ],
+    "bypassing": [
+     "우회하는",
+     "거치지 않는"
+    ],
+    "altogether": [
+     "완전히"
+    ],
+    "search": [
+     "찾기",
+     "검색"
+    ],
+    "specialists": [
+     "전문의"
+    ],
+    "disputing": [
+     "이의를 제기하는"
+    ],
+    "decisions": [
+     "결정"
+    ],
+    "formal": [
+     "공식적인"
+    ],
+    "appeals": [
+     "이의 신청"
+    ],
+    "alternative": [
+     "대안의"
+    ],
+    "approach": [
+     "접근법"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "mandatory": [
+     "의무적인"
+    ],
+    "shared": [
+     "공유되는"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치의"
+    ],
+    "call": [
+     "통화"
+    ],
+    "centres": [
+     "센터"
+    ],
+    "run": [
+     "운영하다"
+    ],
+    "licensed": [
+     "면허가 있는",
+     "인가받은"
+    ],
+    "nurse": [
+     "간호사"
+    ],
+    "introducing": [
+     " 도입하는",
+     " 소개하는"
+    ],
+    "statutory": [
+     "법정의",
+     "법에 정해진"
+    ],
+    "monetary": [
+     "화폐의",
+     "금전적인"
+    ],
+    "penalties": [
+     "처벌",
+     "벌금"
+    ],
+    "miss": [
+     "놓치다",
+     "결석하다"
+    ],
+    "scheduled": [
+     "예정된",
+     "일정에 잡힌"
+    ],
+    "visits": [
+     "방문"
+    ],
+    "requiring": [
+     "요구하는"
+    ],
+    "set": [
+     "설정하다",
+     "정하다"
+    ],
+    "walk-ins": [
+     "예약 없이 찾아오는 환자",
+     "워크인"
+    ],
+    "state": [
+     "주",
+     "상태",
+     "말하다"
+    ],
+    "financial": [
+     "재정의",
+     "금융의"
+    ],
+    "support": [
+     "지원",
+     "지지"
+    ],
+    "upgrade": [
+     "업그레이드하다",
+     "개선하다"
+    ],
+    "own": [
+     "자신의",
+     "소유하다"
+    ],
+    "tools": [
+     "도구"
+    ],
+    "incurring": [
+     "(비용·손실을) 발생시키는",
+     "초래하는"
+    ],
+    "punitive": [
+     "처벌적인",
+     "징벌적인"
+    ],
+    "failing": [
+     "실패하는",
+     "하지 못하는"
+    ],
+    "show": [
+     "보여주다",
+     "나타나다"
+    ],
+    "up": [
+     "나타나다",
+     "위로"
+    ],
+    "at": [
+     "~에"
+    ],
+    "competing": [
+     "경쟁하는"
+    ],
+    "facilities": [
+     "시설"
+    ],
+    "supplies": [
+     "용품",
+     "공급품"
+    ],
+    "spending": [
+     "지출"
+    ],
+    "trying": [
+     "노력하는",
+     "애쓰는"
+    ],
+    "get": [
+     "얻다",
+     "구하다"
+    ],
+    "lines": [
+     "선",
+     "줄"
+    ],
+    "navigating": [
+     "탐색하는",
+     "길을 찾는"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "deposits": [
+     "예금",
+     "보증금"
+    ],
+    "collected": [
+     "수집된",
+     "모인"
+    ],
+    "before": [
+     "~ 전에"
+    ],
+    "summaries": [
+     "요약"
+    ],
+    "generated": [
+     "생성된",
+     "발생한"
+    ],
+    "verbal": [
+     "언어의",
+     "구두의"
+    ],
+    "indicators": [
+     "지표",
+     "표시"
+    ],
+    "backgrounds": [
+     "배경"
+    ],
+    "supplied": [
+     "공급된"
+    ],
+    "authorities": [
+     "당국"
+    ],
+    "loss": [
+     "손실"
+    ],
+    "professional": [
+     "전문적인",
+     "전문가"
+    ],
+    "licenses": [
+     "면허",
+     "허가증"
+    ],
+    "unmanageable": [
+     "감당할 수 없는"
+    ],
+    "demands": [
+     "요구",
+     "수요"
+    ],
+    "expand": [
+     "확장하다",
+     "넓히다"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "shifts": [
+     "근무 교대",
+     "교대 근무"
+    ],
+    "breakdown": [
+     "고장",
+     "분해",
+     "세부 분석"
+    ],
+    "long-term": [
+     "장기의"
+    ],
+    "treatment": [
+     "치료"
+    ],
+    "consistency": [
+     "일관성"
+    ],
+    "sanctions": [
+     "제재"
+    ],
+    "regulatory": [
+     "규제의"
+    ],
+    "replace": [
+     "대체하다",
+     "대신하다"
+    ],
+    "receptionist": [
+     "접수 담당자"
+    ],
+    "dispatchers": [
+     "배차원",
+     "파견원"
+    ],
+    "terms": [
+     "용어",
+     "조건"
+    ],
+    "services": [
+     "서비스"
+    ],
+    "bookings": [
+     "예약"
+    ],
+    "outsource": [
+     "외주를 주다"
+    ],
+    "duties": [
+     "임무",
+     "직무"
+    ],
+    "hospitals": [
+     "병원"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "eradicate": [
+     "근절하다",
+     "박멸하다"
+    ],
+    "fatigue": [
+     "피로"
+    ],
+    "unattended": [
+     "방치된",
+     "돌보는 사람이 없는"
+    ],
+    "cause": [
+     "원인",
+     "야기하다"
+    ],
+    "negligible": [
+     "무시할 만한",
+     "하찮은"
+    ],
+    "harm": [
+     "해",
+     "손해"
+    ],
+    "workflows": [
+     "작업 흐름",
+     "업무 프로세스"
+    ],
+    "plays": [
+     "역할을 하다",
+     "연극"
+    ],
+    "indispensable": [
+     "없어서는 안 될",
+     "필수적인"
+    ],
+    "role": [
+     "역할"
+    ],
+    "healthcare": [
+     "의료",
+     "보건"
+    ],
+    "ensure": [
+     "보장하다",
+     "반드시 ~하게 하다"
+    ],
+    "flawless": [
+     "결점 없는",
+     "완벽한"
+    ]
+   }
+  }
+ ]
+}

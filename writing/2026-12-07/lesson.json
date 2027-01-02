@@ -1,0 +1,1539 @@
+{
+ "date": "2026-12-07",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Request for Extended Library Study Room Booking",
+   "topic": "Education",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "You are currently working on a collaborative research project with your classmates at Maple Leaf College. Your group urgently needs a quiet space to meet for the next two weeks to finalize your presentation, but the standard booking limit for the study rooms is only two hours per day.",
+   "samples": {
+    "weak": "Dear Library Manager,\n\nI am writing this email because I want to ask you a big favor about the study rooms. My group and my classmates are doing a very important research project for our class at Maple Leaf College. We need to meet everyday for the next two weeks to finish our presentation slides. However, the rule says we can only book the room for two hours. This is not enough time for us because we always discuss a lot of things and need more hours.\n\nCould you please let us use the room longer, maybe four hours? It would help us very much. Also, we will keep the room very clean and quiet. Please let me know your answer soon.\n\nThank you,\nTom",
+    "normal": "Dear Library Manager,\n\nMy name is Sarah Jenkins, and I am a second-year business student at Maple Leaf College. I am writing to request a special accommodation regarding the booking limit for the second-floor study rooms.\n\nCurrently, my project team and I are preparing a major research presentation that is due in two weeks. Because of the heavy workload, the standard two-hour daily limit is not sufficient for us to coordinate our findings and practice our delivery. We were wondering if it might be possible to extend our daily booking to four hours starting next Monday.\n\nTo ensure we do not disrupt other students, we are more than willing to use Room 204, which is located in the quieter corner of the floor. We promise to respect all facility guidelines and keep the space tidy. \n\nThank you for considering our request. I look forward to your positive reply.\n\nBest regards,\nSarah Jenkins",
+    "top": "Dear Library Management Team,\n\nI hope this email finds you well. My name is Liam Vance, and I am writing on behalf of my research group in the Department of Environmental Studies at Maple Leaf College. We are currently finalizing our capstone project, which requires intensive collaboration and coordination among all team members.\n\nDue to the comprehensive nature of our presentation, the current two-hour daily limit on the group study rooms falls short of our scheduling needs. We would like to formally request an extension of our booking duration to four hours per day for the upcoming two-week period leading up to our submission deadline.\n\nWe understand that these rooms are in high demand, so we are completely flexible regarding the time slot. If necessary, we are happy to utilize the less frequently booked rooms on the third floor to minimize any inconvenience to other students. Furthermore, we guarantee that the space will be left immaculate after each session.\n\nThank you for your time and assistance with this matter. We truly appreciate your support in helping us succeed academically.\n\nSincerely,\nLiam Vance"
+   },
+   "keywords": [
+    {
+     "phrase": "on behalf of",
+     "meaningKo": "~를 대표하여"
+    },
+    {
+     "phrase": "capstone project",
+     "meaningKo": "종합 과제, 졸업 논문 프로젝트"
+    },
+    {
+     "phrase": "falls short of",
+     "meaningKo": "~에 미치지 못하다"
+    },
+    {
+     "phrase": "formally request",
+     "meaningKo": "정식으로 요청하다"
+    },
+    {
+     "phrase": "upcoming",
+     "meaningKo": "다가오는"
+    },
+    {
+     "phrase": "minimize any inconvenience",
+     "meaningKo": "불편을 최소화하다"
+    },
+    {
+     "phrase": "immaculate",
+     "meaningKo": "결점 없는, 아주 깔끔한"
+    }
+   ],
+   "tipsKo": [
+    "이메일 목적을 첫 문단에서 명확히 밝히고 본인의 소속을 언급하세요.",
+    "연장 요청에 대한 타당한 이유와 구체적인 기간을 상세히 설명하세요.",
+    "도서관 이용 규칙 준수 및 타인에게 주는 불편을 줄이겠다는 대안을 제시하세요."
+   ],
+   "recipient": "Library Manager",
+   "instructions": [
+    "Explain the research project you are working on.",
+    "Request an extension for the study room booking and give reasons.",
+    "Suggest how you will minimize any inconvenience to other students."
+   ],
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "are": [
+     "이다",
+     "있다"
+    ],
+    "currently": [
+     "현재",
+     "지금"
+    ],
+    "working": [
+     "작업하는",
+     "일하는"
+    ],
+    "on": [
+     "~에 대한",
+     "~위에"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "collaborative": [
+     "협력적인",
+     "공동의"
+    ],
+    "research": [
+     "연구",
+     "조사"
+    ],
+    "project": [
+     "프로젝트",
+     "과제"
+    ],
+    "with": [
+     "~와 함께",
+     "~와"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "classmates": [
+     "반 친구들",
+     "급우들"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "maple": [
+     "단풍나무"
+    ],
+    "leaf": [
+     "잎"
+    ],
+    "college": [
+     "대학"
+    ],
+    "group": [
+     "모둠",
+     "그룹",
+     "단체"
+    ],
+    "urgently": [
+     "긴급하게",
+     "급히"
+    ],
+    "needs": [
+     "필요로 하다"
+    ],
+    "quiet": [
+     "조용한",
+     "한적한"
+    ],
+    "space": [
+     "공간",
+     "장소"
+    ],
+    "to": [
+     "~하기 위해",
+     "~로"
+    ],
+    "meet": [
+     "만나다",
+     "모이다"
+    ],
+    "for": [
+     "~동안",
+     "~을 위해"
+    ],
+    "the": [
+     "그"
+    ],
+    "next": [
+     "다음의",
+     "다가오는"
+    ],
+    "two": [
+     "둘",
+     "2개의"
+    ],
+    "weeks": [
+     "몇 주",
+     "2주일"
+    ],
+    "finalize": [
+     "마무리하다",
+     "확정하다"
+    ],
+    "presentation": [
+     "발표",
+     "프레젠테이션"
+    ],
+    "but": [
+     "하지만",
+     "그러나"
+    ],
+    "standard": [
+     "표준의",
+     "일반적인"
+    ],
+    "booking": [
+     "예약"
+    ],
+    "limit": [
+     "제한",
+     "한계"
+    ],
+    "study": [
+     "학습",
+     "공부"
+    ],
+    "rooms": [
+     "방들",
+     "실들"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "only": [
+     "오직",
+     "단지"
+    ],
+    "hours": [
+     "시간들"
+    ],
+    "per": [
+     "~당",
+     "~마다"
+    ],
+    "day": [
+     "하루",
+     "일일"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "request": [
+     "요청하다",
+     "요청"
+    ],
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "extension": [
+     "연장",
+     "연대"
+    ],
+    "room": [
+     "방",
+     "공간"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "give": [
+     "주다",
+     "제시하다"
+    ],
+    "reasons": [
+     "이유들",
+     "사유"
+    ],
+    "suggest": [
+     "제안하다"
+    ],
+    "how": [
+     "어떻게",
+     "방식"
+    ],
+    "will": [
+     "~할 것이다",
+     "의지"
+    ],
+    "minimize": [
+     "최소화하다"
+    ],
+    "any": [
+     "어떤",
+     "조금의"
+    ],
+    "inconvenience": [
+     "불편",
+     "곤란"
+    ],
+    "other": [
+     "다른"
+    ],
+    "students": [
+     "학생들"
+    ],
+    "dear": [
+     "친애하는",
+     "~에게"
+    ],
+    "library": [
+     "도서관"
+    ],
+    "manager": [
+     "관리자",
+     "담당자"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "am": [
+     "~이다",
+     "있다"
+    ],
+    "writing": [
+     "작성하는",
+     "쓰는"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "because": [
+     "~이기 때문에",
+     "왜냐하면"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "ask": [
+     "부탁하다",
+     "요청하다"
+    ],
+    "big": [
+     "큰",
+     "중대한"
+    ],
+    "favor": [
+     "부탁",
+     "호의"
+    ],
+    "about": [
+     "~에 대한",
+     "관한"
+    ],
+    "my": [
+     "나의"
+    ],
+    "doing": [
+     "하고 있는",
+     "행동"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "our": [
+     "우리들의",
+     "우리"
+    ],
+    "class": [
+     "수업",
+     "학급"
+    ],
+    "we": [
+     "우리는",
+     "우리가"
+    ],
+    "need": [
+     "필요로 하다"
+    ],
+    "everyday": [
+     "매일의",
+     "날마다"
+    ],
+    "finish": [
+     "끝내다",
+     "완료하다"
+    ],
+    "slides": [
+     "슬라이드들",
+     "자료"
+    ],
+    "however": [
+     "하지만",
+     "그러나"
+    ],
+    "rule": [
+     "규칙",
+     "규정"
+    ],
+    "says": [
+     "말한다",
+     "적혀 있다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "book": [
+     "예약하다",
+     "책"
+    ],
+    "not": [
+     "~아니다",
+     "않다"
+    ],
+    "enough": [
+     "충분한",
+     "충분히"
+    ],
+    "time": [
+     "시간"
+    ],
+    "us": [
+     "우리를",
+     "우리에게"
+    ],
+    "always": [
+     "항상",
+     "늘"
+    ],
+    "discuss": [
+     "토론하다",
+     "의논하다"
+    ],
+    "lot": [
+     "많음",
+     "많이"
+    ],
+    "of": [
+     "~의"
+    ],
+    "things": [
+     "것들",
+     "사항들"
+    ],
+    "more": [
+     "더 많은",
+     "더"
+    ],
+    "could": [
+     "~할 수 있었다",
+     "~해 주시겠어요?"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "let": [
+     "~하게 하다",
+     "허락하다"
+    ],
+    "use": [
+     "사용하다",
+     "이용하다"
+    ],
+    "longer": [
+     "더 오래",
+     "더 긴"
+    ],
+    "maybe": [
+     "아마도",
+     "어쩌면"
+    ],
+    "four": [
+     "넷",
+     "4개의"
+    ],
+    "it": [
+     "그것"
+    ],
+    "would": [
+     "~할 것이다",
+     "~일 것이다"
+    ],
+    "help": [
+     "돕다",
+     "도움이 되다"
+    ],
+    "much": [
+     "많이",
+     "매우"
+    ],
+    "also": [
+     "또한",
+     "역시"
+    ],
+    "keep": [
+     "유지하다",
+     "지키다"
+    ],
+    "clean": [
+     "깨끗한"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "know": [
+     "알다"
+    ],
+    "answer": [
+     "답변",
+     "대답"
+    ],
+    "soon": [
+     "곧",
+     "머지않아"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "tom": [
+     "사람 이름 (Tom)"
+    ],
+    "name": [
+     "이름"
+    ],
+    "sarah": [
+     "사람 이름 (Sarah)"
+    ],
+    "jenkins": [
+     "성씨 (Jenkins)"
+    ],
+    "second-year": [
+     "2학년의"
+    ],
+    "business": [
+     "경영학",
+     "비즈니스"
+    ],
+    "student": [
+     "학생"
+    ],
+    "special": [
+     "특별한"
+    ],
+    "accommodation": [
+     "편의 제공",
+     "숙소"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "second-floor": [
+     "2층의"
+    ],
+    "team": [
+     "팀",
+     "조"
+    ],
+    "preparing": [
+     "준비하는"
+    ],
+    "major": [
+     "주요한",
+     "큰"
+    ],
+    "that": [
+     "~라는 것",
+     "저것"
+    ],
+    "due": [
+     "마감인",
+     "예정된"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "heavy": [
+     "많은",
+     "무거운"
+    ],
+    "workload": [
+     "업무량",
+     "학습량"
+    ],
+    "two-hour": [
+     "2시간의"
+    ],
+    "daily": [
+     "매일의",
+     "하루의"
+    ],
+    "sufficient": [
+     "충분한"
+    ],
+    "coordinate": [
+     "조율하다",
+     "조정하다"
+    ],
+    "findings": [
+     "연구 결과",
+     "조사 결과물"
+    ],
+    "practice": [
+     "연습하다",
+     "실행"
+    ],
+    "delivery": [
+     "발표 전달력",
+     "전달"
+    ],
+    "were": [
+     "~였다",
+     "~였다오"
+    ],
+    "wondering": [
+     "궁금해하는"
+    ],
+    "if": [
+     "~인지 아닌지",
+     "만약 ~라면"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "possible": [
+     "가능한"
+    ],
+    "extend": [
+     "연장하다"
+    ],
+    "starting": [
+     "~부터",
+     "시작하는"
+    ],
+    "monday": [
+     "월요일"
+    ],
+    "ensure": [
+     "보장하다",
+     "반드시 ~하게 하다"
+    ],
+    "do": [
+     "하다"
+    ],
+    "disrupt": [
+     "방해하다"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "willing": [
+     "기꺼이 하는"
+    ],
+    "which": [
+     "어떤",
+     "~하는"
+    ],
+    "located": [
+     "위치한"
+    ],
+    "quieter": [
+     "더 조용한"
+    ],
+    "corner": [
+     "구석",
+     "모퉁이"
+    ],
+    "floor": [
+     "층",
+     "바닥"
+    ],
+    "promise": [
+     "약속하다"
+    ],
+    "respect": [
+     "존중하다",
+     "준수하다"
+    ],
+    "all": [
+     "모든"
+    ],
+    "facility": [
+     "시설"
+    ],
+    "guidelines": [
+     "지침",
+     "가이드라인"
+    ],
+    "tidy": [
+     "정돈된",
+     "깔끔한"
+    ],
+    "considering": [
+     "고려하여",
+     "~을 생각하면"
+    ],
+    "look": [
+     "기대하다",
+     "보다"
+    ],
+    "forward": [
+     "앞으로"
+    ],
+    "positive": [
+     "긍정적인"
+    ],
+    "reply": [
+     "답장",
+     "회신"
+    ],
+    "best": [
+     "최고의"
+    ],
+    "regards": [
+     "안부",
+     "인사"
+    ],
+    "management": [
+     "관리",
+     "경영진"
+    ],
+    "hope": [
+     "바라다"
+    ],
+    "finds": [
+     "~에게 이르다",
+     "발견하다"
+    ],
+    "well": [
+     "평안히",
+     "잘"
+    ],
+    "liam": [
+     "사람 이름 (리암)"
+    ],
+    "vance": [
+     "사람 성 (밴스)"
+    ],
+    "behalf": [
+     "대표하여",
+     "대신하여"
+    ],
+    "department": [
+     "학과",
+     "부서"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "studies": [
+     "학문",
+     "연구"
+    ],
+    "finalizing": [
+     "마무리하는"
+    ],
+    "capstone": [
+     "종합 과제",
+     "캡스톤"
+    ],
+    "requires": [
+     "요구하다",
+     "필요로 하다"
+    ],
+    "intensive": [
+     "집중적인"
+    ],
+    "collaboration": [
+     "협력"
+    ],
+    "coordination": [
+     "조율",
+     "조정"
+    ],
+    "among": [
+     "~ 사이에"
+    ],
+    "members": [
+     "구성원",
+     "멤버"
+    ],
+    "comprehensive": [
+     "포괄적인",
+     "종합적인"
+    ],
+    "nature": [
+     "본질",
+     "성격",
+     "자연"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "falls": [
+     "못 미치다",
+     "떨어지다"
+    ],
+    "short": [
+     "부족한"
+    ],
+    "scheduling": [
+     "일정 관리",
+     "스케줄링"
+    ],
+    "like": [
+     "~하고 싶다",
+     "~처럼"
+    ],
+    "formally": [
+     "공식적으로"
+    ],
+    "duration": [
+     "기간"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "two-week": [
+     "2주의"
+    ],
+    "period": [
+     "기간"
+    ],
+    "leading": [
+     "이르는",
+     "앞서는"
+    ],
+    "up": [
+     "~까지"
+    ],
+    "submission": [
+     "제출"
+    ],
+    "deadline": [
+     "마감일"
+    ],
+    "understand": [
+     "이해하다",
+     "알고 있다"
+    ],
+    "these": [
+     "이러한",
+     "이"
+    ],
+    "high": [
+     "높은"
+    ],
+    "demand": [
+     "수요"
+    ],
+    "so": [
+     "그래서"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "flexible": [
+     "유연한"
+    ],
+    "slot": [
+     "시간대"
+    ],
+    "necessary": [
+     "필요한"
+    ],
+    "happy": [
+     "기꺼이 ~하는",
+     "행복한"
+    ],
+    "utilize": [
+     "이용하다",
+     "활용하다"
+    ],
+    "less": [
+     "더 적게"
+    ],
+    "frequently": [
+     "자주"
+    ],
+    "booked": [
+     "예약된"
+    ],
+    "third": [
+     "세 번째의"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "guarantee": [
+     "보장하다"
+    ],
+    "left": [
+     "남겨두다",
+     "왼쪽의"
+    ],
+    "immaculate": [
+     "결점 없는",
+     "아주 깔끔한"
+    ],
+    "after": [
+     "~ 후에"
+    ],
+    "each": [
+     "각각의"
+    ],
+    "session": [
+     "시간",
+     "모임"
+    ],
+    "assistance": [
+     "도움",
+     "지원"
+    ],
+    "matter": [
+     "일",
+     "문제"
+    ],
+    "truly": [
+     "진심으로",
+     "정말로"
+    ],
+    "appreciate": [
+     "감사하다",
+     "진가를 알아보다"
+    ],
+    "support": [
+     "지원",
+     "지지"
+    ],
+    "helping": [
+     "돕는 것"
+    ],
+    "succeed": [
+     "성공하다"
+    ],
+    "academically": [
+     "학업적으로"
+    ],
+    "sincerely": [
+     "진심으로"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Proposed Office Cafeteria Upgrade",
+   "topic": "Work",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "Apex Technologies is planning to renovate the main floor cafeteria to improve employee satisfaction. Management is currently deciding between two distinct design concepts for the new space. Employees are invited to complete a survey to voice their preference before the final decision is made.",
+   "samples": {
+    "weak": "Dear Management, I am writing this to say that I want Option A for the new cafeteria. Apex Technologies should replace the current cafeteria with a quiet lounge area because we need a place to rest. When I work all day, my brain is tired and I need a quiet room. The loud noise in the old cafeteria is not good for relaxing. Also, this quiet lounge will help workers talk quietly and read books. Some workers might want a noisy cafe, but quiet is better. Thank you for reading my email about this important choice.",
+    "normal": "Dear Management,\n\nI am writing to share my preference regarding the upcoming cafeteria renovation at Apex Technologies. Between the two choices, the company should replace the current cafeteria with a quiet lounge area.\n\nMy primary reason is that employees desperately need a peaceful environment to decompress during stressful workdays. Our office environment is often fast-paced and noisy, making it difficult to truly recharge during lunch breaks. A quiet lounge with comfortable seating and soft lighting would provide an ideal space for mental rest, improving our overall productivity in the afternoon.\n\nAdditionally, having a quiet zone encourages individual wellness and mindfulness among staff members. While I understand that some colleagues might prefer a vibrant social space for socializing and group chats, a relaxed lounge can still accommodate polite conversations without loud disturbances. Thank you for considering my feedback.",
+    "top": "Dear Management,\n\nI am writing to express my strong support for the recent initiative to redesign our workplace amenities. Regarding the cafeteria upgrade, Apex Technologies should replace the current cafeteria with a quiet lounge area.\n\nFirst and foremost, our daily schedule involves intensive screen time and continuous collaboration, which often leads to mental fatigue. A dedicated quiet lounge would offer employees a sanctuary to decompress, meditate, or read away from the bustling office floor. This vital downtime directly contributes to sustained afternoon focus and overall well-being.\n\nFurthermore, a tranquil environment accommodates professionals who prefer a peaceful lunch break over a loud, bustling atmosphere. Although I acknowledge that a dynamic social hub could enhance team bonding for some departments, the majority of our staff would benefit far more from a serene retreat. We can easily utilize existing meeting rooms for group gatherings, leaving the main floor available for quiet rejuvenation.\n\nThank you for giving us the opportunity to voice our preferences on this matter."
+   },
+   "keywords": [
+    {
+     "phrase": "workplace amenities",
+     "meaningKo": "직장 편의시설"
+    },
+    {
+     "phrase": "sanctuary",
+     "meaningKo": "안식처, 피난처"
+    },
+    {
+     "phrase": "decompress",
+     "meaningKo": "긴장을 풀다, 휴식하다"
+    },
+    {
+     "phrase": "mental fatigue",
+     "meaningKo": "정신적 피로"
+    },
+    {
+     "phrase": "tranquil environment",
+     "meaningKo": "평온한 환경"
+    },
+    {
+     "phrase": "serene retreat",
+     "meaningKo": "고용한 휴식처"
+    },
+    {
+     "phrase": "rejuvenation",
+     "meaningKo": "원기 회복"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 선호하는 옵션을 명확하게 선택하고 입장을 밝히세요.",
+    "선택한 옵션을 지지하는 두 가지 이상의 구체적인 이유와 세부 사항을 논리적으로 전개하세요.",
+    "최고등급 샘플처럼 반대편 옵션의 장점을 짧게 언급하고 이를 부드럽게 반박하는 내용을 포함하세요."
+   ],
+   "options": [
+    "The company should replace the current cafeteria with a quiet lounge area.",
+    "The company should transform the current cafeteria into an interactive collaborative hub."
+   ],
+   "glossary": {
+    "apex": [
+     "최고점",
+     "정점"
+    ],
+    "technologies": [
+     "기술",
+     "과학 기술"
+    ],
+    "is": [
+     "이다",
+     "있다"
+    ],
+    "planning": [
+     "계획하는 중인",
+     "계획"
+    ],
+    "to": [
+     "~하는 것",
+     "~에"
+    ],
+    "renovate": [
+     "보수하다",
+     "개조하다"
+    ],
+    "the": [
+     "그"
+    ],
+    "main": [
+     "주요한",
+     "메인"
+    ],
+    "floor": [
+     "층",
+     "바닥"
+    ],
+    "cafeteria": [
+     "구내식당",
+     "카페테리아"
+    ],
+    "improve": [
+     "향상시키다",
+     "개선하다"
+    ],
+    "employee": [
+     "직원",
+     "종업원"
+    ],
+    "satisfaction": [
+     "만족",
+     "만족도"
+    ],
+    "management": [
+     "경영진",
+     "관리"
+    ],
+    "currently": [
+     "현재",
+     "지금"
+    ],
+    "deciding": [
+     "결정하는",
+     "판정하는"
+    ],
+    "between": [
+     "~ 사이에서"
+    ],
+    "two": [
+     "둘",
+     "2"
+    ],
+    "distinct": [
+     "뚜렷한",
+     "다른"
+    ],
+    "design": [
+     "디자인",
+     "설계"
+    ],
+    "concepts": [
+     "개념",
+     "구상"
+    ],
+    "for": [
+     "~를 위한",
+     "~에 대해"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "space": [
+     "공간"
+    ],
+    "employees": [
+     "직원들"
+    ],
+    "are": [
+     "~이다",
+     "~에 있다"
+    ],
+    "invited": [
+     "초대된",
+     "요청받은"
+    ],
+    "complete": [
+     "완료하다",
+     "작성하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "survey": [
+     "설문조사",
+     "조사"
+    ],
+    "voice": [
+     "목소리",
+     "표명하다"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "preference": [
+     "선호도",
+     "선호"
+    ],
+    "before": [
+     "~ 전에"
+    ],
+    "final": [
+     "최종의"
+    ],
+    "decision": [
+     "결정",
+     "판단"
+    ],
+    "made": [
+     "만들어진",
+     "이뤄진"
+    ],
+    "company": [
+     "회사"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "replace": [
+     "대체하다",
+     "교체하다"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "with": [
+     "~와 함께",
+     "~로"
+    ],
+    "quiet": [
+     "조용한",
+     "한적한"
+    ],
+    "lounge": [
+     "휴게실",
+     "라운지"
+    ],
+    "area": [
+     "구역",
+     "지역"
+    ],
+    "transform": [
+     "변모시키다",
+     "변화시키다"
+    ],
+    "into": [
+     "~로",
+     "~안으로"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "interactive": [
+     "상호작용하는",
+     "쌍방향의"
+    ],
+    "collaborative": [
+     "협력적인",
+     "협동의"
+    ],
+    "hub": [
+     "중심지",
+     "허브"
+    ],
+    "dear": [
+     "친애하는",
+     "귀하의"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰는 중인",
+     "작성"
+    ],
+    "this": [
+     "이것",
+     "이"
+    ],
+    "say": [
+     "말하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저것"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "option": [
+     "선택권",
+     "옵션"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "we": [
+     "우리는",
+     "우리가"
+    ],
+    "need": [
+     "필요로 하다",
+     "필요"
+    ],
+    "place": [
+     "장소",
+     "곳"
+    ],
+    "rest": [
+     "휴식하다",
+     "쉬다"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "work": [
+     "일하다",
+     "일"
+    ],
+    "all": [
+     "모든",
+     "온"
+    ],
+    "day": [
+     "하루",
+     "날"
+    ],
+    "my": [
+     "나의"
+    ],
+    "brain": [
+     "두뇌",
+     "뇌"
+    ],
+    "tired": [
+     "피곤한",
+     "지친"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "room": [
+     "방",
+     "공간"
+    ],
+    "loud": [
+     "시끄러운",
+     "소리가 큰"
+    ],
+    "noise": [
+     "소음",
+     "잡음"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "old": [
+     "예전의",
+     "오래된"
+    ],
+    "not": [
+     "~가 아니다",
+     "않다"
+    ],
+    "good": [
+     "좋은",
+     "알맞은"
+    ],
+    "relaxing": [
+     "편안한",
+     "휴식을 주는"
+    ],
+    "also": [
+     "또한",
+     "]도"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "help": [
+     "돕다",
+     "도움"
+    ],
+    "workers": [
+     "근로자들",
+     "직원들"
+    ],
+    "talk": [
+     "이야기하다",
+     "대화하다"
+    ],
+    "quietly": [
+     "조용히"
+    ],
+    "read": [
+     "읽다"
+    ],
+    "books": [
+     "책들"
+    ],
+    "some": [
+     "어떤",
+     "몇몇의"
+    ],
+    "might": [
+     "~할지도 모른다"
+    ],
+    "noisy": [
+     "시끄러운"
+    ],
+    "cafe": [
+     "카페"
+    ],
+    "but": [
+     "그러나",
+     "하지만"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "reading": [
+     "읽기",
+     "독서"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "about": [
+     "~에 대한",
+     "관한"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "choice": [
+     "선택",
+     "선택지"
+    ],
+    "share": [
+     "공유하다",
+     "나누다"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "renovation": [
+     "보수 공사",
+     "개조"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "choices": [
+     "선택사항들",
+     "선택지"
+    ],
+    "primary": [
+     "주된",
+     "가장 중요한"
+    ],
+    "reason": [
+     "이유",
+     "근거"
+    ],
+    "desperately": [
+     "필사적으로",
+     "간절히"
+    ],
+    "peaceful": [
+     "평화로운",
+     "조용한"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "decompress": [
+     "긴장을 풀다",
+     "휴식을 취하다"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "stressful": [
+     "스트레스를 받는",
+     "스트레스가 많은"
+    ],
+    "workdays": [
+     "근무일들",
+     "평일"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "office": [
+     "사무실"
+    ],
+    "often": [
+     "종종",
+     "자주"
+    ],
+    "fast-paced": [
+     "속도감이 빠른",
+     "전개 빠른"
+    ],
+    "making": [
+     "만드는",
+     "만들기"
+    ],
+    "it": [
+     "그것"
+    ],
+    "difficult": [
+     "어려운",
+     "힘든"
+    ],
+    "truly": [
+     "진정으로",
+     "진짜로"
+    ],
+    "recharge": [
+     "재충전하다"
+    ],
+    "lunch": [
+     "점심"
+    ],
+    "breaks": [
+     "휴식 시간들",
+     "휴식"
+    ],
+    "comfortable": [
+     "편안한"
+    ],
+    "seating": [
+     "좌석 배치",
+     "좌석"
+    ],
+    "soft": [
+     "부드러운",
+     "은은한"
+    ],
+    "lighting": [
+     "조명"
+    ],
+    "would": [
+     "~하곤 했다",
+     "~일 것이다"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "ideal": [
+     "이상적인"
+    ],
+    "mental": [
+     "정신의",
+     "마음의"
+    ],
+    "improving": [
+     "향상시키는",
+     "개선하는"
+    ],
+    "overall": [
+     "전반적인",
+     "전체의"
+    ],
+    "productivity": [
+     "생산성"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "having": [
+     "가지고 있는",
+     "보유"
+    ],
+    "zone": [
+     "구역",
+     "존"
+    ],
+    "encourages": [
+     "장려하다",
+     "권장하다"
+    ],
+    "individual": [
+     "개인의",
+     "개인"
+    ],
+    "wellness": [
+     "건강",
+     "웰빙"
+    ],
+    "mindfulness": [
+     "마음챙김",
+     "명상"
+    ],
+    "among": [
+     "~ 사이에",
+     "중에서"
+    ],
+    "staff": [
+     "직원",
+     "스태프"
+    ],
+    "members": [
+     "구성원들",
+     "회원들"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1823 @@
+{
+ "date": "2026-12-15",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Request for Installation of Acoustic Fencing in Westwood Park",
+   "topic": "Community",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "Residents living adjacent to Westwood Park have experienced a significant increase in noise levels during late-night community gatherings and weekend sports events. This disturbance has negatively affected the sleep quality and daily lives of several households on Willow Crescent. As a concerned local resident, you decide to contact the municipal parks department to propose a practical solution.",
+   "samples": {
+    "weak": "Dear Parks Department, I am writing to you about the noise in Westwood Park. Lately, people are staying very late and making loud noise every weekend. It is hard for my family to sleep. Our house is right next to the park fence, and we hear everything. I think you should put up a tall acoustic fence to block the sound. This will make the neighborhood much more quiet and peaceful for everyone living nearby. Please look into this problem soon and let me know what you can do. Thank you for your time. Sincerely, Mark",
+    "normal": "Dear Parks and Recreation Manager, I am writing to address the ongoing issue of excessive noise coming from Westwood Park during late evenings and weekends. Over the past few months, the increase in community gatherings near Willow Crescent has caused significant disturbance to local residents. The lack of adequate sound barriers means that voices and music travel directly into our homes, severely impacting our sleep and daily routines. Therefore, I kindly request that the city consider installing an acoustic wooden fence along the park boundary adjacent to our properties. Such an upgrade would effectively mitigate the sound levels while preserving the park's aesthetic appeal. I would appreciate it if you could review this proposal and provide an update on potential next steps. Thank you for your attention to this neighborhood concern. Best regards, Mark Taylor",
+    "top": "Dear City Parks Operations Manager, I am writing to formally request the installation of an acoustic barrier along the eastern perimeter of Westwood Park, specifically adjacent to Willow Crescent. Over the past several months, local residents have experienced a noticeable escalation in ambient noise during late-night gatherings and weekend athletic events. Because our properties share a direct property line with the park, the absence of proper sound insulation allows disruptive noise to travel unimpeded into our homes, adversely affecting our sleep quality and overall well-being. To permanently resolve this recurring issue, I propose the construction of a tall, durable acoustic wooden fence that would absorb sound while maintaining the neighborhood aesthetic. Implementing this measure would foster a more harmonious balance between community recreation and residential peace. I welcome the opportunity to discuss this proposal further and would appreciate your prompt review of this matter. Thank you for your continued dedication to our community. Sincerely, Mark Taylor"
+   },
+   "keywords": [
+    {
+     "phrase": "acoustic barrier",
+     "meaningKo": "방음벽"
+    },
+    {
+     "phrase": "eastern perimeter",
+     "meaningKo": "동쪽 경계선"
+    },
+    {
+     "phrase": "escalation in ambient noise",
+     "meaningKo": "주변 소음의 증가"
+    },
+    {
+     "phrase": "share a direct property line",
+     "meaningKo": "부지가 직접 맞닿아 있다"
+    },
+    {
+     "phrase": "sound insulation",
+     "meaningKo": "방음"
+    },
+    {
+     "phrase": "adversely affecting",
+     "meaningKo": "악영향을 미치는"
+    },
+    {
+     "phrase": "recurring issue",
+     "meaningKo": "반복되는 문제"
+    },
+    {
+     "phrase": "harmonious balance",
+     "meaningKo": "조화로운 균형"
+    }
+   ],
+   "tipsKo": [
+    "이메일 첫 부분에서 민원을 제기하게 된 배경과 구체적인 장소를 명확히 밝히세요.",
+    "소음이나 불편함이 거주자들에게 미치는 악영향을 구체적인 사례를 들어 설명하세요.",
+    "현실적인 해결책(방음벽 설치 등)을 정중하게 제안하고 향후 조치를 문의하며 마무리하세요."
+   ],
+   "recipient": "City Parks Operations Manager",
+   "instructions": [
+    "Describe the recent noise issues affecting residents near the park.",
+    "Explain how these disturbances are impacting your daily life.",
+    "Propose the installation of an acoustic fence and request a review."
+   ],
+   "glossary": {
+    "residents": [
+     "주민",
+     "거주자"
+    ],
+    "living": [
+     "사는",
+     "거주하는"
+    ],
+    "adjacent": [
+     "인접한",
+     "붙어 있는"
+    ],
+    "to": [
+     "~에",
+     "~쪽으로"
+    ],
+    "westwood": [
+     "웨스트우드(이름)"
+    ],
+    "park": [
+     "공원"
+    ],
+    "have": [
+     "~을 겪다",
+     "가지다"
+    ],
+    "experienced": [
+     "경험한",
+     "겪은"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "significant": [
+     "상당한",
+     "중대한"
+    ],
+    "increase": [
+     "증가",
+     "인상"
+    ],
+    "in": [
+     "~안의",
+     "~에서"
+    ],
+    "noise": [
+     "소음"
+    ],
+    "levels": [
+     "수준",
+     "정도"
+    ],
+    "during": [
+     "~동안"
+    ],
+    "late-night": [
+     "심야의",
+     "늦은 밤의"
+    ],
+    "community": [
+     "지역 사회",
+     "공동체"
+    ],
+    "gatherings": [
+     "모임",
+     "집회"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "sports": [
+     "스포츠",
+     "운동"
+    ],
+    "events": [
+     "행사",
+     "경기"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "disturbance": [
+     "방해",
+     "소란"
+    ],
+    "has": [
+     "~해왔다"
+    ],
+    "negatively": [
+     "부정적으로"
+    ],
+    "affected": [
+     "영향을 미친",
+     "피해를 준"
+    ],
+    "the": [
+     "그"
+    ],
+    "sleep": [
+     "수면"
+    ],
+    "quality": [
+     "질"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "lives": [
+     "삶",
+     "생활"
+    ],
+    "of": [
+     "~의"
+    ],
+    "several": [
+     "여러의",
+     "몇몇의"
+    ],
+    "households": [
+     "가구",
+     "세대"
+    ],
+    "on": [
+     "~에 (도로명 등)",
+     "~위에"
+    ],
+    "willow": [
+     "버드나무"
+    ],
+    "crescent": [
+     "초승달 모양의 거리"
+    ],
+    "as": [
+     "~로서",
+     "~처럼"
+    ],
+    "concerned": [
+     "우려하는",
+     "관련된"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "resident": [
+     "주민",
+     "거주자"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "decide": [
+     "결정하다"
+    ],
+    "contact": [
+     "연락하다"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치제의"
+    ],
+    "parks": [
+     "공원들"
+    ],
+    "department": [
+     "부서",
+     "과"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "practical": [
+     "실용적인"
+    ],
+    "solution": [
+     "해결책"
+    ],
+    "describe": [
+     "설명하다",
+     "묘사하다"
+    ],
+    "recent": [
+     "최근의"
+    ],
+    "issues": [
+     "문제",
+     "쟁점"
+    ],
+    "affecting": [
+     "영향을 미치는"
+    ],
+    "near": [
+     "~근처에"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "these": [
+     "이들",
+     "이러한"
+    ],
+    "disturbances": [
+     "방해",
+     "소란"
+    ],
+    "are": [
+     "~이다",
+     "~하고 있다"
+    ],
+    "impacting": [
+     "영향을 주는"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "life": [
+     "삶",
+     "인생"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "an": [
+     "하나의(모음 앞)"
+    ],
+    "acoustic": [
+     "음향의",
+     "방음의"
+    ],
+    "fence": [
+     "울타리",
+     "담장"
+    ],
+    "request": [
+     "요청하다",
+     "요청"
+    ],
+    "review": [
+     "검토하다",
+     "재검토"
+    ],
+    "dear": [
+     "(편지 첫머리에) ~에게",
+     "소중한"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있는",
+     "편지를 쓰는"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "lately": [
+     "최근에"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "staying": [
+     "머무는",
+     "있는"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "late": [
+     "늦은",
+     "늦게"
+    ],
+    "making": [
+     "만드는"
+    ],
+    "loud": [
+     "시끄러운",
+     "소리가 큰"
+    ],
+    "every": [
+     "모든",
+     "매~"
+    ],
+    "it": [
+     "그것"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "hard": [
+     "힘든",
+     "어려운"
+    ],
+    "for": [
+     "~를 위해",
+     "~에게"
+    ],
+    "my": [
+     "나의"
+    ],
+    "family": [
+     "가족"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "house": [
+     "집"
+    ],
+    "right": [
+     "바로",
+     "권리",
+     "오른쪽의"
+    ],
+    "next": [
+     "옆의",
+     "다음의"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "hear": [
+     "듣다"
+    ],
+    "everything": [
+     "모든 것"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "put": [
+     "놓다",
+     "세우다"
+    ],
+    "up": [
+     "위로",
+     "세우다"
+    ],
+    "tall": [
+     "키가 큰",
+     "높은"
+    ],
+    "block": [
+     "막다",
+     "차단하다"
+    ],
+    "sound": [
+     "소리"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "neighborhood": [
+     "이웃 동네",
+     "주변 지역"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "more": [
+     "더"
+    ],
+    "quiet": [
+     "조용한"
+    ],
+    "peaceful": [
+     "평화로운"
+    ],
+    "everyone": [
+     "모든 사람"
+    ],
+    "nearby": [
+     "근처의",
+     "인근의"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "look": [
+     "보다",
+     "살피다"
+    ],
+    "into": [
+     "~ 안으로",
+     "조사하다"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "soon": [
+     "곧",
+     "머지않아"
+    ],
+    "let": [
+     "~하게 하다",
+     "알려주다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "know": [
+     "알다"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "do": [
+     "하다"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "time": [
+     "시간"
+    ],
+    "sincerely": [
+     "진심으로"
+    ],
+    "mark": [
+     "마크(이름)"
+    ],
+    "recreation": [
+     "휴양",
+     "여가"
+    ],
+    "manager": [
+     "매니저",
+     "관리자"
+    ],
+    "address": [
+     "다루다",
+     "주소"
+    ],
+    "ongoing": [
+     "진행 중인"
+    ],
+    "issue": [
+     "문제",
+     "쟁점"
+    ],
+    "excessive": [
+     "지나친",
+     "과도한"
+    ],
+    "coming": [
+     "오는",
+     "발생하는"
+    ],
+    "evenings": [
+     "저녁들"
+    ],
+    "weekends": [
+     "주말들"
+    ],
+    "over": [
+     "~동안에",
+     "넘게"
+    ],
+    "past": [
+     "지난",
+     "과거"
+    ],
+    "few": [
+     "소수의",
+     "몇몇의"
+    ],
+    "months": [
+     "달들",
+     "개월"
+    ],
+    "caused": [
+     "야기한",
+     "원인이 된"
+    ],
+    "lack": [
+     "부족"
+    ],
+    "adequate": [
+     "적절한",
+     "충분한"
+    ],
+    "barriers": [
+     "방음벽",
+     "장벽"
+    ],
+    "means": [
+     "의미하다",
+     "수단"
+    ],
+    "that": [
+     "~라는 것",
+     "저것"
+    ],
+    "voices": [
+     "목소리들"
+    ],
+    "music": [
+     "음악"
+    ],
+    "travel": [
+     "전달되다",
+     "퍼지다",
+     "여행하다"
+    ],
+    "directly": [
+     "직접적으로",
+     "바로"
+    ],
+    "homes": [
+     "집",
+     "가정"
+    ],
+    "severely": [
+     "심각하게",
+     "매우"
+    ],
+    "routines": [
+     "일상",
+     "일과"
+    ],
+    "therefore": [
+     "그러므로",
+     "따라서"
+    ],
+    "kindly": [
+     "친절하게",
+     "정중히"
+    ],
+    "city": [
+     "도시",
+     "시"
+    ],
+    "consider": [
+     "고려하다",
+     "생각하다"
+    ],
+    "installing": [
+     "설치하기",
+     "설치"
+    ],
+    "wooden": [
+     "나무로 된",
+     "목재의"
+    ],
+    "along": [
+     "따라서",
+     "~를 따라"
+    ],
+    "boundary": [
+     "경계",
+     "한계"
+    ],
+    "properties": [
+     "부동산",
+     "주택"
+    ],
+    "such": [
+     "그러한",
+     "이러한"
+    ],
+    "upgrade": [
+     "개선",
+     "업그레이드"
+    ],
+    "would": [
+     "~할 것이다",
+     "~였다"
+    ],
+    "effectively": [
+     "효과적으로",
+     "실질적으로"
+    ],
+    "mitigate": [
+     "완화하다",
+     "경감하다"
+    ],
+    "while": [
+     "~하는 동안",
+     "~반면에"
+    ],
+    "preserving": [
+     "보존하는",
+     "유지하는"
+    ],
+    "park's": [
+     "공원의"
+    ],
+    "aesthetic": [
+     "미적",
+     "미학의"
+    ],
+    "appeal": [
+     "매력",
+     "호소"
+    ],
+    "appreciate": [
+     "감사하다",
+     "고맙게 여기다"
+    ],
+    "if": [
+     "만약 ~라면",
+     "~인지 아닌지"
+    ],
+    "could": [
+     "~할 수 있었다",
+     "~할 수 있다"
+    ],
+    "proposal": [
+     "제안",
+     "청혼"
+    ],
+    "provide": [
+     "제공하다",
+     "공급하다"
+    ],
+    "update": [
+     "최신 정보",
+     "갱신"
+    ],
+    "potential": [
+     "잠재적인",
+     "가능성 있는"
+    ],
+    "steps": [
+     "조치",
+     "단계"
+    ],
+    "attention": [
+     "관심",
+     "주의"
+    ],
+    "concern": [
+     "우려",
+     "걱정"
+    ],
+    "best": [
+     "최고의",
+     "가장 잘"
+    ],
+    "regards": [
+     "안부",
+     "관심"
+    ],
+    "taylor": [
+     "인명 (테일러)"
+    ],
+    "operations": [
+     "운영",
+     "작업"
+    ],
+    "formally": [
+     "공식적으로",
+     "정식으로"
+    ],
+    "barrier": [
+     "장벽",
+     "방음벽"
+    ],
+    "eastern": [
+     "동쪽의",
+     "동부의"
+    ],
+    "perimeter": [
+     "주변",
+     "경계선"
+    ],
+    "specifically": [
+     "구체적으로",
+     "특별히"
+    ],
+    "noticeable": [
+     "뚜렷한",
+     "눈에 띄는"
+    ],
+    "escalation": [
+     "증가",
+     "확대"
+    ],
+    "ambient": [
+     "주위의",
+     "은은한"
+    ],
+    "athletic": [
+     "운동의",
+     "체육의"
+    ],
+    "because": [
+     "~때문에",
+     "왜냐하면"
+    ],
+    "share": [
+     "공유하다",
+     "함께 쓰다"
+    ],
+    "direct": [
+     "직접적인",
+     "직통의"
+    ],
+    "property": [
+     "재산",
+     "부지"
+    ],
+    "line": [
+     "경계선",
+     "선"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가지고"
+    ],
+    "absence": [
+     "부재",
+     "없음"
+    ],
+    "proper": [
+     "적절한",
+     "제대로 된"
+    ],
+    "insulation": [
+     "단열",
+     "절연 (방음)"
+    ],
+    "allows": [
+     "허용하다",
+     "가능하게 하다"
+    ],
+    "disruptive": [
+     "지장을 주는",
+     "방해하는"
+    ],
+    "unimpeded": [
+     "막힘없는",
+     "방해받지 않는"
+    ],
+    "adversely": [
+     "불리하게",
+     "부정적으로"
+    ],
+    "overall": [
+     "전반적인",
+     "종합적인"
+    ],
+    "well-being": [
+     "안녕",
+     "복지"
+    ],
+    "permanently": [
+     "영구적으로",
+     "영원히"
+    ],
+    "resolve": [
+     "해결하다",
+     "다짐하다"
+    ],
+    "recurring": [
+     "반복되는",
+     "되풀이되는"
+    ],
+    "construction": [
+     "건설",
+     "공사"
+    ],
+    "durable": [
+     "내구성이 있는",
+     " 오래 가는"
+    ],
+    "absorb": [
+     "흡수하다"
+    ],
+    "maintaining": [
+     "유지하는",
+     "지키는"
+    ],
+    "implementing": [
+     "시행하는",
+     "실행하는"
+    ],
+    "measure": [
+     "조치",
+     "수단"
+    ],
+    "foster": [
+     "조성하다",
+     "발전시키다"
+    ],
+    "harmonious": [
+     "조화로운",
+     "평화로운"
+    ],
+    "balance": [
+     "균형",
+     "조화"
+    ],
+    "between": [
+     "~ 사이에"
+    ],
+    "residential": [
+     "주거의",
+     "주택가의"
+    ],
+    "peace": [
+     "평화",
+     "평온"
+    ],
+    "welcome": [
+     "환영하다",
+     "기꺼이 받아들이다"
+    ],
+    "opportunity": [
+     "기회"
+    ],
+    "discuss": [
+     "논의하다",
+     "상의하다"
+    ],
+    "further": [
+     "더욱",
+     "추가로"
+    ],
+    "prompt": [
+     "신속한",
+     "즉각적인"
+    ],
+    "matter": [
+     "문제",
+     "사안"
+    ],
+    "continued": [
+     "지속적인",
+     "계속된"
+    ],
+    "dedication": [
+     "헌신",
+     "전념"
+    ],
+    "from": [
+     "~에서",
+     "~로부터"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Proposed Installation of Rooftop Solar Panels at Oakridge Condominiums",
+   "topic": "Home",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "The Oakridge Condominiums strata council is reviewing ways to reduce common-area utility costs and improve the building's environmental footprint. Residents have been surveyed regarding two distinct proposals for the main roof space. The first option involves installing a comprehensive commercial solar panel array, while the second option proposes developing an accessible communal rooftop garden for all residents.",
+   "samples": {
+    "weak": "I am writing to tell you that I choose Option A for the roof. I think installing the solar panels is a very good idea for our building. Our electricity bills for the hallways and lobby are too high every month. If we put solar panels on the roof, we can save a lot of money on these costs. Also, it is good for the environment and reduces carbon emissions. Some people might want a rooftop garden instead, but plants need too much water and maintenance. Solar panels are much easier because they just sit there and make power. Therefore, I strongly support the solar panel installation project. Thank you for reading my survey response.",
+    "normal": "I am writing to share my preference regarding the recent survey on our building's rooftop space. I strongly support Option A, which is the installation of a comprehensive commercial solar panel array. With rising electricity costs for our common areas, this initiative will significantly lower our monthly utility expenses, directly benefiting all residents through reduced strata fees. Furthermore, transitioning to renewable solar energy drastically shrinks our building's overall carbon footprint, aligning with modern ecological standards. While I understand the appeal of Option B's communal garden, a rooftop garden presents significant logistical challenges, including ongoing water management and potential pest issues. In contrast, solar panels require minimal maintenance once installed and provide a reliable, long-term financial return. Thank you for considering my feedback.",
+    "top": "I am writing to express my strong support for Option A regarding the utilization of our building's rooftop space at Oakridge Condominiums. Installing a comprehensive commercial solar array is undoubtedly the most prudent financial and ecological decision for our community. Given the escalating costs of electricity for powering common-area hallways, elevators, and lobby lighting, harnessing solar energy will yield substantial, long-term savings that can eventually stabilize or even reduce our monthly strata maintenance fees. Beyond immediate budgetary relief, this initiative significantly enhances our building's sustainability profile, reflecting a proactive commitment to reducing municipal carbon emissions. Although I acknowledge that Option B, the communal rooftop garden, offers aesthetic appeal and recreational value, it also entails persistent logistical hurdles such as heavy soil maintenance, complex waterproofing concerns, and potential pest infestations. Conversely, solar panels demand negligible upkeep while delivering reliable, high-yield energy generation. Thank you for providing residents the opportunity to contribute to this vital decision."
+   },
+   "keywords": [
+    {
+     "phrase": "comprehensive commercial solar array",
+     "meaningKo": "종합 상업용 태양광 패널 배열"
+    },
+    {
+     "phrase": "escalating costs of electricity",
+     "meaningKo": "급증하는 전기 비용"
+    },
+    {
+     "phrase": "strata maintenance fees",
+     "meaningKo": "관리비"
+    },
+    {
+     "phrase": "sustainability profile",
+     "meaningKo": "지속 가능성 프로필"
+    },
+    {
+     "phrase": "aesthetic appeal",
+     "meaningKo": "미적 매력"
+    },
+    {
+     "phrase": "logistical hurdles",
+     "meaningKo": "물류상/운영상 난관"
+    },
+    {
+     "phrase": "negligible upkeep",
+     "meaningKo": "무시할 수 있을 정도로 적은 유지보수"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 명확하게 선택한 옵션을 밝히고 입장을 고수하세요.",
+    "선택한 옵션을 지지하는 구체적이고 실질적인 근거를 두 가지 이상 제시하세요.",
+    "반대 옵션의 장점을 간략히 언급하면서도 왜 자신이 고른 옵션이 더 우수한지 논리적으로 설명하세요."
+   ],
+   "options": [
+    "The strata council should install a comprehensive commercial solar panel array on the rooftop to reduce common-area electricity costs.",
+    "The strata council should develop an accessible communal rooftop garden for all residents to enjoy recreational space."
+   ],
+   "glossary": {
+    "the": [
+     "그"
+    ],
+    "oakridge": [
+     "지명 (오크리지)"
+    ],
+    "condominiums": [
+     "콘도미니엄",
+     "아파트 단지"
+    ],
+    "strata": [
+     "구분소유",
+     "층"
+    ],
+    "council": [
+     "협의회",
+     "위원회"
+    ],
+    "is": [
+     "~이다",
+     "하고 있다"
+    ],
+    "reviewing": [
+     "검토하는 중인"
+    ],
+    "ways": [
+     "방법들"
+    ],
+    "to": [
+     "~하기 위하여",
+     "~하는"
+    ],
+    "reduce": [
+     "줄이다",
+     "절감하다"
+    ],
+    "common-area": [
+     "공용 구역의"
+    ],
+    "utility": [
+     "공공요금",
+     "유틸리티"
+    ],
+    "costs": [
+     "비용들"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "improve": [
+     "개선하다"
+    ],
+    "building's": [
+     "건물의"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "footprint": [
+     "발자국",
+     "환경 영향"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "have": [
+     "~해 왔다"
+    ],
+    "been": [
+     "~되어 왔다"
+    ],
+    "surveyed": [
+     "조사된"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "two": [
+     "두 개의"
+    ],
+    "distinct": [
+     "뚜렷한",
+     "별개의"
+    ],
+    "proposals": [
+     "제안들"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "main": [
+     "메인의",
+     "주요한"
+    ],
+    "roof": [
+     "지붕"
+    ],
+    "space": [
+     "공간"
+    ],
+    "first": [
+     "첫 번째의"
+    ],
+    "option": [
+     "선택지",
+     "옵션"
+    ],
+    "involves": [
+     "포함한다",
+     "관련되다"
+    ],
+    "installing": [
+     "설치하는 것"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "comprehensive": [
+     "종합적인",
+     "포괄적인"
+    ],
+    "commercial": [
+     "상업용의"
+    ],
+    "solar": [
+     "태양광의"
+    ],
+    "panel": [
+     "패널"
+    ],
+    "array": [
+     "배열",
+     "집합체"
+    ],
+    "while": [
+     "반면에",
+     "~하는 동안"
+    ],
+    "second": [
+     "두 번째의"
+    ],
+    "proposes": [
+     "제안한다"
+    ],
+    "developing": [
+     "개발하는 것",
+     "조성하는 것"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "accessible": [
+     "접근 가능한"
+    ],
+    "communal": [
+     "공동의"
+    ],
+    "rooftop": [
+     "옥상의"
+    ],
+    "garden": [
+     "정원"
+    ],
+    "all": [
+     "모든"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "install": [
+     "설치하다"
+    ],
+    "on": [
+     "~위에"
+    ],
+    "electricity": [
+     "전기"
+    ],
+    "develop": [
+     "개발하다",
+     "조성하다"
+    ],
+    "enjoy": [
+     "누리다",
+     "즐기다"
+    ],
+    "recreational": [
+     "휴식을 위한",
+     "여가의"
+    ],
+    "i": [
+     "나는"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있는"
+    ],
+    "tell": [
+     "말하다"
+    ],
+    "you": [
+     "당신을",
+     "너를"
+    ],
+    "that": [
+     "~라는 것을"
+    ],
+    "choose": [
+     "선택하다"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "panels": [
+     "패널들"
+    ],
+    "very": [
+     "매우"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "idea": [
+     "생각",
+     "아이디어"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "bills": [
+     "청구서들"
+    ],
+    "hallways": [
+     "복도들"
+    ],
+    "lobby": [
+     "로비"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "too": [
+     "너무"
+    ],
+    "high": [
+     "높은"
+    ],
+    "every": [
+     "매~"
+    ],
+    "month": [
+     "달",
+     "월"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "put": [
+     "놓다",
+     "설치하다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "save": [
+     "절약하다",
+     "아끼다"
+    ],
+    "lot": [
+     "많음"
+    ],
+    "of": [
+     "~의"
+    ],
+    "money": [
+     "돈"
+    ],
+    "these": [
+     "이것들의"
+    ],
+    "also": [
+     "또한"
+    ],
+    "it": [
+     "그것은"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "reduces": [
+     "줄인다"
+    ],
+    "carbon": [
+     "탄소"
+    ],
+    "emissions": [
+     "배출량들"
+    ],
+    "some": [
+     "어떤",
+     "몇몇의"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "might": [
+     "~지도 모른다"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "plants": [
+     "식물들"
+    ],
+    "need": [
+     "필요로 하다"
+    ],
+    "much": [
+     "많은"
+    ],
+    "water": [
+     "물"
+    ],
+    "maintenance": [
+     "관리",
+     "유지보수"
+    ],
+    "easier": [
+     "더 쉬운"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "they": [
+     "그것들은"
+    ],
+    "just": [
+     "그냥",
+     "단지"
+    ],
+    "sit": [
+     "놓여 있다",
+     "앉다"
+    ],
+    "there": [
+     "거기에"
+    ],
+    "make": [
+     "만들다",
+     "생산하다"
+    ],
+    "power": [
+     "전력",
+     "동력"
+    ],
+    "therefore": [
+     "그러므로"
+    ],
+    "strongly": [
+     "강하게",
+     "극히"
+    ],
+    "support": [
+     "지지하다",
+     "찬성하다"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "reading": [
+     "읽어 주셔서"
+    ],
+    "my": [
+     "나의"
+    ],
+    "survey": [
+     "설문조사"
+    ],
+    "response": [
+     "응답"
+    ],
+    "share": [
+     "공유하다",
+     "나누다"
+    ],
+    "preference": [
+     "선호도"
+    ],
+    "recent": [
+     "최근의"
+    ],
+    "which": [
+     "~하는 (것)"
+    ],
+    "with": [
+     "~와 함께",
+     "~로 인해"
+    ],
+    "rising": [
+     "상승하는"
+    ],
+    "common": [
+     "공용의",
+     "공통의"
+    ],
+    "areas": [
+     "구역들",
+     "지역들"
+    ],
+    "this": [
+     "이"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "significantly": [
+     "상당히",
+     "대폭"
+    ],
+    "lower": [
+     "낮추다"
+    ],
+    "monthly": [
+     "매월의"
+    ],
+    "expenses": [
+     "비용들",
+     "지출"
+    ],
+    "directly": [
+     "직접적으로"
+    ],
+    "benefiting": [
+     "이익을 주는"
+    ],
+    "through": [
+     "~를 통해"
+    ],
+    "reduced": [
+     "감소된"
+    ],
+    "fees": [
+     "요금들",
+     "회비"
+    ],
+    "furthermore": [
+     "게다가",
+     "더 나아가"
+    ],
+    "transitioning": [
+     "전환하는 것"
+    ],
+    "renewable": [
+     "재생 가능한"
+    ],
+    "energy": [
+     "에너지"
+    ],
+    "drastically": [
+     "극적으로",
+     "대폭"
+    ],
+    "shrinks": [
+     "줄인다",
+     "축소시킨다"
+    ],
+    "overall": [
+     "전반적인",
+     "종합적인"
+    ],
+    "aligning": [
+     "부합하는",
+     "일치하는"
+    ],
+    "modern": [
+     "현대의"
+    ],
+    "ecological": [
+     "생태학적인",
+     "환경의"
+    ],
+    "standards": [
+     "기준",
+     "표준"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "appeal": [
+     "매력",
+     "호소"
+    ],
+    "b's": [
+     "B의"
+    ],
+    "presents": [
+     "보여준다",
+     "제시하다",
+     "선물"
+    ],
+    "significant": [
+     "상당한",
+     "중대한"
+    ],
+    "logistical": [
+     "물류의",
+     "관리상의"
+    ],
+    "challenges": [
+     "난제",
+     "어려움",
+     "도전"
+    ],
+    "including": [
+     "포함하여"
+    ],
+    "ongoing": [
+     "진행 중인",
+     "계속되는"
+    ],
+    "management": [
+     "관리",
+     "운영"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "pest": [
+     "해충"
+    ],
+    "issues": [
+     "문제점",
+     "사안"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "contrast": [
+     "대조",
+     "반대"
+    ],
+    "require": [
+     "필요로 하다"
+    ],
+    "minimal": [
+     "최소한의"
+    ],
+    "once": [
+     "일단 ~하면",
+     "한 번"
+    ],
+    "installed": [
+     "설치된"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "reliable": [
+     "신뢰할 수 있는",
+     "믿을 만한"
+    ],
+    "long-term": [
+     "장기의"
+    ],
+    "financial": [
+     "재정의",
+     "금전적인"
+    ],
+    "return": [
+     "수익",
+     "돌아오다"
+    ],
+    "considering": [
+     "~을 고려하여"
+    ],
+    "feedback": [
+     "피드백",
+     "의견"
+    ],
+    "express": [
+     "표명하다",
+     "나타내다"
+    ],
+    "strong": [
+     "강한",
+     "확고한"
+    ],
+    "utilization": [
+     "활용"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "undoubtedly": [
+     "틀림없이",
+     "의심할 여지 없이"
+    ],
+    "most": [
+     "가장",
+     "최고의"
+    ],
+    "prudent": [
+     "신중한",
+     "현명한"
+    ],
+    "decision": [
+     "결정"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "given": [
+     "~을 고려할 때",
+     "주어진"
+    ],
+    "escalating": [
+     "상승하는",
+     "증가하는"
+    ],
+    "powering": [
+     "동력을 공급하는"
+    ],
+    "elevators": [
+     "엘리베이터"
+    ],
+    "lighting": [
+     "조명"
+    ],
+    "harnessing": [
+     "이용하는",
+     "통제하는"
+    ],
+    "yield": [
+     "산출하다",
+     "내다"
+    ],
+    "substantial": [
+     "상당한",
+     "많은"
+    ],
+    "savings": [
+     "절약",
+     "저축"
+    ],
+    "eventually": [
+     "결국"
+    ],
+    "stabilize": [
+     "안정시키다",
+     "안정되다"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "even": [
+     "심지어",
+     "~조차"
+    ],
+    "beyond": [
+     "~을 넘어서"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "budgetary": [
+     "예산의"
+    ],
+    "relief": [
+     "경감",
+     "안도"
+    ],
+    "enhances": [
+     "향상시키다",
+     "높인다"
+    ],
+    "sustainability": [
+     "지속 가능성"
+    ],
+    "profile": [
+     "성격",
+     "프로필",
+     "양상"
+    ],
+    "reflecting": [
+     "반영하는"
+    ],
+    "proactive": [
+     "사전 대책을 강구하는",
+     "주도적인"
+    ],
+    "commitment": [
+     "헌신",
+     "약속"
+    ],
+    "reducing": [
+     "줄이는",
+     "감소시키는"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치제의"
+    ],
+    "although": [
+     "비록 ~일지라도"
+    ],
+    "acknowledge": [
+     "인정하다"
+    ],
+    "b": [
+     "이름: 영어 알파벳 B"
+    ],
+    "offers": [
+     "제공하다",
+     "선사하다"
+    ],
+    "aesthetic": [
+     "미적인"
+    ],
+    "value": [
+     "가치"
+    ],
+    "entails": [
+     "수반하다",
+     "필요로 하다"
+    ],
+    "persistent": [
+     "지속적인",
+     "끈질긴"
+    ],
+    "hurdles": [
+     "장애물",
+     "난관"
+    ],
+    "such": [
+     "그러한",
+     "~와 같은"
+    ],
+    "as": [
+     "~와 같은",
+     "~로서"
+    ],
+    "heavy": [
+     "무거운",
+     "심한"
+    ],
+    "soil": [
+     "토양",
+     "흙"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "waterproofing": [
+     "방수"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "infestations": [
+     "창궐",
+     "들끓음"
+    ],
+    "conversely": [
+     "반대로"
+    ],
+    "demand": [
+     "요구하다",
+     "필요로 하다"
+    ],
+    "negligible": [
+     "무시할 수 있는",
+     "미미한"
+    ],
+    "upkeep": [
+     "유지 관리"
+    ],
+    "delivering": [
+     "제공하는",
+     "배달하는"
+    ],
+    "high-yield": [
+     "고수익의",
+     "고효율의"
+    ],
+    "generation": [
+     "발전",
+     "세대"
+    ],
+    "providing": [
+     "제공하는"
+    ],
+    "opportunity": [
+     "기회"
+    ],
+    "contribute": [
+     "기여하다"
+    ],
+    "vital": [
+     "필수적인",
+     "중대한"
+    ],
+    "building": [
+     "건물",
+     "건축물"
+    ]
+   }
+  }
+ ]
+}

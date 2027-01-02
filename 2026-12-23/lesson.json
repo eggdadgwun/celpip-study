@@ -1,0 +1,5400 @@
+{
+ "date": "2026-12-23",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Listening to Problem Solving",
+   "title": "Navigating the New Downtown Bike-Lane Network",
+   "instructions": "You will hear a conversation between a downtown commuter and a city transportation planner about the newly installed bike-lane network. Answer the questions based on what you hear.",
+   "topic": "Travel & Transport",
+   "speakers": [
+    {
+     "name": "Marcus",
+     "gender": "male",
+     "voice": "Puck"
+    },
+    {
+     "name": "Clara",
+     "gender": "female",
+     "voice": "Kore"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Marcus",
+       "text": "Excuse me, are you Clara from the Department of Transportation? I am Marcus, and I run the courier service downtown. We desperately need to go over the new bike-lane network before our morning dispatch tomorrow, because my riders are completely losing their minds trying to navigate the sudden street alterations on King Street and surrounding avenues."
+      },
+      {
+       "speaker": "Clara",
+       "text": "Hello Marcus, yes, I am Clara. I am glad you dropped by our temporary information desk because we are gathering direct feedback from commercial operators regarding the protected corridors. I know the shift to bollard-separated tracks has caused some immediate friction with traditional delivery routes, but the long-term safety enhancements for cyclists are substantial."
+      },
+      {
+       "speaker": "Marcus",
+       "text": "Safety is wonderful, Clara, but my couriers are facing severe bottlenecks right where the new curb extensions meet the loading zones. Yesterday, two of my riders got boxed in by delivery trucks that had nowhere else to idle. Can we look at adjusting the physical dividers or the loading hours so my guys can actually do their jobs without risking a ticket?"
+      },
+      {
+       "speaker": "Clara",
+       "text": "I completely understand your operational pressure. The transition phase always brings logistical hurdles. Let us look at the specific choke points on your morning route maps so we can determine if we need to modify the commercial loading windows."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is Marcus's main reason for speaking with Clara?",
+       "options": [
+        "To complain about the safety standards of the bollard-separated tracks",
+        "To apply for a courier permit for the new bike lanes",
+        "To discuss operational difficulties his couriers face with the new bike-lane network",
+        "To request financial compensation for delayed deliveries"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "마커스는 택배 라이더들이 새로운 자전거 전용 도로망으로 인해 겪고 있는 운영상의 어려움을 논의하기 위해 클라라를 찾아왔습니다. \"We desperately need to go over the new bike-lane network before our morning dispatch tomorrow, because my riders are completely losing their minds trying to navigate the sudden street alterations on King Street and surrounding avenues.\"",
+       "optionNotesKo": [
+        "자전거 도로의 안전 기준에 대해 불평하는 것이 아니라 적재 구역과의 마찰을 이야기하고 있습니다.",
+        "택배 허가 신청에 대한 내용은 언급되지 않았습니다.",
+        "새로운 자전거 도로망으로 인한 배달업무의 어려움을 논의하는 것이 주된 목적입니다.",
+        "지연된 배달에 대한 재정적 보상을 요구하는 내용은 없습니다."
+       ],
+       "evidence": "We desperately need to go over the new bike-lane network before our morning dispatch tomorrow, because my riders are completely losing their minds trying to navigate the sudden street alterations on King Street and surrounding avenues."
+      },
+      {
+       "question": "How does Clara view the introduction of the new bike lanes?",
+       "options": [
+        "She regrets implementing them and plans to remove the bollards immediately.",
+        "She thinks commercial vehicles should be banned entirely from downtown.",
+        "She believes they are completely flawless and require no changes.",
+        "She admits they have caused immediate friction but stresses their long-term safety benefits."
+       ],
+       "answerIndex": 3,
+       "explanationKo": "클라라는 초기 마찰이 있음을 인정하면서도 장기적인 안전 향상을 강조합니다. \"I know the shift to bollard-separated tracks has caused some immediate friction with traditional delivery routes, but the long-term safety enhancements for cyclists are substantial.\"",
+       "optionNotesKo": [
+        "볼라드를 즉시 철거할 계획이라고 말하지 않았습니다.",
+        "상업용 차량을 전면 금지해야 한다고 주장하지 않았습니다.",
+        "결함이 없다고 말한 적이 없으며 조정 가능성을 열어두고 있습니다.",
+        "즉각적인 마찰이 있지만 장기적인 안전성이 크다고 언급했습니다."
+       ],
+       "evidence": "I know the shift to bollard-separated tracks has caused some immediate friction with traditional delivery routes, but the long-term safety enhancements for cyclists are substantial."
+      },
+      {
+       "question": "What specific problem did Marcus's riders encounter yesterday?",
+       "options": [
+        "They were forced to take a detour outside the downtown core.",
+        "They got boxed in by delivery trucks near the new curb extensions.",
+        "They were ticketed for riding inside the pedestrian zones.",
+        "Their bicycles were damaged by the new concrete bollards."
+       ],
+       "answerIndex": 1,
+       "explanationKo": "마커스는 라이더들이 새로운 연석 확장 구간 근처에서 배달 트럭에 갇혔다고 설명합니다. \"Yesterday, two of my riders got boxed in by delivery trucks that had nowhere else to idle.\"",
+       "optionNotesKo": [
+        "도심 외곽으로 우회해야 했다고 말하지 않았습니다.",
+        "새로운 연석 확장 구간 근처에서 트럭에 갇히는 문제가 발생했습니다.",
+        "보행자 구역 주행으로 딱지를 부과받은 이야기는 없습니다.",
+        "콘크리트 볼라드로 인해 자전거가 파손되었다는 언급은 없습니다."
+       ],
+       "evidence": "Yesterday, two of my riders got boxed in by delivery trucks that had nowhere else to idle."
+      }
+     ],
+     "audio": "part1-1.mp3",
+     "times": [
+      [
+       0,
+       19.16
+      ],
+      [
+       19.78,
+       40.65
+      ],
+      [
+       41.24,
+       60.7
+      ],
+      [
+       61.340708,
+       74.92
+      ]
+     ]
+    },
+    {
+     "turns": [
+      {
+       "speaker": "Marcus",
+       "text": "That would be a huge relief, Clara. Specifically, if you look at the intersection of King and 4th Avenue, the concrete medians force our cargo bikes into the single remaining traffic lane, mixing us directly with heavy transit buses during peak morning hours. It is an absolute bottleneck, and our delivery windows are slipping by twenty minutes per run."
+      },
+      {
+       "speaker": "Clara",
+       "text": "I see. King and 4th Avenue has indeed presented a complex geometric challenge because we had to narrow the general traffic right-of-way to accommodate the two-way protected bicycle track. However, we did incorporate smart traffic signal priority for buses and commercial cargo bikes in our design specifications."
+      },
+      {
+       "speaker": "Marcus",
+       "text": "Well, those smart signals do not seem to be operational yet, or at least my riders have not noticed any difference. They are still sitting through three consecutive light cycles behind stalled delivery vans. Is there any possibility of creating designated commercial loading pockets by carving into the wider sidewalk space just before the intersection?"
+      },
+      {
+       "speaker": "Clara",
+       "text": "Carving into the sidewalk requires an extensive municipal amendment and urban planning review, but we do have a secondary option. We could potentially establish morning-only commercial micro-loading zones on the adjacent side streets, just fifty meters off King Street."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What specific consequence are Marcus's couriers experiencing at King and 4th Avenue?",
+       "options": [
+        "They are forced to abandon their deliveries during morning hours.",
+        "Their cargo bikes are being damaged by the concrete medians.",
+        "They are being ticketed for sharing lanes with transit buses.",
+        "Their delivery times are delayed by twenty minutes per run."
+       ],
+       "answerIndex": 3,
+       "explanationKo": "마커스는 배달 시간이 운행당 20분씩 지연되고 있다고 말합니다. \"It is an absolute bottleneck, and our delivery windows are slipping by twenty minutes per run.\"",
+       "optionNotesKo": [
+        "아침 시간에 배달을 포기해야 한다고 말하지 않았습니다.",
+        "콘크리트 중앙분리대에 의해 자전거가 파손된다는 내용은 없습니다.",
+        "버스 전용 차선 공유로 딱지를 받았다는 이야기는 없습니다.",
+        "운행당 배달 시간이 20분씩 늦어지고 있다고 언급했습니다."
+       ],
+       "evidence": "It is an absolute bottleneck, and our delivery windows are slipping by twenty minutes per run."
+      },
+      {
+       "question": "According to Clara, why was the traffic right-of-way narrowed at King and 4th Avenue?",
+       "options": [
+        "To allow space for wider pedestrian sidewalks",
+        "To make room for a new outdoor dining patio district",
+        "To accommodate the two-way protected bicycle track",
+        "To build an underground utility corridor for the transit system"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "클라라는 양방향 보호 자전거 도로를 수용하기 위해 일반 교통 통행권을 좁혀야 했다고 설명합니다. \"because we had to narrow the general traffic right-of-way to accommodate the two-way protected bicycle track.\"",
+       "optionNotesKo": [
+        "보행자 인도 확장 때문이 아니라 자전거 도로 때문입니다.",
+        "야외 식사 지구를 만들기 위한 것이 아닙니다.",
+        "양방향 보호 자전거 도로를 설치하기 위해 차로를 좁혔습니다.",
+        "지하 유틸리티 회랑 건설과는 관련이 없습니다."
+       ],
+       "evidence": "because we had to narrow the general traffic right-of-way to accommodate the two-way protected bicycle track."
+      },
+      {
+       "question": "What alternative solution does Clara propose to solve the loading issue?",
+       "options": [
+        "Abolishing the bicycle track during morning rush hours",
+        "Establishing morning-only commercial micro-loading zones on adjacent side streets",
+        "Halting all courier operations downtown until construction finishes",
+        "Carving into the sidewalk to create loading pockets immediately"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "클라라는 인접한 이골목에 아침 전용 상업용 소형 하역 구역을 조성하는 대안을 제시합니다. \"We could potentially establish morning-only commercial micro-loading zones on the adjacent side streets, just fifty meters off King Street.\"",
+       "optionNotesKo": [
+        "출퇴근 시간에 자전거 도로를 폐지하자는 내용은 없습니다.",
+        "인접한 이골목에 아침 전용 하역 구역을 만드는 방안을 제안했습니다.",
+        "택배 업무를 전면 중단하라고 요구하지 않았습니다.",
+        "인도 절삭은 광범위한 검토가 필요하다고 했으며 즉각적인 실행 방안은 아닙니다."
+       ],
+       "evidence": "We could potentially establish morning-only commercial micro-loading zones on the adjacent side streets, just fifty meters off King Street."
+      }
+     ],
+     "audio": "part1-2.mp3",
+     "times": [
+      [
+       0,
+       20.53
+      ],
+      [
+       21.29,
+       41.3
+      ],
+      [
+       41.9,
+       60.07
+      ],
+      [
+       60.772667,
+       77.71000000000001
+      ]
+     ]
+    },
+    {
+     "turns": [
+      {
+       "speaker": "Marcus",
+       "text": "Using the side streets might work, provided the walking distance for my couriers does not add too much delay. But those side streets are currently packed with construction dumpsters and contractor vehicles. How quickly could your department clear those side streets for micro-loading?"
+      },
+      {
+       "speaker": "Clara",
+       "text": "I can coordinate with our municipal parking enforcement and public works teams this very afternoon. We can issue temporary relocation notices to the contractors by close of business today, meaning those micro-loading zones could be painted and operational as early as Thursday morning."
+      },
+      {
+       "speaker": "Marcus",
+       "text": "Thursday morning would be fantastic. That gives us tomorrow to brief the team and adjust our dispatch routes. Can you also send me the official digital map files showing the exact locations of these new micro-loading bays so I can upload them into our courier app?"
+      },
+      {
+       "speaker": "Clara",
+       "text": "Consider it done. I will email you the updated GIS shapefiles and the new traffic alteration schedule within the hour. Please review them and let me know if any adjustments are needed after your team tries them out on Thursday."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What concern does Marcus raise regarding the proposed side streets?",
+       "options": [
+        "They are restricted exclusively for pedestrian traffic.",
+        "They are too far away from the downtown core.",
+        "They are too steep for cargo bikes to climb safely.",
+        "They are currently blocked by construction dumpsters and contractor vehicles."
+       ],
+       "answerIndex": 3,
+       "explanationKo": "마커스는 이골목들이 현재 공사 폐기물 컨테이너와 시공업체 차량으로 가득 차 있다고 우려를 표합니다. \"But those side streets are currently packed with construction dumpsters and contractor vehicles.\"",
+       "optionNotesKo": [
+        "보행자 전용 도로라는 언급은 없습니다.",
+        "도심에서 너무 멀다는 이야기는 하지 않았습니다.",
+        "경사가 가파르다는 언급은 없습니다.",
+        "공사 폐기물과 시공업체 차량으로 막혀 있다고 지적했습니다."
+       ],
+       "evidence": "But those side streets are currently packed with construction dumpsters and contractor vehicles."
+      },
+      {
+       "question": "When does Clara estimate the new micro-loading zones will be operational?",
+       "options": [
+        "Tomorrow morning",
+        "Next Monday",
+        "By the end of today",
+        "As early as Thursday morning"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "클라라는 이르면 목요일 아침까지 운영될 수 있다고 답변합니다. \"meaning those micro-loading zones could be painted and operational as early as Thursday morning.\"",
+       "optionNotesKo": [
+        "내일은 팀 브리핑과 노선 조정일입니다.",
+        "다음 주 월요일보다 더 빠릅니다.",
+        "오늘 중으로 완료된다고 하지 않고 통지서를 발송한다고 했습니다.",
+        "이르면 목요일 아침에 운영될 수 있다고 했습니다."
+       ],
+       "evidence": "meaning those micro-loading zones could be painted and operational as early as Thursday morning."
+      }
+     ],
+     "audio": "part1-3.mp3",
+     "times": [
+      [
+       0,
+       14.17
+      ],
+      [
+       14.89,
+       30.7
+      ],
+      [
+       31.43,
+       44.97
+      ],
+      [
+       45.3335,
+       57.5
+      ]
+     ]
+    }
+   ],
+   "seed": "a new bike-lane network downtown",
+   "level": "CELPIP 11",
+   "glossary": {
+    "excuse": [
+     "실례하다",
+     "변명하다"
+    ],
+    "me": [
+     "저를",
+     "나를"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "clara": [
+     "클라라(이름)"
+    ],
+    "from": [
+     "~출신의",
+     "~로부터"
+    ],
+    "the": [
+     "그"
+    ],
+    "department": [
+     "부서",
+     "학과"
+    ],
+    "of": [
+     "~의"
+    ],
+    "transportation": [
+     "교통(국)",
+     "운송"
+    ],
+    "i": [
+     "나",
+     "저"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "marcus": [
+     "마커스(이름)"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "run": [
+     "운영하다",
+     "달리다",
+     "작동하다"
+    ],
+    "courier": [
+     "배달원",
+     "택배"
+    ],
+    "service": [
+     "서비스",
+     "업무"
+    ],
+    "downtown": [
+     "시내",
+     "도심"
+    ],
+    "we": [
+     "우리"
+    ],
+    "desperately": [
+     "절실히",
+     "필사적으로"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "to": [
+     "~할",
+     "~에게"
+    ],
+    "go": [
+     "가다",
+     "살펴보다"
+    ],
+    "over": [
+     "검토하다",
+     "~너머의"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "bike-lane": [
+     "자전거 전용 차로"
+    ],
+    "network": [
+     "망",
+     "네트워크"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "dispatch": [
+     "배차",
+     "파견"
+    ],
+    "tomorrow": [
+     "내일"
+    ],
+    "because": [
+     "~때문에"
+    ],
+    "my": [
+     "나의"
+    ],
+    "riders": [
+     "배달원들",
+     "탑승자들"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "losing": [
+     "잃고 있는",
+     "지고 있는"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "minds": [
+     "정신(제정신)"
+    ],
+    "trying": [
+     "애쓰는"
+    ],
+    "navigate": [
+     "길을 찾다",
+     "항해하다"
+    ],
+    "sudden": [
+     "갑작스러운"
+    ],
+    "street": [
+     "거리",
+     "도로"
+    ],
+    "alterations": [
+     "변경",
+     "개조"
+    ],
+    "on": [
+     "~에(서)"
+    ],
+    "king": [
+     "킹(고유명사)"
+    ],
+    "surrounding": [
+     "주변의"
+    ],
+    "avenues": [
+     "거리",
+     "대로"
+    ],
+    "hello": [
+     "안녕하세요"
+    ],
+    "yes": [
+     "네"
+    ],
+    "glad": [
+     "기쁜",
+     "다행인"
+    ],
+    "dropped": [
+     "들른",
+     "떨어뜨린"
+    ],
+    "by": [
+     "~에 들러",
+     "~에 의해"
+    ],
+    "temporary": [
+     "임시의"
+    ],
+    "information": [
+     "안내",
+     "정보"
+    ],
+    "desk": [
+     "데스크",
+     "책상"
+    ],
+    "gathering": [
+     "수집하는"
+    ],
+    "direct": [
+     "직접적인"
+    ],
+    "feedback": [
+     "의견",
+     "피드백"
+    ],
+    "commercial": [
+     "상업용의"
+    ],
+    "operators": [
+     "운영자들"
+    ],
+    "regarding": [
+     "~에 관한"
+    ],
+    "protected": [
+     "보호받는"
+    ],
+    "corridors": [
+     "통로",
+     "회랑"
+    ],
+    "know": [
+     "알다"
+    ],
+    "shift": [
+     "변화",
+     "전환"
+    ],
+    "bollard-separated": [
+     "볼라드(차량진입방지봉)로 구분된"
+    ],
+    "tracks": [
+     "길",
+     "선로"
+    ],
+    "has": [
+     "~했다"
+    ],
+    "caused": [
+     "유발했다"
+    ],
+    "some": [
+     "일부",
+     "어느 정도의"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "friction": [
+     "마찰"
+    ],
+    "with": [
+     "~와 함께",
+     "~와"
+    ],
+    "traditional": [
+     "전통적인"
+    ],
+    "delivery": [
+     "배달"
+    ],
+    "routes": [
+     "경로"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "long-term": [
+     "장기적인"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "enhancements": [
+     "개선"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "cyclists": [
+     "자전거 이용자들"
+    ],
+    "substantial": [
+     "상당한"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "wonderful": [
+     "훌륭한"
+    ],
+    "couriers": [
+     "배달원들"
+    ],
+    "facing": [
+     "직면한"
+    ],
+    "severe": [
+     "심각한"
+    ],
+    "bottlenecks": [
+     "병목 현상"
+    ],
+    "right": [
+     "바로"
+    ],
+    "where": [
+     "~곳(에서)"
+    ],
+    "curb": [
+     "연석(길가 경계석)"
+    ],
+    "extensions": [
+     "확장"
+    ],
+    "meet": [
+     "만나다"
+    ],
+    "loading": [
+     "짐을 싣는"
+    ],
+    "zones": [
+     "구역"
+    ],
+    "yesterday": [
+     "어제"
+    ],
+    "two": [
+     "둘"
+    ],
+    "got": [
+     "~하게 되었다"
+    ],
+    "boxed": [
+     "갇힌"
+    ],
+    "in": [
+     "안에",
+     "갇혀"
+    ],
+    "trucks": [
+     "트럭들"
+    ],
+    "that": [
+     "그것"
+    ],
+    "had": [
+     "가지고 있었다"
+    ],
+    "nowhere": [
+     "갈 곳이 없는"
+    ],
+    "else": [
+     "다른"
+    ],
+    "idle": [
+     "공회전하다",
+     "빈둥거리다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "look": [
+     "보다"
+    ],
+    "at": [
+     "~을"
+    ],
+    "adjusting": [
+     "조정하는"
+    ],
+    "physical": [
+     "물리적인"
+    ],
+    "dividers": [
+     "분리대"
+    ],
+    "or": [
+     "또는"
+    ],
+    "hours": [
+     "시간"
+    ],
+    "so": [
+     "그래서"
+    ],
+    "guys": [
+     "직원들",
+     "사람들"
+    ],
+    "actually": [
+     "실제로"
+    ],
+    "do": [
+     "하다"
+    ],
+    "jobs": [
+     "업무",
+     "일자리"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "risking": [
+     "무릅쓰다",
+     "위험을 감수하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "ticket": [
+     "교통 위반 딱지",
+     "표"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "operational": [
+     "운영상의",
+     "작동하는"
+    ],
+    "pressure": [
+     "압박",
+     "부담"
+    ],
+    "transition": [
+     "전환",
+     "과도기"
+    ],
+    "phase": [
+     "단계",
+     "국면"
+    ],
+    "always": [
+     "항상"
+    ],
+    "brings": [
+     "가져오다",
+     "초래하다"
+    ],
+    "logistical": [
+     "물류의",
+     "계획적인"
+    ],
+    "hurdles": [
+     "장애물",
+     "난관"
+    ],
+    "let": [
+     "~하게 하다"
+    ],
+    "us": [
+     "우리"
+    ],
+    "specific": [
+     "구체적인",
+     "특정한"
+    ],
+    "choke": [
+     "정체되는",
+     "막히는"
+    ],
+    "points": [
+     "지점",
+     "요점"
+    ],
+    "route": [
+     "경로",
+     "노선"
+    ],
+    "maps": [
+     "지도"
+    ],
+    "determine": [
+     "결정하다",
+     "알아내다"
+    ],
+    "if": [
+     "~인지"
+    ],
+    "modify": [
+     "수정하다"
+    ],
+    "windows": [
+     "시간대",
+     "창문"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "marcus's": [
+     "마커스의(이름)"
+    ],
+    "main": [
+     "주된"
+    ],
+    "reason": [
+     "이유"
+    ],
+    "speaking": [
+     "말하기",
+     "통화 중인"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "does": [
+     "하다(조동사)"
+    ],
+    "view": [
+     "견해",
+     "관점"
+    ],
+    "introduction": [
+     "도입",
+     "소개"
+    ],
+    "bike": [
+     "자전거"
+    ],
+    "lanes": [
+     "차선"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "did": [
+     "했다(과거)"
+    ],
+    "encounter": [
+     "마주치다",
+     "직면하다"
+    ],
+    "would": [
+     "~일 것이다(가정)"
+    ],
+    "be": [
+     "~이다"
+    ],
+    "huge": [
+     "큰",
+     "거대한"
+    ],
+    "relief": [
+     "안도",
+     "경감"
+    ],
+    "specifically": [
+     "구체적으로",
+     "특히"
+    ],
+    "intersection": [
+     "교차로"
+    ],
+    "4th": [
+     "4번가(이름)"
+    ],
+    "avenue": [
+     "대로"
+    ],
+    "concrete": [
+     "콘크리트"
+    ],
+    "medians": [
+     "중앙 분리대"
+    ],
+    "force": [
+     "강요하다",
+     "밀어넣다"
+    ],
+    "cargo": [
+     "화물"
+    ],
+    "bikes": [
+     "자전거"
+    ],
+    "into": [
+     "~속으로"
+    ],
+    "single": [
+     "단 하나의"
+    ],
+    "remaining": [
+     "남은"
+    ],
+    "traffic": [
+     "교통"
+    ],
+    "lane": [
+     "차선"
+    ],
+    "mixing": [
+     "섞이는"
+    ],
+    "directly": [
+     "직접"
+    ],
+    "heavy": [
+     "혼잡한",
+     "무거운"
+    ],
+    "transit": [
+     "대중교통"
+    ],
+    "buses": [
+     "버스"
+    ],
+    "during": [
+     "~동안"
+    ],
+    "peak": [
+     "혼잡한(시간)"
+    ],
+    "it": [
+     "그것"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "absolute": [
+     "완전한"
+    ],
+    "bottleneck": [
+     "병목 구간"
+    ],
+    "slipping": [
+     "지체되는",
+     "미끄러지는"
+    ],
+    "twenty": [
+     "20"
+    ],
+    "minutes": [
+     "분"
+    ],
+    "per": [
+     "~당"
+    ],
+    "see": [
+     "알겠다",
+     "보다"
+    ],
+    "indeed": [
+     "정말로"
+    ],
+    "presented": [
+     "제시했다",
+     "보여주었다"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "geometric": [
+     "기하학적인"
+    ],
+    "challenge": [
+     "난제",
+     "도전"
+    ],
+    "narrow": [
+     "좁히다"
+    ],
+    "general": [
+     "일반적인"
+    ],
+    "right-of-way": [
+     "통행권",
+     "도로 폭"
+    ],
+    "accommodate": [
+     "수용하다"
+    ],
+    "two-way": [
+     "양방향의"
+    ],
+    "bicycle": [
+     "자전거"
+    ],
+    "track": [
+     "도로",
+     "선로"
+    ],
+    "however": [
+     "하지만"
+    ],
+    "incorporate": [
+     "포함하다"
+    ],
+    "smart": [
+     "스마트(지능형)"
+    ],
+    "signal": [
+     "신호"
+    ],
+    "priority": [
+     "우선순위"
+    ],
+    "design": [
+     "설계"
+    ],
+    "specifications": [
+     "명세서",
+     "사양"
+    ],
+    "well": [
+     "음",
+     "잘"
+    ],
+    "those": [
+     "그것들"
+    ],
+    "signals": [
+     "신호들"
+    ],
+    "not": [
+     "~않다"
+    ],
+    "seem": [
+     "보이다"
+    ],
+    "yet": [
+     "아직"
+    ],
+    "least": [
+     "적어도"
+    ],
+    "have": [
+     "가지다(조동사)"
+    ],
+    "noticed": [
+     "알아채다"
+    ],
+    "any": [
+     "어떤"
+    ],
+    "difference": [
+     "차이"
+    ],
+    "they": [
+     "그들"
+    ],
+    "still": [
+     "여전히"
+    ],
+    "sitting": [
+     "기다리는",
+     "앉아있는"
+    ],
+    "through": [
+     "~동안",
+     "통해"
+    ],
+    "three": [
+     "셋"
+    ],
+    "consecutive": [
+     "연속적인"
+    ],
+    "light": [
+     "신호등"
+    ],
+    "cycles": [
+     "주기"
+    ],
+    "behind": [
+     "~뒤에"
+    ],
+    "stalled": [
+     "정체된",
+     "멈춘"
+    ],
+    "vans": [
+     "밴 차량"
+    ],
+    "there": [
+     "~이 있다"
+    ],
+    "possibility": [
+     "가능성"
+    ],
+    "creating": [
+     "만들기"
+    ],
+    "designated": [
+     "지정된"
+    ],
+    "pockets": [
+     "공간",
+     "주머니"
+    ],
+    "carving": [
+     "깎아 만들기",
+     "조각"
+    ],
+    "wider": [
+     "더 넓은"
+    ],
+    "sidewalk": [
+     "보도"
+    ],
+    "space": [
+     "공간"
+    ],
+    "just": [
+     "단지",
+     "방금"
+    ],
+    "requires": [
+     "필요로 하다"
+    ],
+    "extensive": [
+     "광범위한"
+    ],
+    "municipal": [
+     "시의"
+    ],
+    "amendment": [
+     "개정"
+    ],
+    "urban": [
+     "도시의"
+    ],
+    "planning": [
+     "계획"
+    ],
+    "review": [
+     "검토"
+    ],
+    "secondary": [
+     "부차적인",
+     "두 번째의"
+    ],
+    "option": [
+     "선택사항"
+    ],
+    "could": [
+     "~할 수 있다"
+    ],
+    "potentially": [
+     "잠재적으로"
+    ],
+    "establish": [
+     "설립하다",
+     "설치하다"
+    ],
+    "morning-only": [
+     "오전 전용의"
+    ],
+    "micro-loading": [
+     "소규모 하역"
+    ],
+    "adjacent": [
+     "인접한"
+    ],
+    "side": [
+     "측면의",
+     "옆의"
+    ],
+    "streets": [
+     "거리"
+    ],
+    "fifty": [
+     "50"
+    ],
+    "meters": [
+     "미터"
+    ],
+    "off": [
+     "~에서 떨어진"
+    ],
+    "consequence": [
+     "결과"
+    ],
+    "experiencing": [
+     "겪고 있는"
+    ],
+    "according": [
+     "~에 따르면"
+    ],
+    "why": [
+     "왜"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "narrowed": [
+     "좁혀진"
+    ],
+    "alternative": [
+     "대안"
+    ],
+    "solution": [
+     "해결책"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "solve": [
+     "해결하다"
+    ],
+    "issue": [
+     "문제"
+    ],
+    "using": [
+     "사용하여"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "work": [
+     "효과가 있다",
+     "일하다"
+    ],
+    "provided": [
+     "~라면",
+     "제공된"
+    ],
+    "walking": [
+     "걷는"
+    ],
+    "distance": [
+     "거리"
+    ],
+    "add": [
+     "추가하다"
+    ],
+    "too": [
+     "너무"
+    ],
+    "much": [
+     "많은"
+    ],
+    "delay": [
+     "지연"
+    ],
+    "currently": [
+     "현재"
+    ],
+    "packed": [
+     "가득 찬"
+    ],
+    "construction": [
+     "건설",
+     "공사"
+    ],
+    "dumpsters": [
+     "대형 쓰레기통"
+    ],
+    "contractor": [
+     "계약자",
+     "건설업자"
+    ],
+    "vehicles": [
+     "차량"
+    ],
+    "quickly": [
+     "빠르게"
+    ],
+    "clear": [
+     "치우다",
+     "비우다"
+    ],
+    "coordinate": [
+     "조정하다"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "enforcement": [
+     "단속"
+    ],
+    "public": [
+     "공공의"
+    ],
+    "works": [
+     "공사",
+     "작업"
+    ],
+    "teams": [
+     "팀"
+    ],
+    "this": [
+     "이"
+    ],
+    "very": [
+     "바로"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "relocation": [
+     "이전"
+    ],
+    "notices": [
+     "통지서"
+    ],
+    "contractors": [
+     "계약자들"
+    ],
+    "close": [
+     "마감",
+     "가까운"
+    ],
+    "business": [
+     "업무",
+     "사업"
+    ],
+    "today": [
+     "오늘"
+    ],
+    "meaning": [
+     "의미하는"
+    ],
+    "painted": [
+     "칠해진"
+    ],
+    "as": [
+     "~만큼",
+     "~로서"
+    ],
+    "early": [
+     "일찍"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "fantastic": [
+     "멋진"
+    ],
+    "gives": [
+     "주다"
+    ],
+    "brief": [
+     "보고하다",
+     "간결한"
+    ],
+    "team": [
+     "팀"
+    ],
+    "adjust": [
+     "조정하다"
+    ],
+    "also": [
+     "또한"
+    ],
+    "send": [
+     "보내다"
+    ],
+    "official": [
+     "공식적인"
+    ],
+    "digital": [
+     "디지털의"
+    ],
+    "map": [
+     "지도"
+    ],
+    "files": [
+     "파일"
+    ],
+    "showing": [
+     "보여주는"
+    ],
+    "exact": [
+     "정확한"
+    ],
+    "locations": [
+     "위치"
+    ],
+    "these": [
+     "이들"
+    ],
+    "bays": [
+     "공간"
+    ],
+    "upload": [
+     "업로드하다"
+    ],
+    "them": [
+     "그것들을"
+    ],
+    "app": [
+     "앱"
+    ],
+    "consider": [
+     "고려하다"
+    ],
+    "done": [
+     "완료된"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "email": [
+     "이메일로 보내다"
+    ],
+    "updated": [
+     "업데이트된"
+    ],
+    "gis": [
+     "지리정보시스템"
+    ],
+    "shapefiles": [
+     "셰이프파일"
+    ],
+    "alteration": [
+     "변경"
+    ],
+    "schedule": [
+     "일정"
+    ],
+    "within": [
+     "~이내에"
+    ],
+    "hour": [
+     "한 시간"
+    ],
+    "please": [
+     "부디"
+    ],
+    "adjustments": [
+     "조정"
+    ],
+    "needed": [
+     "필요한"
+    ],
+    "after": [
+     "~후에"
+    ],
+    "tries": [
+     "시도하다"
+    ],
+    "out": [
+     "밖으로"
+    ],
+    "concern": [
+     "우려"
+    ],
+    "raise": [
+     "제기하다"
+    ],
+    "proposed": [
+     "제안된"
+    ],
+    "when": [
+     "언제"
+    ],
+    "estimate": [
+     "추정하다"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Listening to a Daily Life Conversation",
+   "title": "A Mix-up at The Style Loft",
+   "instructions": "You will hear a conversation between two friends, Sarah and Mark, who are discussing a scheduling error at a local hair salon. Listen carefully to their interaction.",
+   "topic": "Shopping & Services",
+   "speakers": [
+    {
+     "name": "Sarah",
+     "gender": "female",
+     "voice": "Kore"
+    },
+    {
+     "name": "Mark",
+     "gender": "male",
+     "voice": "Puck"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Sarah",
+       "text": "Hey Mark, are you still heading to The Style Loft today? I just got an automated reminder saying your appointment is at two, but you usually go on Saturdays."
+      },
+      {
+       "speaker": "Mark",
+       "text": "What? No way. I specifically booked for tomorrow morning. I even have the confirmation email from last week somewhere here."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "That's strange. Maybe you should give them a call. If they think you're coming today, they might charge you a 'no-show' fee if you don't show up."
+      },
+      {
+       "speaker": "Mark",
+       "text": "You're right, I better check. Wait, I just pulled up the email. Oh, for heaven's sake! It says October 12th, not the 13th. I misread the calendar when I booked it online."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Ah, that happens to the best of us. Are you going to be able to make it in time?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "It’s already one-thirty! There’s no way I can get there in thirty minutes with this traffic. I guess I’ll have to cancel and hope they don't penalize me too much. I'm honestly so annoyed with myself."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Don't be so hard on yourself, Mark. Just explain that it was an honest mistake. They're usually pretty reasonable if you give them a heads-up before the actual time."
+      },
+      {
+       "speaker": "Mark",
+       "text": "I hope you're right. I’ll call them now. Thanks for mentioning that text, Sarah. If you hadn't brought it up, I would have missed it entirely and probably lost my deposit."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the main reason for this conversation?",
+       "options": [
+        "Mark is asking Sarah for directions to the hair salon.",
+        "Sarah is trying to book an appointment for herself.",
+        "Mark is complaining about the service quality at his salon.",
+        "Sarah is warning Mark about a potential scheduling conflict."
+       ],
+       "answerIndex": 3,
+       "explanationKo": "사라가 마크에게 예약 알림 문자에 대해 언급하며 날짜가 이상하다고 알려주고 있습니다. \"I just got an automated reminder saying your appointment is at two, but you usually go on Saturdays.\"",
+       "optionNotesKo": [
+        "마크는 미용실 위치를 묻지 않습니다.",
+        "사라는 예약을 잡으려 하지 않습니다.",
+        "서비스 품질에 대한 불만은 언급되지 않았습니다.",
+        "사라가 예약 알림 문자를 통해 마크에게 상황을 알려주고 있습니다."
+       ],
+       "evidence": "I just got an automated reminder saying your appointment is at two, but you usually go on Saturdays."
+      },
+      {
+       "question": "What is Mark's initial reaction to Sarah's news?",
+       "options": [
+        "He is relieved that the appointment is today.",
+        "He is confused because he never booked an appointment.",
+        "He is surprised and disagrees with the date.",
+        "He is angry at the salon for changing his time."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "마크는 당황하며 자신이 예약한 날짜는 내일이라고 반박합니다. \"What? No way. I specifically booked for tomorrow morning.\"",
+       "optionNotesKo": [
+        "오늘 예약이 잡혔다는 사실에 당황하고 있습니다.",
+        "예약을 안 한 것이 아니라 날짜를 착각했을 뿐입니다.",
+        "예약 날짜에 대해 놀라며 자신의 기억대로 내일이라고 주장합니다.",
+        "미용실에 화를 내는 것이 아니라 상황을 이해하지 못하고 있습니다."
+       ],
+       "evidence": "What? No way. I specifically booked for tomorrow morning."
+      },
+      {
+       "question": "What actually caused the issue with the booking?",
+       "options": [
+        "The salon staff made a mistake during the booking process.",
+        "The online booking system malfunctioned.",
+        "Mark made a mistake when looking at his calendar.",
+        "The reminder email was sent to the wrong person."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "마크는 자신이 달력을 잘못 보았음을 인정합니다. \"I misread the calendar when I booked it online.\"",
+       "optionNotesKo": [
+        "미용실 측의 실수가 아닙니다.",
+        "시스템 결함이 아닌 마크의 실수입니다.",
+        "달력을 잘못 읽은 것이 문제의 원인입니다.",
+        "알림 메일이 잘못 발송된 것이 아닙니다."
+       ],
+       "evidence": "I misread the calendar when I booked it online."
+      },
+      {
+       "question": "How does Mark feel about the situation at the end of the call?",
+       "options": [
+        "Excited to visit the salon later.",
+        "Grateful that he saved his appointment.",
+        "Frustrated with his own mistake.",
+        "Unconcerned about the potential fee."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "마크는 자신의 실수를 자책하며 짜증을 내고 있습니다. \"I'm honestly so annoyed with myself.\"",
+       "optionNotesKo": [
+        "미용실 방문을 기대하는 상황이 아닙니다.",
+        "예약을 살린 것이 아니라 취소해야 하는 상황입니다.",
+        "자신의 실수에 대해 스스로 짜증이 난 상태입니다.",
+        "위약금에 대해 신경 쓰고 있습니다."
+       ],
+       "evidence": "I'm honestly so annoyed with myself."
+      },
+      {
+       "question": "What does Sarah advise Mark to do?",
+       "options": [
+        "Go to the salon immediately to explain.",
+        "Contact the salon to explain the misunderstanding.",
+        "Wait and see if they charge the fee first.",
+        "Blame the salon's system for the error."
+       ],
+       "answerIndex": 1,
+       "explanationKo": "사라는 미용실 측에 정직하게 실수를 설명하라고 조언합니다. \"Just explain that it was an honest mistake.\"",
+       "optionNotesKo": [
+        "바로 가도 늦었기 때문에 의미가 없습니다.",
+        "실수를 인정하고 설명하라고 조언합니다.",
+        "기다리는 것이 아니라 먼저 연락해야 합니다.",
+        "미용실 시스템을 탓하라고 하지 않았습니다."
+       ],
+       "evidence": "Just explain that it was an honest mistake."
+      }
+     ],
+     "audio": "part2-1.mp3",
+     "times": [
+      [
+       0,
+       9.44
+      ],
+      [
+       9.96,
+       16.71
+      ],
+      [
+       17.41,
+       24.09
+      ],
+      [
+       24.56,
+       34.15
+      ],
+      [
+       34.85,
+       38.47
+      ],
+      [
+       38.93,
+       48.39
+      ],
+      [
+       48.9,
+       56.68
+      ],
+      [
+       57.153417,
+       64.83
+      ]
+     ]
+    }
+   ],
+   "seed": "a hair salon booking mistake",
+   "level": "CELPIP 8",
+   "glossary": {
+    "hey": [
+     "안녕",
+     "이봐"
+    ],
+    "mark": [
+     "마크 (이름)"
+    ],
+    "are": [
+     "-이다",
+     "-있다"
+    ],
+    "you": [
+     "너",
+     "당신"
+    ],
+    "still": [
+     "여전히",
+     "아직"
+    ],
+    "heading": [
+     "향하는"
+    ],
+    "to": [
+     "-로",
+     "-에"
+    ],
+    "the": [
+     "그"
+    ],
+    "style": [
+     "스타일"
+    ],
+    "loft": [
+     "로프트 (장소 이름)"
+    ],
+    "today": [
+     "오늘"
+    ],
+    "i": [
+     "나"
+    ],
+    "just": [
+     "방금"
+    ],
+    "got": [
+     "받았다",
+     "얻었다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "automated": [
+     "자동화된"
+    ],
+    "reminder": [
+     "알림"
+    ],
+    "saying": [
+     "-라고 적힌"
+    ],
+    "your": [
+     "너의"
+    ],
+    "appointment": [
+     "예약"
+    ],
+    "is": [
+     "-이다"
+    ],
+    "at": [
+     "-에 (시간)"
+    ],
+    "two": [
+     "2시"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "usually": [
+     "보통"
+    ],
+    "go": [
+     "가다"
+    ],
+    "on": [
+     "-에 (요일)"
+    ],
+    "saturdays": [
+     "토요일마다"
+    ],
+    "what": [
+     "뭐라고"
+    ],
+    "no": [
+     "아니"
+    ],
+    "way": [
+     "말도 안 돼"
+    ],
+    "specifically": [
+     "분명히",
+     "구체적으로"
+    ],
+    "booked": [
+     "예약했다"
+    ],
+    "for": [
+     "-을 위해"
+    ],
+    "tomorrow": [
+     "내일"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "even": [
+     "심지어"
+    ],
+    "have": [
+     "가지고 있다"
+    ],
+    "confirmation": [
+     "확인"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "from": [
+     "-로부터"
+    ],
+    "last": [
+     "지난"
+    ],
+    "week": [
+     "주"
+    ],
+    "somewhere": [
+     "어딘가에"
+    ],
+    "here": [
+     "여기에"
+    ],
+    "that's": [
+     "그것은 -이다"
+    ],
+    "strange": [
+     "이상한"
+    ],
+    "maybe": [
+     "아마도"
+    ],
+    "should": [
+     "-하는 것이 좋겠다"
+    ],
+    "give": [
+     "주다 (전화하다)"
+    ],
+    "them": [
+     "그들에게"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "call": [
+     "전화"
+    ],
+    "if": [
+     "만약 -라면"
+    ],
+    "they": [
+     "그들"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "you're": [
+     "너는 -이다"
+    ],
+    "coming": [
+     "오는"
+    ],
+    "might": [
+     "-일지도 모른다"
+    ],
+    "charge": [
+     "청구하다"
+    ],
+    "no-show": [
+     "예약 부도"
+    ],
+    "fee": [
+     "요금",
+     "수수료"
+    ],
+    "don't": [
+     "-하지 않는다"
+    ],
+    "show": [
+     "나타나다"
+    ],
+    "up": [
+     "(나타나다와 함께)"
+    ],
+    "right": [
+     "맞아",
+     "옳은"
+    ],
+    "better": [
+     "-하는 편이 낫다"
+    ],
+    "check": [
+     "확인하다"
+    ],
+    "wait": [
+     "잠깐"
+    ],
+    "pulled": [
+     "꺼냈다"
+    ],
+    "oh": [
+     "오"
+    ],
+    "heaven's": [
+     "세상에"
+    ],
+    "sake": [
+     "위해서"
+    ],
+    "it": [
+     "그것"
+    ],
+    "says": [
+     "-라고 적혀있다"
+    ],
+    "october": [
+     "10월"
+    ],
+    "12th": [
+     "12일"
+    ],
+    "not": [
+     "-가 아닌"
+    ],
+    "13th": [
+     "13일"
+    ],
+    "misread": [
+     "잘못 읽었다"
+    ],
+    "calendar": [
+     "달력"
+    ],
+    "when": [
+     "-할 때"
+    ],
+    "online": [
+     "온라인으로"
+    ],
+    "ah": [
+     "아"
+    ],
+    "that": [
+     "그런 일"
+    ],
+    "happens": [
+     "일어난다"
+    ],
+    "best": [
+     "최고의 사람들도"
+    ],
+    "of": [
+     "-중에서"
+    ],
+    "us": [
+     "우리"
+    ],
+    "going": [
+     "-할 예정이다"
+    ],
+    "be": [
+     "-이다"
+    ],
+    "able": [
+     "-할 수 있는"
+    ],
+    "make": [
+     "도착하다"
+    ],
+    "in": [
+     "-안에 (시간)"
+    ],
+    "time": [
+     "시간"
+    ],
+    "it's": [
+     "현재 -이다"
+    ],
+    "already": [
+     "이미"
+    ],
+    "one-thirty": [
+     "1시 30분"
+    ],
+    "there's": [
+     "-가 있다"
+    ],
+    "can": [
+     "-할 수 있다"
+    ],
+    "get": [
+     "도착하다"
+    ],
+    "there": [
+     "거기에"
+    ],
+    "thirty": [
+     "30"
+    ],
+    "minutes": [
+     "분"
+    ],
+    "with": [
+     "-때문에"
+    ],
+    "this": [
+     "이"
+    ],
+    "traffic": [
+     "교통 체증"
+    ],
+    "guess": [
+     "-인 것 같다"
+    ],
+    "i'll": [
+     "나는 -할 것이다"
+    ],
+    "cancel": [
+     "취소하다"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "hope": [
+     "바라다"
+    ],
+    "penalize": [
+     "벌금을 부과하다"
+    ],
+    "me": [
+     "나를"
+    ],
+    "too": [
+     "너무"
+    ],
+    "much": [
+     "많이"
+    ],
+    "i'm": [
+     "나는 -이다"
+    ],
+    "honestly": [
+     "솔직히"
+    ],
+    "so": [
+     "매우"
+    ],
+    "annoyed": [
+     "짜증 난"
+    ],
+    "myself": [
+     "나 자신"
+    ],
+    "hard": [
+     "심한, 가혹한",
+     "어려운"
+    ],
+    "yourself": [
+     "너 자신"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "honest": [
+     "솔직한",
+     "정직한"
+    ],
+    "mistake": [
+     "실수"
+    ],
+    "they're": [
+     "그들은 ~이다"
+    ],
+    "pretty": [
+     "꽤",
+     "예쁜"
+    ],
+    "reasonable": [
+     "합리적인, 이해심 있는"
+    ],
+    "heads-up": [
+     "귀띔, 미리 알림"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "actual": [
+     "실제, 정해진"
+    ],
+    "now": [
+     "지금"
+    ],
+    "thanks": [
+     "감사"
+    ],
+    "mentioning": [
+     "언급하기"
+    ],
+    "text": [
+     "문자 메시지"
+    ],
+    "sarah": [
+     "사람 이름"
+    ],
+    "hadn't": [
+     "~하지 않았었다"
+    ],
+    "brought": [
+     "꺼낸, 가져온"
+    ],
+    "would": [
+     "~했을 것이다"
+    ],
+    "missed": [
+     "놓친"
+    ],
+    "entirely": [
+     "완전히"
+    ],
+    "probably": [
+     "아마도"
+    ],
+    "lost": [
+     "잃어버린"
+    ],
+    "my": [
+     "나의"
+    ],
+    "deposit": [
+     "보증금, 예약금"
+    ],
+    "main": [
+     "주된"
+    ],
+    "reason": [
+     "이유"
+    ],
+    "conversation": [
+     "대화"
+    ],
+    "mark's": [
+     "마크의"
+    ],
+    "initial": [
+     "처음의"
+    ],
+    "reaction": [
+     "반응"
+    ],
+    "sarah's": [
+     "사라의"
+    ],
+    "news": [
+     "소식"
+    ],
+    "actually": [
+     "실제로"
+    ],
+    "caused": [
+     "유발한"
+    ],
+    "issue": [
+     "문제"
+    ],
+    "booking": [
+     "예약"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "does": [
+     "~하다 (의문문 조동사)"
+    ],
+    "feel": [
+     "느끼다"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "situation": [
+     "상황"
+    ],
+    "end": [
+     "끝"
+    ],
+    "advise": [
+     "조언하다"
+    ],
+    "do": [
+     "하다"
+    ]
+   }
+  },
+  {
+   "part": 3,
+   "name": "Listening for Information",
+   "title": "Inquiry Regarding the Lost Cat Poster",
+   "instructions": "You will hear a conversation between a resident named Sarah and her neighbor Mark regarding a poster she spotted on a telephone pole. Listen carefully to the details provided during their discussion.",
+   "topic": "Community",
+   "speakers": [
+    {
+     "name": "Sarah",
+     "gender": "female",
+     "voice": "Kore"
+    },
+    {
+     "name": "Mark",
+     "gender": "male",
+     "voice": "Puck"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Sarah",
+       "text": "Hi Mark, I saw a poster for a lost cat on the corner of Elm and Pine this morning. Is that your tabby, Oliver?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "Oh, hi Sarah. Yes, that is him. I am honestly at my wit's end. He managed to slip out the back door when I was carrying in groceries last Thursday evening, and he hasn't been back since. He usually sticks to our backyard, but the storm that night must have spooked him."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "That is awful. He is such a friendly cat. Have you checked with the animal shelter on 4th Avenue yet?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "I called them first thing Friday morning, but they said no one has brought in a cat matching his description—a ginger tabby with a white patch on his chest. I've also posted on the neighbourhood app, but so far, just a few sympathetic messages. The worst part is he is on a strict diet for his bladder issues, so I am really worried about him eating something he shouldn't."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "I see. Does he have a microchip, or perhaps a collar? I remember he used to wear a little blue one."
+      },
+      {
+       "speaker": "Mark",
+       "text": "He does have a microchip, thank goodness, but he lost his collar a few weeks ago during a tussle with a squirrel. I keep hoping someone will find him, maybe in their garage or shed where he might be sheltering from the rain. I am planning to print more flyers tonight to cover the park area."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "That is a great idea. Why don't you leave a stack with me? I walk my dog through the park every afternoon, and I would be happy to tack a few onto the notice boards near the playground."
+      },
+      {
+       "speaker": "Mark",
+       "text": "That would be incredibly helpful, Sarah. I really appreciate you looking out for him. It is just so quiet around the house without his purring."
+      }
+     ],
+     "questions": [
+      {
+       "question": "When did Mark's cat go missing?",
+       "options": [
+        "Last Thursday evening",
+        "Early Friday morning",
+        "A few weeks ago",
+        "Late last week during the storm"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "남성은 고양이가 지난 목요일 저녁에 나갔다고 명확히 밝혔습니다.",
+       "optionNotesKo": [
+        "지난 목요일 저녁에 나갔다고 언급했습니다.",
+        "금요일 아침은 보호소에 처음 연락한 시간입니다.",
+        "목걸이를 잃어버린 시점을 언급한 것입니다.",
+        "폭풍이 있던 밤이 목요일 저녁이었다고 문맥상 명시되었습니다."
+       ],
+       "evidence": "He managed to slip out the back door when I was carrying in groceries last Thursday evening, and he hasn't been back since."
+      },
+      {
+       "question": "What is Mark's primary concern regarding the cat's health?",
+       "options": [
+        "He requires a specific diet for his condition",
+        "He might get injured by other animals",
+        "He is suffering from severe dehydration",
+        "He has a chronic respiratory infection"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "고양이가 방광 문제로 엄격한 식단 관리가 필요하다는 점을 가장 걱정하고 있습니다.",
+       "optionNotesKo": [
+        "방광 문제로 식단을 지켜야 한다는 점을 언급했습니다.",
+        "다람쥐와의 다툼은 있었지만 건강상의 주된 걱정은 아닙니다.",
+        "탈수에 대한 언급은 없습니다.",
+        "호흡기 감염에 대한 내용은 없습니다."
+       ],
+       "evidence": "The worst part is he is on a strict diet for his bladder issues, so I am really worried about him eating something he shouldn't."
+      },
+      {
+       "question": "What does the dialogue imply about the cat's current visibility?",
+       "options": [
+        "There is no evidence or sighting of him since he left",
+        "He has been reported to the local animal shelter",
+        "He is currently hiding under the neighbor's porch",
+        "He has been spotted by neighbors in the park"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "아직 목격되었다는 보고가 없으며 보호소에도 들어오지 않았다는 사실이 나옵니다.",
+       "optionNotesKo": [
+        "아직까지 아무런 소식이 없다는 것이 대화의 핵심입니다.",
+        "보호소에는 아무런 보고가 들어오지 않았습니다.",
+        "가설일 뿐 어디에 있는지 모르는 상태입니다.",
+        "아직 목격된 적이 없습니다."
+       ],
+       "evidence": "I called them first thing Friday morning, but they said no one has brought in a cat matching his description"
+      },
+      {
+       "question": "What is the status of the cat's identification?",
+       "options": [
+        "He has no form of identification at all",
+        "He has a microchip but is missing his collar",
+        "He has both a chip and a collar",
+        "He only has a blue collar with his name on it"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "마이크로칩은 있지만 목걸이는 잃어버렸다고 했습니다.",
+       "optionNotesKo": [
+        "마이크로칩이 있다고 명시되었습니다.",
+        "마이크로칩은 있고 목걸이는 없다고 했습니다.",
+        "목걸이는 잃어버린 상태입니다.",
+        "목걸이는 이미 잃어버렸습니다."
+       ],
+       "evidence": "He does have a microchip, thank goodness, but he lost his collar a few weeks ago"
+      },
+      {
+       "question": "How does Sarah offer to assist Mark?",
+       "options": [
+        "By searching for the cat in nearby garages",
+        "By putting up lost cat flyers in the park",
+        "By calling the animal shelter on his behalf",
+        "By posting another message on the neighbourhood app"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "공원에서 반려견과 산책할 때 전단지를 붙여주겠다고 제안합니다.",
+       "optionNotesKo": [
+        "차고를 뒤지는 것은 마크의 계획입니다.",
+        "공원 게시판에 전단지를 붙이겠다고 제안했습니다.",
+        "이미 보호소에는 연락을 마친 상태입니다.",
+        "이미 앱에는 글을 올렸습니다."
+       ],
+       "evidence": "I walk my dog through the park every afternoon, and I would be happy to tack a few onto the notice boards near the playground."
+      },
+      {
+       "question": "What is the attitude of the speakers toward each other?",
+       "options": [
+        "They are indifferent to the situation",
+        "They are supportive and collaborative",
+        "They are frustrated with one another",
+        "They are professional and detached"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "서로 이웃으로서 돕고자 하는 따뜻하고 협력적인 태도를 보이고 있습니다.",
+       "optionNotesKo": [
+        "상황을 매우 걱정하고 있습니다.",
+        "서로 전단지를 붙여주겠다고 하는 등 협력적입니다.",
+        "서로 돕고 싶어 하는 따뜻한 관계입니다.",
+        "매우 친근하고 인간적인 대화입니다."
+       ],
+       "evidence": "That would be incredibly helpful, Sarah. I really appreciate you looking out for him."
+      }
+     ],
+     "audio": "part3-1.mp3",
+     "times": [
+      [
+       0,
+       7.13
+      ],
+      [
+       7.84,
+       23.23
+      ],
+      [
+       23.85,
+       29.87
+      ],
+      [
+       30.42,
+       48.29
+      ],
+      [
+       48.87,
+       54.28
+      ],
+      [
+       54.82,
+       69.15
+      ],
+      [
+       69.8,
+       79.23
+      ],
+      [
+       79.803875,
+       87.01
+      ]
+     ]
+    }
+   ],
+   "seed": "a lost cat poster in the neighbourhood",
+   "level": "CELPIP 10",
+   "glossary": {
+    "hi": [
+     "안녕"
+    ],
+    "mark": [
+     "이름"
+    ],
+    "i": [
+     "나"
+    ],
+    "saw": [
+     "보다"
+    ],
+    "a": [
+     "한"
+    ],
+    "poster": [
+     "전단지"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "lost": [
+     "잃어버린"
+    ],
+    "cat": [
+     "고양이"
+    ],
+    "on": [
+     "~에"
+    ],
+    "the": [
+     "그"
+    ],
+    "corner": [
+     "모퉁이"
+    ],
+    "of": [
+     "~의"
+    ],
+    "elm": [
+     "이름"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "pine": [
+     "이름"
+    ],
+    "this": [
+     "이번"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "is": [
+     "이다"
+    ],
+    "that": [
+     "그것"
+    ],
+    "your": [
+     "너의"
+    ],
+    "tabby": [
+     "태비 고양이"
+    ],
+    "oliver": [
+     "이름"
+    ],
+    "oh": [
+     "아"
+    ],
+    "sarah": [
+     "이름"
+    ],
+    "yes": [
+     "네"
+    ],
+    "him": [
+     "그"
+    ],
+    "am": [
+     "이다"
+    ],
+    "honestly": [
+     "솔직히"
+    ],
+    "at": [
+     "~에"
+    ],
+    "my": [
+     "나의"
+    ],
+    "wit's": [
+     "지혜"
+    ],
+    "end": [
+     "끝"
+    ],
+    "he": [
+     "그"
+    ],
+    "managed": [
+     "간신히 ~하다"
+    ],
+    "to": [
+     "~하는"
+    ],
+    "slip": [
+     "빠져나가다"
+    ],
+    "out": [
+     "밖으로"
+    ],
+    "back": [
+     "뒤쪽의"
+    ],
+    "door": [
+     "문"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "was": [
+     "였다"
+    ],
+    "carrying": [
+     "나르다"
+    ],
+    "in": [
+     "안으로"
+    ],
+    "groceries": [
+     "식료품"
+    ],
+    "last": [
+     "지난"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "hasn't": [
+     "~하지 않았다"
+    ],
+    "been": [
+     "있었다"
+    ],
+    "since": [
+     "그 이후로"
+    ],
+    "usually": [
+     "보통"
+    ],
+    "sticks": [
+     "머무르다"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "backyard": [
+     "뒷마당"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "storm": [
+     "폭풍"
+    ],
+    "night": [
+     "밤"
+    ],
+    "must": [
+     "~임에 틀림없다"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "spooked": [
+     "겁먹게 하다"
+    ],
+    "awful": [
+     "끔찍한"
+    ],
+    "such": [
+     "정말"
+    ],
+    "friendly": [
+     "친근한"
+    ],
+    "you": [
+     "너"
+    ],
+    "checked": [
+     "확인하다"
+    ],
+    "with": [
+     "~에게"
+    ],
+    "animal": [
+     "동물"
+    ],
+    "shelter": [
+     "보호소"
+    ],
+    "4th": [
+     "제4의"
+    ],
+    "avenue": [
+     "가"
+    ],
+    "yet": [
+     "아직"
+    ],
+    "called": [
+     "전화하다"
+    ],
+    "them": [
+     "그들"
+    ],
+    "first": [
+     "첫 번째로"
+    ],
+    "thing": [
+     "일"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "they": [
+     "그들"
+    ],
+    "said": [
+     "말했다"
+    ],
+    "no": [
+     "아니오"
+    ],
+    "one": [
+     "사람"
+    ],
+    "has": [
+     "가지고 있다"
+    ],
+    "brought": [
+     "데려오다"
+    ],
+    "matching": [
+     "일치하는"
+    ],
+    "his": [
+     "그의"
+    ],
+    "description—a": [
+     "묘사"
+    ],
+    "ginger": [
+     "생강색"
+    ],
+    "white": [
+     "흰색"
+    ],
+    "patch": [
+     "반점"
+    ],
+    "chest": [
+     "가슴"
+    ],
+    "i've": [
+     "나는 ~했다"
+    ],
+    "also": [
+     "또한"
+    ],
+    "posted": [
+     "게시하다"
+    ],
+    "neighbourhood": [
+     "동네"
+    ],
+    "app": [
+     "앱"
+    ],
+    "so": [
+     "그래서"
+    ],
+    "far": [
+     "지금까지"
+    ],
+    "just": [
+     "단지"
+    ],
+    "few": [
+     "몇몇"
+    ],
+    "sympathetic": [
+     "동정하는"
+    ],
+    "messages": [
+     "메시지"
+    ],
+    "worst": [
+     "최악의"
+    ],
+    "part": [
+     "부분"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "diet": [
+     "식단"
+    ],
+    "bladder": [
+     "방광"
+    ],
+    "issues": [
+     "문제"
+    ],
+    "really": [
+     "정말로"
+    ],
+    "worried": [
+     "걱정되는"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "eating": [
+     "먹다"
+    ],
+    "something": [
+     "무엇인가"
+    ],
+    "shouldn't": [
+     "~해서는 안 된다"
+    ],
+    "see": [
+     "알겠다"
+    ],
+    "does": [
+     "하다"
+    ],
+    "microchip": [
+     "마이크로칩"
+    ],
+    "or": [
+     "또는"
+    ],
+    "perhaps": [
+     "아마도"
+    ],
+    "collar": [
+     "목걸이"
+    ],
+    "remember": [
+     "기억하다"
+    ],
+    "used": [
+     "착용하곤 했던"
+    ],
+    "wear": [
+     "착용하다",
+     "입다"
+    ],
+    "little": [
+     "작은"
+    ],
+    "blue": [
+     "파란색의"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "goodness": [
+     "다행이다"
+    ],
+    "weeks": [
+     "주"
+    ],
+    "ago": [
+     "전에"
+    ],
+    "during": [
+     "~동안"
+    ],
+    "tussle": [
+     "몸싸움"
+    ],
+    "squirrel": [
+     "다람쥐"
+    ],
+    "keep": [
+     "계속하다",
+     "유지하다"
+    ],
+    "hoping": [
+     "바라다"
+    ],
+    "someone": [
+     "누군가"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "find": [
+     "찾다",
+     "발견하다"
+    ],
+    "maybe": [
+     "아마도"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "garage": [
+     "차고"
+    ],
+    "shed": [
+     "헛간"
+    ],
+    "where": [
+     "~하는 곳"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "be": [
+     "있다"
+    ],
+    "sheltering": [
+     "피난하다"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "rain": [
+     "비"
+    ],
+    "planning": [
+     "계획하다"
+    ],
+    "print": [
+     "인쇄하다"
+    ],
+    "more": [
+     "더 많은"
+    ],
+    "flyers": [
+     "전단지"
+    ],
+    "tonight": [
+     "오늘 밤"
+    ],
+    "cover": [
+     "덮다",
+     "범위로 하다"
+    ],
+    "park": [
+     "공원"
+    ],
+    "area": [
+     "지역"
+    ],
+    "great": [
+     "좋은"
+    ],
+    "idea": [
+     "생각"
+    ],
+    "why": [
+     "왜"
+    ],
+    "don't": [
+     "하지 그래요"
+    ],
+    "leave": [
+     "두다",
+     "떠나다"
+    ],
+    "stack": [
+     "더미"
+    ],
+    "me": [
+     "나에게"
+    ],
+    "walk": [
+     "산책시키다"
+    ],
+    "dog": [
+     "개"
+    ],
+    "through": [
+     "~을 통과하여"
+    ],
+    "every": [
+     "매"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "would": [
+     "~할 것이다"
+    ],
+    "happy": [
+     "기꺼이 ~하다"
+    ],
+    "tack": [
+     "압정으로 고정하다"
+    ],
+    "onto": [
+     "~위에"
+    ],
+    "notice": [
+     "공지"
+    ],
+    "boards": [
+     "게시판"
+    ],
+    "near": [
+     "~근처에"
+    ],
+    "playground": [
+     "놀이터"
+    ],
+    "incredibly": [
+     "정말로"
+    ],
+    "helpful": [
+     "도움이 되는"
+    ],
+    "appreciate": [
+     "감사하다"
+    ],
+    "looking": [
+     "찾아봐 주다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "quiet": [
+     "조용한"
+    ],
+    "around": [
+     "주변에"
+    ],
+    "house": [
+     "집"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "purring": [
+     "가르랑거리는 소리"
+    ],
+    "did": [
+     "하다"
+    ],
+    "mark's": [
+     "Mark의 (이름)"
+    ],
+    "go": [
+     "가다",
+     "되다"
+    ],
+    "missing": [
+     "실종된"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "primary": [
+     "주요한"
+    ],
+    "concern": [
+     "우려"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "cat's": [
+     "고양이의"
+    ],
+    "health": [
+     "건강"
+    ],
+    "dialogue": [
+     "대화"
+    ],
+    "imply": [
+     "암시하다"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "visibility": [
+     "가시성"
+    ],
+    "status": [
+     "상태"
+    ],
+    "identification": [
+     "신원 확인"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "offer": [
+     "제안하다"
+    ],
+    "assist": [
+     "돕다"
+    ],
+    "attitude": [
+     "태도"
+    ],
+    "speakers": [
+     "화자"
+    ],
+    "toward": [
+     "~를 향한"
+    ],
+    "each": [
+     "각각의"
+    ],
+    "other": [
+     "서로"
+    ]
+   }
+  },
+  {
+   "part": 4,
+   "name": "Listening to a News Item",
+   "title": "Conflict at the Oakwood Heights Laundry Facility",
+   "instructions": "You will hear a news report about a dispute concerning laundry room operations at an apartment complex. Listen for key details regarding the nature of the conflict and the proposed resolutions.",
+   "topic": "Community",
+   "speakers": [
+    {
+     "name": "David Thorne",
+     "gender": "male",
+     "voice": "Puck"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "David Thorne",
+       "text": "Good evening, Oakwood Heights residents. A long-standing tradition of communal trust at the Elm Street Co-op has been shaken this week. Tensions have boiled over regarding the building's laundry room, specifically the informal, unwritten schedule that has governed wash times for decades. A recent influx of new tenants has led to a breakdown in the system, resulting in heated confrontations over machine availability on Sunday evenings. While longtime residents argue that the 'first-come, first-served' verbal agreement is part of the building's social fabric, newcomers are pushing for a digital booking system accessible through a mobile app. The strata council met last night to address the impasse, but failed to reach a consensus. Chairperson Sarah Jenkins noted that while modernization is inevitable, the cost of implementing a booking platform could lead to a temporary increase in monthly strata fees. Residents are now asked to submit written feedback by Friday. Until a resolution is found, the property manager has installed a physical sign-up sheet on the laundry room door, though reports suggest it was torn down within hours of being posted. It seems the quest for a clean pair of socks is proving to be a messy affair for this otherwise quiet community."
+      }
+     ],
+     "questions": [
+      {
+       "question": "The primary cause of the current dispute in the apartment complex is",
+       "options": [
+        "the introduction of new residents challenging historical laundry habits.",
+        "the decision by the council to replace all existing laundry machines.",
+        "a physical altercation that occurred between two tenants.",
+        "a recent increase in the monthly strata fees for all residents."
+       ],
+       "answerIndex": 0,
+       "explanationKo": "새로 입주한 주민들이 기존의 관행에 문제를 제기하며 갈등이 시작되었습니다. 'A recent influx of new tenants has led to a breakdown in the system.'",
+       "optionNotesKo": [
+        "새로 온 입주자들과 기존 주민들 간의 관행 충돌이 원인입니다.",
+        "세탁기 교체에 대한 내용은 방송에 없습니다.",
+        "언쟁은 있었으나 구체적인 물리적 폭행 사건으로 묘사되지 않았습니다.",
+        "수수료 인상은 향후 발생 가능한 결과로 언급되었을 뿐 현재 원인은 아닙니다."
+       ],
+       "evidence": "A recent influx of new tenants has led to a breakdown in the system, resulting in heated confrontations over machine availability on Sunday evenings."
+      },
+      {
+       "question": "New residents are advocating for a solution that involves",
+       "options": [
+        "assigning specific hours based on the unit number.",
+        "maintaining the existing verbal agreement.",
+        "hiring an attendant to monitor the laundry room.",
+        "using a mobile application to manage reservations."
+       ],
+       "answerIndex": 3,
+       "explanationKo": "신규 주민들은 앱을 통한 디지털 예약 방식을 원하고 있습니다. 'newcomers are pushing for a digital booking system accessible through a mobile app.'",
+       "optionNotesKo": [
+        "호수별 배정 방식에 대한 구체적 언급은 없습니다.",
+        "이는 기존 주민들이 고수하려는 방식입니다.",
+        "관리인 고용에 대한 내용은 언급되지 않았습니다.",
+        "디지털 예약 시스템 도입을 강력히 희망하고 있습니다."
+       ],
+       "evidence": "newcomers are pushing for a digital booking system accessible through a mobile app."
+      },
+      {
+       "question": "The strata council's reaction to the laundry issue was to",
+       "options": [
+        "immediately implement a mandatory online booking system.",
+        "delay the final decision pending further resident input.",
+        "terminate the contract of the current property manager.",
+        "vote unanimously to increase the monthly strata fees."
+       ],
+       "answerIndex": 1,
+       "explanationKo": "의회는 즉각적인 합의에 이르지 못했고 추가 의견을 수렴 중입니다. 'Residents are now asked to submit written feedback by Friday.'",
+       "optionNotesKo": [
+        "아직 의결되지 않았습니다.",
+        "주민들의 의견을 금요일까지 제출받고 있는 상황입니다.",
+        "관리인 해고는 언급된 적이 없습니다.",
+        "합의에 도달하지 못했으므로 수수료 인상 결정도 나지 않았습니다."
+       ],
+       "evidence": "Residents are now asked to submit written feedback by Friday."
+      },
+      {
+       "question": "The attempt to use a physical sign-up sheet proved to be",
+       "options": [
+        "a strategy that was never actually implemented.",
+        "a costly project that exhausted the maintenance budget.",
+        "an ineffective measure that was quickly removed.",
+        "a temporary success that satisfied most residents."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "게시된 예약표는 설치 몇 시간 만에 훼손되었습니다. 'though reports suggest it was torn down within hours of being posted.'",
+       "optionNotesKo": [
+        "설치 자체는 이루어졌습니다.",
+        "비용이 많이 들었다는 내용은 없습니다.",
+        "게시하자마자 뜯겨져 나가 효과가 없었습니다.",
+        "주민들의 갈등이 해결되지 않았습니다."
+       ],
+       "evidence": "though reports suggest it was torn down within hours of being posted."
+      },
+      {
+       "question": "The tone of the news anchor throughout the report can be described as",
+       "options": [
+        "highly critical and biased toward the new residents.",
+        "formal and strictly focused on legal repercussions.",
+        "amused and somewhat detached regarding the conflict.",
+        "deeply concerned about the potential for property damage."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "앵커는 마지막에 세탁 문제를 'messy affair'라고 표현하며 다소 가볍고 흥미로운 어조로 마무리합니다.",
+       "optionNotesKo": [
+        "어느 한쪽을 편들지 않고 객관적인 보도를 유지합니다.",
+        "법적 처벌이나 엄격한 법률 뉴스의 어조는 아닙니다.",
+        "갈등 상황을 흥미롭게 묘사하며 다소 객관적 거리를 두고 있습니다.",
+        "실제 피해가 심각하다는 우려는 보이지 않습니다."
+       ],
+       "evidence": "It seems the quest for a clean pair of socks is proving to be a messy affair for this otherwise quiet community."
+      }
+     ],
+     "audio": "part4-1.mp3",
+     "times": [
+      [
+       0,
+       61.56
+      ]
+     ]
+    }
+   ],
+   "seed": "a shared laundry room schedule dispute",
+   "level": "CELPIP 10",
+   "glossary": {
+    "good": [
+     "좋은",
+     "훌륭한"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "oakwood": [
+     "오크우드(이름)"
+    ],
+    "heights": [
+     "하이츠(이름)"
+    ],
+    "residents": [
+     "거주자",
+     "주민"
+    ],
+    "a": [
+     "한(단수 관사)"
+    ],
+    "long-standing": [
+     "오래된"
+    ],
+    "tradition": [
+     "전통"
+    ],
+    "of": [
+     "~의"
+    ],
+    "communal": [
+     "공동의"
+    ],
+    "trust": [
+     "신뢰"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "the": [
+     "그(정관사)"
+    ],
+    "elm": [
+     "느릅나무(이름)"
+    ],
+    "street": [
+     "거리"
+    ],
+    "co-op": [
+     "협동조합(주택조합)"
+    ],
+    "has": [
+     "가지다(현재완료 조동사)"
+    ],
+    "been": [
+     "~이다(과거분사)"
+    ],
+    "shaken": [
+     "흔들린"
+    ],
+    "this": [
+     "이번"
+    ],
+    "week": [
+     "주(한 주)"
+    ],
+    "tensions": [
+     "긴장"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "boiled": [
+     "끓어오른"
+    ],
+    "over": [
+     "~너머에(넘친)"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "building's": [
+     "건물의"
+    ],
+    "laundry": [
+     "세탁"
+    ],
+    "room": [
+     "방(실)"
+    ],
+    "specifically": [
+     "구체적으로"
+    ],
+    "informal": [
+     "비공식적인"
+    ],
+    "unwritten": [
+     "불문율의"
+    ],
+    "schedule": [
+     "일정"
+    ],
+    "that": [
+     "~하는(관계대명사)"
+    ],
+    "governed": [
+     "지배해 온"
+    ],
+    "wash": [
+     "세탁"
+    ],
+    "times": [
+     "시간대"
+    ],
+    "for": [
+     "~동안"
+    ],
+    "decades": [
+     "수십 년"
+    ],
+    "recent": [
+     "최근의"
+    ],
+    "influx": [
+     "유입"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "tenants": [
+     "세입자"
+    ],
+    "led": [
+     "이끈"
+    ],
+    "to": [
+     "~로"
+    ],
+    "breakdown": [
+     "붕괴",
+     "고장"
+    ],
+    "in": [
+     "~안에"
+    ],
+    "system": [
+     "시스템"
+    ],
+    "resulting": [
+     "초래하는"
+    ],
+    "heated": [
+     "격렬한"
+    ],
+    "confrontations": [
+     "대립",
+     "충돌"
+    ],
+    "machine": [
+     "세탁기"
+    ],
+    "availability": [
+     "사용 가능성"
+    ],
+    "on": [
+     "~에(요일)"
+    ],
+    "sunday": [
+     "일요일"
+    ],
+    "evenings": [
+     "저녁들"
+    ],
+    "while": [
+     "~하는 반면"
+    ],
+    "longtime": [
+     "오래된"
+    ],
+    "argue": [
+     "주장하다"
+    ],
+    "first-come": [
+     "선착순의"
+    ],
+    "first-served": [
+     "선착순의"
+    ],
+    "verbal": [
+     "구두의"
+    ],
+    "agreement": [
+     "합의"
+    ],
+    "is": [
+     "이다"
+    ],
+    "part": [
+     "일부"
+    ],
+    "social": [
+     "사회적"
+    ],
+    "fabric": [
+     "구조(기반)"
+    ],
+    "newcomers": [
+     "새로 온 사람들"
+    ],
+    "are": [
+     "이다(복수)"
+    ],
+    "pushing": [
+     "밀어붙이는"
+    ],
+    "digital": [
+     "디지털의"
+    ],
+    "booking": [
+     "예약"
+    ],
+    "accessible": [
+     "접근 가능한"
+    ],
+    "through": [
+     "~를 통해"
+    ],
+    "mobile": [
+     "모바일의"
+    ],
+    "app": [
+     "앱"
+    ],
+    "strata": [
+     "아파트 관리 조합"
+    ],
+    "council": [
+     "의회(운영위원회)"
+    ],
+    "met": [
+     "만났다(모였다)"
+    ],
+    "last": [
+     "지난"
+    ],
+    "night": [
+     "밤"
+    ],
+    "address": [
+     "다루다",
+     "해결하다"
+    ],
+    "impasse": [
+     "교착 상태"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "failed": [
+     "실패했다"
+    ],
+    "reach": [
+     "도달하다"
+    ],
+    "consensus": [
+     "합의"
+    ],
+    "chairperson": [
+     "의장"
+    ],
+    "sarah": [
+     "사라(이름)"
+    ],
+    "jenkins": [
+     "젠킨스(이름)"
+    ],
+    "noted": [
+     "언급했다"
+    ],
+    "modernization": [
+     "현대화"
+    ],
+    "inevitable": [
+     "피할 수 없는"
+    ],
+    "cost": [
+     "비용"
+    ],
+    "implementing": [
+     "구현하는"
+    ],
+    "platform": [
+     "플랫폼"
+    ],
+    "could": [
+     "~할 수 있다"
+    ],
+    "lead": [
+     "이끌다(초래하다)"
+    ],
+    "temporary": [
+     "일시적인"
+    ],
+    "increase": [
+     "증가"
+    ],
+    "monthly": [
+     "월간의"
+    ],
+    "fees": [
+     "요금(비용)"
+    ],
+    "now": [
+     "이제"
+    ],
+    "asked": [
+     "요청받았다"
+    ],
+    "submit": [
+     "제출하다"
+    ],
+    "written": [
+     "서면의"
+    ],
+    "feedback": [
+     "피드백(의견)"
+    ],
+    "by": [
+     "~까지"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "until": [
+     "~까지"
+    ],
+    "resolution": [
+     "해결"
+    ],
+    "found": [
+     "발견된"
+    ],
+    "property": [
+     "부동산(건물)"
+    ],
+    "manager": [
+     "관리자"
+    ],
+    "installed": [
+     "설치했다"
+    ],
+    "physical": [
+     "물리적인(종이 형태의)"
+    ],
+    "sign-up": [
+     "등록"
+    ],
+    "sheet": [
+     "종이(장)"
+    ],
+    "door": [
+     "문"
+    ],
+    "though": [
+     "~이지만(문장 끝에서 '그렇긴 하지만')"
+    ],
+    "reports": [
+     "보고",
+     "전언"
+    ],
+    "suggest": [
+     "시사하다",
+     "제안하다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "torn": [
+     "찢어진"
+    ],
+    "down": [
+     "아래로"
+    ],
+    "within": [
+     "~이내에"
+    ],
+    "hours": [
+     "몇 시간"
+    ],
+    "being": [
+     "~되는"
+    ],
+    "posted": [
+     "게시된"
+    ],
+    "seems": [
+     "~인 것 같다"
+    ],
+    "quest": [
+     "추구",
+     "탐색"
+    ],
+    "clean": [
+     "깨끗한"
+    ],
+    "pair": [
+     "한 켤레"
+    ],
+    "socks": [
+     "양말"
+    ],
+    "proving": [
+     "~로 판명되는"
+    ],
+    "be": [
+     "~이다"
+    ],
+    "messy": [
+     "골치 아픈",
+     "지저분한"
+    ],
+    "affair": [
+     "일",
+     "사건"
+    ],
+    "otherwise": [
+     "그렇지 않으면",
+     "다른 면에서는"
+    ],
+    "quiet": [
+     "조용한"
+    ],
+    "community": [
+     "지역 사회"
+    ],
+    "primary": [
+     "주요한"
+    ],
+    "cause": [
+     "원인"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "dispute": [
+     "분쟁"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "complex": [
+     "단지"
+    ],
+    "advocating": [
+     "옹호하는"
+    ],
+    "solution": [
+     "해결책"
+    ],
+    "involves": [
+     "포함하다"
+    ],
+    "council's": [
+     "의회의"
+    ],
+    "reaction": [
+     "반응"
+    ],
+    "issue": [
+     "문제",
+     "쟁점"
+    ],
+    "attempt": [
+     "시도"
+    ],
+    "use": [
+     "사용"
+    ],
+    "proved": [
+     "~로 판명되었다"
+    ],
+    "tone": [
+     "어조"
+    ],
+    "news": [
+     "뉴스"
+    ],
+    "anchor": [
+     "앵커"
+    ],
+    "throughout": [
+     "도처에",
+     "동안 내내"
+    ],
+    "report": [
+     "보도",
+     "보고서"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "described": [
+     "묘사된"
+    ],
+    "as": [
+     "~로서"
+    ]
+   }
+  },
+  {
+   "part": 5,
+   "name": "Listening to a Discussion",
+   "title": "Lobby Renovation at The Westgate Complex",
+   "instructions": "You will hear a conversation between three condo board members: Sarah, David, and Elena. They are meeting in the building's lobby to discuss proposed renovations.",
+   "topic": "Home",
+   "speakers": [
+    {
+     "name": "Sarah",
+     "gender": "female",
+     "voice": "Kore"
+    },
+    {
+     "name": "David",
+     "gender": "male",
+     "voice": "Puck"
+    },
+    {
+     "name": "Elena",
+     "gender": "female",
+     "voice": "Aoede"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Sarah",
+       "text": "Thanks for meeting, everyone. We need to finalize the lobby floor plan. The current tile is dated and slippery when wet."
+      },
+      {
+       "speaker": "David",
+       "text": "I agree the flooring is a hazard, but the budget proposal for imported marble is exorbitant. We have a significant reserve fund, but we shouldn't drain it for aesthetics."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "David, marble lasts forever. It’s an investment in property value."
+      },
+      {
+       "speaker": "David",
+       "text": "Value doesn't matter if we can't pay for the roof repairs next year. Let’s stick to porcelain tile."
+      },
+      {
+       "speaker": "Elena",
+       "text": "Actually, I have been looking into high-traffic engineered stone. It mimics the look of marble but is far more durable and half the price."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Engineered stone sounds like a compromise I could support. But what about the lobby furniture? I think the velvet chairs should stay; they add class."
+      },
+      {
+       "speaker": "Elena",
+       "text": "They are dust magnets, Sarah. Residents have complained about allergies. We need something easier to disinfect, like leather or vinyl."
+      },
+      {
+       "speaker": "David",
+       "text": "I'm with Elena on this. The velvet is worn out. Let's get something practical."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Fine, maybe leather chairs in a neutral grey would work. But I insist on keeping the brass lighting fixtures. They are iconic to the building's 1980s design."
+      },
+      {
+       "speaker": "Elena",
+       "text": "Sarah, those fixtures are energy hogs. We need LEDs."
+      },
+      {
+       "speaker": "David",
+       "text": "She has a point. The maintenance on those old brass bulbs is constant. Replacing them with modern LED recessed lighting would save us on electricity costs every single month."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the primary motivation for Sarah suggesting a lobby renovation?",
+       "options": [
+        "To improve safety and increase property value",
+        "To replace furniture that is causing allergies",
+        "To modernize the outdated 1980s aesthetic",
+        "To lower the building's monthly electricity costs"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "사라는 로비 바닥 타일이 미끄러워 위험하다는 점과, 대리석 설치가 'an investment in property value'라고 언급합니다.",
+       "optionNotesKo": [
+        "바닥의 안전 문제와 부동산 가치 상승을 가장 먼저 언급합니다.",
+        "알레르기 문제는 나중에 가구 논의에서 나옵니다.",
+        "인테리어는 언급되지만 우선순위는 아닙니다.",
+        "전기 요금 절감은 조명 논의에서 언급됩니다."
+       ],
+       "evidence": "The current tile is dated and slippery when wet."
+      },
+      {
+       "question": "How does David feel about the proposed budget for the new lobby flooring?",
+       "options": [
+        "He is confused by the varying costs of stone",
+        "He believes the current budget is fiscally irresponsible",
+        "He thinks it is too low to guarantee quality",
+        "He wants to prioritize the roof repairs instead"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "데이비드는 대리석 수입 비용이 'exorbitant' 즉, 터무니없이 비싸다고 주장합니다.",
+       "optionNotesKo": [
+        "비용 차이를 명확히 이해하고 있습니다.",
+        "수입 대리석에 대한 예산이 지나치게 높다고 판단합니다.",
+        "비용이 너무 높다고 생각합니다.",
+        "지붕 수리비를 언급했지만 그것은 예산을 써야 할 다른 곳을 예로 든 것뿐입니다."
+       ],
+       "evidence": "the budget proposal for imported marble is exorbitant."
+      },
+      {
+       "question": "What does Elena propose as a solution for the flooring?",
+       "options": [
+        "Using high-traffic engineered stone",
+        "Opting for standard porcelain tile",
+        "Installing the expensive imported marble",
+        "Keeping the existing tile but cleaning it regularly"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "엘레나는 'high-traffic engineered stone'을 대안으로 제시합니다.",
+       "optionNotesKo": [
+        "대리석의 모양을 흉내 내면서 내구성이 좋은 대안으로 제시되었습니다.",
+        "이것은 데이비드가 제안했지만 엘레나가 더 나은 대안을 내놓았습니다.",
+        "이것은 예산 문제로 거부되었습니다.",
+        "기존 타일이 미끄럽기 때문에 유지하는 것은 거부됩니다."
+       ],
+       "evidence": "Actually, I have been looking into high-traffic engineered stone."
+      },
+      {
+       "question": "What is the main concern regarding the current velvet chairs?",
+       "options": [
+        "They contribute to health issues for residents",
+        "They are not large enough for the space",
+        "They are difficult to match with grey decor",
+        "They do not match the building's 1980s style"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "가구에서 먼지가 발생하여 거주자들이 'complained about allergies'라고 말합니다.",
+       "optionNotesKo": [
+        "먼지가 쌓여 알레르기를 유발한다는 거주자들의 불만이 언급됩니다.",
+        "가구의 크기에 대해서는 언급이 없습니다.",
+        "가구의 색상 문제는 언급되지 않았습니다.",
+        "가구는 원래 건물 스타일과 어울리지만 위생상의 이유로 교체가 필요합니다."
+       ],
+       "evidence": "Residents have complained about allergies."
+      },
+      {
+       "question": "Why does David eventually agree with the plan for the chairs?",
+       "options": [
+        "Because he prefers the look of leather over velvet",
+        "Because he wants to stay under the budget",
+        "Because he wants to support Elena's opinion",
+        "Because he believes the furniture is too worn out"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "데이비드는 'The velvet is worn out'이라며 가구가 너무 낡았다는 의견에 동의합니다.",
+       "optionNotesKo": [
+        "개인적인 선호보다는 실용성을 중요시합니다.",
+        "예산 문제는 가구가 아닌 바닥재 논의에서 강조되었습니다.",
+        "특정인을 지지하기보다 논리적 이유를 중요시합니다.",
+        "가구 상태가 너무 낡았기 때문에 교체가 필요하다는 점을 강조했습니다."
+       ],
+       "evidence": "The velvet is worn out."
+      },
+      {
+       "question": "What is Sarah's position on the lighting fixtures?",
+       "options": [
+        "She thinks they should be polished to look new",
+        "She is unsure if they can be repaired",
+        "She believes they are essential to the building's character",
+        "She wants to replace them with LED lights immediately"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "사라는 황동 조명 기구가 건물의 'iconic to the building's 1980s design'이라며 보존을 주장합니다.",
+       "optionNotesKo": [
+        "조명을 닦는 것은 논의 대상이 아닙니다.",
+        "수리 가능 여부에 대한 논의는 없습니다.",
+        "건물의 역사적 특징을 살려야 한다고 주장합니다.",
+        "엘레나와 데이비드가 제안한 내용입니다."
+       ],
+       "evidence": "They are iconic to the building's 1980s design."
+      },
+      {
+       "question": "What argument do the other members make to change Sarah's mind about the lights?",
+       "options": [
+        "They suggest that modern LED lights are much more stylish",
+        "They claim the lights are dangerous",
+        "They argue that the lights are too small for the lobby",
+        "They explain that the lights are inefficient and costly to maintain"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "데이비드는 'The maintenance on those old brass bulbs is constant'라며 관리 비용과 에너지 효율을 강조합니다.",
+       "optionNotesKo": [
+        "스타일보다는 비용 효율성을 근거로 듭니다.",
+        "위험하다는 언급은 없습니다.",
+        "크기에 대한 불만은 없습니다.",
+        "관리하기 힘들고 전력 소모가 많다는 점이 근거입니다."
+       ],
+       "evidence": "The maintenance on those old brass bulbs is constant."
+      },
+      {
+       "question": "Which statement best summarizes the conclusion of the discussion?",
+       "options": [
+        "The board reached a compromise on all design elements",
+        "The board will keep the original marble floors and chairs",
+        "The board could not agree and will meet again",
+        "The board decided to postpone all lobby renovations"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "세 사람은 바닥재, 가구, 조명에 대해 각각 합의점을 찾으며 회의를 마무리합니다.",
+       "optionNotesKo": [
+        "바닥재, 가구, 조명 모두 대안을 찾으며 합의에 도달했습니다.",
+        "대리석이 아닌 석재를 선택했습니다.",
+        "의견 차이를 좁히고 합의점에 도달했습니다.",
+        "논의 내용을 확정했으므로 연기하지 않습니다."
+       ],
+       "evidence": "Replacing them with modern LED recessed lighting would save us on electricity costs every single month."
+      }
+     ],
+     "audio": "part5-1.mp3",
+     "times": [
+      [
+       0,
+       7.01
+      ],
+      [
+       7.65,
+       17.03
+      ],
+      [
+       17.43,
+       20.99
+      ],
+      [
+       21.58,
+       29.69
+      ],
+      [
+       29.92,
+       37.53
+      ],
+      [
+       37.79,
+       45.35
+      ],
+      [
+       45.59,
+       54.17
+      ],
+      [
+       54.43,
+       60.6
+      ],
+      [
+       60.96,
+       70.63
+      ],
+      [
+       71.13,
+       74.31
+      ],
+      [
+       74.60925,
+       80.43
+      ]
+     ]
+    }
+   ],
+   "seed": "a condo board deciding on a lobby renovation",
+   "level": "CELPIP 10",
+   "stage": {
+    "image": "part5.jpg",
+    "people": [
+     {
+      "speaker": "Sarah",
+      "x": 0.17,
+      "y": 0.18
+     },
+     {
+      "speaker": "David",
+      "x": 0.5,
+      "y": 0.18
+     },
+     {
+      "speaker": "Elena",
+      "x": 0.83,
+      "y": 0.18
+     }
+    ]
+   },
+   "glossary": {
+    "thanks": [
+     "감사",
+     "고맙다"
+    ],
+    "for": [
+     "~을 위해",
+     "~에 대해"
+    ],
+    "meeting": [
+     "회의",
+     "만남"
+    ],
+    "everyone": [
+     "여러분",
+     "모두"
+    ],
+    "we": [
+     "우리"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "to": [
+     "~하기 위해"
+    ],
+    "finalize": [
+     "확정하다"
+    ],
+    "the": [
+     "그"
+    ],
+    "lobby": [
+     "로비"
+    ],
+    "floor": [
+     "바닥"
+    ],
+    "plan": [
+     "계획",
+     "설계"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "tile": [
+     "타일"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "dated": [
+     "구식의"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "slippery": [
+     "미끄러운"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "wet": [
+     "젖은"
+    ],
+    "i": [
+     "나"
+    ],
+    "agree": [
+     "동의하다"
+    ],
+    "flooring": [
+     "바닥재"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "hazard": [
+     "위험 요소"
+    ],
+    "but": [
+     "하지만"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "proposal": [
+     "제안서"
+    ],
+    "imported": [
+     "수입된"
+    ],
+    "marble": [
+     "대리석"
+    ],
+    "exorbitant": [
+     "터무니없이 비싼"
+    ],
+    "have": [
+     "가지다",
+     "있다"
+    ],
+    "significant": [
+     "상당한"
+    ],
+    "reserve": [
+     "예비의"
+    ],
+    "fund": [
+     "자금"
+    ],
+    "shouldn't": [
+     "~하지 말아야 한다"
+    ],
+    "drain": [
+     "고갈시키다",
+     "배수하다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "aesthetics": [
+     "심미성"
+    ],
+    "david": [
+     "데이비드(이름)"
+    ],
+    "lasts": [
+     "지속되다"
+    ],
+    "forever": [
+     "영원히"
+    ],
+    "it's": [
+     "그것은 ~이다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "investment": [
+     "투자"
+    ],
+    "in": [
+     "~에"
+    ],
+    "property": [
+     "부동산",
+     "재산"
+    ],
+    "value": [
+     "가치"
+    ],
+    "doesn't": [
+     "~하지 않는다"
+    ],
+    "matter": [
+     "중요하다"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "can't": [
+     "할 수 없다"
+    ],
+    "pay": [
+     "지불하다"
+    ],
+    "roof": [
+     "지붕"
+    ],
+    "repairs": [
+     "수리"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "year": [
+     "년"
+    ],
+    "let's": [
+     "~하자"
+    ],
+    "stick": [
+     "고수하다"
+    ],
+    "porcelain": [
+     "자기질 타일"
+    ],
+    "actually": [
+     "사실은"
+    ],
+    "been": [
+     "~해 왔다"
+    ],
+    "looking": [
+     "찾는 중인"
+    ],
+    "into": [
+     "~을 조사하는"
+    ],
+    "high-traffic": [
+     "통행량이 많은"
+    ],
+    "engineered": [
+     "공학적으로 설계된"
+    ],
+    "stone": [
+     "석재"
+    ],
+    "mimics": [
+     "모방하다"
+    ],
+    "look": [
+     "외관"
+    ],
+    "of": [
+     "~의"
+    ],
+    "far": [
+     "훨씬"
+    ],
+    "more": [
+     "더"
+    ],
+    "durable": [
+     "내구성이 있는"
+    ],
+    "half": [
+     "절반의"
+    ],
+    "price": [
+     "가격"
+    ],
+    "sounds": [
+     "~하게 들리다"
+    ],
+    "like": [
+     "~같은"
+    ],
+    "compromise": [
+     "타협안"
+    ],
+    "could": [
+     "~할 수 있다"
+    ],
+    "support": [
+     "지지하다"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "about": [
+     "~은 어떠한가"
+    ],
+    "furniture": [
+     "가구"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "velvet": [
+     "벨벳"
+    ],
+    "chairs": [
+     "의자"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "stay": [
+     "머무르다",
+     "남다"
+    ],
+    "they": [
+     "그것들"
+    ],
+    "add": [
+     "더하다"
+    ],
+    "class": [
+     "품격"
+    ],
+    "are": [
+     "이다"
+    ],
+    "dust": [
+     "먼지"
+    ],
+    "magnets": [
+     "자석"
+    ],
+    "sarah": [
+     "사라(이름)"
+    ],
+    "residents": [
+     "거주자들"
+    ],
+    "complained": [
+     "불평했다"
+    ],
+    "allergies": [
+     "알레르기"
+    ],
+    "something": [
+     "어떤 것"
+    ],
+    "easier": [
+     "더 쉬운"
+    ],
+    "disinfect": [
+     "소독하다"
+    ],
+    "leather": [
+     "가죽"
+    ],
+    "or": [
+     "또는"
+    ],
+    "vinyl": [
+     "비닐"
+    ],
+    "i'm": [
+     "나는 ~이다"
+    ],
+    "with": [
+     "~의 의견에 동의하는"
+    ],
+    "elena": [
+     "엘레나(이름)"
+    ],
+    "on": [
+     "~에 관하여"
+    ],
+    "this": [
+     "이것"
+    ],
+    "worn": [
+     "닳은"
+    ],
+    "out": [
+     "다 써버린"
+    ],
+    "get": [
+     "구하다"
+    ],
+    "practical": [
+     "실용적인"
+    ],
+    "fine": [
+     "좋아",
+     "괜찮은"
+    ],
+    "maybe": [
+     "아마도"
+    ],
+    "neutral": [
+     "중립적인"
+    ],
+    "grey": [
+     "회색"
+    ],
+    "would": [
+     "~할 것이다"
+    ],
+    "work": [
+     "효과가 있다",
+     "작동하다"
+    ],
+    "insist": [
+     "고집하다"
+    ],
+    "keeping": [
+     "유지하는 것",
+     "보관"
+    ],
+    "brass": [
+     "황동",
+     "놋쇠"
+    ],
+    "lighting": [
+     "조명"
+    ],
+    "fixtures": [
+     "설비",
+     "고정물"
+    ],
+    "iconic": [
+     "상징적인",
+     "대표적인"
+    ],
+    "building's": [
+     "건물의"
+    ],
+    "1980s": [
+     "1980년대"
+    ],
+    "design": [
+     "디자인",
+     "설계"
+    ],
+    "those": [
+     "저",
+     "그"
+    ],
+    "energy": [
+     "에너지"
+    ],
+    "hogs": [
+     "낭비하는 것",
+     "독점하는 것"
+    ],
+    "leds": [
+     "LED 조명"
+    ],
+    "she": [
+     "그녀"
+    ],
+    "has": [
+     "가지다",
+     "있다"
+    ],
+    "point": [
+     "의견",
+     "핵심"
+    ],
+    "maintenance": [
+     "유지보수"
+    ],
+    "old": [
+     "낡은",
+     "오래된"
+    ],
+    "bulbs": [
+     "전구"
+    ],
+    "constant": [
+     "끊임없는",
+     "변함없는"
+    ],
+    "replacing": [
+     "교체하는 것"
+    ],
+    "them": [
+     "그것들을"
+    ],
+    "modern": [
+     "현대의",
+     "최신의"
+    ],
+    "led": [
+     "LED"
+    ],
+    "recessed": [
+     "매립형의"
+    ],
+    "save": [
+     "절약하다",
+     "저장하다"
+    ],
+    "us": [
+     "우리에게"
+    ],
+    "electricity": [
+     "전기"
+    ],
+    "costs": [
+     "비용"
+    ],
+    "every": [
+     "매",
+     "모든"
+    ],
+    "single": [
+     "단 하나의"
+    ],
+    "month": [
+     "달",
+     "월"
+    ],
+    "primary": [
+     "주요한",
+     "제일의"
+    ],
+    "motivation": [
+     "동기"
+    ],
+    "suggesting": [
+     "제안하는"
+    ],
+    "renovation": [
+     "개조",
+     "보수"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "does": [
+     "(의문문용 조동사)"
+    ],
+    "feel": [
+     "느끼다",
+     "생각하다"
+    ],
+    "proposed": [
+     "제안된"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "as": [
+     "~로서",
+     "때문에"
+    ],
+    "solution": [
+     "해결책"
+    ],
+    "main": [
+     "주요한"
+    ],
+    "concern": [
+     "우려",
+     "관심사"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "why": [
+     "왜"
+    ],
+    "eventually": [
+     "결국"
+    ],
+    "sarah's": [
+     "사라(이름)의"
+    ],
+    "position": [
+     "입장",
+     "위치"
+    ],
+    "argument": [
+     "주장",
+     "논쟁"
+    ],
+    "do": [
+     "하다",
+     "(의문문용 조동사)"
+    ],
+    "other": [
+     "다른"
+    ],
+    "members": [
+     "구성원들"
+    ],
+    "make": [
+     "만들다",
+     "하다"
+    ],
+    "change": [
+     "변경",
+     "변화"
+    ],
+    "mind": [
+     "마음",
+     "생각"
+    ],
+    "lights": [
+     "조명들"
+    ],
+    "which": [
+     "어떤",
+     "어느"
+    ],
+    "statement": [
+     "진술",
+     "문장"
+    ],
+    "best": [
+     "가장 잘",
+     "최고의"
+    ],
+    "summarizes": [
+     "요약하다"
+    ],
+    "conclusion": [
+     "결론"
+    ],
+    "discussion": [
+     "토론"
+    ]
+   }
+  },
+  {
+   "part": 6,
+   "name": "Listening for Viewpoints",
+   "title": "Debate Over the Mandatory Neighbourhood Cleanup Day",
+   "instructions": "You will hear a presentation by a community leader regarding a proposal to mandate participation in a neighbourhood cleanup day. Listen to the different viewpoints being expressed.",
+   "topic": "Community",
+   "speakers": [
+    {
+     "name": "Sarah Miller",
+     "gender": "female",
+     "voice": "Kore"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Sarah Miller",
+       "text": "Hello everyone. As the representative for the Westside Residents Association, I want to address the controversial proposal to implement a mandatory neighbourhood cleanup day. This initiative, championed by our local city councillor, would require every household to contribute four hours of manual labor towards litter removal and park maintenance twice a year. Supporters, led primarily by the local Beautification Committee, argue that this policy is the only way to tackle the rising levels of waste on our streets. They believe that if everyone is held accountable through a mandatory system, our public spaces will remain pristine and property values will be protected. They emphasize that volunteer-based systems have failed us in the past, often leaving the heavy lifting to a small, exhausted group of retirees. On the other hand, the Citizens Against Compulsory Labour group strongly opposes this measure. They point out that a mandatory requirement is an infringement on personal time, especially for families balancing work and childcare. They suggest that the city should focus its tax dollars on professional waste management services rather than offloading responsibilities onto citizens. Furthermore, they raise valid concerns regarding liability. If a resident is injured while picking up heavy debris, who carries the financial burden? The city has remained vague on this point. A middle-ground proposal has also surfaced, suggesting a hybrid model where residents receive a small reduction in their municipal utility fees for participating, effectively incentivizing the process instead of penalizing non-attendance. As we approach the town hall meeting on Friday, I urge you all to consider whether we should lean into this mandatory enforcement, prioritize personal autonomy, or perhaps explore the incentivized approach. There is clearly no easy consensus here, as both sides raise important points about the health of our neighbourhood and the fairness of civic expectations. I look forward to hearing your thoughts on this matter."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the primary motivation for those who support the mandatory cleanup day?",
+       "options": [
+        "To provide a workout opportunity for sedentary residents.",
+        "To reduce the financial strain on the local municipal budget.",
+        "To foster a stronger sense of social belonging among residents.",
+        "To ensure that public spaces stay clean and maintain property values."
+       ],
+       "answerIndex": 3,
+       "explanationKo": "지지자들은 이 정책이 공공장소를 깨끗하게 유지하고 재산 가치를 보호할 수 있는 유일한 방법이라고 주장합니다.",
+       "optionNotesKo": [
+        "신체적 운동은 주된 목적이 아닙니다.",
+        "예산 절감보다는 효율적인 청결 관리에 초점을 맞추고 있습니다.",
+        "사회적 유대감 형성에 대한 내용은 언급되지 않았습니다.",
+        "지문에서 재산 가치 보호와 거리 청결 유지를 언급했습니다."
+       ],
+       "evidence": "They believe that if everyone is held accountable through a mandatory system, our public spaces will remain pristine and property values will be protected."
+      },
+      {
+       "question": "Why does the Citizens Against Compulsory Labour group object to the proposal?",
+       "options": [
+        "They prefer to spend their weekends working at local shops.",
+        "They feel it is an unfair use of citizens' personal time.",
+        "They believe the cleanup activities are ineffective at removing litter.",
+        "They think the city does not have enough cleaning equipment."
+       ],
+       "answerIndex": 1,
+       "explanationKo": "반대 측은 의무적인 요구사항이 특히 가족들이 시간을 내기 어려운 상황에서 개인의 시간을 침해한다고 주장합니다.",
+       "optionNotesKo": [
+        "가게 근무에 대한 내용은 없습니다.",
+        "개인 시간 침해라는 점을 지적하고 있습니다.",
+        "청소 효율성 자체가 아닌 노동 강제성에 대한 반대입니다.",
+        "장비 부족에 대한 불만은 언급되지 않았습니다."
+       ],
+       "evidence": "They point out that a mandatory requirement is an infringement on personal time, especially for families balancing work and childcare."
+      },
+      {
+       "question": "What is a major concern raised by opponents regarding potential injuries?",
+       "options": [
+        "The ambiguity concerning who covers the costs if someone gets hurt.",
+        "The lack of medical training for volunteers.",
+        "The potential financial liability for the city.",
+        "The unavailability of insurance for homeowners."
+       ],
+       "answerIndex": 0,
+       "explanationKo": "반대 측은 주민이 부상을 당할 경우 누가 재정적 부담을 지게 되는지에 대한 불확실성을 제기합니다.",
+       "optionNotesKo": [
+        "부상 시 재정적 부담의 주체가 불분명하다는 점을 명시했습니다.",
+        "의료 교육에 대한 언급은 없습니다.",
+        "시의 책임보다는 누가 비용을 부담하는지에 대한 모호함을 지적합니다.",
+        "보험 가입 여부는 핵심 내용이 아닙니다."
+       ],
+       "evidence": "If a resident is injured while picking up heavy debris, who carries the financial burden?"
+      },
+      {
+       "question": "How does the 'middle-ground' proposal differ from the original plan?",
+       "options": [
+        "It calls for the hiring of professional contractors instead.",
+        "It shifts the responsibility to the Beautification Committee alone.",
+        "It proposes offering a financial benefit to those who participate.",
+        "It suggests that participation should be completely optional."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "중재안은 주민들이 참여할 경우 공과금을 할인해 주는 방식을 통해 참여를 장려하자는 내용입니다.",
+       "optionNotesKo": [
+        "전문 업체 고용은 또 다른 쪽의 의견일 뿐입니다.",
+        "위원회 단독 책임으로 돌리는 것은 아닙니다.",
+        "공과금 할인이라는 경제적 혜택을 언급했습니다.",
+        "완전한 자율보다는 인센티브 제공 방식을 제안합니다."
+       ],
+       "evidence": "They suggest a hybrid model where residents receive a small reduction in their municipal utility fees for participating, effectively incentivizing the process instead of penalizing non-attendance."
+      },
+      {
+       "question": "What is the attitude of the speaker towards the ongoing debate?",
+       "options": [
+        "She is clearly in favor of the mandatory approach.",
+        "She is deeply frustrated by the lack of community spirit.",
+        "She remains neutral and encourages residents to consider all sides.",
+        "She is disappointed that the city council is not listening."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "발표자는 어느 한쪽의 손을 들어주지 않고 모든 측면을 고려해보라고 중립적으로 권고합니다.",
+       "optionNotesKo": [
+        "특정 입장을 강요하지 않습니다.",
+        "공동체 정신 부족에 대한 불만은 드러나지 않습니다.",
+        "양측의 주장을 모두 중요하다고 언급하며 신중한 고민을 요청합니다.",
+        "시의회에 대한 비난은 없습니다."
+       ],
+       "evidence": "There is clearly no easy consensus here, as both sides raise important points about the health of our neighbourhood and the fairness of civic expectations."
+      },
+      {
+       "question": "According to the speaker, what is a weakness of the current volunteer-based system?",
+       "options": [
+        "It does not address the types of waste found in public parks.",
+        "It is too expensive for the association to organize.",
+        "It relies on an insufficient number of people who eventually get burned out.",
+        "It is frequently cancelled due to poor weather conditions."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "지지자들은 기존의 자원봉사 시스템이 소수의 은퇴자에게 과도한 부담을 주어 지속 불가능하다고 주장합니다.",
+       "optionNotesKo": [
+        "쓰레기 종류에 대한 이야기는 없습니다.",
+        "비용 문제가 아닌 노동력의 한계를 언급합니다.",
+        "소수의 퇴직자들에게 부담이 집중되어 지치게 만든다고 했습니다.",
+        "날씨 문제는 언급된 적이 없습니다."
+       ],
+       "evidence": "They emphasize that volunteer-based systems have failed us in the past, often leaving the heavy lifting to a small, exhausted group of retirees."
+      }
+     ],
+     "audio": "part6-1.mp3",
+     "times": [
+      [
+       0,
+       114.14
+      ]
+     ]
+    }
+   ],
+   "seed": "a neighbourhood cleanup day",
+   "level": "CELPIP 8",
+   "glossary": {
+    "hello": [
+     "안녕하세요"
+    ],
+    "everyone": [
+     "여러분"
+    ],
+    "as": [
+     "~로서"
+    ],
+    "the": [
+     "그"
+    ],
+    "representative": [
+     "대표자"
+    ],
+    "for": [
+     "~을 위한"
+    ],
+    "westside": [
+     "웨스트사이드 (고유명사)"
+    ],
+    "residents": [
+     "주민"
+    ],
+    "association": [
+     "협회"
+    ],
+    "i": [
+     "나"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "to": [
+     "~하기 위해"
+    ],
+    "address": [
+     "다루다",
+     "연설하다"
+    ],
+    "controversial": [
+     "논란이 많은"
+    ],
+    "proposal": [
+     "제안"
+    ],
+    "implement": [
+     "시행하다"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "mandatory": [
+     "의무적인"
+    ],
+    "neighbourhood": [
+     "동네"
+    ],
+    "cleanup": [
+     "청소"
+    ],
+    "day": [
+     "날"
+    ],
+    "this": [
+     "이"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "championed": [
+     "옹호된",
+     "주도된"
+    ],
+    "by": [
+     "~에 의해"
+    ],
+    "our": [
+     "우리"
+    ],
+    "local": [
+     "지역의"
+    ],
+    "city": [
+     "도시"
+    ],
+    "councillor": [
+     "시의원"
+    ],
+    "would": [
+     "~일 것이다"
+    ],
+    "require": [
+     "요구하다"
+    ],
+    "every": [
+     "모든"
+    ],
+    "household": [
+     "가구"
+    ],
+    "contribute": [
+     "기여하다"
+    ],
+    "four": [
+     "4"
+    ],
+    "hours": [
+     "시간"
+    ],
+    "of": [
+     "~의"
+    ],
+    "manual": [
+     "육체적인"
+    ],
+    "labor": [
+     "노동"
+    ],
+    "towards": [
+     "~을 향한"
+    ],
+    "litter": [
+     "쓰레기"
+    ],
+    "removal": [
+     "제거"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "park": [
+     "공원"
+    ],
+    "maintenance": [
+     "유지보수"
+    ],
+    "twice": [
+     "두 번"
+    ],
+    "year": [
+     "연"
+    ],
+    "supporters": [
+     "지지자"
+    ],
+    "led": [
+     "이끌어진"
+    ],
+    "primarily": [
+     "주로"
+    ],
+    "beautification": [
+     "미화"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "argue": [
+     "주장하다"
+    ],
+    "that": [
+     "~라는 것"
+    ],
+    "policy": [
+     "정책"
+    ],
+    "is": [
+     "이다"
+    ],
+    "only": [
+     "유일한"
+    ],
+    "way": [
+     "방법"
+    ],
+    "tackle": [
+     "다루다",
+     "해결하다"
+    ],
+    "rising": [
+     "증가하는"
+    ],
+    "levels": [
+     "수준",
+     "양"
+    ],
+    "waste": [
+     "쓰레기"
+    ],
+    "on": [
+     "~에"
+    ],
+    "streets": [
+     "거리"
+    ],
+    "they": [
+     "그들"
+    ],
+    "believe": [
+     "믿다"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "held": [
+     "책임을 지게 된"
+    ],
+    "accountable": [
+     "책임이 있는"
+    ],
+    "through": [
+     "~를 통해"
+    ],
+    "system": [
+     "체계"
+    ],
+    "public": [
+     "공공의"
+    ],
+    "spaces": [
+     "공간"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "remain": [
+     "유지되다"
+    ],
+    "pristine": [
+     "깨끗한"
+    ],
+    "property": [
+     "부동산"
+    ],
+    "values": [
+     "가치"
+    ],
+    "be": [
+     "~이다"
+    ],
+    "protected": [
+     "보호받는"
+    ],
+    "emphasize": [
+     "강조하다"
+    ],
+    "volunteer-based": [
+     "자원봉사 기반의"
+    ],
+    "systems": [
+     "체계들"
+    ],
+    "have": [
+     "~했다 (현재완료)"
+    ],
+    "failed": [
+     "실패했다"
+    ],
+    "us": [
+     "우리"
+    ],
+    "in": [
+     "~에"
+    ],
+    "past": [
+     "과거"
+    ],
+    "often": [
+     "종종"
+    ],
+    "leaving": [
+     "떠넘기다",
+     "남기다"
+    ],
+    "heavy": [
+     "힘든"
+    ],
+    "lifting": [
+     "일"
+    ],
+    "small": [
+     "작은"
+    ],
+    "exhausted": [
+     "지친"
+    ],
+    "group": [
+     "그룹",
+     "집단"
+    ],
+    "retirees": [
+     "은퇴자"
+    ],
+    "other": [
+     "다른"
+    ],
+    "hand": [
+     "반면"
+    ],
+    "citizens": [
+     "시민"
+    ],
+    "against": [
+     "~에 반대하는"
+    ],
+    "compulsory": [
+     "강제적인"
+    ],
+    "labour": [
+     "노동"
+    ],
+    "strongly": [
+     "강력하게"
+    ],
+    "opposes": [
+     "반대하다"
+    ],
+    "measure": [
+     "조치"
+    ],
+    "point": [
+     "지적하다"
+    ],
+    "out": [
+     "밖으로"
+    ],
+    "requirement": [
+     "필수 조건"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "infringement": [
+     "침해"
+    ],
+    "personal": [
+     "개인의"
+    ],
+    "time": [
+     "시간"
+    ],
+    "especially": [
+     "특히"
+    ],
+    "families": [
+     "가족"
+    ],
+    "balancing": [
+     "균형을 잡는"
+    ],
+    "work": [
+     "일"
+    ],
+    "childcare": [
+     "육아"
+    ],
+    "suggest": [
+     "제안하다"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "focus": [
+     "집중하다"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "tax": [
+     "세금"
+    ],
+    "dollars": [
+     "달러",
+     "돈"
+    ],
+    "professional": [
+     "전문적인"
+    ],
+    "management": [
+     "관리"
+    ],
+    "services": [
+     "서비스"
+    ],
+    "rather": [
+     "오히려"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "offloading": [
+     "떠넘기기"
+    ],
+    "responsibilities": [
+     "책임"
+    ],
+    "onto": [
+     "~에게",
+     "~위에"
+    ],
+    "furthermore": [
+     "더욱이"
+    ],
+    "raise": [
+     "제기하다",
+     "올리다"
+    ],
+    "valid": [
+     "타당한",
+     "유효한"
+    ],
+    "concerns": [
+     "우려"
+    ],
+    "regarding": [
+     "~에 관한"
+    ],
+    "liability": [
+     "법적 책임"
+    ],
+    "resident": [
+     "거주자",
+     "주민"
+    ],
+    "injured": [
+     "부상당한"
+    ],
+    "while": [
+     "~하는 동안"
+    ],
+    "picking": [
+     "줍는"
+    ],
+    "up": [
+     "위로",
+     "완전히"
+    ],
+    "debris": [
+     "쓰레기",
+     "잔해"
+    ],
+    "who": [
+     "누구"
+    ],
+    "carries": [
+     "짊어지다",
+     "운반하다"
+    ],
+    "financial": [
+     "재정적인"
+    ],
+    "burden": [
+     "부담"
+    ],
+    "has": [
+     "가졌다"
+    ],
+    "remained": [
+     "남아있다",
+     "유지하다"
+    ],
+    "vague": [
+     "모호한"
+    ],
+    "middle-ground": [
+     "중간 지점",
+     "절충안"
+    ],
+    "also": [
+     "또한"
+    ],
+    "surfaced": [
+     "나타난",
+     "부상한"
+    ],
+    "suggesting": [
+     "제안하는"
+    ],
+    "hybrid": [
+     "혼합형"
+    ],
+    "model": [
+     "모델",
+     "방식"
+    ],
+    "where": [
+     "~하는 경우"
+    ],
+    "receive": [
+     "받다"
+    ],
+    "reduction": [
+     "감면",
+     "축소"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "municipal": [
+     "지방 자치제의",
+     "시의"
+    ],
+    "utility": [
+     "공공 서비스",
+     "유용성"
+    ],
+    "fees": [
+     "요금"
+    ],
+    "participating": [
+     "참여하는"
+    ],
+    "effectively": [
+     "효과적으로"
+    ],
+    "incentivizing": [
+     "장려하는"
+    ],
+    "process": [
+     "과정"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "penalizing": [
+     "처벌하는"
+    ],
+    "non-attendance": [
+     "불참"
+    ],
+    "we": [
+     "우리"
+    ],
+    "approach": [
+     "다가오다",
+     "접근하다"
+    ],
+    "town": [
+     "마을",
+     "도시"
+    ],
+    "hall": [
+     "회관"
+    ],
+    "meeting": [
+     "회의"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "urge": [
+     "촉구하다"
+    ],
+    "you": [
+     "당신"
+    ],
+    "all": [
+     "모두"
+    ],
+    "consider": [
+     "고려하다"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "lean": [
+     "기울다",
+     "의지하다"
+    ],
+    "into": [
+     "~쪽으로"
+    ],
+    "enforcement": [
+     "강제",
+     "시행"
+    ],
+    "prioritize": [
+     "우선시하다"
+    ],
+    "autonomy": [
+     "자율성"
+    ],
+    "or": [
+     "또는"
+    ],
+    "perhaps": [
+     "어쩌면"
+    ],
+    "explore": [
+     "탐색하다",
+     "알아보다"
+    ],
+    "incentivized": [
+     "장려책이 있는"
+    ],
+    "there": [
+     "거기에"
+    ],
+    "clearly": [
+     "분명히"
+    ],
+    "no": [
+     "없다"
+    ],
+    "easy": [
+     "쉬운"
+    ],
+    "consensus": [
+     "합의"
+    ],
+    "here": [
+     "여기서"
+    ],
+    "both": [
+     "양쪽 모두"
+    ],
+    "sides": [
+     "측",
+     "면"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "points": [
+     "점",
+     "의견"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "health": [
+     "건강",
+     "건전성"
+    ],
+    "fairness": [
+     "공정성"
+    ],
+    "civic": [
+     "시민의"
+    ],
+    "expectations": [
+     "기대"
+    ],
+    "look": [
+     "보다",
+     "기대하다"
+    ],
+    "forward": [
+     "앞으로"
+    ],
+    "hearing": [
+     "듣기",
+     "청취"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "thoughts": [
+     "생각"
+    ],
+    "matter": [
+     "문제",
+     "일"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "primary": [
+     "주된"
+    ],
+    "motivation": [
+     "동기"
+    ],
+    "those": [
+     "사람들"
+    ],
+    "support": [
+     "지지"
+    ],
+    "why": [
+     "왜"
+    ],
+    "does": [
+     "하다"
+    ],
+    "object": [
+     "반대하다"
+    ],
+    "major": [
+     "주요한"
+    ],
+    "concern": [
+     "우려"
+    ],
+    "raised": [
+     "제기된"
+    ],
+    "opponents": [
+     "반대자들"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "injuries": [
+     "부상"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "differ": [
+     "다르다"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "original": [
+     "원래의"
+    ],
+    "plan": [
+     "계획"
+    ],
+    "attitude": [
+     "태도"
+    ],
+    "speaker": [
+     "화자"
+    ],
+    "ongoing": [
+     "계속되는"
+    ],
+    "debate": [
+     "토론"
+    ],
+    "according": [
+     "~에 따르면"
+    ],
+    "weakness": [
+     "약점"
+    ],
+    "current": [
+     "현재의"
+    ]
+   }
+  }
+ ]
+}

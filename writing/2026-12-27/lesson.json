@@ -1,0 +1,1635 @@
+{
+ "date": "2026-12-27",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Inquiry Regarding Morning Running Routine and Noise",
+   "topic": "Home",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "You live in a second-floor apartment in Riverdale. Recently, you started a morning running routine and realized that getting ready early might be disturbing your downstairs neighbour, Mr. Henderson. You want to address the situation politely while maintaining your fitness goals.",
+   "samples": {
+    "weak": "Dear Mr. Henderson,\n\nI am writing this email because I want to talk about my new morning running routine. I started running every day at 6 AM. I know I walk around before I go out, and maybe I make too much noise for you. I am sorry if I wake you up early in the morning.\n\nI really need to do this exercise for my health, but I do not want to disturb you. Can you tell me if my footsteps are too loud? If it is a problem, I can try to change my shoes or be more careful.\n\nThank you for understanding.\n\nBest regards,\nAlex",
+    "normal": "Dear Mr. Henderson,\n\nI hope this email finds you well. I am writing to you regarding my recent decision to start a morning running routine. As I now wake up around 5:30 AM to prepare, I am concerned that my early morning movements might be causing disturbance to your apartment downstairs.\n\nMaintaining this fitness schedule is very important to me, but I also value our good neighborly relationship. Could you please let me know if my footsteps or getting ready habits have been waking you up? If the noise is bothersome, I am more than happy to adjust my routine, perhaps by wearing soft slippers until I leave the building.\n\nThank you very much for your time and understanding.\n\nSincerely,\nAlex",
+    "top": "Dear Mr. Henderson,\n\nI hope you are having a pleasant week. I am writing to you concerning my newly adopted morning running routine. As I now rise at 5:30 AM to prepare for my early jogs, I am somewhat concerned that my morning routine might inadvertently disrupt your peace downstairs.\n\nWhile this exercise regimen is vital for my personal well-being, I deeply respect your comfort and our harmonious living environment. Could you kindly let me know if my early movements or footsteps have been causing you any inconvenience? Should you find the noise bothersome, please rest assured that I am fully prepared to modify my habits, such as wearing cushioned indoor footwear or delaying my departure slightly.\n\nThank you for your patience and understanding regarding this matter.\n\nWarm regards,\nAlex"
+   },
+   "keywords": [
+    {
+     "phrase": "newly adopted",
+     "meaningKo": "새로 시작한"
+    },
+    {
+     "phrase": "inadvertently disrupt",
+     "meaningKo": "부지불식간에 방해하다"
+    },
+    {
+     "phrase": "well-being",
+     "meaningKo": "건강, 안녕"
+    },
+    {
+     "phrase": "harmonious living environment",
+     "meaningKo": "화목한 주거 환경"
+    },
+    {
+     "phrase": "cause inconvenience",
+     "meaningKo": "불편을 끼치다"
+    },
+    {
+     "phrase": "rest assured",
+     "meaningKo": "안심하다"
+    },
+    {
+     "phrase": "cushioned indoor footwear",
+     "meaningKo": "쿠션이 있는 실내용 신발"
+    }
+   ],
+   "tipsKo": [
+    "이메일의 목적과 시작하게 된 아침 운동 루틴을 정중하게 설명하세요.",
+    "아랫집 이웃에게 소음이나 불편을 주지 않았는지 확인을 요청하세요.",
+    "소음 문제 해결을 위한 구체적인 대안을 제시하며 마무리하세요."
+   ],
+   "recipient": "downstairs neighbour",
+   "instructions": [
+    "Explain your new morning running routine and why you started it.",
+    "Ask if your early morning movements have caused any noise disturbance.",
+    "Suggest ways to minimize noise and invite feedback."
+   ],
+   "seed": "starting a morning running routine",
+   "level": "CELPIP 8",
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "live": [
+     "살다",
+     "거주하다"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "second-floor": [
+     "2층의"
+    ],
+    "apartment": [
+     "아파트",
+     "숙소"
+    ],
+    "riverdale": [
+     "리버대일(지명)",
+     "이름"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "started": [
+     "시작했다"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "running": [
+     "달리기",
+     "조깅"
+    ],
+    "routine": [
+     "일과",
+     "습관"
+    ],
+    "and": [
+     "그리고",
+     "~하고"
+    ],
+    "realized": [
+     "깨달았다",
+     "실감했다"
+    ],
+    "that": [
+     "~라는 것을",
+     "저것"
+    ],
+    "getting": [
+     "준비하는",
+     "얻는"
+    ],
+    "ready": [
+     "준비된",
+     "채비하는"
+    ],
+    "early": [
+     "이른",
+     "일찍"
+    ],
+    "might": [
+     "~일지도 모른다",
+     "가능성"
+    ],
+    "be": [
+     "~이다",
+     "있다"
+    ],
+    "disturbing": [
+     "방해하는",
+     "거슬리는"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "downstairs": [
+     "아래층의",
+     "아래층으로"
+    ],
+    "neighbour": [
+     "이웃"
+    ],
+    "mr": [
+     "~씨(남성 경칭)"
+    ],
+    "henderson": [
+     "헨더슨(성씨)",
+     "이름"
+    ],
+    "want": [
+     "원하다",
+     "싶어하다"
+    ],
+    "to": [
+     "~하기 위해",
+     "~에게"
+    ],
+    "address": [
+     "다루다",
+     "언급하다"
+    ],
+    "the": [
+     "그"
+    ],
+    "situation": [
+     "상황"
+    ],
+    "politely": [
+     "정중하게",
+     "공손히"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "maintaining": [
+     "유지하는"
+    ],
+    "fitness": [
+     "건강",
+     "체력 단련"
+    ],
+    "goals": [
+     "목표들"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "why": [
+     "왜",
+     "이유"
+    ],
+    "it": [
+     "그것"
+    ],
+    "ask": [
+     "묻다",
+     "요청하다"
+    ],
+    "if": [
+     "~인지 아닌지",
+     "만약 ~라면"
+    ],
+    "movements": [
+     "움직임",
+     "활동"
+    ],
+    "have": [
+     "~해왔다",
+     "가지다"
+    ],
+    "caused": [
+     "일으킨",
+     "유발한"
+    ],
+    "any": [
+     "어떤",
+     "조금의"
+    ],
+    "noise": [
+     "소음"
+    ],
+    "disturbance": [
+     "방해",
+     "소란"
+    ],
+    "suggest": [
+     "제안하다"
+    ],
+    "ways": [
+     "방법들"
+    ],
+    "minimize": [
+     "최소화하다"
+    ],
+    "invite": [
+     "요청하다",
+     "초대하다"
+    ],
+    "feedback": [
+     "피드백",
+     "의견"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있다",
+     "작성 중인"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "talk": [
+     "이야기하다",
+     "말하다"
+    ],
+    "about": [
+     "~에 관하여",
+     "대략"
+    ],
+    "my": [
+     "나의"
+    ],
+    "every": [
+     "모든",
+     "매~"
+    ],
+    "day": [
+     "날",
+     "하루"
+    ],
+    "at": [
+     "~에"
+    ],
+    "know": [
+     "알다"
+    ],
+    "walk": [
+     "걷다",
+     "돌아다니다"
+    ],
+    "around": [
+     "주변을",
+     "이리저리"
+    ],
+    "before": [
+     "~하기 전에"
+    ],
+    "go": [
+     "가다"
+    ],
+    "out": [
+     "밖으로"
+    ],
+    "maybe": [
+     "아마도"
+    ],
+    "make": [
+     "만들다",
+     "내다"
+    ],
+    "too": [
+     "너무"
+    ],
+    "much": [
+     "많은"
+    ],
+    "for": [
+     "~를 위해",
+     "~에게"
+    ],
+    "sorry": [
+     "미안한",
+     "유감스러운"
+    ],
+    "wake": [
+     "깨우다",
+     "깨다"
+    ],
+    "up": [
+     "일어나다",
+     "위로"
+    ],
+    "really": [
+     "정말로"
+    ],
+    "need": [
+     "필요가 있다",
+     "필요로 하다"
+    ],
+    "do": [
+     "하다"
+    ],
+    "exercise": [
+     "운동",
+     "운동하다"
+    ],
+    "health": [
+     "건강"
+    ],
+    "but": [
+     "그러나",
+     "하지만"
+    ],
+    "not": [
+     "~아니다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "tell": [
+     "말하다",
+     "알려주다"
+    ],
+    "footsteps": [
+     "발소리"
+    ],
+    "are": [
+     "~이다",
+     "~가 있다"
+    ],
+    "loud": [
+     "시끄러운",
+     "큰"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "try": [
+     "노력하다",
+     "시도하다"
+    ],
+    "change": [
+     "바꾸다",
+     "변경하다"
+    ],
+    "shoes": [
+     "신발"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "more": [
+     "더",
+     "더욱"
+    ],
+    "careful": [
+     "조심하는",
+     "주의 깊은"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "understanding": [
+     "이해",
+     "이해심"
+    ],
+    "best": [
+     "최고의",
+     "가장 좋은"
+    ],
+    "regards": [
+     "안부",
+     "인사"
+    ],
+    "alex": [
+     "알렉스(이름)"
+    ],
+    "hope": [
+     "바라다",
+     "희망하다"
+    ],
+    "finds": [
+     "(상태 등을) 접하게 하다",
+     "찾다"
+    ],
+    "well": [
+     "잘",
+     "평안하게"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "recent": [
+     "최근의"
+    ],
+    "decision": [
+     "결정"
+    ],
+    "start": [
+     "시작하다"
+    ],
+    "as": [
+     "~하므로",
+     "~로서"
+    ],
+    "now": [
+     "지금",
+     "이제"
+    ],
+    "prepare": [
+     "준비하다"
+    ],
+    "concerned": [
+     "걱정하는",
+     "염려하는"
+    ],
+    "causing": [
+     "일으키는",
+     "유발하는"
+    ],
+    "schedule": [
+     "일정"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "also": [
+     "또한",
+     "~도 역시"
+    ],
+    "value": [
+     "소중히 여기다",
+     "가치"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "good": [
+     "좋은",
+     "훌륭한"
+    ],
+    "neighborly": [
+     "이웃 간의",
+     "친절한"
+    ],
+    "relationship": [
+     "관계"
+    ],
+    "could": [
+     "~해주실 수 있나요",
+     "~할 수 있었다"
+    ],
+    "please": [
+     "제발",
+     "부디"
+    ],
+    "let": [
+     "알려주다",
+     "~하게 하다"
+    ],
+    "habits": [
+     "습관들"
+    ],
+    "been": [
+     "~해왔다 (be동사의 과거분사)"
+    ],
+    "waking": [
+     "깨우는",
+     "깨는"
+    ],
+    "bothersome": [
+     "성가신",
+     "거슬리는"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "happy": [
+     "기쁜",
+     "만족하는"
+    ],
+    "adjust": [
+     "조정하다",
+     "맞추다"
+    ],
+    "perhaps": [
+     "어쩌면",
+     "아마도"
+    ],
+    "by": [
+     "~함으로써",
+     "~에 의해"
+    ],
+    "wearing": [
+     "신는",
+     "착용한"
+    ],
+    "soft": [
+     "부드러운",
+     "폭신한"
+    ],
+    "slippers": [
+     "슬리퍼",
+     "실내화"
+    ],
+    "until": [
+     "~할 때까지"
+    ],
+    "leave": [
+     "떠나다",
+     "나서다"
+    ],
+    "building": [
+     "건물"
+    ],
+    "time": [
+     "시간"
+    ],
+    "sincerely": [
+     "진심으로"
+    ],
+    "having": [
+     "보내고 있는",
+     "가진"
+    ],
+    "pleasant": [
+     "즐거운",
+     "상쾌한"
+    ],
+    "week": [
+     "주",
+     "일주일"
+    ],
+    "concerning": [
+     "~에 관하여"
+    ],
+    "newly": [
+     "새로"
+    ],
+    "adopted": [
+     "채택된",
+     "시작한"
+    ],
+    "rise": [
+     "일어나다",
+     "오르다"
+    ],
+    "jogs": [
+     "조깅",
+     "달리기"
+    ],
+    "somewhat": [
+     "다소",
+     "약간"
+    ],
+    "inadvertently": [
+     "무심코",
+     "부주의하게"
+    ],
+    "disrupt": [
+     "방해하다"
+    ],
+    "peace": [
+     "평화",
+     "평온"
+    ],
+    "regimen": [
+     "생활 규칙",
+     "섭생"
+    ],
+    "vital": [
+     "필수적인",
+     "중요한"
+    ],
+    "personal": [
+     "개인의",
+     "개인적인"
+    ],
+    "well-being": [
+     "안녕",
+     "복지"
+    ],
+    "deeply": [
+     "깊이",
+     "대단히"
+    ],
+    "respect": [
+     "존중하다",
+     "존경하다"
+    ],
+    "comfort": [
+     "편안함",
+     "안락"
+    ],
+    "harmonious": [
+     "조화로운"
+    ],
+    "living": [
+     "주거의",
+     "생활"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "kindly": [
+     "친절하게",
+     "부디"
+    ],
+    "inconvenience": [
+     "불편",
+     "불편함"
+    ],
+    "should": [
+     "~한다면",
+     "~해야 한다"
+    ],
+    "find": [
+     "여기다",
+     "발견하다"
+    ],
+    "rest": [
+     "안심하다",
+     "휴식"
+    ],
+    "assured": [
+     "확신하는",
+     "안심하는"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "prepared": [
+     "준비된"
+    ],
+    "modify": [
+     "수정하다",
+     "변경하다"
+    ],
+    "such": [
+     "~와 같은",
+     "그러한"
+    ],
+    "cushioned": [
+     "쿠션이 있는",
+     "충격 흡수용의"
+    ],
+    "indoor": [
+     "실내의"
+    ],
+    "footwear": [
+     "신발"
+    ],
+    "delaying": [
+     "늦추는",
+     "지연시키는"
+    ],
+    "departure": [
+     "출발"
+    ],
+    "slightly": [
+     "약간",
+     "살짝"
+    ],
+    "patience": [
+     "인내",
+     "참을성"
+    ],
+    "matter": [
+     "문제",
+     "일"
+    ],
+    "warm": [
+     "따뜻한",
+     "따뜻한 인사의"
+    ],
+    "disturb": [
+     "방해하다",
+     "불안하게 하다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Resolution Regarding Neighborly Borrowing Incidents",
+   "topic": "Home",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "Your neighbor Arthur borrowed your heavy-duty aluminum extension ladder last weekend to clean his gutters and accidentally snapped one of the rungs. Now, you need to decide how to handle this situation regarding the repair and replacement of the damaged property.",
+   "samples": {
+    "weak": "Dear Arthur, I am writing about the ladder you borrowed last weekend. You broke the rung when you were cleaning your gutters. I think Option A is best. You should buy a brand new ladder of the exact same model to replace the broken one. This is fair because my ladder was very new and expensive. If you just try to fix it, it might not be safe to use anymore when I need to reach my roof. I need my equipment to be in good condition. I hope you understand my position and we can resolve this quickly. Thank you for your cooperation.",
+    "normal": "Dear Arthur, I am writing to address the unfortunate incident involving the heavy-duty aluminum extension ladder you borrowed from my garage last Saturday. Since the central rung was snapped during your gutter cleaning, I firmly believe that Option A is the most appropriate course of action. You should purchase a brand-new replacement ladder of the exact same specifications rather than attempting a weld repair. My reasoning is twofold. First, safety is my utmost priority; a welded aluminum ladder can never be trusted to hold heavy weight securely again. Second, since my equipment was practically brand new when lent, a temporary fix leaves me with diminished property value. While I appreciate that buying a replacement might stretch your budget slightly this month, it is the only responsible way to make amends for damaging borrowed property. I look forward to your prompt response regarding when the new ladder will be delivered.",
+    "top": "Dear Arthur, I am writing regarding the unfortunate damage sustained by my heavy-duty aluminum extension ladder while it was in your possession last weekend. Having evaluated the severity of the snapped central rung, I strongly believe that Option A is the most equitable and necessary resolution. You should purchase a brand-new replacement of the identical model rather than attempting any makeshift repairs. While I acknowledge that acquiring a replacement represents an unexpected expense for you, safety and fairness must take precedence. A welded or patched aluminum ladder fundamentally compromises structural integrity, posing severe safety risks during future high-reach maintenance tasks around my house. Furthermore, lending my equipment was an act of neighborly goodwill, and returning it in a compromised state is unacceptable. Replacing the unit entirely ensures that neither of us bears a lingering safety hazard and restores our property dynamic to a fair baseline. I trust you will handle this responsibly and let me know when the replacement will arrive."
+   },
+   "keywords": [
+    {
+     "phrase": "equitable",
+     "meaningKo": "공정한, 공평한"
+    },
+    {
+     "phrase": "makeshift repairs",
+     "meaningKo": "임시변통의 수리"
+    },
+    {
+     "phrase": "take precedence",
+     "meaningKo": "우선하다"
+    },
+    {
+     "phrase": "structural integrity",
+     "meaningKo": "구조적 무결성(안전성)"
+    },
+    {
+     "phrase": "neighborly goodwill",
+     "meaningKo": "이웃간의 호의"
+    },
+    {
+     "phrase": "compromised state",
+     "meaningKo": "손상된 상태"
+    },
+    {
+     "phrase": "baseline",
+     "meaningKo": "기준선, 기본 수준"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 두 가지 옵션 중 하나를 명확하게 선택하고 입장을 밝히세요.",
+    "선택한 옵션을 뒷받침하는 두 가지 이상의 구체적인 이유와 세부 사항을 제시하세요.",
+    "최고 등급 답변에서는 상대방의 입장을 간략하게 인정하면서도 자신의 주장을 논리적으로 방어하세요."
+   ],
+   "options": [
+    "The neighbor should purchase a brand-new replacement ladder of the exact same model to fully compensate for the damage.",
+    "The neighbor should pay a local professional workshop to weld and repair the broken rung on the existing ladder."
+   ],
+   "seed": "a neighbour borrowing a ladder and breaking it",
+   "level": "CELPIP 10",
+   "glossary": {
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "neighbor": [
+     "이웃"
+    ],
+    "arthur": [
+     "아서 (이름)"
+    ],
+    "borrowed": [
+     "빌렸다",
+     "빌려간"
+    ],
+    "heavy-duty": [
+     "튼튼한",
+     "중공업용의"
+    ],
+    "aluminum": [
+     "알루미늄"
+    ],
+    "extension": [
+     "연장",
+     "사다리 연장용"
+    ],
+    "ladder": [
+     "사다리"
+    ],
+    "last": [
+     "지난",
+     "마지막의"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "to": [
+     "~하기 위해",
+     "~에게"
+    ],
+    "clean": [
+     "청소하다",
+     "깨끗한"
+    ],
+    "his": [
+     "그의"
+    ],
+    "gutters": [
+     "(지붕의) 물받이"
+    ],
+    "and": [
+     "그리고",
+     "그리고 나서"
+    ],
+    "accidentally": [
+     "우연히",
+     "실수로"
+    ],
+    "snapped": [
+     "부러뜨렸다",
+     "끊어먹은"
+    ],
+    "one": [
+     "하나"
+    ],
+    "of": [
+     "~의"
+    ],
+    "the": [
+     "그"
+    ],
+    "rungs": [
+     "(사다리의) 가로대"
+    ],
+    "now": [
+     "지금",
+     "이제"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "need": [
+     "필요하다",
+     "~해야 한다"
+    ],
+    "decide": [
+     "결정하다"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "handle": [
+     "다루다",
+     "처리하다"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "situation": [
+     "상황"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "repair": [
+     "수리"
+    ],
+    "replacement": [
+     "교체",
+     "대체품"
+    ],
+    "damaged": [
+     "손상된"
+    ],
+    "property": [
+     "재산",
+     "물건"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "purchase": [
+     "구매하다",
+     "구입하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "brand-new": [
+     "상태가 완전히 새로운",
+     "새삥의"
+    ],
+    "exact": [
+     "정확한"
+    ],
+    "same": [
+     "똑같은"
+    ],
+    "model": [
+     "모델",
+     "기종"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "compensate": [
+     "보상하다"
+    ],
+    "for": [
+     "~에 대한",
+     "~를 위해"
+    ],
+    "damage": [
+     "손상",
+     "피해"
+    ],
+    "pay": [
+     "지불하다",
+     "내다"
+    ],
+    "local": [
+     "지역의",
+     "동네의"
+    ],
+    "professional": [
+     "전문적인",
+     "전문가"
+    ],
+    "workshop": [
+     "작업장",
+     "정비소"
+    ],
+    "weld": [
+     "용접하다"
+    ],
+    "broken": [
+     "부러진",
+     "고장난"
+    ],
+    "rung": [
+     "(사다리의) 가로대"
+    ],
+    "on": [
+     "~ 위에",
+     "~에 대한"
+    ],
+    "existing": [
+     "기존의"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "i": [
+     "나"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰는 중이다",
+     "편지를 쓰는"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "broke": [
+     "부러뜨렸다"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "were": [
+     "~였다",
+     "~하고 있었다"
+    ],
+    "cleaning": [
+     "청소하기"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "option": [
+     "선택지",
+     "옵션"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "best": [
+     "가장 좋은",
+     "최고의"
+    ],
+    "buy": [
+     "사다",
+     "구매하다"
+    ],
+    "brand": [
+     "상표",
+     "브랜드"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "replace": [
+     "교체하다",
+     "대체하다"
+    ],
+    "fair": [
+     "공정한",
+     "타당한"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "my": [
+     "나의"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "very": [
+     "매우"
+    ],
+    "expensive": [
+     "비싼"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "just": [
+     "그냥",
+     "단지"
+    ],
+    "try": [
+     "노력하다",
+     "시도하다"
+    ],
+    "fix": [
+     "수리하다",
+     "고치다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "not": [
+     "~가 아니다"
+    ],
+    "safe": [
+     "안전한"
+    ],
+    "use": [
+     "사용하다"
+    ],
+    "anymore": [
+     "더 이상"
+    ],
+    "reach": [
+     "닿다",
+     "도달하다"
+    ],
+    "roof": [
+     "지붕"
+    ],
+    "equipment": [
+     "장비"
+    ],
+    "in": [
+     "~안에",
+     "~상태인"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "condition": [
+     "상태"
+    ],
+    "hope": [
+     "바라다"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "position": [
+     "입장",
+     "위치"
+    ],
+    "we": [
+     "우리"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "resolve": [
+     "해결하다"
+    ],
+    "quickly": [
+     "빠르게"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "cooperation": [
+     "협조"
+    ],
+    "address": [
+     "다루다",
+     "주소"
+    ],
+    "unfortunate": [
+     "불행한",
+     "유감스러운"
+    ],
+    "incident": [
+     "사건"
+    ],
+    "involving": [
+     "관련된"
+    ],
+    "from": [
+     "~로부터",
+     "~에서"
+    ],
+    "garage": [
+     "차고"
+    ],
+    "saturday": [
+     "토요일"
+    ],
+    "since": [
+     "~이기 때문에",
+     "~이후로"
+    ],
+    "central": [
+     "중앙의"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "gutter": [
+     "물받이"
+    ],
+    "firmly": [
+     "확고하게",
+     "단단히"
+    ],
+    "believe": [
+     "믿다",
+     ", 생각하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저기 저"
+    ],
+    "most": [
+     "가장"
+    ],
+    "appropriate": [
+     "적절한"
+    ],
+    "course": [
+     "과정",
+     "방침"
+    ],
+    "action": [
+     "조치",
+     "행동"
+    ],
+    "specifications": [
+     "사양",
+     "설명서"
+    ],
+    "rather": [
+     "오히려"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "attempting": [
+     "시도하는 것"
+    ],
+    "reasoning": [
+     "근거",
+     "이유 추론"
+    ],
+    "twofold": [
+     "두 가지 측면의"
+    ],
+    "first": [
+     "첫째로"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "utmost": [
+     "최대의",
+     "극도의"
+    ],
+    "priority": [
+     "우선순위"
+    ],
+    "welded": [
+     "용접된"
+    ],
+    "never": [
+     "결코 ~않다"
+    ],
+    "trusted": [
+     "신뢰할 수 있는"
+    ],
+    "hold": [
+     "지탱하다",
+     "잡다"
+    ],
+    "heavy": [
+     "무거운"
+    ],
+    "weight": [
+     "무게",
+     "하중"
+    ],
+    "securely": [
+     "안전하게",
+     "단단히"
+    ],
+    "again": [
+     "다시"
+    ],
+    "second": [
+     "둘째로",
+     "초"
+    ],
+    "practically": [
+     "사실상",
+     "거의"
+    ],
+    "lent": [
+     "빌려주었다"
+    ],
+    "temporary": [
+     "임시의"
+    ],
+    "leaves": [
+     "남겨두다",
+     "나뭇잎들"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가진"
+    ],
+    "diminished": [
+     "떨어진",
+     "감소된"
+    ],
+    "value": [
+     "가치"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "appreciate": [
+     "고맙게 여기다",
+     "감상하다"
+    ],
+    "buying": [
+     "구매",
+     "사는 것"
+    ],
+    "stretch": [
+     "무리하게 하다",
+     "늘리다"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "slightly": [
+     "약간",
+     "조금"
+    ],
+    "month": [
+     "이번 달",
+     "달"
+    ],
+    "only": [
+     "유일한",
+     "오직"
+    ],
+    "responsible": [
+     "책임감 있는",
+     "책임이 있는"
+    ],
+    "way": [
+     "방법",
+     "방식"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "amends": [
+     "배상",
+     "보상"
+    ],
+    "damaging": [
+     "손상시키는",
+     "피해를 입히는"
+    ],
+    "look": [
+     "기대하다",
+     "보다"
+    ],
+    "forward": [
+     "앞으로",
+     "기대하여"
+    ],
+    "prompt": [
+     "신속한",
+     "즉각적인"
+    ],
+    "response": [
+     "답변",
+     "응답"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "delivered": [
+     "배달되는",
+     "전달된"
+    ],
+    "sustained": [
+     "입은",
+     "지속된"
+    ],
+    "by": [
+     "~에 의해"
+    ],
+    "possession": [
+     "소유",
+     "보유"
+    ],
+    "having": [
+     "가진",
+     "가지고 있는"
+    ],
+    "evaluated": [
+     "평가한",
+     "가늠한"
+    ],
+    "severity": [
+     "심각성"
+    ],
+    "strongly": [
+     "강하게",
+     "단호히"
+    ],
+    "equitable": [
+     "공정한",
+     "공평한"
+    ],
+    "necessary": [
+     "필요한"
+    ],
+    "resolution": [
+     "해결책",
+     "해결"
+    ],
+    "identical": [
+     "동일한",
+     "똑같은"
+    ],
+    "any": [
+     "어떤",
+     "조금의"
+    ],
+    "makeshift": [
+     "임시변공의",
+     "임시방편의"
+    ],
+    "repairs": [
+     "수리",
+     "보수"
+    ],
+    "acknowledge": [
+     "인정하다"
+    ],
+    "acquiring": [
+     "구입하는 것",
+     "획득하는 것"
+    ],
+    "represents": [
+     "나타낸다",
+     "의미한다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "unexpected": [
+     "예상치 못한"
+    ],
+    "expense": [
+     "비용",
+     "지출"
+    ],
+    "fairness": [
+     "공정함"
+    ],
+    "must": [
+     "반드시 ~해야 한다"
+    ],
+    "take": [
+     "차지하다",
+     "가지다"
+    ],
+    "precedence": [
+     "우선함",
+     "우선순위"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "patched": [
+     "때운",
+     "임시로 수선한"
+    ],
+    "fundamentally": [
+     "근본적으로"
+    ],
+    "compromises": [
+     "손상시키다",
+     "위태롭게 하다"
+    ],
+    "structural": [
+     "구조적인"
+    ],
+    "integrity": [
+     "완전성",
+     "진정성"
+    ],
+    "posing": [
+     "야기하는",
+     "제기하는"
+    ],
+    "severe": [
+     "심각한"
+    ],
+    "risks": [
+     "위험",
+     "위험 요소들"
+    ],
+    "future": [
+     "미래의",
+     "앞으로의"
+    ],
+    "high-reach": [
+     "고소 작업용",
+     "높은 곳에 닿는"
+    ],
+    "maintenance": [
+     "유지 보수",
+     "정비"
+    ],
+    "tasks": [
+     "작업",
+     "일"
+    ],
+    "around": [
+     "주변의",
+     "주로"
+    ],
+    "house": [
+     "집"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "lending": [
+     "빌려주기"
+    ],
+    "act": [
+     "행위",
+     "행동"
+    ],
+    "neighborly": [
+     "이웃다운",
+     "친절한"
+    ],
+    "goodwill": [
+     "호의",
+     "선의"
+    ],
+    "returning": [
+     "돌려주는 것",
+     "반환"
+    ],
+    "compromised": [
+     "손상된",
+     "기능이 저하된"
+    ],
+    "state": [
+     "상태"
+    ],
+    "unacceptable": [
+     "받아들일 수 없는"
+    ],
+    "replacing": [
+     "교체하는 것"
+    ],
+    "unit": [
+     "제품",
+     "단위"
+    ],
+    "entirely": [
+     "완전히"
+    ],
+    "ensures": [
+     "보장한다",
+     "확인한다"
+    ],
+    "neither": [
+     "어느 쪽도 ~ 아니다"
+    ],
+    "us": [
+     "우리"
+    ],
+    "bears": [
+     "부담하다",
+     "참다"
+    ],
+    "lingering": [
+     "남아 있는",
+     "질긴"
+    ],
+    "hazard": [
+     "위험 요소"
+    ],
+    "restores": [
+     "회복시킨다",
+     "되찾게 하다"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "dynamic": [
+     "관계",
+     "역학"
+    ],
+    "baseline": [
+     "기준선",
+     "기본 수준"
+    ],
+    "trust": [
+     "신뢰"
+    ],
+    "responsibly": [
+     "책임감 있게"
+    ],
+    "let": [
+     "알려주다",
+     "하게 하다"
+    ],
+    "know": [
+     "알다"
+    ],
+    "arrive": [
+     "도착하다"
+    ],
+    "be": [
+     "이다",
+     "있다",
+     "되다"
+    ]
+   }
+  }
+ ]
+}

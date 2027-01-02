@@ -1,0 +1,305 @@
+{
+ "date": "sample",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Giving Advice",
+   "title": "A New Gym Membership",
+   "topic": "Health",
+   "prep": 30,
+   "speak": 90,
+   "prompt": "Your friend wants to start exercising but cannot decide whether to join a gym or work out at home. Give your friend some advice.",
+   "samples": {
+    "weak": "I think you should go to gym. Gym has many machine. Also you can meet people. Home is cheap but you maybe feel lazy. So gym is better for you.",
+    "normal": "I would recommend joining a gym. First, having a fixed place helps you build a routine. Second, the staff can show you how to use the equipment safely. You could try a one-month pass before you commit.",
+    "top": "Honestly, I would start with a gym, at least for a few months. Leaving the house puts you in the right mindset, and a trainer can correct your form before bad habits set in. Ask for a trial pass so you are not locked into a long contract."
+   },
+   "keywords": [
+    {
+     "phrase": "build a routine",
+     "meaningKo": "습관을 만들다"
+    },
+    {
+     "phrase": "trial pass",
+     "meaningKo": "체험 이용권"
+    },
+    {
+     "phrase": "locked into",
+     "meaningKo": "(계약에) 묶인"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ]
+  },
+  {
+   "part": 2,
+   "name": "Talking about a Personal Experience",
+   "title": "A Memorable Meal",
+   "topic": "Leisure",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "Talk about a memorable meal you have had. It could be a family dinner, a meal while travelling, or something you cooked. What happened, and why do you remember it?",
+   "samples": {
+    "weak": "I remember one dinner with my family. We eat chicken and soup. Everybody was happy. It was my mother birthday so I remember it.",
+    "normal": "One meal I still remember is my mother’s birthday dinner last year. I cooked for the first time, and I was nervous. The soup was too salty, but everyone laughed and we had a great evening.",
+    "top": "The meal that stands out is a birthday dinner I cooked for my mother. I had never made a full meal before, so I was a bundle of nerves. The soup turned out far too salty, yet she insisted on a second bowl, and that is why it stays with me."
+   },
+   "keywords": [
+    {
+     "phrase": "stand out",
+     "meaningKo": "유난히 기억에 남다"
+    },
+    {
+     "phrase": "a bundle of nerves",
+     "meaningKo": "몹시 긴장한 상태"
+    },
+    {
+     "phrase": "turn out",
+     "meaningKo": "결과가 ~이 되다"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ]
+  },
+  {
+   "part": 3,
+   "name": "Describing a Scene",
+   "title": "Sunny Afternoon in the Park",
+   "topic": "Community",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "Describe some things that are happening in the picture. The person you are speaking with cannot see the picture.",
+   "samples": {
+    "weak": "This is a park. There is a tree and a child. The child want balloon. A woman sit on bench. A man has a dog. There is a ball.",
+    "normal": "This picture shows a park on a sunny day. On the left, a child is reaching for a red balloon near a big tree. In the middle, a woman is reading on a bench. On the right, a man is walking his dog.",
+    "top": "This is a bright afternoon in a park. On the left, a child in an orange top is stretching up toward a red balloon beside a leafy tree. In the middle, a woman is relaxing on a wooden bench with some paper in her hands, while on the right a man holds his dog on a red leash."
+   },
+   "keywords": [
+    {
+     "phrase": "reach for",
+     "meaningKo": "손을 뻗다"
+    },
+    {
+     "phrase": "leash",
+     "meaningKo": "목줄"
+    },
+    {
+     "phrase": "leafy",
+     "meaningKo": "잎이 무성한"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ],
+   "sceneDescription": "A sunny park. A large tree on the left. A child in orange reaches toward a red balloon caught near the tree. A woman in purple sits on a wooden bench holding a white paper. A man in blue holds a red leash attached to a brown dog. A red and white ball lies on the grass near the dog.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\"><rect width=\"800\" height=\"600\" fill=\"#bfe6ff\"/><rect y=\"330\" width=\"800\" height=\"270\" fill=\"#8fce6b\"/><circle cx=\"700\" cy=\"80\" r=\"46\" fill=\"#ffd54a\"/>\n<rect x=\"80\" y=\"180\" width=\"34\" height=\"200\" fill=\"#8a5a34\"/><circle cx=\"97\" cy=\"150\" r=\"90\" fill=\"#3f9b55\"/>\n<ellipse cx=\"165\" cy=\"130\" rx=\"30\" ry=\"36\" fill=\"#e74c3c\"/><path d=\"M165 166 q-12 30 8 55\" stroke=\"#555\" stroke-width=\"3\" fill=\"none\"/>\n<circle cx=\"230\" cy=\"330\" r=\"24\" fill=\"#f2c29b\"/><path d=\"M206 322 q24 -34 48 0 z\" fill=\"#4a2f1d\"/><circle cx=\"222\" cy=\"330\" r=\"3\" fill=\"#222\"/><circle cx=\"238\" cy=\"330\" r=\"3\" fill=\"#222\"/><path d=\"M222 340 q8 7 16 0\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><rect x=\"206\" y=\"356\" width=\"48\" height=\"76\" rx=\"14\" fill=\"#e67e22\"/><path d=\"M216 430 l-8 66 M244 430 l8 66\" stroke=\"#34495e\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M206 366 L180 300 M254 366 L282 320\" stroke=\"#f2c29b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/>\n<rect x=\"345\" y=\"420\" width=\"190\" height=\"20\" fill=\"#a9713f\"/><path d=\"M365 440 v70 M515 440 v70\" stroke=\"#6e4524\" stroke-width=\"14\"/>\n<circle cx=\"440\" cy=\"285\" r=\"24\" fill=\"#f2c29b\"/><path d=\"M416 277 q24 -34 48 0 z\" fill=\"#4a2f1d\"/><circle cx=\"432\" cy=\"285\" r=\"3\" fill=\"#222\"/><circle cx=\"448\" cy=\"285\" r=\"3\" fill=\"#222\"/><path d=\"M432 295 q8 7 16 0\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><rect x=\"416\" y=\"311\" width=\"48\" height=\"76\" rx=\"14\" fill=\"#8e44ad\"/><path d=\"M426 385 l-8 66 M454 385 l8 66\" stroke=\"#34495e\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M416 322 L405 380 M464 322 L478 380\" stroke=\"#f2c29b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"400\" y=\"365\" width=\"84\" height=\"48\" fill=\"#fdfdfd\" stroke=\"#555\" stroke-width=\"3\"/>\n<circle cx=\"650\" cy=\"300\" r=\"24\" fill=\"#f2c29b\"/><path d=\"M626 292 q24 -34 48 0 z\" fill=\"#4a2f1d\"/><circle cx=\"642\" cy=\"300\" r=\"3\" fill=\"#222\"/><circle cx=\"658\" cy=\"300\" r=\"3\" fill=\"#222\"/><path d=\"M642 310 q8 7 16 0\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><rect x=\"626\" y=\"326\" width=\"48\" height=\"76\" rx=\"14\" fill=\"#2980b9\"/><path d=\"M636 400 l-8 66 M664 400 l8 66\" stroke=\"#34495e\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M626 338 L590 370 M674 338 L700 385\" stroke=\"#f2c29b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/>\n<path d=\"M590 370 Q550 460 520 500\" stroke=\"#c0392b\" stroke-width=\"4\" fill=\"none\"/>\n<ellipse cx=\"492\" cy=\"525\" rx=\"48\" ry=\"27\" fill=\"#c68642\"/><circle cx=\"448\" cy=\"505\" r=\"22\" fill=\"#c68642\"/><ellipse cx=\"437\" cy=\"488\" rx=\"9\" ry=\"17\" fill=\"#8d5524\"/><circle cx=\"442\" cy=\"502\" r=\"3\" fill=\"#222\"/><path d=\"M470 545 l-14 28 M515 545 l14 28 M536 515 l28 -22\" stroke=\"#8d5524\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n<circle cx=\"360\" cy=\"545\" r=\"25\" fill=\"#fff\" stroke=\"#e74c3c\" stroke-width=\"9\"/></svg>"
+  },
+  {
+   "part": 4,
+   "name": "Making Predictions",
+   "title": "What Happens in the Park",
+   "topic": "Community",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "In this picture, what do you think will most probably happen next?",
+   "samples": {
+    "weak": "I think dog will go to ball. The man will run. The child will cry because balloon.",
+    "normal": "I think the dog will notice the ball and run toward it, so the man will have to hold the leash tightly. The child will probably ask an adult for help with the balloon.",
+    "top": "Chances are the dog is about to spot the ball and lunge for it, which could pull the man off balance. Meanwhile, the child will likely give up on jumping and ask the woman on the bench to lend a hand."
+   },
+   "keywords": [
+    {
+     "phrase": "chances are",
+     "meaningKo": "아마 ~일 것이다"
+    },
+    {
+     "phrase": "lunge for",
+     "meaningKo": "~에 달려들다"
+    },
+    {
+     "phrase": "lend a hand",
+     "meaningKo": "도와주다"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ],
+   "sceneDescription": "A sunny park. A large tree on the left. A child in orange reaches toward a red balloon caught near the tree. A woman in purple sits on a wooden bench holding a white paper. A man in blue holds a red leash attached to a brown dog. A red and white ball lies on the grass near the dog.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\"><rect width=\"800\" height=\"600\" fill=\"#bfe6ff\"/><rect y=\"330\" width=\"800\" height=\"270\" fill=\"#8fce6b\"/><circle cx=\"700\" cy=\"80\" r=\"46\" fill=\"#ffd54a\"/>\n<rect x=\"80\" y=\"180\" width=\"34\" height=\"200\" fill=\"#8a5a34\"/><circle cx=\"97\" cy=\"150\" r=\"90\" fill=\"#3f9b55\"/>\n<ellipse cx=\"165\" cy=\"130\" rx=\"30\" ry=\"36\" fill=\"#e74c3c\"/><path d=\"M165 166 q-12 30 8 55\" stroke=\"#555\" stroke-width=\"3\" fill=\"none\"/>\n<circle cx=\"230\" cy=\"330\" r=\"24\" fill=\"#f2c29b\"/><path d=\"M206 322 q24 -34 48 0 z\" fill=\"#4a2f1d\"/><circle cx=\"222\" cy=\"330\" r=\"3\" fill=\"#222\"/><circle cx=\"238\" cy=\"330\" r=\"3\" fill=\"#222\"/><path d=\"M222 340 q8 7 16 0\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><rect x=\"206\" y=\"356\" width=\"48\" height=\"76\" rx=\"14\" fill=\"#e67e22\"/><path d=\"M216 430 l-8 66 M244 430 l8 66\" stroke=\"#34495e\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M206 366 L180 300 M254 366 L282 320\" stroke=\"#f2c29b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/>\n<rect x=\"345\" y=\"420\" width=\"190\" height=\"20\" fill=\"#a9713f\"/><path d=\"M365 440 v70 M515 440 v70\" stroke=\"#6e4524\" stroke-width=\"14\"/>\n<circle cx=\"440\" cy=\"285\" r=\"24\" fill=\"#f2c29b\"/><path d=\"M416 277 q24 -34 48 0 z\" fill=\"#4a2f1d\"/><circle cx=\"432\" cy=\"285\" r=\"3\" fill=\"#222\"/><circle cx=\"448\" cy=\"285\" r=\"3\" fill=\"#222\"/><path d=\"M432 295 q8 7 16 0\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><rect x=\"416\" y=\"311\" width=\"48\" height=\"76\" rx=\"14\" fill=\"#8e44ad\"/><path d=\"M426 385 l-8 66 M454 385 l8 66\" stroke=\"#34495e\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M416 322 L405 380 M464 322 L478 380\" stroke=\"#f2c29b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><rect x=\"400\" y=\"365\" width=\"84\" height=\"48\" fill=\"#fdfdfd\" stroke=\"#555\" stroke-width=\"3\"/>\n<circle cx=\"650\" cy=\"300\" r=\"24\" fill=\"#f2c29b\"/><path d=\"M626 292 q24 -34 48 0 z\" fill=\"#4a2f1d\"/><circle cx=\"642\" cy=\"300\" r=\"3\" fill=\"#222\"/><circle cx=\"658\" cy=\"300\" r=\"3\" fill=\"#222\"/><path d=\"M642 310 q8 7 16 0\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\"/><rect x=\"626\" y=\"326\" width=\"48\" height=\"76\" rx=\"14\" fill=\"#2980b9\"/><path d=\"M636 400 l-8 66 M664 400 l8 66\" stroke=\"#34495e\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M626 338 L590 370 M674 338 L700 385\" stroke=\"#f2c29b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/>\n<path d=\"M590 370 Q550 460 520 500\" stroke=\"#c0392b\" stroke-width=\"4\" fill=\"none\"/>\n<ellipse cx=\"492\" cy=\"525\" rx=\"48\" ry=\"27\" fill=\"#c68642\"/><circle cx=\"448\" cy=\"505\" r=\"22\" fill=\"#c68642\"/><ellipse cx=\"437\" cy=\"488\" rx=\"9\" ry=\"17\" fill=\"#8d5524\"/><circle cx=\"442\" cy=\"502\" r=\"3\" fill=\"#222\"/><path d=\"M470 545 l-14 28 M515 545 l14 28 M536 515 l28 -22\" stroke=\"#8d5524\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n<circle cx=\"360\" cy=\"545\" r=\"25\" fill=\"#fff\" stroke=\"#e74c3c\" stroke-width=\"9\"/></svg>"
+  },
+  {
+   "part": 5,
+   "name": "Comparing and Persuading",
+   "title": "Choosing a Family Bicycle",
+   "topic": "Shopping & Services",
+   "prep": 60,
+   "speak": 60,
+   "choose": 60,
+   "prompt": "You want to buy a bicycle for getting to work. Choose the option that you prefer.",
+   "samples": {
+    "weak": "I think city bike is better. It is cheap and has basket. Electric bike is too expensive.",
+    "normal": "I know you like the electric bike, but the city bike makes more sense. It costs much less, it is easy to repair, and I will get some exercise every day.",
+    "top": "I can see why the electric bike appeals to you, but hear me out. The city bike costs a fraction of the price, any shop can fix it, and the daily workout means I can drop my gym fee."
+   },
+   "keywords": [
+    {
+     "phrase": "hear me out",
+     "meaningKo": "내 말을 끝까지 들어봐"
+    },
+    {
+     "phrase": "a fraction of",
+     "meaningKo": "~의 일부에 불과한"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ],
+   "options": [
+    {
+     "title": "City Bike",
+     "icon": "🚲",
+     "points": [
+      "$450",
+      "Front basket included",
+      "Easy to repair",
+      "7 speeds"
+     ]
+    },
+    {
+     "title": "Road Bike",
+     "icon": "🚴",
+     "points": [
+      "$900",
+      "Very light",
+      "Fast on long rides",
+      "No basket or fenders"
+     ]
+    }
+   ],
+   "rival": {
+    "title": "Electric Bike",
+    "icon": "⚡",
+    "points": [
+     "$2,100",
+     "Little effort uphill",
+     "Needs charging",
+     "Heavy to carry"
+    ]
+   },
+   "followUp": "Your partner thinks the electric bike is the best choice. Persuade your partner that your choice is better."
+  },
+  {
+   "part": 6,
+   "name": "Dealing with a Difficult Situation",
+   "title": "The Borrowed Camera",
+   "topic": "Home",
+   "prep": 60,
+   "speak": 60,
+   "prompt": "You borrowed a camera from your friend Sam, and your younger cousin Mia dropped it while you were not looking. The screen is cracked, and Sam needs the camera next weekend.",
+   "samples": {
+    "weak": "Sam, I am sorry. Your camera is broken. My cousin drop it. I will pay for it.",
+    "normal": "Sam, I need to tell you something. While I was not looking, Mia dropped your camera and cracked the screen. I am really sorry. I will pay for the repair or rent one for your weekend.",
+    "top": "Sam, I would rather you heard this from me right away. Your camera got dropped while it was in my care, and the screen is cracked. That is on me, so I will cover the repair, and if it is not ready by Saturday, I will rent you a replacement."
+   },
+   "keywords": [
+    {
+     "phrase": "in my care",
+     "meaningKo": "내가 맡고 있는 동안"
+    },
+    {
+     "phrase": "that is on me",
+     "meaningKo": "내 책임이야"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ],
+   "choices": [
+    "Talk to Sam. Explain what happened and how you will fix it.",
+    "Talk to Mia. Explain why she needs to help make it right."
+   ]
+  },
+  {
+   "part": 7,
+   "name": "Expressing Opinions",
+   "title": "Phones in the Classroom",
+   "topic": "Education",
+   "prep": 30,
+   "speak": 90,
+   "prompt": "Do you think students should be allowed to use phones in class? Explain your opinion with reasons and details.",
+   "samples": {
+    "weak": "I think no. Phone is bad for study. Students play game and not listen teacher.",
+    "normal": "In my opinion, phones should not be used during class. They distract students, and it is hard for teachers to check what everyone is doing. Phones can be used during breaks.",
+    "top": "I would argue that phones belong in backpacks during class. Even a single notification can derail someone’s concentration, and teachers should not have to police every screen. If a lesson calls for research, school laptops do the job."
+   },
+   "keywords": [
+    {
+     "phrase": "derail",
+     "meaningKo": "흐트러뜨리다"
+    },
+    {
+     "phrase": "police",
+     "meaningKo": "단속하다"
+    },
+    {
+     "phrase": "call for",
+     "meaningKo": "~을 필요로 하다"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ]
+  },
+  {
+   "part": 8,
+   "name": "Describing an Unusual Situation",
+   "title": "The Teapot House",
+   "topic": "Home",
+   "prep": 30,
+   "speak": 60,
+   "prompt": "While out for a walk, you see something very unusual. Call your friend Priya, who loves architecture. Describe it in detail and ask whether she wants to come and see it.",
+   "samples": {
+    "weak": "Priya, I see strange house. It is like teapot. It is green and has door and two window. Do you want to come?",
+    "normal": "Hi Priya, you have to hear this. I am looking at a house shaped like a giant teapot. It is blue-green, with a yellow lid, a brown door, and two round windows. Steam is coming from the spout. Do you want to see it?",
+    "top": "Priya, you are not going to believe this. I am standing in front of a house built like an enormous teal teapot. The spout on the left is puffing out little clouds, the handle curves out on the right, and there are two round windows on either side of an arched door. Can you swing by?"
+   },
+   "keywords": [
+    {
+     "phrase": "spout",
+     "meaningKo": "(주전자) 주둥이"
+    },
+    {
+     "phrase": "arched",
+     "meaningKo": "아치형의"
+    },
+    {
+     "phrase": "swing by",
+     "meaningKo": "잠깐 들르다"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 상황과 내 입장을 바로 말하세요.",
+    "이유를 두세 개로 나누고 구체적인 예를 하나씩 붙이세요.",
+    "남은 10초에는 한 문장으로 마무리하세요."
+   ],
+   "sceneDescription": "A house shaped like a large teal teapot on grass beside a sidewalk. Spout on the left with three white puffs of steam, curved handle on the right, yellow lid with an orange knob, brown arched door with a yellow knob, two round yellow windows with dark frames.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 600\"><rect width=\"800\" height=\"600\" fill=\"#dff1ff\"/><rect y=\"430\" width=\"800\" height=\"170\" fill=\"#a9d18e\"/><rect x=\"0\" y=\"500\" width=\"800\" height=\"100\" fill=\"#cfcfcf\"/>\n<ellipse cx=\"400\" cy=\"470\" rx=\"220\" ry=\"24\" fill=\"#7aa763\"/><ellipse cx=\"400\" cy=\"320\" rx=\"190\" ry=\"150\" fill=\"#2a9d8f\"/>\n<path d=\"M230 300 Q120 300 90 170 L130 160 Q160 260 245 250 Z\" fill=\"#2a9d8f\"/><path d=\"M570 250 C720 220 720 430 565 400\" stroke=\"#2a9d8f\" stroke-width=\"38\" fill=\"none\"/>\n<ellipse cx=\"400\" cy=\"178\" rx=\"105\" ry=\"28\" fill=\"#e9c46a\"/><circle cx=\"400\" cy=\"135\" r=\"28\" fill=\"#e76f51\"/>\n<rect x=\"355\" y=\"340\" width=\"90\" height=\"125\" rx=\"45\" fill=\"#7b4b2a\"/><circle cx=\"425\" cy=\"405\" r=\"7\" fill=\"#ffd54a\"/>\n<circle cx=\"295\" cy=\"300\" r=\"38\" fill=\"#fff4b0\" stroke=\"#264653\" stroke-width=\"9\"/><path d=\"M295 262 v76 M257 300 h76\" stroke=\"#264653\" stroke-width=\"5\"/>\n<circle cx=\"505\" cy=\"300\" r=\"38\" fill=\"#fff4b0\" stroke=\"#264653\" stroke-width=\"9\"/><path d=\"M505 262 v76 M467 300 h76\" stroke=\"#264653\" stroke-width=\"5\"/>\n<circle cx=\"95\" cy=\"110\" r=\"20\" fill=\"#fff\"/><circle cx=\"120\" cy=\"75\" r=\"28\" fill=\"#fff\"/><circle cx=\"165\" cy=\"48\" r=\"34\" fill=\"#fff\"/></svg>"
+  }
+ ]
+}

@@ -1,0 +1,6400 @@
+{
+ "date": "2026-12-06",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Listening to Problem Solving",
+   "title": "Registering for the Riverdale Winter Craft Fair",
+   "instructions": "You will hear a conversation between a vendor and an event coordinator about applying for a booth at the upcoming winter craft fair. Answer the questions as you listen.",
+   "topic": "Community",
+   "speakers": [
+    {
+     "name": "Liam",
+     "gender": "male",
+     "voice": "Puck"
+    },
+    {
+     "name": "Sarah",
+     "gender": "female",
+     "voice": "Kore"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Liam",
+       "text": "Hello, I am looking to register as a vendor for the upcoming Riverdale Winter Craft Fair, but I am having trouble with the online application portal."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Good afternoon! I would be happy to help you with that. My name is Sarah, and I handle the vendor coordination. What specific issue are you running into on the website?"
+      },
+      {
+       "speaker": "Liam",
+       "text": "Hi Sarah. Every time I try to upload photos of my handcrafted wooden bowls and cutting boards, the system gives me an error saying the file size is too large."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Ah, that is a very common hurdle. Our portal only accepts image files under five megabytes, and modern phone cameras often shoot in much higher resolutions than that."
+      },
+      {
+       "speaker": "Liam",
+       "text": "That makes sense. I used my smartphone to take the pictures yesterday. Do I need to retake them, or is there a way to fix the current files?"
+      },
+      {
+       "speaker": "Sarah",
+       "text": "You do not need to retake them at all. You can simply compress the images using any basic photo editor or online resizing tool to reduce the file size before uploading."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the primary reason Liam contacted Sarah?",
+       "options": [
+        "To request a larger booth space for his wooden products",
+        "To ask for help regarding an online application issue",
+        "To check if the application deadline has been extended",
+        "To complain about the high vendor registration fees"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "리엄은 온라인 신청 포털 이용에 어려움을 겪고 있다고 말하며 \"I am looking to register as a vendor... but I am having trouble with the online application portal\"이라고 도움을 요청했습니다.",
+       "optionNotesKo": [
+        "더 큰 부스 공간 요청은 대화 내용에 없습니다.",
+        "온라인 신청 포털 이용 중 겪는 문제에 대해 도움을 구하고 있습니다.",
+        "신청 마감일 연장 여부는 질문하지 않았습니다.",
+        "등록비에 대한 불만은 언급되지 않았습니다."
+       ],
+       "evidence": "I am looking to register as a vendor for the upcoming Riverdale Winter Craft Fair, but I am having trouble with the online application portal."
+      },
+      {
+       "question": "What is causing the error message on the website?",
+       "options": [
+        "The image format is not compatible with the portal.",
+        "The application deadline has already passed.",
+        "The photo files exceed the maximum allowed size limit.",
+        "The user account has not been fully verified yet."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "사라가 사진 파일 크기가 너무 크다고 설명하며 \"Our portal only accepts image files under five megabytes\"라고 밝혔습니다.",
+       "optionNotesKo": [
+        "지원하는 이미지 형식에 대한 오류는 언급되지 않았습니다.",
+        "마감일 관련 오류가 아닙니다.",
+        "사진 파일 크기가 5메가바이트 제한을 초과했기 때문입니다.",
+        "계정 인증 문제는 언급된 바 없습니다."
+       ],
+       "evidence": "Our portal only accepts image files under five megabytes, and modern phone cameras often shoot in much higher resolutions than that."
+      },
+      {
+       "question": "What does Sarah suggest Liam do to resolve his problem?",
+       "options": [
+        "Bring printed photographs to the community centre",
+        "Compress the existing images using a resizing tool",
+        "Email the original photos directly to her personal inbox",
+        "Take new photos using a standard digital camera"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "사라가 기존 사진을 압축하라고 조언하며 \"You can simply compress the images using any basic photo editor\"라고 말했습니다.",
+       "optionNotesKo": [
+        "인화한 사진을 가져오라는 내용은 없습니다.",
+        "기본 사진 편집기나 크기 조절 도구를 사용해 압축하라고 안내했습니다.",
+        "이메일로 직접 보내라는 안내는 없었습니다.",
+        "새로운 카메라로 다시 찍을 필요가 없다고 명시했습니다."
+       ],
+       "evidence": "You can simply compress the images using any basic photo editor or online resizing tool to reduce the file size before uploading."
+      }
+     ],
+     "audio": "part1-1.mp3",
+     "times": [
+      [
+       0,
+       8.97
+      ],
+      [
+       9.43,
+       19.38
+      ],
+      [
+       19.8,
+       27.24
+      ],
+      [
+       27.85,
+       37.63
+      ],
+      [
+       38.34,
+       45.52
+      ],
+      [
+       46.02825,
+       55.71
+      ]
+     ]
+    },
+    {
+     "turns": [
+      {
+       "speaker": "Liam",
+       "text": "Great, I can easily do that on my laptop. Once I get past the photo upload, is there anything else I should watch out for in the application?"
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Well, make sure you indicate whether you require access to an electrical outlet. We have a limited number of spaces with power hookups in the main hall."
+      },
+      {
+       "speaker": "Liam",
+       "text": "Actually, I do not need electricity since my display is entirely unpowered wooden decor. But I was wondering about the booth locations. Can I pick a specific spot?"
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Booth assignments are handled on a first-come, first-served basis according to when the completed application is submitted. Right now, a few corner spots near the main entrance are still available."
+      },
+      {
+       "speaker": "Liam",
+       "text": "Oh, a corner spot would be fantastic for visibility. If I submit my compressed photos in the next hour, will I secure one of those spots?"
+      },
+      {
+       "speaker": "Sarah",
+       "text": "I cannot guarantee it because applications are coming in very quickly today, but submitting it promptly certainly gives you the best possible chance."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Why does Sarah mention electrical outlets?",
+       "options": [
+        "The community centre is experiencing a temporary power outage.",
+        "Power hookups are limited and must be requested on the form.",
+        "All vendors are required to pay an extra electricity fee.",
+        "Liam's products specifically require continuous electricity."
+       ],
+       "answerIndex": 1,
+       "explanationKo": "사라가 전기 콘센트 이용 여부를 확인하라고 하며 \"We have a limited number of spaces with power hookups in the main hall\"이라고 설명했습니다.",
+       "optionNotesKo": [
+        "정전 상황은 대화에 나오지 않습니다.",
+        "전기 연결이 가능한 자리가 한정되어 있으므로 신청서에 기재해야 합니다.",
+        "전기세 추가 부과에 대한 언급은 없습니다.",
+        "리엄의 제품은 전기가 필요 없다고 직접 밝혔습니다."
+       ],
+       "evidence": "Well, make sure you indicate whether you require access to an electrical outlet. We have a limited number of spaces with power hookups in the main hall."
+      },
+      {
+       "question": "How are booth locations assigned to vendors?",
+       "options": [
+        "By order of completed application submission",
+        "According to the type of craft being sold",
+        "By lottery draw among all accepted applicants",
+        "By priority given to returning veteran vendors"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "사라가 부스 배정이 선착순으로 이루어진다고 설명하며 \"Booth assignments are handled on a first-come, first-served basis\"라고 말했습니다.",
+       "optionNotesKo": [
+        "완료된 신청서가 제출된 순서에 따라 처리됩니다.",
+        "공예품 종류에 따른 배정 방식은 언급되지 않았습니다.",
+        "추첨 방식이 아니라 선착순으로 배정됩니다.",
+        "참가 경력에 따른 우선순위는 설명에 없습니다."
+       ],
+       "evidence": "Booth assignments are handled on a first-come, first-served basis according to when the completed application is submitted."
+      },
+      {
+       "question": "What does Sarah imply about Liam getting a corner spot?",
+       "options": [
+        "He must pay an additional fee to reserve a corner location.",
+        "He has a good chance if he acts fast, though it is not certain.",
+        "He is guaranteed to get one if he applies within the hour.",
+        "Corner spots are already completely sold out for this year."
+       ],
+       "answerIndex": 1,
+       "explanationKo": "사라가 확실하게 약속할 수는 없지만 빨리 제출하면 가능성이 높다고 하며 \"submitting it promptly certainly gives you the best possible chance\"라고 언급했습니다.",
+       "optionNotesKo": [
+        "추가 요금에 대한 언급은 없습니다.",
+        "빠르게 제출하면 가능성이 가장 높지만 확실하지는 않다고 답했습니다.",
+        "1시간 내에 신청하더라도 자리가 보장되지는 않는다고 했습니다.",
+        "코너 자리가 완전히 매진되었다고 말하지 않았습니다."
+       ],
+       "evidence": "I cannot guarantee it because applications are coming in very quickly today, but submitting it promptly certainly gives you the best possible chance."
+      }
+     ],
+     "audio": "part1-2.mp3",
+     "times": [
+      [
+       0,
+       7.41
+      ],
+      [
+       8.17,
+       16.3
+      ],
+      [
+       16.92,
+       26.99
+      ],
+      [
+       27.66,
+       38.53
+      ],
+      [
+       39.16,
+       47.45
+      ],
+      [
+       48.023375,
+       56.32
+      ]
+     ]
+    },
+    {
+     "turns": [
+      {
+       "speaker": "Liam",
+       "text": "Understood. I will finish compressing the photos right now and submit the whole package before noon. Is there a fee to pay online during submission?"
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Yes, the vendor fee is seventy-five dollars, which covers your table and two chairs for the entire weekend. The portal accepts all major credit cards."
+      },
+      {
+       "speaker": "Liam",
+       "text": "That is very reasonable. One last question: what time can vendors set up their displays on the morning of the fair?"
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Set-up begins at six-thirty in the morning on Saturday, and all displays must be fully ready by eight-thirty before the doors open to the general public at nine."
+      },
+      {
+       "speaker": "Liam",
+       "text": "Perfect. Thank you so much for your guidance, Sarah. I will get that application sent over shortly."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "You are very welcome, Liam. Good luck with your application, and we hope to see you at the fair!"
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is included in the seventy-five dollar vendor fee?",
+       "options": [
+        "Breakfast and lunch for both event days",
+        "Electricity and specialized booth lighting",
+        "Insurance coverage and marketing materials",
+        "A table and two chairs for the weekend"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "사라가 참가비에 포함된 항목을 설명하며 \"which covers your table and two chairs for the entire weekend\"라고 말했습니다.",
+       "optionNotesKo": [
+        "식사 제공에 대한 내용은 없습니다.",
+        "전기와 조명은 포함되어 있지 않으며 별도 사항입니다.",
+        "보험이나 마케팅 자료 포함 여부는 언급되지 않았습니다.",
+        "주말 동안 사용할 테이블과 의자 2개가 포함되어 있습니다."
+       ],
+       "evidence": "Yes, the vendor fee is seventy-five dollars, which covers your table and two chairs for the entire weekend."
+      },
+      {
+       "question": "At what time must vendors finish setting up their booths on Saturday?",
+       "options": [
+        "9:00 AM",
+        "6:30 AM",
+        "8:30 AM",
+        "7:30 AM"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "사라가 준비 완료 시각을 안내하며 \"all displays must be fully ready by eight-thirty\"라고 밝혔습니다.",
+       "optionNotesKo": [
+        "오전 9시는 일반 대중에게 문이 열리는 개장 시간입니다.",
+        "오전 6시 30분은 설치를 시작하는 시간입니다.",
+        "오전 8시 30분까지 모든 전시 준비를 마쳐야 합니다.",
+        "오전 7시 30분은 언급되지 않은 시간입니다."
+       ],
+       "evidence": "Set-up begins at six-thirty in the morning on Saturday, and all displays must be fully ready by eight-thirty before the doors open to the general public at nine."
+      }
+     ],
+     "audio": "part1-3.mp3",
+     "times": [
+      [
+       0,
+       7.5
+      ],
+      [
+       8.13,
+       16.32
+      ],
+      [
+       17.03,
+       23.6
+      ],
+      [
+       24.3,
+       32.86
+      ],
+      [
+       33.64,
+       38.39
+      ],
+      [
+       38.974458,
+       44.1
+      ]
+     ]
+    }
+   ],
+   "glossary": {
+    "hello": [
+     "안녕하세요",
+     "안녕"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "looking": [
+     "찾는",
+     "보는"
+    ],
+    "to": [
+     "~하기 위해",
+     "~로"
+    ],
+    "register": [
+     "등록하다",
+     "신청하다"
+    ],
+    "as": [
+     "~로서",
+     "~로"
+    ],
+    "vendor": [
+     "상인",
+     "판매자"
+    ],
+    "for": [
+     "~를 위한",
+     "~동안"
+    ],
+    "the": [
+     "그"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "riverdale": [
+     "리버데일 (지명)"
+    ],
+    "winter": [
+     "겨울"
+    ],
+    "craft": [
+     "공예",
+     "공예품"
+    ],
+    "fair": [
+     "박람회",
+     "축제"
+    ],
+    "but": [
+     "그러나",
+     "하지만"
+    ],
+    "having": [
+     "가지고 있는",
+     "겪고 있는"
+    ],
+    "trouble": [
+     "문제",
+     "어려움"
+    ],
+    "with": [
+     "~와 함께",
+     "~에 문제가 있는"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "application": [
+     "신청서",
+     "지원"
+    ],
+    "portal": [
+     "포털",
+     "사이트"
+    ],
+    "good": [
+     "좋은",
+     "좋은 (인사)"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "would": [
+     "~할 것이다",
+     "~하고 싶다"
+    ],
+    "be": [
+     "~이다",
+     "있다"
+    ],
+    "happy": [
+     "기쁜",
+     "즐거운"
+    ],
+    "help": [
+     "돕다",
+     "도움"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "that": [
+     "그것",
+     "저"
+    ],
+    "my": [
+     "나의"
+    ],
+    "name": [
+     "이름"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "sarah": [
+     "사라 (사람 이름)"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "handle": [
+     "담당하다",
+     "처리하다"
+    ],
+    "coordination": [
+     "조율",
+     "조정"
+    ],
+    "what": [
+     "무엇",
+     "어떤"
+    ],
+    "specific": [
+     "구체적인",
+     "특정한"
+    ],
+    "issue": [
+     "문제",
+     "쟁점"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "running": [
+     "달리는",
+     "겪고 있는"
+    ],
+    "into": [
+     "~ 안으로",
+     "~에 부딪히다"
+    ],
+    "on": [
+     "~ 위에",
+     "~에서"
+    ],
+    "website": [
+     "웹사이트"
+    ],
+    "hi": [
+     "안녕",
+     "안녕하세요"
+    ],
+    "every": [
+     "모든",
+     "매"
+    ],
+    "time": [
+     "때",
+     "시간"
+    ],
+    "try": [
+     "시도하다",
+     "노력하다"
+    ],
+    "upload": [
+     "업로드하다"
+    ],
+    "photos": [
+     "사진들"
+    ],
+    "of": [
+     "~의"
+    ],
+    "handcrafted": [
+     "수공예의"
+    ],
+    "wooden": [
+     "나무로 만든"
+    ],
+    "bowls": [
+     "그릇들",
+     "사발들"
+    ],
+    "cutting": [
+     "자르는"
+    ],
+    "boards": [
+     "판자들",
+     "도마들"
+    ],
+    "system": [
+     "시스템",
+     "체계"
+    ],
+    "gives": [
+     "주다",
+     "나타내다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "error": [
+     "오류",
+     "에러"
+    ],
+    "saying": [
+     "말하는",
+     "~라는 내용의"
+    ],
+    "file": [
+     "파일"
+    ],
+    "size": [
+     "크기"
+    ],
+    "too": [
+     "너무"
+    ],
+    "large": [
+     "큰"
+    ],
+    "ah": [
+     "아"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "common": [
+     "흔한",
+     "공통의"
+    ],
+    "hurdle": [
+     "난관",
+     "장애물"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "only": [
+     "오직",
+     "유일한"
+    ],
+    "accepts": [
+     "받아들이다",
+     "수용하다"
+    ],
+    "image": [
+     "이미지",
+     "그림"
+    ],
+    "files": [
+     "파일들"
+    ],
+    "under": [
+     "~ 미만의",
+     "~ 아래에"
+    ],
+    "five": [
+     "다섯",
+     "5"
+    ],
+    "megabytes": [
+     "메가바이트"
+    ],
+    "modern": [
+     "현대의"
+    ],
+    "phone": [
+     "전화기",
+     "휴대폰"
+    ],
+    "cameras": [
+     "카메라들"
+    ],
+    "often": [
+     "종종",
+     "자주"
+    ],
+    "shoot": [
+     "촬영하다",
+     "찍다"
+    ],
+    "in": [
+     "~안에",
+     "~로"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "higher": [
+     "더 높은"
+    ],
+    "resolutions": [
+     "해상도들"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "makes": [
+     "만들다"
+    ],
+    "sense": [
+     "말이 되다",
+     "이해가 되다"
+    ],
+    "used": [
+     "사용한",
+     "~곤 했다"
+    ],
+    "smartphone": [
+     "스마트폰"
+    ],
+    "take": [
+     "찍다",
+     "가지다"
+    ],
+    "pictures": [
+     "사진들"
+    ],
+    "yesterday": [
+     "어제"
+    ],
+    "do": [
+     "하다",
+     "(조동사)"
+    ],
+    "need": [
+     "필요하다",
+     "~할 필요가 있다"
+    ],
+    "retake": [
+     "다시 찍다",
+     "재촬영하다"
+    ],
+    "them": [
+     "그들을",
+     "그것들을"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "there": [
+     "거기에",
+     "~가 있다"
+    ],
+    "way": [
+     "방법",
+     "길"
+    ],
+    "fix": [
+     "고치다",
+     "해결하다"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "not": [
+     "~가 아니다",
+     "아니오"
+    ],
+    "at": [
+     "~에"
+    ],
+    "all": [
+     "전부의",
+     "전혀"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "simply": [
+     "간단히",
+     "단순히"
+    ],
+    "compress": [
+     "압축하다"
+    ],
+    "images": [
+     "이미지들",
+     "사진들"
+    ],
+    "using": [
+     "사용하여"
+    ],
+    "any": [
+     "어떤",
+     "아무거나"
+    ],
+    "basic": [
+     "기본적인"
+    ],
+    "photo": [
+     "사진"
+    ],
+    "editor": [
+     "편집기",
+     "편집자"
+    ],
+    "resizing": [
+     "크기 조절"
+    ],
+    "tool": [
+     "도구"
+    ],
+    "reduce": [
+     "줄이다",
+     "축소하다"
+    ],
+    "before": [
+     "~ 전에"
+    ],
+    "uploading": [
+     "업로드하기",
+     "올리기"
+    ],
+    "primary": [
+     "주요한",
+     "우선적인"
+    ],
+    "reason": [
+     "이유",
+     "근거"
+    ],
+    "liam": [
+     "사람 이름 (리암)"
+    ],
+    "contacted": [
+     "연락했다",
+     "접촉했다"
+    ],
+    "causing": [
+     "일으키는",
+     "발생시키는"
+    ],
+    "message": [
+     "메시지",
+     "전달 내용"
+    ],
+    "does": [
+     "하다",
+     "조동사"
+    ],
+    "suggest": [
+     "제안하다",
+     "시사하다"
+    ],
+    "resolve": [
+     "해결하다"
+    ],
+    "his": [
+     "그의"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "great": [
+     "좋은",
+     "훌륭한"
+    ],
+    "easily": [
+     "쉽게"
+    ],
+    "laptop": [
+     "랩탑",
+     "휴대용 컴퓨터"
+    ],
+    "once": [
+     "일단 ~하면",
+     "한 번"
+    ],
+    "get": [
+     "얻다",
+     "~에 도달하다"
+    ],
+    "past": [
+     "~을 지나서",
+     "과거"
+    ],
+    "anything": [
+     "어떤 것",
+     "무엇이든"
+    ],
+    "else": [
+     "그 밖에",
+     "기타의"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "watch": [
+     "보다",
+     "주의하다"
+    ],
+    "out": [
+     "밖으로",
+     "조심하여"
+    ],
+    "well": [
+     "글쎄",
+     "잘"
+    ],
+    "make": [
+     "만들다",
+     "확인하다"
+    ],
+    "sure": [
+     "확신하는",
+     "반드시 ~하도록 하다"
+    ],
+    "indicate": [
+     "나타내다",
+     "표시하다"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "require": [
+     "필요로 하다"
+    ],
+    "access": [
+     "이용",
+     "접근"
+    ],
+    "electrical": [
+     "전기의"
+    ],
+    "outlet": [
+     "콘센트",
+     "배출구"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "have": [
+     "가지다",
+     "있다"
+    ],
+    "limited": [
+     "제한된"
+    ],
+    "number": [
+     "수",
+     "번호"
+    ],
+    "spaces": [
+     "공간들",
+     "자리들"
+    ],
+    "power": [
+     "전력",
+     "힘"
+    ],
+    "hookups": [
+     "연결 장치",
+     "접속"
+    ],
+    "main": [
+     "메인의",
+     "주요한"
+    ],
+    "hall": [
+     "홀",
+     "회관"
+    ],
+    "actually": [
+     "실제로",
+     "사실은"
+    ],
+    "electricity": [
+     "전기"
+    ],
+    "since": [
+     "~ 때문에",
+     "~ 이후로"
+    ],
+    "display": [
+     "진열",
+     "전시"
+    ],
+    "entirely": [
+     "전적으로",
+     "완전히"
+    ],
+    "unpowered": [
+     "전기를 쓰지 않는"
+    ],
+    "decor": [
+     "장식품",
+     "인테리어"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "wondering": [
+     "궁금해하는"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "booth": [
+     "부스",
+     "매대"
+    ],
+    "locations": [
+     "위치들"
+    ],
+    "pick": [
+     "고르다",
+     "선택하다"
+    ],
+    "spot": [
+     "자리",
+     "장소"
+    ],
+    "assignments": [
+     "배정",
+     "할당"
+    ],
+    "handled": [
+     "처리되는",
+     "다루어지는"
+    ],
+    "first-come": [
+     "선착순의"
+    ],
+    "first-served": [
+     "먼저 온 사람에게 제공되는"
+    ],
+    "basis": [
+     "기반",
+     "기준"
+    ],
+    "according": [
+     "~에 따라"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "completed": [
+     "완료된"
+    ],
+    "submitted": [
+     "제출된"
+    ],
+    "right": [
+     "바로",
+     "오른쪽의"
+    ],
+    "now": [
+     "지금"
+    ],
+    "few": [
+     "소수의",
+     "몇 안 되는"
+    ],
+    "corner": [
+     "구석의",
+     "코너의"
+    ],
+    "spots": [
+     "자리들",
+     "장소들"
+    ],
+    "near": [
+     "~ 근처의"
+    ],
+    "entrance": [
+     "입구"
+    ],
+    "still": [
+     "여전히"
+    ],
+    "available": [
+     "이용 가능한",
+     "구할 수 있는"
+    ],
+    "oh": [
+     "오"
+    ],
+    "fantastic": [
+     "환상적인",
+     "아주 좋은"
+    ],
+    "visibility": [
+     "가시성",
+     "눈에 잘 띔"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "submit": [
+     "제출하다"
+    ],
+    "compressed": [
+     "압축된"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "hour": [
+     "시간"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "secure": [
+     "확보하다",
+     "안전하게 하다"
+    ],
+    "one": [
+     "하나",
+     "것"
+    ],
+    "those": [
+     "저것들",
+     "those (~한 사람들)"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "guarantee": [
+     "보장하다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "because": [
+     "~ 때문에"
+    ],
+    "applications": [
+     "지원서들",
+     "신청서들"
+    ],
+    "coming": [
+     "들어오는",
+     "다라오는"
+    ],
+    "quickly": [
+     "빠르게"
+    ],
+    "today": [
+     "오늘"
+    ],
+    "submitting": [
+     "제출하기"
+    ],
+    "promptly": [
+     "즉시",
+     "빨리"
+    ],
+    "certainly": [
+     "틀림없이",
+     "분명히"
+    ],
+    "best": [
+     "가장 좋은",
+     "최상의"
+    ],
+    "possible": [
+     "가능한"
+    ],
+    "chance": [
+     "기회"
+    ],
+    "why": [
+     "왜"
+    ],
+    "mention": [
+     "언급하다"
+    ],
+    "outlets": [
+     "콘센트들"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "assigned": [
+     "배정된"
+    ],
+    "vendors": [
+     "판매자들",
+     "상인들"
+    ],
+    "imply": [
+     "암시하다",
+     "뜻하다"
+    ],
+    "getting": [
+     "얻는 것",
+     "받는 것"
+    ],
+    "understood": [
+     "이해했다"
+    ],
+    "finish": [
+     "끝내다",
+     "마치다"
+    ],
+    "compressing": [
+     "압축하기"
+    ],
+    "whole": [
+     "전체의",
+     "모든"
+    ],
+    "package": [
+     "패키지",
+     "꾸러미"
+    ],
+    "noon": [
+     "정오",
+     "낮 12시"
+    ],
+    "fee": [
+     "요금",
+     "수수료"
+    ],
+    "pay": [
+     "지불하다"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "submission": [
+     "제출"
+    ],
+    "yes": [
+     "네",
+     "그렇습니다"
+    ],
+    "seventy-five": [
+     "칠십오"
+    ],
+    "dollars": [
+     "달러"
+    ],
+    "which": [
+     "어떤",
+     "그것은"
+    ],
+    "covers": [
+     "포함하다",
+     "덮다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "table": [
+     "테이블",
+     "식탁"
+    ],
+    "two": [
+     "둘",
+     "2개의"
+    ],
+    "chairs": [
+     "의자들"
+    ],
+    "entire": [
+     "전체의"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "major": [
+     "주요한"
+    ],
+    "credit": [
+     "신용",
+     "신용카드"
+    ],
+    "cards": [
+     "카드들"
+    ],
+    "reasonable": [
+     "합리적인"
+    ],
+    "last": [
+     "마지막의",
+     "지난"
+    ],
+    "question": [
+     "질문"
+    ],
+    "set": [
+     "설정하다",
+     "놓다"
+    ],
+    "up": [
+     "위로",
+     "설치하다"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "displays": [
+     "전시품",
+     "진열"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "set-up": [
+     "준비",
+     "설치"
+    ],
+    "begins": [
+     "시작하다"
+    ],
+    "six-thirty": [
+     "6시 30분"
+    ],
+    "saturday": [
+     "토요일"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "ready": [
+     "준비된"
+    ],
+    "by": [
+     "~까지"
+    ],
+    "eight-thirty": [
+     "8시 30분"
+    ],
+    "doors": [
+     "문들"
+    ],
+    "open": [
+     "열다",
+     "개방하다"
+    ],
+    "general": [
+     "일반의",
+     "대중의"
+    ],
+    "public": [
+     "대중",
+     "일반인"
+    ],
+    "nine": [
+     "아홉",
+     "9시"
+    ],
+    "perfect": [
+     "완벽한"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "so": [
+     "매우",
+     "그래서"
+    ],
+    "guidance": [
+     "안내",
+     "지도"
+    ],
+    "sent": [
+     "보냈다"
+    ],
+    "over": [
+     "넘어",
+     "건네어"
+    ],
+    "shortly": [
+     "곧",
+     "머지않아"
+    ],
+    "welcome": [
+     "환영하다",
+     "기꺼이 받아들이다"
+    ],
+    "luck": [
+     "행운"
+    ],
+    "hope": [
+     "희망하다",
+     "바라다"
+    ],
+    "see": [
+     "보다",
+     "만나다"
+    ],
+    "included": [
+     "포함된"
+    ],
+    "dollar": [
+     "달러"
+    ],
+    "setting": [
+     "설정",
+     "배경"
+    ],
+    "booths": [
+     "부스들"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Listening to a Daily Life Conversation",
+   "title": "Planning the Annual Block Party",
+   "instructions": "You will hear a conversation between two neighbors about organizing their street's annual block party. Answer the questions based on what you hear.",
+   "topic": "Community",
+   "speakers": [
+    {
+     "name": "Mark",
+     "gender": "male",
+     "voice": "Puck"
+    },
+    {
+     "name": "Sarah",
+     "gender": "female",
+     "voice": "Kore"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Sarah",
+       "text": "Mark, do you have a few minutes to talk about the upcoming Elm Street block party? We really need to lock down the details for next month."
+      },
+      {
+       "speaker": "Mark",
+       "text": "Sure, Sarah. I am glad you brought it up. I have been looking over last year's notes, and I think we should switch things up a bit this time."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "What kind of changes are you thinking about? People really loved the barbecue and the live acoustic music we had last summer."
+      },
+      {
+       "speaker": "Mark",
+       "text": "The food and music were fantastic, but the biggest issue was parking. People from neighboring streets parked all over our driveways because we did not have clear signage."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Ah, that is a very valid point. Mrs. Henderson was quite upset when someone blocked her garage on the day of the event. How should we fix that?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "I volunteer to make large, colorful sandwich boards indicating resident-only parking zones. I can also put flyers in everyone's mailbox a week in advance."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "That would solve the parking headache completely. What about the activities for the kids this year? Should we bring back the bouncy castle?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "Actually, the rental company increased their rates by fifty percent, which blows our budget out of the water. Let us do a giant chalk art competition and a water balloon toss instead."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Kids actually enjoy those much more, and it costs next to nothing. Let us definitely go with your idea. Can you draft the flyer text tonight so we can review it tomorrow morning?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "Consider it done. I will email it to you by nine o'clock."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the main purpose of the conversation?",
+       "options": [
+        "To complain about last year's block party",
+        "To discuss a complaint from Mrs. Henderson",
+        "To plan and organize the upcoming block party",
+        "To hire a new live band for the street festival"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "두 사람은 다가오는 블록 파티의 세부 사항을 조율하고 있습니다. 대화 초반에 'Do you have a few minutes to talk about the upcoming Elm Street block party?'라고 언급하며 파티 계획을 논의하고 있음을 알 수 있습니다.",
+       "optionNotesKo": [
+        "작년 파티에 대해 불평하는 것이 아니라 작년의 문제점을 교훈 삼아 올해를 준비하고 있습니다.",
+        "헨드슨 부인의 불만은 주차 문제의 예시로 잠깐 언급된 것뿐입니다.",
+        "다가오는 블록 파티의 세부 사항을 논의하고 준비하기 위한 대화가 맞습니다.",
+        "라이브 밴드는 이미 작년에 좋은 반응을 얻었으며 새로 고용하는 이야기가 아닙니다."
+       ],
+       "evidence": "Mark, do you have a few minutes to talk about the upcoming Elm Street block party?"
+      },
+      {
+       "question": "What was the main problem during last year's event?",
+       "options": [
+        "The music was too loud for the neighbors",
+        "Parking issues caused inconvenience to residents",
+        "The bouncy castle rental was too expensive",
+        "The food ran out too quickly"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "마크는 작년의 가장 큰 문제가 주차였다고 말하며, 'the biggest issue was parking'이라고 언급합니다.",
+       "optionNotesKo": [
+        "음악은 작년에 사람들이 매우 좋아했다고 언급되었습니다.",
+        "다른 거리의 사람들이 거주자들의 차고를 막는 등 주차 문제가 가장 큰 골칫거리였습니다.",
+        "바운스 캐슬 대여료 인상은 올해의 예산 문제로 언급되었습니다.",
+        "음식에 대한 불만은 대화에서 언급되지 않았습니다."
+       ],
+       "evidence": "the biggest issue was parking."
+      },
+      {
+       "question": "How does Mark plan to solve the parking problem?",
+       "options": [
+        "By hiring a security guard to watch the driveways",
+        "By asking the city to ban cars on Elm Street",
+        "By making large parking signs and distributing flyers",
+        "By reserving spaces at a nearby parking lot"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "마크는 표지판을 만들고 전단지를 돌리겠다고 말하며, 'I volunteer to make large, colorful sandwich boards indicating resident-only parking zones. I can also put flyers in everyone's mailbox'라고 설명합니다.",
+       "optionNotesKo": [
+        "경비원을 고용한다는 내용은 언급되지 않았습니다.",
+        "시청에 자동차 통행 금지를 요청한다는 내용은 없습니다.",
+        "거주자 전용 주차 구역 안내판과 우체통 전단지를 통해 해결하겠다고 직접 밝혔습니다.",
+        "근처 주차장 예약에 대한 이야기는 없었습니다."
+       ],
+       "evidence": "I volunteer to make large, colorful sandwich boards indicating resident-only parking zones."
+      },
+      {
+       "question": "Why won't they rent a bouncy castle this year?",
+       "options": [
+        "The children did not like it last year",
+        "Sarah thinks it is too dangerous for toddlers",
+        "The rental price increased too much",
+        "The rental company went out of business"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "마크는 대여 회사의 가격 인상 때문에 예산을 초과한다고 말하며, 'the rental company increased their rates by fifty percent'라고 설명합니다.",
+       "optionNotesKo": [
+        "아이들이 싫어했다는 내용은 언급되지 않았습니다.",
+        "세라는 위험성에 대해 언급한 적이 없습니다.",
+        "대여료가 50퍼센트나 인상되어 예산을 초과했기 때문입니다.",
+        "대여 회사가 폐업했다는 내용은 없습니다."
+       ],
+       "evidence": "the rental company increased their rates by fifty percent, which blows our budget out of the water."
+      },
+      {
+       "question": "What will Mark do next?",
+       "options": [
+        "Buy chalk and water balloons for the children",
+        "Visit the rental company to negotiate the price",
+        "Call Mrs. Henderson to apologize about the garage",
+        "Draft the flyer text and email it to Sarah"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "대화의 마지막 부분에서 마크는 전단지 초안을 작성해 이메일로 보내겠다고 말하며, 'I will email it to you by nine o'clock'이라고 답합니다.",
+       "optionNotesKo": [
+        "분필과 물풍선을 직접 구매하러 간다는 말 대신 대안 활동을 제안했습니다.",
+        "대여회사와 가격 협상을 하겠다는 언급은 없었습니다.",
+        "헨드슨 부인에게 직접 전화하겠다는 내용은 없습니다.",
+        "오늘 밤 전단지 문구를 작성하여 아침에 검토할 수 있도록 보내겠다고 약속했습니다."
+       ],
+       "evidence": "I will email it to you by nine o'clock."
+      }
+     ],
+     "audio": "part2-1.mp3",
+     "times": [
+      [
+       0,
+       6.72
+      ],
+      [
+       7.27,
+       16.44
+      ],
+      [
+       16.98,
+       23.42
+      ],
+      [
+       23.65,
+       33.88
+      ],
+      [
+       34.16,
+       39.57
+      ],
+      [
+       40.15,
+       49
+      ],
+      [
+       49.41,
+       55.27
+      ],
+      [
+       55.95,
+       65.97
+      ],
+      [
+       66.32,
+       76.87
+      ],
+      [
+       77.419958,
+       80.34
+      ]
+     ]
+    }
+   ],
+   "glossary": {
+    "mark": [
+     "이름(인명)"
+    ],
+    "do": [
+     "하다",
+     "의문문 조동사"
+    ],
+    "you": [
+     "너",
+     "당신"
+    ],
+    "have": [
+     "가지다",
+     "있다"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "few": [
+     "소수의",
+     "몇"
+    ],
+    "minutes": [
+     "분"
+    ],
+    "to": [
+     "~하기 위하여",
+     "~에"
+    ],
+    "talk": [
+     "이야기하다"
+    ],
+    "about": [
+     "~에 대하여"
+    ],
+    "the": [
+     "그"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "elm": [
+     "느릅나무"
+    ],
+    "street": [
+     "거리"
+    ],
+    "block": [
+     "구역",
+     "블록"
+    ],
+    "party": [
+     "파티",
+     "모임"
+    ],
+    "we": [
+     "우리"
+    ],
+    "really": [
+     "정말"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "lock": [
+     "확정하다",
+     "잠그다"
+    ],
+    "down": [
+     "아래로",
+     "확실히"
+    ],
+    "details": [
+     "세부 사항"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "month": [
+     "달",
+     "월"
+    ],
+    "sure": [
+     "물론이다",
+     "확신하는"
+    ],
+    "sarah": [
+     "이름(인명)"
+    ],
+    "i": [
+     "나"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "glad": [
+     "기쁜"
+    ],
+    "brought": [
+     "꺼냈다",
+     "가져왔다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "up": [
+     "위로",
+     "꺼내다"
+    ],
+    "been": [
+     "~였다"
+    ],
+    "looking": [
+     "살펴보다",
+     "보다"
+    ],
+    "over": [
+     "검토하다",
+     "~위에"
+    ],
+    "last": [
+     "작년의",
+     "마지막의"
+    ],
+    "year's": [
+     "작년의"
+    ],
+    "notes": [
+     "기록",
+     "메모"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "switch": [
+     "바꾸다",
+     "전환하다"
+    ],
+    "things": [
+     "것들",
+     "상황"
+    ],
+    "bit": [
+     "조금"
+    ],
+    "this": [
+     "이번의",
+     "이것"
+    ],
+    "time": [
+     "이번",
+     "시간"
+    ],
+    "what": [
+     "어떤",
+     "무엇"
+    ],
+    "kind": [
+     "종류"
+    ],
+    "of": [
+     "~의"
+    ],
+    "changes": [
+     "변화"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "thinking": [
+     "생각하는"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "loved": [
+     "좋아했다",
+     "사랑했다"
+    ],
+    "barbecue": [
+     "바비큐"
+    ],
+    "live": [
+     "라이브의",
+     "살다"
+    ],
+    "acoustic": [
+     "어쿠스틱의"
+    ],
+    "music": [
+     "음악"
+    ],
+    "had": [
+     "가졌다",
+     "먹었다"
+    ],
+    "summer": [
+     "여름"
+    ],
+    "food": [
+     "음식"
+    ],
+    "were": [
+     "~이었다"
+    ],
+    "fantastic": [
+     "환상적인"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "biggest": [
+     "가장 큰"
+    ],
+    "issue": [
+     "문제"
+    ],
+    "was": [
+     "~이었다"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "neighboring": [
+     "인근의"
+    ],
+    "streets": [
+     "거리"
+    ],
+    "parked": [
+     "주차했다"
+    ],
+    "all": [
+     "모든",
+     "완전한"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "driveways": [
+     "진입로"
+    ],
+    "because": [
+     "~때문에"
+    ],
+    "did": [
+     "했다",
+     "과거 조동사"
+    ],
+    "not": [
+     "아니다"
+    ],
+    "clear": [
+     "명확한",
+     "맑은"
+    ],
+    "signage": [
+     "표지판"
+    ],
+    "ah": [
+     "아"
+    ],
+    "that": [
+     "그것",
+     "저"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "very": [
+     "매우"
+    ],
+    "valid": [
+     "타당한",
+     "유효한"
+    ],
+    "point": [
+     "점",
+     "요점"
+    ],
+    "mrs": [
+     "부인"
+    ],
+    "henderson": [
+     "이름(인명)"
+    ],
+    "quite": [
+     "꽤"
+    ],
+    "upset": [
+     "속상한"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "someone": [
+     "누군가"
+    ],
+    "blocked": [
+     "막았다"
+    ],
+    "her": [
+     "그녀의",
+     "그녀를"
+    ],
+    "garage": [
+     "차고"
+    ],
+    "on": [
+     "~에"
+    ],
+    "day": [
+     "날",
+     "하루"
+    ],
+    "event": [
+     "행사"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "fix": [
+     "해결하다",
+     "고치다"
+    ],
+    "volunteer": [
+     "자원하다",
+     "자원봉사자"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "large": [
+     "큰"
+    ],
+    "colorful": [
+     "알록달록한",
+     "화려한"
+    ],
+    "sandwich": [
+     "샌드위치"
+    ],
+    "boards": [
+     "판",
+     "게시판"
+    ],
+    "indicating": [
+     "나타내는",
+     "가리키는"
+    ],
+    "resident-only": [
+     "주민 전용의"
+    ],
+    "zones": [
+     "구역"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "also": [
+     "또한"
+    ],
+    "put": [
+     "넣다",
+     "놓다"
+    ],
+    "flyers": [
+     "전단지"
+    ],
+    "in": [
+     "~안에"
+    ],
+    "everyone's": [
+     "모든 사람의"
+    ],
+    "mailbox": [
+     "우편함"
+    ],
+    "week": [
+     "주"
+    ],
+    "advance": [
+     "사전의",
+     "진전"
+    ],
+    "would": [
+     "~할 것이다",
+     "과거 조동사"
+    ],
+    "solve": [
+     "해결하다",
+     "풀다"
+    ],
+    "headache": [
+     "골칫거리",
+     "두통"
+    ],
+    "completely": [
+     "완전히",
+     "전적으로"
+    ],
+    "activities": [
+     "활동",
+     "행사"
+    ],
+    "kids": [
+     "아이들",
+     "어린이"
+    ],
+    "year": [
+     "해",
+     "년",
+     "학년"
+    ],
+    "bring": [
+     "가져오다",
+     "데려오다"
+    ],
+    "back": [
+     "다시",
+     "뒤로",
+     "등"
+    ],
+    "bouncy": [
+     "탄력 있는",
+     "잘 튀는"
+    ],
+    "castle": [
+     "성",
+     "캐슬"
+    ],
+    "actually": [
+     "실제로",
+     "사실은"
+    ],
+    "rental": [
+     "대여의",
+     "임대의"
+    ],
+    "company": [
+     "회사",
+     "업체"
+    ],
+    "increased": [
+     "인상했다",
+     "증가했다"
+    ],
+    "their": [
+     "그들의",
+     "그것들의"
+    ],
+    "rates": [
+     "요금",
+     "가격",
+     "비율"
+    ],
+    "by": [
+     "~만큼",
+     "~에 의해"
+    ],
+    "fifty": [
+     "50",
+     "오십"
+    ],
+    "percent": [
+     "퍼센트",
+     "프로"
+    ],
+    "which": [
+     "그리고 그것은",
+     "어떤"
+    ],
+    "blows": [
+     "날려 버리다",
+     "망치다"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "out": [
+     "밖으로",
+     "벗어나"
+    ],
+    "water": [
+     "물"
+    ],
+    "let": [
+     "~하자",
+     "시키다"
+    ],
+    "us": [
+     "우리에게",
+     "우리를"
+    ],
+    "giant": [
+     "거대한",
+     "거인"
+    ],
+    "chalk": [
+     "분필",
+     "초크"
+    ],
+    "art": [
+     "미술",
+     "예술"
+    ],
+    "competition": [
+     "대회",
+     "경쟁"
+    ],
+    "balloon": [
+     "풍선"
+    ],
+    "toss": [
+     "던지기",
+     "던지다"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "enjoy": [
+     "즐기다"
+    ],
+    "those": [
+     "그것들",
+     "저것들"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "more": [
+     "더",
+     "더 많이"
+    ],
+    "costs": [
+     "비용이 들다",
+     "비용"
+    ],
+    "nothing": [
+     "아무것도 아니다",
+     "아무것도"
+    ],
+    "definitely": [
+     "확실히",
+     "반드시"
+    ],
+    "go": [
+     "따르다",
+     "가다"
+    ],
+    "with": [
+     "~로 하다",
+     "~와 함께"
+    ],
+    "your": [
+     "너의",
+     "당신의"
+    ],
+    "idea": [
+     "아이디어",
+     "생각"
+    ],
+    "draft": [
+     "초안을 작성하다",
+     "초안"
+    ],
+    "flyer": [
+     "전단지"
+    ],
+    "text": [
+     "문구",
+     "텍스트"
+    ],
+    "tonight": [
+     "오늘 밤"
+    ],
+    "so": [
+     "그래서",
+     "너무"
+    ],
+    "review": [
+     "검토하다",
+     "복습하다"
+    ],
+    "tomorrow": [
+     "내일"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "consider": [
+     "여기다",
+     "고려하다"
+    ],
+    "done": [
+     "끝난",
+     "완료된"
+    ],
+    "will": [
+     "~할 것이다",
+     "조동사"
+    ],
+    "email": [
+     "이메일을 보내다",
+     "이메일"
+    ],
+    "nine": [
+     "9",
+     "아홉"
+    ],
+    "o'clock": [
+     "정각",
+     "시"
+    ],
+    "main": [
+     "주된",
+     "메인"
+    ],
+    "purpose": [
+     "목적"
+    ],
+    "conversation": [
+     "대화"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "during": [
+     "~ 동안"
+    ],
+    "does": [
+     "조동사",
+     "하다"
+    ],
+    "plan": [
+     "계획하다",
+     "계획"
+    ],
+    "why": [
+     "왜"
+    ],
+    "won't": [
+     "~하지 않을 것이다",
+     "~하려 하지 않는다"
+    ],
+    "they": [
+     "그들은",
+     "그것들은"
+    ],
+    "rent": [
+     "빌리다",
+     "임대하다"
+    ]
+   }
+  },
+  {
+   "part": 3,
+   "name": "Listening for Information",
+   "title": "Applying for the Municipal Heritage Property Grant",
+   "instructions": "You will hear a conversation between a homeowner and a municipal grant coordinator discussing the requirements and application process for restoring a historic home.",
+   "topic": "Community",
+   "speakers": [
+    {
+     "name": "Sarah",
+     "gender": "female",
+     "voice": "Kore"
+    },
+    {
+     "name": "Mark",
+     "gender": "male",
+     "voice": "Puck"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Sarah",
+       "text": "Hi Mark, I am hoping to get some details about the municipal heritage property grant for my 1912 Victorian home on Maple Street. Where should I start?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "Hello Sarah. I would be happy to help. The very first step is verifying that your property is officially designated as a municipal historic site under the Heritage Act. Since it was built in 1912, it likely qualifies, but the registry office has to confirm it before you can submit any paperwork."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "I checked the online map briefly, and it is listed. Assuming that is settled, what kind of projects are actually eligible for funding under this program?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "The grant specifically covers exterior restoration work that preserves the original architectural character of the building. That includes things like repairing original wooden siding, restoring historic sash windows, or replacing the roof with authentic slate or cedar shingles. Modern additions or interior renovations are strictly excluded from the funding scope."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "That makes sense. My front porch columns are rotting and really need replacing to match the original design. Would that be covered?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "Porch restoration is definitely covered, provided you use matching materials and adhere to the original blueprints if you have them. Now, regarding the financial breakdown, the grant covers up to fifty percent of the total project cost, with a maximum payout of ten thousand dollars per fiscal year."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "That is a substantial help. Do I receive the money upfront to pay the contractors, or is it a reimbursement after the work is finished?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "It operates on a reimbursement basis. You must pay the contractors first, and then submit all paid invoices along with photographs showing the completed work to our committee. Once our inspectors review and approve the final craftsmanship, the funds are deposited into your account within thirty days."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "Good to know. What is the firm deadline for submitting the application package for this upcoming season?"
+      },
+      {
+       "speaker": "Mark",
+       "text": "The deadline is strict. All applications must be received by five p.m. on April thirtieth. We do not grant extensions, so make sure your contractor quotes and historical photographs are fully assembled well before that date."
+      },
+      {
+       "speaker": "Sarah",
+       "text": "I will get right on gathering those documents. Thanks for laying it all out so clearly, Mark."
+      },
+      {
+       "speaker": "Mark",
+       "text": "You are very welcome, Sarah. Feel free to call if any questions pop up while you are filling out the forms."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the mandatory first step Sarah must take before applying for the grant?",
+       "options": [
+        "Verify official designation as a municipal historic site",
+        "Replace the rotting porch columns with new wood",
+        "Submit contractor quotes and photographs of the house",
+        "Attend an information session at the municipal registry office"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "마크는 지원서 제출 전에 건물이 시 역사 유적지로 공식 지정되었는지 확인하는 것이 첫 번째 단계라고 말했습니다 (\"verifying that your property is officially designated as a municipal historic site\").",
+       "optionNotesKo": [
+        "부동산이 시 역사 유적지로 공식 지정되었는지 확인하는 것이 첫 번째 단계입니다.",
+        "현관 기둥 수리는 지원 대상 프로젝트의 예시일 뿐 첫 단계가 아닙니다.",
+        "견적서와 사진 제출은 신청 과정의 나중 단계이자 마감일과 관련이 있습니다.",
+        "등록 사무소에서 정보 세션에 참석하라는 언급은 대화에 없습니다."
+       ],
+       "evidence": "The very first step is verifying that your property is officially designated as a municipal historic site under the Heritage Act."
+      },
+      {
+       "question": "Which of the following projects is eligible for grant funding?",
+       "options": [
+        "Restoring historic sash windows to preserve character",
+        "Updating the outdated electrical wiring inside the home",
+        "Building a modern glass addition to the back of the house",
+        "Installing contemporary laminate flooring in the living room"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "오리지널 창문 복원과 같은 외부 보존 작업이 지원 대상에 포함된다고 설명했습니다 (\"restoring historic sash windows\").",
+       "optionNotesKo": [
+        "역사적인 창문 복원은 원래의 건축적 특성을 보존하는 외부 작업이므로 지원됩니다.",
+        "내부 배선 업그레이드는 내부 개조에 해당하여 지원 대상에서 제외됩니다.",
+        "현대식 증축은 자금 지원 범위에서 엄격히 제외됩니다.",
+        "거실 바닥재 설치는 내부 공사이므로 자금 지원을 받을 수 없습니다."
+       ],
+       "evidence": "That includes things like repairing original wooden siding, restoring historic sash windows, or replacing the roof with authentic slate or cedar shingles."
+      },
+      {
+       "question": "What is the maximum financial amount Sarah can receive from the grant in a fiscal year?",
+       "options": [
+        "Ten thousand dollars",
+        "Thirty thousand dollars",
+        "Five thousand dollars",
+        "Fifty percent of the home value"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "마크는 회계연도당 최대 지급액이 1만 달러라고 명시했습니다 (\"maximum payout of ten thousand dollars per fiscal year\").",
+       "optionNotesKo": [
+        "회계연도당 최대 지급액은 1만 달러입니다.",
+        "3만 달러는 본 대화의 수치와 관련이 없습니다.",
+        "5천 달러는 대화에서 언급된 적이 없는 금액입니다.",
+        "50퍼센트는 총 프로젝트 비용의 지원 비율이지 주택 가치의 비율이 아닙니다."
+       ],
+       "evidence": "The grant covers up to fifty percent of the total project cost, with a maximum payout of ten thousand dollars per fiscal year."
+      },
+      {
+       "question": "How are the grant funds disbursed to the homeowner?",
+       "options": [
+        "As an upfront advance paid directly to the construction contractors",
+        "In monthly installments while the renovation is ongoing",
+        "As a tax credit applied to the following year's municipal property taxes",
+        "As a reimbursement after completed work is inspected and approved"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "완공된 작업에 대한 검토와 승인이 이루어진 후 상환 방식으로 자금이 지급된다고 설명했습니다 (\"It operates on a reimbursement basis\").",
+       "optionNotesKo": [
+        "공사업체에 직접 지급되는 선수금이 아니라 사후 상환 방식입니다.",
+        "공사 진행 중 월별 분할 지급에 대한 내용은 언급되지 않았습니다.",
+        "재산세 세액 공제로 지급된다는 설명은 없습니다.",
+        "완료된 작업을 검토하고 승인한 후 상환 방식으로 지급됩니다."
+       ],
+       "evidence": "It operates on a reimbursement basis."
+      },
+      {
+       "question": "When is the firm deadline to submit the application package?",
+       "options": [
+        "March thirty-first at midnight",
+        "May first at noon",
+        "April thirtieth at five p.m.",
+        "April fifteenth at five p.m."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "신청 마감일은 4월 30일 오후 5시라고 정확히 언급되었습니다 (\"five p.m. on April thirtieth\").",
+       "optionNotesKo": [
+        "3월 31일은 대화에 등장하지 않는 날짜입니다.",
+        "5월 1일은 마감일로 언급되지 않았습니다.",
+        "신청 마감일은 4월 30일 오후 5시입니다.",
+        "4월 15일은 대화 속 마감 시점이 아닙니다."
+       ],
+       "evidence": "All applications must be received by five p.m. on April thirtieth."
+      },
+      {
+       "question": "What is Sarah's attitude toward the grant process at the end of the conversation?",
+       "options": [
+        "Grateful for the clear information and ready to gather documents",
+        "Confused about the difference between interior and exterior work",
+        "Skeptical about whether her house truly qualifies for funding",
+        "Frustrated by the strict deadlines and extensive paperwork"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "사라는 마크의 명확한 설명에 고마움을 표하며 서류를 바로 준비하겠다고 말했습니다 (\"Thanks for laying it all out so clearly, Mark\").",
+       "optionNotesKo": [
+        "명확한 설명에 감사하며 서류를 수집할 준비가 되어 있다고 했습니다.",
+        "내외부 작업의 차이에 대해 혼란스러워하지 않고 잘 이해했습니다.",
+        "주택의 자격 여부에 대해 회의적인 태도를 보이지 않았습니다.",
+        "마감일에 대해 좌절하거나 불만을 표한 적이 없습니다."
+       ],
+       "evidence": "Thanks for laying it all out so clearly, Mark."
+      }
+     ],
+     "audio": "part3-1.mp3",
+     "times": [
+      [
+       0,
+       8.18
+      ],
+      [
+       8.48,
+       25.13
+      ],
+      [
+       25.8,
+       34
+      ],
+      [
+       34.31,
+       52.99
+      ],
+      [
+       53.51,
+       60.93
+      ],
+      [
+       61.24,
+       75.8
+      ],
+      [
+       76.3,
+       83.94
+      ],
+      [
+       84.43,
+       99.18
+      ],
+      [
+       99.92,
+       105.87
+      ],
+      [
+       106.47,
+       118.31
+      ],
+      [
+       118.93,
+       123.45
+      ],
+      [
+       124.093792,
+       129.07
+      ]
+     ]
+    }
+   ],
+   "glossary": {
+    "hi": [
+     "안녕하세요",
+     "안녕"
+    ],
+    "mark": [
+     "마크 (이름)"
+    ],
+    "i": [
+     "나",
+     "저"
+    ],
+    "am": [
+     "~이다",
+     "있다"
+    ],
+    "hoping": [
+     "바라다",
+     "희망하다"
+    ],
+    "to": [
+     "~하기 위하여",
+     "~로"
+    ],
+    "get": [
+     "받다",
+     "얻다"
+    ],
+    "some": [
+     "약간의",
+     "어떤"
+    ],
+    "details": [
+     "세부 사항",
+     "자세한 내용"
+    ],
+    "about": [
+     "~에 관하여",
+     "약"
+    ],
+    "the": [
+     "그"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치제의"
+    ],
+    "heritage": [
+     "유산",
+     "전통"
+    ],
+    "property": [
+     "재산",
+     "부동산",
+     "건물"
+    ],
+    "grant": [
+     "보조금",
+     "수여하다"
+    ],
+    "for": [
+     "~를 위한",
+     "~동안"
+    ],
+    "my": [
+     "나의",
+     "제"
+    ],
+    "victorian": [
+     "빅토리아 시대의"
+    ],
+    "home": [
+     "집",
+     "주택"
+    ],
+    "on": [
+     "~에",
+     "위에"
+    ],
+    "maple": [
+     "단풍나무"
+    ],
+    "street": [
+     "거리",
+     "도로"
+    ],
+    "where": [
+     "어디에",
+     "~하는 곳"
+    ],
+    "should": [
+     "~해야 한다",
+     "~하는 것이 좋다"
+    ],
+    "start": [
+     "시작하다",
+     "출발하다"
+    ],
+    "hello": [
+     "안녕하세요"
+    ],
+    "sarah": [
+     "사라 (이름)"
+    ],
+    "would": [
+     "~하겠다",
+     "~일 것이다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "happy": [
+     "기쁜",
+     "행복한"
+    ],
+    "help": [
+     "돕다",
+     "도움"
+    ],
+    "very": [
+     "매우",
+     "바로"
+    ],
+    "first": [
+     "첫 번째의",
+     "처음의"
+    ],
+    "step": [
+     "단계",
+     "걸음"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "verifying": [
+     "확인하는 것",
+     "입증하는 것"
+    ],
+    "that": [
+     "~라는 것",
+     "그"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "officially": [
+     "공식적으로"
+    ],
+    "designated": [
+     "지정된"
+    ],
+    "as": [
+     "~로서",
+     "~처럼"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "historic": [
+     "역사적인"
+    ],
+    "site": [
+     "장소",
+     "유적지"
+    ],
+    "under": [
+     "~에 따라",
+     "~ 아래에"
+    ],
+    "act": [
+     "법률",
+     "행동하다"
+    ],
+    "since": [
+     "~이기 때문에",
+     "~ 이후로"
+    ],
+    "it": [
+     "그것"
+    ],
+    "was": [
+     "~이었다"
+    ],
+    "built": [
+     "지어진",
+     "건축된"
+    ],
+    "in": [
+     "~에",
+     "~안에"
+    ],
+    "likely": [
+     "~할 것 같은",
+     "있음직한"
+    ],
+    "qualifies": [
+     "자격이 되다"
+    ],
+    "but": [
+     "그러나",
+     "~를 제외하고"
+    ],
+    "registry": [
+     "등록소",
+     "등기소"
+    ],
+    "office": [
+     "사무실",
+     "청"
+    ],
+    "has": [
+     "가지다",
+     "~해야 한다"
+    ],
+    "confirm": [
+     "확인하다"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "submit": [
+     "제출하다"
+    ],
+    "any": [
+     "어떤",
+     "조금의"
+    ],
+    "paperwork": [
+     "서류 작업"
+    ],
+    "checked": [
+     "확인했다"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "map": [
+     "지도"
+    ],
+    "briefly": [
+     "잠깐",
+     "간단히"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "listed": [
+     "등재된",
+     "목록에 있는"
+    ],
+    "assuming": [
+     "가정해 볼 때",
+     "상정하면"
+    ],
+    "settled": [
+     "해결된",
+     "결정된"
+    ],
+    "what": [
+     "무엇",
+     "어떤"
+    ],
+    "kind": [
+     "종류",
+     "친절한"
+    ],
+    "of": [
+     "~의"
+    ],
+    "projects": [
+     "프로젝트",
+     "사업"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "actually": [
+     "실제로",
+     "정말로"
+    ],
+    "eligible": [
+     "자격이 되는",
+     "대상인"
+    ],
+    "funding": [
+     "자금 지원",
+     "펀딩"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "program": [
+     "프로그램",
+     "사업"
+    ],
+    "specifically": [
+     "구체적으로",
+     "특히"
+    ],
+    "covers": [
+     "포함하다",
+     "다루다"
+    ],
+    "exterior": [
+     "외관의",
+     "외부의"
+    ],
+    "restoration": [
+     "복원",
+     "보수"
+    ],
+    "work": [
+     "작업",
+     "일"
+    ],
+    "preserves": [
+     "보존하다",
+     "유지하다"
+    ],
+    "original": [
+     "원래의",
+     "독창적인"
+    ],
+    "architectural": [
+     "건축학의",
+     "건축의"
+    ],
+    "character": [
+     "특성",
+     "성격",
+     "특징"
+    ],
+    "building": [
+     "건물",
+     "건축"
+    ],
+    "includes": [
+     "포함하다"
+    ],
+    "things": [
+     "것들",
+     "일들"
+    ],
+    "like": [
+     "~와 같은",
+     "좋아하다"
+    ],
+    "repairing": [
+     "수리하는 것"
+    ],
+    "wooden": [
+     "목재의",
+     "나무로 된"
+    ],
+    "siding": [
+     "외장 판자",
+     "사이딩"
+    ],
+    "restoring": [
+     "복원하는 것"
+    ],
+    "sash": [
+     "창틀",
+     "새시"
+    ],
+    "windows": [
+     "창문들"
+    ],
+    "replacing": [
+     "교체하는 것"
+    ],
+    "roof": [
+     "지붕"
+    ],
+    "with": [
+     "~와 함께",
+     "~로"
+    ],
+    "authentic": [
+     "진짜의",
+     "진정한",
+     "원형 그대로의"
+    ],
+    "slate": [
+     "슬레이트",
+     "점판암"
+    ],
+    "cedar": [
+     "삼나무",
+     "측백나무"
+    ],
+    "shingles": [
+     "너와 지붕재",
+     "널판지"
+    ],
+    "modern": [
+     "현대의",
+     "근대의"
+    ],
+    "additions": [
+     "증축 부분",
+     "추가"
+    ],
+    "interior": [
+     "내부의",
+     "실내의"
+    ],
+    "renovations": [
+     "개보수",
+     "개조"
+    ],
+    "strictly": [
+     "엄격하게"
+    ],
+    "excluded": [
+     "제외된"
+    ],
+    "from": [
+     "~로부터",
+     "~에서"
+    ],
+    "scope": [
+     "범위"
+    ],
+    "makes": [
+     "만들다",
+     "~가 되다"
+    ],
+    "sense": [
+     "이해가 되다",
+     "의미",
+     "감각"
+    ],
+    "front": [
+     "앞쪽의",
+     "정면의"
+    ],
+    "porch": [
+     "현관",
+     "베란다"
+    ],
+    "columns": [
+     "기둥"
+    ],
+    "rotting": [
+     "썩어가는",
+     "부패하는"
+    ],
+    "really": [
+     "정말",
+     "진짜로"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "match": [
+     "어울리다",
+     "일치하다"
+    ],
+    "design": [
+     "디자인",
+     "설계"
+    ],
+    "covered": [
+     "지원되는",
+     "덮인"
+    ],
+    "definitely": [
+     "틀림없이",
+     "확실히"
+    ],
+    "provided": [
+     "~라는 조건으로",
+     "제공된"
+    ],
+    "use": [
+     "사용하다"
+    ],
+    "matching": [
+     "일치하는",
+     "어울리는"
+    ],
+    "materials": [
+     "자재",
+     "재료"
+    ],
+    "adhere": [
+     "고수하다",
+     "준수하다"
+    ],
+    "blueprints": [
+     "청사진",
+     "설계도"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "them": [
+     "그들을",
+     "그것들을"
+    ],
+    "now": [
+     "자",
+     "이제"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "financial": [
+     "재정의",
+     "자금의"
+    ],
+    "breakdown": [
+     "내역",
+     "분해"
+    ],
+    "up": [
+     "~까지"
+    ],
+    "fifty": [
+     "50의",
+     "오십"
+    ],
+    "percent": [
+     "퍼센트"
+    ],
+    "total": [
+     "총",
+     "전체의"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ],
+    "cost": [
+     "비용"
+    ],
+    "maximum": [
+     "최대의"
+    ],
+    "payout": [
+     "지급금",
+     "지불"
+    ],
+    "ten": [
+     "10",
+     "열"
+    ],
+    "thousand": [
+     "천"
+    ],
+    "dollars": [
+     "달러"
+    ],
+    "per": [
+     "~당",
+     "~마다"
+    ],
+    "fiscal": [
+     "회계의"
+    ],
+    "year": [
+     "연도",
+     "해"
+    ],
+    "substantial": [
+     "상당한",
+     "많은"
+    ],
+    "do": [
+     "하다",
+     "조동사"
+    ],
+    "receive": [
+     "받다"
+    ],
+    "money": [
+     "돈",
+     "자금"
+    ],
+    "upfront": [
+     "선금으로",
+     "선행의"
+    ],
+    "pay": [
+     "지불하다"
+    ],
+    "contractors": [
+     "시공업자",
+     "계약자"
+    ],
+    "reimbursement": [
+     "상환",
+     "환급"
+    ],
+    "after": [
+     "~ 후에"
+    ],
+    "finished": [
+     "끝난",
+     "완료된"
+    ],
+    "operates": [
+     "운영되다",
+     "작동하다"
+    ],
+    "basis": [
+     "기준",
+     "기초"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "then": [
+     "그리고 나서",
+     "그러면"
+    ],
+    "all": [
+     "모든"
+    ],
+    "paid": [
+     "지불된",
+     "유급의"
+    ],
+    "invoices": [
+     "송장",
+     "청구서"
+    ],
+    "along": [
+     "~와 함께"
+    ],
+    "photographs": [
+     "사진"
+    ],
+    "showing": [
+     "보여주는"
+    ],
+    "completed": [
+     "완료된"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "once": [
+     "일단 ~하면",
+     "한 번"
+    ],
+    "inspectors": [
+     "조사관",
+     "검사관"
+    ],
+    "review": [
+     "검토하다"
+    ],
+    "approve": [
+     "승인하다"
+    ],
+    "final": [
+     "최종의"
+    ],
+    "craftsmanship": [
+     "솜씨",
+     "기술"
+    ],
+    "funds": [
+     "자금"
+    ],
+    "deposited": [
+     "입금된"
+    ],
+    "into": [
+     "~ 안으로"
+    ],
+    "account": [
+     "계좌"
+    ],
+    "within": [
+     "~ 이내에"
+    ],
+    "thirty": [
+     "30",
+     "삼십"
+    ],
+    "days": [
+     "일",
+     "날들"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "know": [
+     "알다"
+    ],
+    "firm": [
+     "확고한",
+     "엄격한"
+    ],
+    "deadline": [
+     "마감일"
+    ],
+    "submitting": [
+     "제출하는"
+    ],
+    "application": [
+     "신청서"
+    ],
+    "package": [
+     "서류 뭉치",
+     "꾸러미"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "season": [
+     "시즌",
+     "계절"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "applications": [
+     "신청서들"
+    ],
+    "received": [
+     "접수된",
+     "받은"
+    ],
+    "by": [
+     "~까지"
+    ],
+    "five": [
+     "5",
+     "다섯"
+    ],
+    "p.m": [
+     "오후"
+    ],
+    "april": [
+     "4월"
+    ],
+    "thirtieth": [
+     "30일의",
+     "삼십일"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "not": [
+     "~가 아닌"
+    ],
+    "extensions": [
+     "연장"
+    ],
+    "so": [
+     "그래서"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "sure": [
+     "확신하는",
+     "반드시 ~하도록 하다"
+    ],
+    "contractor": [
+     "시공업자"
+    ],
+    "quotes": [
+     "견적서",
+     "인용구"
+    ],
+    "historical": [
+     "역사적인"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "assembled": [
+     "모아진",
+     "조립된"
+    ],
+    "well": [
+     "충분히",
+     "잘"
+    ],
+    "date": [
+     "날짜"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "right": [
+     "바로",
+     "오른쪽의"
+    ],
+    "gathering": [
+     "모으는 것",
+     "모임"
+    ],
+    "those": [
+     "저",
+     "그"
+    ],
+    "documents": [
+     "서류",
+     "문서"
+    ],
+    "thanks": [
+     "감사"
+    ],
+    "laying": [
+     "설명하는",
+     "놓는"
+    ],
+    "out": [
+     "펼쳐서",
+     "out"
+    ],
+    "clearly": [
+     "명확하게"
+    ],
+    "welcome": [
+     "환영하는"
+    ],
+    "feel": [
+     "느끼다"
+    ],
+    "free": [
+     "자유로운",
+     "부담 없는"
+    ],
+    "call": [
+     "전화하다"
+    ],
+    "questions": [
+     "질문"
+    ],
+    "pop": [
+     "불쑥 나타나다"
+    ],
+    "while": [
+     "~하는 동안"
+    ],
+    "filling": [
+     "작성하는"
+    ],
+    "forms": [
+     "서식",
+     "양식"
+    ],
+    "mandatory": [
+     "의무적인",
+     "필수적인"
+    ],
+    "take": [
+     "받다",
+     "걸리다",
+     "데려가다"
+    ],
+    "applying": [
+     "신청하는",
+     "지원하는",
+     "적용하는"
+    ],
+    "which": [
+     "어떤",
+     "무엇",
+     "그것은"
+    ],
+    "following": [
+     "다음의",
+     "~후에",
+     "따르는"
+    ],
+    "amount": [
+     "금액",
+     "양",
+     "총액"
+    ],
+    "how": [
+     "어떻게",
+     "얼마나"
+    ],
+    "disbursed": [
+     "지급된",
+     "지출된"
+    ],
+    "homeowner": [
+     "주택 소유자"
+    ],
+    "when": [
+     "~할 때",
+     "언제"
+    ],
+    "sarah's": [
+     "사람 이름(사라의)"
+    ],
+    "attitude": [
+     "태도",
+     "자세"
+    ],
+    "toward": [
+     "~를 향해",
+     "~에 대하여"
+    ],
+    "process": [
+     "과정",
+     "절차",
+     "처리하다"
+    ],
+    "at": [
+     "~에",
+     "~에서"
+    ],
+    "end": [
+     "끝",
+     "종료하다"
+    ],
+    "conversation": [
+     "대화",
+     "회화"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ]
+   }
+  },
+  {
+   "part": 4,
+   "name": "Listening to a News Item",
+   "title": "New Downtown Cycling Lanes in Westview",
+   "instructions": "You will hear a news report about a new cycling initiative in Westview. Listen carefully and answer the questions.",
+   "topic": "Travel & Transport",
+   "speakers": [
+    {
+     "name": "Liam Vance",
+     "gender": "male",
+     "voice": "Puck"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Liam Vance",
+       "text": "Good morning, Westview. I am Liam Vance with your local morning news update. City council has officially approved the final phase of the Westview Greenways project, which will introduce protected cycling lanes along Maple Street starting next month. The initiative aims to reduce downtown vehicle congestion while promoting active transportation for commuters and families alike. According to the transportation department, construction will begin on Monday and is expected to last approximately three weeks, causing minor traffic delays during peak morning hours. Business owners on Maple Street have expressed mixed feelings about the project. While some appreciate the potential increase in foot traffic, others worry about the permanent removal of curbside parking spaces. In response to these concerns, the municipality has announced a temporary parking subsidy at the central municipal garage for affected store owners and their employees. Furthermore, a community town hall is scheduled for this Thursday evening at the Westview Community Centre to discuss future cycling expansions. Residents are encouraged to attend and share their feedback with local councillors."
+      }
+     ],
+     "questions": [
+      {
+       "question": "The main purpose of the Westview Greenways project is to",
+       "options": [
+        "increase the number of parking spaces along Maple Street.",
+        "raise funds for local business owners and their employees.",
+        "reduce downtown vehicle congestion and promote active transportation.",
+        "expand the Westview Community Centre for evening meetings."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "시청이 승인한 그린웨s 프로젝트의 주요 목적은 도심 차량 혼잡을 줄이고 교통 수단을 장려하는 것입니다. \"aims to reduce downtown vehicle congestion while promoting active transportation\"",
+       "optionNotesKo": [
+        "노상 주차 공간의 영구적인 제거에 대해 상인들이 우려하고 있으므로 오답입니다.",
+        "영향을 받는 상인들에게는 주차 보조금이 지급되지만 이것이 프로젝트의 목적은 아니므로 오답입니다.",
+        "스크립트에서 도심 차량 혼잡을 줄이고 활동적인 교통을 장려한다고 직접 언급하므로 정답입니다.",
+        "커뮤니티 센터는 타운홀 미팅 장소일 뿐 프로젝트의 목적이 아니므로 오답입니다."
+       ],
+       "evidence": "The initiative aims to reduce downtown vehicle congestion while promoting active transportation for commuters and families alike."
+      },
+      {
+       "question": "Construction on Maple Street is scheduled to begin",
+       "options": [
+        "on Thursday evening.",
+        "next month.",
+        "on Monday.",
+        "in three weeks."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "도로 공사는 다가오는 월요일에 시작될 예정입니다. \"construction will begin on Monday\"",
+       "optionNotesKo": [
+        "목요일 저녁은 타운홀 미팅이 열리는 시간입니다.",
+        "다음 달은 자전거 전용 도로가 도입되기 시작하는 시기입니다.",
+        "공사가 월요일에 시작된다고 명시되어 있으므로 정답입니다.",
+        "3주는 공사가 지속될 것으로 예상되는 기간입니다."
+       ],
+       "evidence": "According to the transportation department, construction will begin on Monday and is expected to last approximately three weeks, causing minor traffic delays during peak morning hours."
+      },
+      {
+       "question": "Some business owners on Maple Street are concerned about",
+       "options": [
+        "the permanent removal of curbside parking spaces.",
+        "the increase in daily foot traffic.",
+        "the location of the community town hall.",
+        "the temporary traffic delays during morning hours."
+       ],
+       "answerIndex": 0,
+       "explanationKo": "일부 사업주들은 길가 주차 공간의 영구적인 철거에 대해 우려하고 있습니다. \"worry about the permanent removal of curbside parking spaces\"",
+       "optionNotesKo": [
+        "상인들이 걱정하는 부분은 길가 주차 공간이 영구적으로 사라지는 것이므로 정답입니다.",
+        "도보 통행량의 잠재적 증가는 일부 상인들이 긍정적으로 보는 부분입니다.",
+        "타운홀 미팅 장소는 우려 사항이 아닙니다.",
+        "출근 시간대의 교통 체증은 공사로 인한 일반적인 영향이며 상인들의 주요 불만은 아닙니다."
+       ],
+       "evidence": "While some appreciate the potential increase in foot traffic, others worry about the permanent removal of curbside parking spaces."
+      },
+      {
+       "question": "To address business concerns, the municipality is providing",
+       "options": [
+        "direct financial grants for lost sales.",
+        "free advertising for local stores.",
+        "new cycling lanes directly behind the shops.",
+        "a temporary parking subsidy at the central garage."
+       ],
+       "answerIndex": 3,
+       "explanationKo": "시에서는 우려에 대응하여 중앙 주차장에서 임시 주차 보조금을 발표했습니다. \"a temporary parking subsidy at the central municipal garage\"",
+       "optionNotesKo": [
+        "금전적 보조금이 아니라 주차 보조금이 제공됩니다.",
+        "무료 광고에 대한 언급은 스크립트에 없습니다.",
+        "상점 뒤편의 자전거 도로는 언급되지 않았습니다.",
+        "중앙 시립 차고에서 임시 주차 보조금을 제공하므로 정답입니다."
+       ],
+       "evidence": "In response to these concerns, the municipality has announced a temporary parking subsidy at the central municipal garage for affected store owners and their employees."
+      },
+      {
+       "question": "Residents can share their feedback regarding future expansions at",
+       "options": [
+        "the central municipal garage.",
+        "the Maple Street construction site.",
+        "the Westview Community Centre.",
+        "the transportation department office."
+       ],
+       "answerIndex": 2,
+       "explanationKo": "주민들은 웨스트뷰 커뮤니티 센터에서 열리는 타운홀 미팅에 참석하여 의견을 나눌 수 있습니다. \"at the Westview Community Centre\"",
+       "optionNotesKo": [
+        "중앙 시립 차고는 주차 보조금이 제공되는 곳입니다.",
+        "메이플 스트리트 공사 현장은 피드백 장소가 아닙니다.",
+        "커뮤니티 센터에서 타운홀 미팅이 열려 피드백을 나눌 수 있으므로 정답입니다.",
+        "교통국은 공사 일정을 알린 곳이며 피드백을 나누는 장소는 아닙니다."
+       ],
+       "evidence": "Furthermore, a community town hall is scheduled for this Thursday evening at the Westview Community Centre to discuss future cycling expansions."
+      }
+     ],
+     "audio": "part4-1.mp3",
+     "times": [
+      [
+       0,
+       62.82
+      ]
+     ]
+    }
+   ],
+   "glossary": {
+    "good": [
+     "좋은",
+     "훌륭한"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "westview": [
+     "지명 (웨스트뷰)"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "liam": [
+     "인명 (리암)"
+    ],
+    "vance": [
+     "인명 (밴스)"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 맡은"
+    ],
+    "your": [
+     "당신의",
+     "너희들의"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "news": [
+     "뉴스",
+     "소식"
+    ],
+    "update": [
+     "최신 정보",
+     "갱신"
+    ],
+    "city": [
+     "도시",
+     "시"
+    ],
+    "council": [
+     "의회",
+     "협의회"
+    ],
+    "has": [
+     "가지다",
+     "~했다 (완료형 조동사)"
+    ],
+    "officially": [
+     "공식적으로"
+    ],
+    "approved": [
+     "승인했다",
+     "찬성했다"
+    ],
+    "the": [
+     "그"
+    ],
+    "final": [
+     "최종의",
+     "마지막의"
+    ],
+    "phase": [
+     "단계",
+     "국면"
+    ],
+    "of": [
+     "~의"
+    ],
+    "greenways": [
+     "녹지축",
+     "자전거·보행자 전용 도로"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ],
+    "which": [
+     "~하는 것",
+     "어떤"
+    ],
+    "will": [
+     "~할 것이다",
+     "조동사"
+    ],
+    "introduce": [
+     "도입하다",
+     "소개하다"
+    ],
+    "protected": [
+     "보호된",
+     "전용의"
+    ],
+    "cycling": [
+     "자전거 타기"
+    ],
+    "lanes": [
+     "차선",
+     "도로"
+    ],
+    "along": [
+     "~을 따라"
+    ],
+    "maple": [
+     "단풍나무",
+     "메이플"
+    ],
+    "street": [
+     "거리",
+     "도로"
+    ],
+    "starting": [
+     "~부터",
+     "시작하여"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "month": [
+     "달",
+     "이번 달"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "aims": [
+     "목표로 하다"
+    ],
+    "to": [
+     "~하기 위하여",
+     "~에게"
+    ],
+    "reduce": [
+     "줄이다",
+     "감소시키다"
+    ],
+    "downtown": [
+     "도심의",
+     "시내"
+    ],
+    "vehicle": [
+     "차량",
+     "수단"
+    ],
+    "congestion": [
+     "혼잡"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "promoting": [
+     "촉진하는",
+     "홍보하는"
+    ],
+    "active": [
+     "활동적인",
+     "활발한"
+    ],
+    "transportation": [
+     "교통",
+     "수송"
+    ],
+    "for": [
+     "~을 위한",
+     "~동안"
+    ],
+    "commuters": [
+     "통근자들"
+    ],
+    "and": [
+     "그리고",
+     "~와"
+    ],
+    "families": [
+     "가족들"
+    ],
+    "alike": [
+     "마찬가지로",
+     "모두"
+    ],
+    "according": [
+     "~에 따르면"
+    ],
+    "department": [
+     "부서",
+     "과"
+    ],
+    "construction": [
+     "공사",
+     "건설"
+    ],
+    "begin": [
+     "시작하다"
+    ],
+    "on": [
+     "~에 (요일·날짜)",
+     "~ 위에"
+    ],
+    "monday": [
+     "월요일"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "expected": [
+     "예상되는",
+     "기대되는"
+    ],
+    "last": [
+     "지속되다",
+     "마지막의"
+    ],
+    "approximately": [
+     "대략",
+     "약"
+    ],
+    "three": [
+     "셋",
+     "3"
+    ],
+    "weeks": [
+     "주(기간)"
+    ],
+    "causing": [
+     "유발하는",
+     "야기하는"
+    ],
+    "minor": [
+     "사소한",
+     "작은"
+    ],
+    "traffic": [
+     "교통",
+     "교통량"
+    ],
+    "delays": [
+     "지연",
+     "지체"
+    ],
+    "during": [
+     "~동안"
+    ],
+    "peak": [
+     "최고조의",
+     "혼잡한"
+    ],
+    "hours": [
+     "시간대",
+     "시간"
+    ],
+    "business": [
+     "사업",
+     "상점"
+    ],
+    "owners": [
+     "소유자들",
+     "점주들"
+    ],
+    "have": [
+     "가지다",
+     "~했다"
+    ],
+    "expressed": [
+     "표명했다",
+     "나타냈다"
+    ],
+    "mixed": [
+     "복합적인",
+     "섞인"
+    ],
+    "feelings": [
+     "감정",
+     "느낌"
+    ],
+    "about": [
+     "~에 대한",
+     "대략"
+    ],
+    "some": [
+     "어떤 이들",
+     "몇몇의"
+    ],
+    "appreciate": [
+     "환영하다",
+     "고마워하다"
+    ],
+    "potential": [
+     "잠재적인",
+     "잠재력"
+    ],
+    "increase": [
+     "증가",
+     "인상"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "foot": [
+     "도보의",
+     "발"
+    ],
+    "others": [
+     "다른 이들"
+    ],
+    "worry": [
+     "걱정하다",
+     "염려하다"
+    ],
+    "permanent": [
+     "영구적인"
+    ],
+    "removal": [
+     "제거",
+     "철거"
+    ],
+    "curbside": [
+     "길가 주차의",
+     "연석 부근의"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "spaces": [
+     "공간",
+     "자리"
+    ],
+    "response": [
+     "대응",
+     "응답"
+    ],
+    "these": [
+     "이들",
+     "이러한"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "municipality": [
+     "지방자치단체",
+     "시 당국"
+    ],
+    "announced": [
+     "발표했다",
+     "공고했다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "temporary": [
+     "임시의"
+    ],
+    "subsidy": [
+     "보조금"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "central": [
+     "중앙의",
+     "중심의"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치의"
+    ],
+    "garage": [
+     "주차장",
+     "차고"
+    ],
+    "affected": [
+     "피해를 입은",
+     "영향을 받은"
+    ],
+    "store": [
+     "상점",
+     "가게"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "employees": [
+     "직원들"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "community": [
+     "지역사회",
+     "주민"
+    ],
+    "town": [
+     "읍",
+     "마을"
+    ],
+    "hall": [
+     "회관",
+     "시청"
+    ],
+    "scheduled": [
+     "예정된"
+    ],
+    "this": [
+     "이번의",
+     "이"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "centre": [
+     "센터",
+     "회관"
+    ],
+    "discuss": [
+     "논의하다"
+    ],
+    "future": [
+     "미래의",
+     "장래의"
+    ],
+    "expansions": [
+     "확장"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "encouraged": [
+     "권장되는",
+     "격려받은"
+    ],
+    "attend": [
+     "참석하다"
+    ],
+    "share": [
+     "공유하다",
+     "나누다"
+    ],
+    "feedback": [
+     "의견",
+     "피드백"
+    ],
+    "councillors": [
+     "시의원들"
+    ],
+    "main": [
+     "주요한",
+     "메인"
+    ],
+    "purpose": [
+     "목적"
+    ],
+    "concerned": [
+     "걱정하는",
+     "관련된"
+    ],
+    "address": [
+     "다루다",
+     "주소"
+    ],
+    "providing": [
+     "제공하는"
+    ],
+    "can": [
+     "할 수 있다",
+     "캔"
+    ],
+    "regarding": [
+     "관하여"
+    ]
+   }
+  },
+  {
+   "part": 5,
+   "name": "Listening to a Discussion",
+   "title": "Establishing a Rooftop Apiary at Westgate Complex",
+   "instructions": "You will hear a discussion among three property management committee members regarding a proposal to place honeybee hives on a commercial building's rooftop.",
+   "topic": "Work",
+   "speakers": [
+    {
+     "name": "Liam",
+     "gender": "male",
+     "voice": "Puck"
+    },
+    {
+     "name": "Chloe",
+     "gender": "female",
+     "voice": "Kore"
+    },
+    {
+     "name": "Marcus",
+     "gender": "male",
+     "voice": "Charon"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Liam",
+       "text": "Thanks for meeting up, everyone. We need to decide whether to greenlight the rooftop apiary project for Tower B. The sustainability committee is enthusiastic about bringing in two managed beehives, arguing it will bolster our corporate social responsibility profile and help local pollination."
+      },
+      {
+       "speaker": "Chloe",
+       "text": "I see the ecological merit, Liam, but my primary concern is tenant safety. Tower B houses two medical clinics and a daycare on the ground floor. If tenants or visitors get stung, especially anyone with severe allergies, we could face significant liability claims. How do we mitigate that risk?"
+      },
+      {
+       "speaker": "Liam",
+       "text": "The beekeeping cooperative we would partner with confirmed that European honeybees are very docile. They fly upward and outward at high altitudes rather than lingering around entrances. Besides, access to the roof is strictly restricted to maintenance staff."
+      },
+      {
+       "speaker": "Chloe",
+       "text": "Even with restricted access, bees still forage around nearby flowering shrubs. Marcus, how does the facilities team view the physical setup? Can our existing roof warranty accommodate the hives and regular inspections?"
+      },
+      {
+       "speaker": "Marcus",
+       "text": "That's actually what I reviewed yesterday. The protective membrane on Tower B was replaced three years ago, so structural weight isn't a problem. However, the service elevator only goes to the twelfth floor, meaning beekeepers would carry heavy supers and equipment up two flights of fire stairs."
+      },
+      {
+       "speaker": "Chloe",
+       "text": "Carrying heavy wooden boxes on fire stairs sounds like an accident waiting to happen, not to mention a potential fire code violation if passages get obstructed."
+      },
+      {
+       "speaker": "Marcus",
+       "text": "Precisely. If we do this, Tower A would actually make far more sense. It has a dedicated freight elevator that opens directly onto the mechanical penthouse level with level threshold access to the roof deck."
+      },
+      {
+       "speaker": "Liam",
+       "text": "Tower A does have superior elevator access, but its rooftop already has extensive HVAC units running around the clock. The constant exhaust fumes and ambient vibration might distress the bees or degrade honey quality."
+      },
+      {
+       "speaker": "Marcus",
+       "text": "We could install the hives along the eastern parapet, well away from the chiller units. That section is shielded from wind and gets the early morning sun, which beekeepers recommend. Plus, there are no medical facilities or daycares in Tower A."
+      },
+      {
+       "speaker": "Liam",
+       "text": "That seems like a sensible compromise. If Marcus can confirm clearance with the roof warranty provider, I'll draft an updated proposal shifting the location to Tower A and schedule an information session for its commercial tenants."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the primary motivation for introducing beehives to the commercial complex?",
+       "options": [
+        "Enhancing the company's environmental standing and helping pollination",
+        "Fulfilling a mandatory municipal green building standard",
+        "Generating profits by selling artisanal honey to local retailers",
+        "Reducing cooling costs through a natural green roof system"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "Liam은 지속가능성 위원회가 이 프로젝트를 통해 기업의 사회적 책임(CSR) 이미지를 높이고 지역 수분을 도울 수 있다고 언급합니다(\"bolster our corporate social responsibility profile and help local pollination\").",
+       "optionNotesKo": [
+        "기업의 사회적 책임 이미지 강화와 수분 지원이 직접 제시된 도입 이유입니다.",
+        "시 차원의 의무적인 친환경 건물 기준을 충족해야 한다는 내용은 없습니다.",
+        "꿀 판매를 통한 수익 창출은 언급되지 않았습니다.",
+        "옥상 냉방 비용 절감을 위해 도입한다는 언급은 없습니다."
+       ],
+       "evidence": "The sustainability committee is enthusiastic about bringing in two managed beehives, arguing it will bolster our corporate social responsibility profile and help local pollination."
+      },
+      {
+       "question": "Why is the woman particularly worried about Tower B?",
+       "options": [
+        "Vulnerable occupants on lower levels might suffer allergic reactions",
+        "Tenants have already organized a formal petition against the project",
+        "The building lacks sufficient sunlight for the bees to thrive",
+        "Its rooftop membrane is too old to support additional equipment"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "Chloe는 Tower B에 병원과 어린이집이 있어 쏘일 경우 알레르기 반응 및 법적 책임 문제가 발생할 수 있다고 우려합니다(\"Tower B houses two medical clinics and a daycare on the ground floor. If tenants or visitors get stung, especially anyone with severe allergies, we could face significant liability claims.\").",
+       "optionNotesKo": [
+        "병원과 어린이집이 입주해 있어 알레르기 환자가 쏘일 경우의 안전 및 책임 문제를 우려하고 있습니다.",
+        "입주민들이 이미 공식적인 반대 청원을 냈다는 언급은 없습니다.",
+        "햇빛 부족을 걱정한 사람은 Chloe가 아니며 Tower B의 문제로 언급되지도 않았습니다.",
+        "옥상 방수막 문제는 아니며, Marcus는 방수막이 3년 전에 교체되어 무게는 문제없다고 했습니다."
+       ],
+       "evidence": "Tower B houses two medical clinics and a daycare on the ground floor. If tenants or visitors get stung, especially anyone with severe allergies, we could face significant liability claims."
+      },
+      {
+       "question": "How does Liam attempt to address the woman's initial safety concern?",
+       "options": [
+        "By promising to install protective netting around the flowerbeds",
+        "By guaranteeing that only stingless native bees will be introduced",
+        "By explaining the bees' flight tendencies and restricted roof access",
+        "By hiring a dedicated paramedic to monitor the ground floor"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "Liam은 유럽 꿀벌이 온순하며 높은 고도로 날아가고, 옥상 출입이 유지보수 인력에게만 엄격히 제한되어 있다고 설명합니다(\"European honeybees are very docile. They fly upward and outward at high altitudes rather than lingering around entrances. Besides, access to the roof is strictly restricted to maintenance staff.\").",
+       "optionNotesKo": [
+        "화단 주변에 보호 그물망을 치겠다는 말은 하지 않았습니다.",
+        "침이 없는 토종 벌을 도입하겠다고 하지 않고, 온순한 유럽 꿀벌이라고 설명했습니다.",
+        "벌의 온순한 성향, 높은 비행 고도 및 제한된 옥상 출입을 들어 안전 문제를 완화하려 했습니다.",
+        "1층에 전담 구급 요원을 배치하겠다는 언급은 없습니다."
+       ],
+       "evidence": "The beekeeping cooperative we would partner with confirmed that European honeybees are very docile. They fly upward and outward at high altitudes rather than lingering around entrances. Besides, access to the roof is strictly restricted to maintenance staff."
+      },
+      {
+       "question": "What logistical obstacle regarding Tower B is raised by the facilities manager?",
+       "options": [
+        "The fire department prohibited storing any organic material on the roof",
+        "The service elevator is permanently reserved for clinic patients",
+        "Workers would need to carry heavy gear up fire stairs from the twelfth floor",
+        "The building's rooftop membrane has exceeded its warranty period"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "Marcus는 화물 엘리베이터가 12층까지만 운행되어 양봉업자들이 무거운 상자와 장비를 비상계단으로 두 층 운반해야 한다고 지적합니다(\"the service elevator only goes to the twelfth floor, meaning beekeepers would carry heavy supers and equipment up two flights of fire stairs\").",
+       "optionNotesKo": [
+        "소방서가 유기물 저장을 금지했다는 언급은 없습니다.",
+        "서비스 엘리베이터가 병원 환자 전용으로 예약되어 있다는 내용은 없습니다.",
+        "엘리베이터가 12층까지만 가기 때문에 계단으로 무거운 장비를 날라야 한다는 점이 문제로 지적되었습니다.",
+        "방수막은 3년 전에 교체되어 무게 지탱에는 문제가 없다고 했습니다."
+       ],
+       "evidence": "However, the service elevator only goes to the twelfth floor, meaning beekeepers would carry heavy supers and equipment up two flights of fire stairs."
+      },
+      {
+       "question": "Why does Marcus recommend Tower A instead of Tower B?",
+       "options": [
+        "The rent collected from its tenants is significantly higher",
+        "It is situated much farther from surrounding commercial traffic",
+        "Its roof was designed specifically to host an urban garden",
+        "It offers seamless freight elevator transport directly to the roof"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "Marcus는 Tower A에 펜트하우스 층으로 바로 연결되어 옥상 갑판까지 턱 없이 이동할 수 있는 전용 화물 엘리베이터가 있다고 설명합니다(\"It has a dedicated freight elevator that opens directly onto the mechanical penthouse level with level threshold access to the roof deck.\").",
+       "optionNotesKo": [
+        "임대료 차이에 대한 논의는 없습니다.",
+        "교통 소음이나 도로와의 거리에 대한 언급은 없습니다.",
+        "Tower A의 옥상이 원래 옥상 정원용으로 설계되었다는 언급은 없습니다.",
+        "옥상 데크까지 평평하게 바로 이어지는 전용 화물 엘리베이터가 있어 Tower A를 추천했습니다."
+       ],
+       "evidence": "It has a dedicated freight elevator that opens directly onto the mechanical penthouse level with level threshold access to the roof deck."
+      },
+      {
+       "question": "What concern does Liam have regarding Tower A?",
+       "options": [
+        "Mechanical ventilation systems could harm the bees and their honey",
+        "The roof has already been booked for an employee patio",
+        "The structure cannot handle the weight of wooden beehives",
+        "The rooftop parapet is too low to satisfy local safety codes"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "Liam은 Tower A에 연중 가동되는 HVAC 환기 장치들이 많아 배기가스와 진동이 벌들에게 스트레스를 주거나 꿀 품질을 떨어뜨릴 수 있다고 우려합니다(\"The constant exhaust fumes and ambient vibration might distress the bees or degrade honey quality.\").",
+       "optionNotesKo": [
+        "기계 환기 시설(HVAC)에서 나오는 배기가스와 진동이 벌과 꿀에 미칠 악영향을 우려했습니다.",
+        "옥상이 직원 휴게 공간으로 이미 예약되어 있다는 언급은 없습니다.",
+        "무게 문제는 Tower A에서도 제기되지 않았습니다.",
+        "난간 높이가 안전 규격에 못 미친다는 언급은 없습니다."
+       ],
+       "evidence": "The constant exhaust fumes and ambient vibration might distress the bees or degrade honey quality."
+      },
+      {
+       "question": "Where does Marcus propose positioning the hives on Tower A to avoid problems?",
+       "options": [
+        "Directly behind the heavy industrial chiller units",
+        "Alongside the eastern wall away from mechanical equipment",
+        "Inside an enclosed greenhouse on the mechanical penthouse",
+        "Near the central elevator shaft on the top floor"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "Marcus는 냉각 장치에서 멀리 떨어진 동쪽 난간 쪽에 벌통을 설치하면 바람을 피하고 아침 햇빛을 받을 수 있다고 제안합니다(\"We could install the hives along the eastern parapet, well away from the chiller units.\").",
+       "optionNotesKo": [
+        "냉각 장치 바로 뒤가 아니라 냉각 장치에서 멀리 떨어진 곳에 두자고 했습니다.",
+        "냉각 설비와 떨어져 있고 바람을 막아주며 햇빛이 드는 동쪽 난간을 제안했습니다.",
+        "밀폐된 온실 안에 설치하자는 언급은 없습니다.",
+        "엘리베이터 통로 근처가 아니라 동쪽 난간을 언급했습니다."
+       ],
+       "evidence": "We could install the hives along the eastern parapet, well away from the chiller units."
+      },
+      {
+       "question": "What will Liam do before holding a meeting for the tenants?",
+       "options": [
+        "Purchase new protective suits for the maintenance staff",
+        "Order two new hives to take advantage of seasonal discounts",
+        "Revise the project proposal to designate the alternative building",
+        "Sign a binding contract with the regional beekeeping cooperative"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "Liam은 Marcus가 지붕 보증 업체와 확인을 마치면 장소를 Tower A로 변경한 수정 제안서를 작성한 뒤 입주자 설명회를 열겠다고 말합니다(\"I'll draft an updated proposal shifting the location to Tower A and schedule an information session for its commercial tenants.\").",
+       "optionNotesKo": [
+        "유지보수 직원을 위한 방호복 구매는 언급되지 않았습니다.",
+        "할인을 받기 위해 벌통을 먼저 주문하겠다는 계획은 없습니다.",
+        "설명회 전에 위치를 Tower A로 바꾼 수정 제안서를 작성하겠다고 했습니다.",
+        "양봉 협동조합과 즉시 구속력 있는 계약을 체결한다는 언급은 없습니다."
+       ],
+       "evidence": "If Marcus can confirm clearance with the roof warranty provider, I'll draft an updated proposal shifting the location to Tower A and schedule an information session for its commercial tenants."
+      }
+     ],
+     "audio": "part5-1.mp3",
+     "times": [
+      [
+       0,
+       15.44
+      ],
+      [
+       16.1,
+       32.79
+      ],
+      [
+       33.35,
+       45.2
+      ],
+      [
+       46.06,
+       57.95
+      ],
+      [
+       58.47,
+       74.33
+      ],
+      [
+       75.26,
+       84.1
+      ],
+      [
+       84.85,
+       95.89
+      ],
+      [
+       96.28,
+       109.25
+      ],
+      [
+       109.98,
+       122.11
+      ],
+      [
+       122.85125,
+       134.58
+      ]
+     ]
+    }
+   ],
+   "glossary": {
+    "thanks": [
+     "감사"
+    ],
+    "for": [
+     "위해",
+     "동안"
+    ],
+    "meeting": [
+     "만남",
+     "회의"
+    ],
+    "up": [
+     "위로",
+     "완전히"
+    ],
+    "everyone": [
+     "여러분",
+     "모두"
+    ],
+    "we": [
+     "우리는",
+     "우리"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "to": [
+     "~하는",
+     "~에게"
+    ],
+    "decide": [
+     "결정하다"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "greenlight": [
+     "승인하다"
+    ],
+    "the": [
+     "그"
+    ],
+    "rooftop": [
+     "옥상의"
+    ],
+    "apiary": [
+     "양봉장"
+    ],
+    "project": [
+     "프로젝트"
+    ],
+    "tower": [
+     "타워",
+     "건물"
+    ],
+    "b": [
+     "B (비)"
+    ],
+    "sustainability": [
+     "지속 가능성"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "enthusiastic": [
+     "열성적인"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "bringing": [
+     "들여오기",
+     "가져오기"
+    ],
+    "in": [
+     "안에",
+     "~로"
+    ],
+    "two": [
+     "둘",
+     "2개의"
+    ],
+    "managed": [
+     "관리되는"
+    ],
+    "beehives": [
+     "벌통"
+    ],
+    "arguing": [
+     "주장하며"
+    ],
+    "it": [
+     "그것은"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "bolster": [
+     "강화하다"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "corporate": [
+     "기업의"
+    ],
+    "social": [
+     "사회적"
+    ],
+    "responsibility": [
+     "책임"
+    ],
+    "profile": [
+     "프로필",
+     "이미지"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "help": [
+     "돕다"
+    ],
+    "local": [
+     "지역의"
+    ],
+    "pollination": [
+     "수분",
+     "가루받이"
+    ],
+    "i": [
+     "나는"
+    ],
+    "see": [
+     "보다",
+     "알다"
+    ],
+    "ecological": [
+     "생태학적"
+    ],
+    "merit": [
+     "장점",
+     "가치"
+    ],
+    "liam": [
+     "사람 이름 (리암)"
+    ],
+    "but": [
+     "그러나"
+    ],
+    "my": [
+     "나의"
+    ],
+    "primary": [
+     "주요한"
+    ],
+    "concern": [
+     "우려",
+     "걱정"
+    ],
+    "tenant": [
+     "입주자",
+     "세입자"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "houses": [
+     "수용하다",
+     "집들"
+    ],
+    "medical": [
+     "의료의"
+    ],
+    "clinics": [
+     "클리닉",
+     "병원"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "daycare": [
+     "어린이집",
+     "탁아소"
+    ],
+    "on": [
+     "~에"
+    ],
+    "ground": [
+     "지면의",
+     "땅"
+    ],
+    "floor": [
+     "층",
+     "바닥"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "tenants": [
+     "입주자들"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "visitors": [
+     "방문객들"
+    ],
+    "get": [
+     "되다",
+     "얻다"
+    ],
+    "stung": [
+     "쏘인"
+    ],
+    "especially": [
+     "특히"
+    ],
+    "anyone": [
+     "누구든지"
+    ],
+    "with": [
+     "~를 가진",
+     "함께"
+    ],
+    "severe": [
+     "심각한",
+     "극심한"
+    ],
+    "allergies": [
+     "알레르기"
+    ],
+    "could": [
+     "~할 수 있다"
+    ],
+    "face": [
+     "직면하다"
+    ],
+    "significant": [
+     "상당한",
+     "중대한"
+    ],
+    "liability": [
+     "법적 책임"
+    ],
+    "claims": [
+     "청구",
+     "요구"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "do": [
+     "하다"
+    ],
+    "mitigate": [
+     "완화하다",
+     "줄이다"
+    ],
+    "that": [
+     "그",
+     "저것"
+    ],
+    "risk": [
+     "위험"
+    ],
+    "beekeeping": [
+     "양봉"
+    ],
+    "cooperative": [
+     "협동조합"
+    ],
+    "would": [
+     "~하곤 했다",
+     "~할 것이다"
+    ],
+    "partner": [
+     "협력하다",
+     "파트너"
+    ],
+    "confirmed": [
+     "확인했다"
+    ],
+    "european": [
+     "유럽의"
+    ],
+    "honeybees": [
+     "꿀벌"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "very": [
+     "매우"
+    ],
+    "docile": [
+     "온순한"
+    ],
+    "they": [
+     "그들은"
+    ],
+    "fly": [
+     "날다"
+    ],
+    "upward": [
+     "위쪽으로"
+    ],
+    "outward": [
+     "바깥쪽으로"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "high": [
+     "높은"
+    ],
+    "altitudes": [
+     "고도"
+    ],
+    "rather": [
+     "오히려"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "lingering": [
+     "머무는"
+    ],
+    "around": [
+     "주위에"
+    ],
+    "entrances": [
+     "출입구"
+    ],
+    "besides": [
+     "게다가",
+     "외에도"
+    ],
+    "access": [
+     "출입",
+     "접근"
+    ],
+    "roof": [
+     "지붕",
+     "옥상"
+    ],
+    "strictly": [
+     "엄격히"
+    ],
+    "restricted": [
+     "제한된"
+    ],
+    "maintenance": [
+     "유지보수",
+     "관리"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "even": [
+     "심지어"
+    ],
+    "bees": [
+     "벌들"
+    ],
+    "still": [
+     "여전히"
+    ],
+    "forage": [
+     "먹이를 찾다"
+    ],
+    "nearby": [
+     "근처의"
+    ],
+    "flowering": [
+     "꽃이 피는"
+    ],
+    "shrubs": [
+     "관목",
+     "덤불"
+    ],
+    "marcus": [
+     "사람 이름 (마커스)"
+    ],
+    "does": [
+     "하다"
+    ],
+    "facilities": [
+     "시설"
+    ],
+    "team": [
+     "팀"
+    ],
+    "view": [
+     "견해",
+     "바라보다"
+    ],
+    "physical": [
+     "물리적인",
+     "신체의"
+    ],
+    "setup": [
+     "설치",
+     "준비"
+    ],
+    "can": [
+     "~할 수 있다",
+     "통조림"
+    ],
+    "existing": [
+     "기존의",
+     "현존하는"
+    ],
+    "warranty": [
+     "보증서",
+     "품질 보증"
+    ],
+    "accommodate": [
+     "수용하다",
+     "담다"
+    ],
+    "hives": [
+     "벌집"
+    ],
+    "regular": [
+     "정기적인",
+     "규칙적인"
+    ],
+    "inspections": [
+     "점검",
+     "검사"
+    ],
+    "that's": [
+     "그것은 ~이다"
+    ],
+    "actually": [
+     "실제로",
+     "사실"
+    ],
+    "what": [
+     "~하는 것",
+     "무엇"
+    ],
+    "reviewed": [
+     "검토했다",
+     "재검토하다"
+    ],
+    "yesterday": [
+     "어제"
+    ],
+    "protective": [
+     "보호하는",
+     "보호용의"
+    ],
+    "membrane": [
+     "막",
+     "방수막"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "replaced": [
+     "교체되었다"
+    ],
+    "three": [
+     "셋",
+     "3"
+    ],
+    "years": [
+     "년",
+     "해"
+    ],
+    "ago": [
+     "~전에"
+    ],
+    "so": [
+     "그래서",
+     "매우"
+    ],
+    "structural": [
+     "구조적인"
+    ],
+    "weight": [
+     "무게",
+     "하중"
+    ],
+    "isn't": [
+     "~가 아니다"
+    ],
+    "problem": [
+     "문제"
+    ],
+    "however": [
+     "하지만",
+     "그러나"
+    ],
+    "service": [
+     "서비스",
+     "화물용의"
+    ],
+    "elevator": [
+     "엘리베이터"
+    ],
+    "only": [
+     "오직",
+     "단지"
+    ],
+    "goes": [
+     "간다",
+     "운행하다"
+    ],
+    "twelfth": [
+     "12번째의",
+     "12층의"
+    ],
+    "meaning": [
+     "~라는 의미인",
+     "의미"
+    ],
+    "beekeepers": [
+     "양봉가"
+    ],
+    "carry": [
+     "나르다",
+     "운반하다"
+    ],
+    "heavy": [
+     "무거운"
+    ],
+    "supers": [
+     "벌통 상단 상자"
+    ],
+    "equipment": [
+     "장비"
+    ],
+    "flights": [
+     "계단 구간",
+     "비행"
+    ],
+    "of": [
+     "~의"
+    ],
+    "fire": [
+     "화재",
+     "비상"
+    ],
+    "stairs": [
+     "계단"
+    ],
+    "carrying": [
+     "나르는",
+     "운반하는"
+    ],
+    "wooden": [
+     "나무로 된"
+    ],
+    "boxes": [
+     "상자"
+    ],
+    "sounds": [
+     "~처럼 들리다",
+     "소리"
+    ],
+    "like": [
+     "~처럼",
+     "좋아하다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "accident": [
+     "사고"
+    ],
+    "waiting": [
+     "기다리는"
+    ],
+    "happen": [
+     "일어나다",
+     "발생하다"
+    ],
+    "not": [
+     "~가 아닌"
+    ],
+    "mention": [
+     "말하다",
+     "언급하다"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "code": [
+     "법규",
+     "규정"
+    ],
+    "violation": [
+     "위반"
+    ],
+    "passages": [
+     "통로"
+    ],
+    "obstructed": [
+     "막힌",
+     "방해받은"
+    ],
+    "precisely": [
+     "정확히",
+     "바로 그렇다"
+    ],
+    "this": [
+     "이것"
+    ],
+    "make": [
+     "되다",
+     "만들다"
+    ],
+    "far": [
+     "훨씬"
+    ],
+    "more": [
+     "더"
+    ],
+    "sense": [
+     "이해가 되다",
+     "타당하다"
+    ],
+    "has": [
+     "가지고 있다"
+    ],
+    "dedicated": [
+     "전용의",
+     "헌신적인"
+    ],
+    "freight": [
+     "화물용의",
+     "화물"
+    ],
+    "opens": [
+     "열리다",
+     "통하다"
+    ],
+    "directly": [
+     "직접",
+     "바로"
+    ],
+    "onto": [
+     "~로",
+     "~위로"
+    ],
+    "mechanical": [
+     "기계실의",
+     "기계의"
+    ],
+    "penthouse": [
+     "펜트하우스",
+     "옥상층"
+    ],
+    "level": [
+     "층",
+     "수평의"
+    ],
+    "threshold": [
+     "문턱",
+     "출입구 턱"
+    ],
+    "deck": [
+     "데크",
+     "옥상 공간"
+    ],
+    "have": [
+     "가지다",
+     "보유하다"
+    ],
+    "superior": [
+     "더 우수한",
+     "나은"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "extensive": [
+     "광범위한",
+     "대규모의"
+    ],
+    "hvac": [
+     "냉난방 공조 설비"
+    ],
+    "units": [
+     "장치",
+     "유닛"
+    ],
+    "running": [
+     "가동되는",
+     "작동하는"
+    ],
+    "clock": [
+     "시계",
+     "시간"
+    ],
+    "constant": [
+     "끊임없는",
+     "상기된"
+    ],
+    "exhaust": [
+     "배기",
+     "배기가스"
+    ],
+    "fumes": [
+     "연기",
+     "가스"
+    ],
+    "ambient": [
+     "주위의",
+     "주변의"
+    ],
+    "vibration": [
+     "진동"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "distress": [
+     "스트레스를 주다",
+     "괴롭히다"
+    ],
+    "degrade": [
+     "떨어뜨리다",
+     "저하시키다"
+    ],
+    "honey": [
+     "꿀"
+    ],
+    "quality": [
+     "품질"
+    ],
+    "install": [
+     "설치하다"
+    ],
+    "along": [
+     "~를 따라"
+    ],
+    "eastern": [
+     "동쪽의"
+    ],
+    "parapet": [
+     "난간"
+    ],
+    "well": [
+     "충분히",
+     "잘"
+    ],
+    "away": [
+     "떨어져서"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "chiller": [
+     "냉동기",
+     "냉각기"
+    ],
+    "section": [
+     "구역",
+     "부분"
+    ],
+    "shielded": [
+     "가려진",
+     "보호된"
+    ],
+    "wind": [
+     "바람"
+    ],
+    "gets": [
+     "받다",
+     "얻다"
+    ],
+    "early": [
+     "이른"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "sun": [
+     "햇빛",
+     "태양"
+    ],
+    "which": [
+     "~한 것",
+     "어떤"
+    ],
+    "recommend": [
+     "추천하다"
+    ],
+    "plus": [
+     "게다가",
+     "더하여"
+    ],
+    "there": [
+     "~가 있다"
+    ],
+    "no": [
+     "없는"
+    ],
+    "daycares": [
+     "어린이집"
+    ],
+    "seems": [
+     "~처럼 보이다"
+    ],
+    "sensible": [
+     "합리적인",
+     "분별 있는"
+    ],
+    "compromise": [
+     "타협안",
+     "타협하다"
+    ],
+    "confirm": [
+     "확인하다"
+    ],
+    "clearance": [
+     "승인",
+     "허가",
+     "정리"
+    ],
+    "provider": [
+     "제공자",
+     "공급자"
+    ],
+    "i'll": [
+     "나는 ~할 것이다"
+    ],
+    "draft": [
+     "초안을 작성하다",
+     "초안"
+    ],
+    "updated": [
+     "업데이트된",
+     "최신의"
+    ],
+    "proposal": [
+     "제안서",
+     "제안"
+    ],
+    "shifting": [
+     "이동하는",
+     "바꾸는"
+    ],
+    "location": [
+     "위치",
+     "장소"
+    ],
+    "schedule": [
+     "일정을 잡다",
+     "일정"
+    ],
+    "information": [
+     "정보"
+    ],
+    "session": [
+     "시간",
+     "모임",
+     "세션"
+    ],
+    "commercial": [
+     "상업의",
+     "상업적인"
+    ],
+    "motivation": [
+     "동기부여",
+     "이유"
+    ],
+    "introducing": [
+     "소개하는",
+     " 도입하는"
+    ],
+    "complex": [
+     "복잡한",
+     "복합 단지"
+    ],
+    "why": [
+     "왜",
+     "이유"
+    ],
+    "woman": [
+     "여성"
+    ],
+    "particularly": [
+     "특히"
+    ],
+    "worried": [
+     "걱정하는",
+     "염려하는"
+    ],
+    "attempt": [
+     "시도",
+     "시도하다"
+    ],
+    "address": [
+     "다루다",
+     "주소"
+    ],
+    "woman's": [
+     "여성의"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "logistical": [
+     "물류의",
+     "실행상의"
+    ],
+    "obstacle": [
+     "장애물",
+     "방해물"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "raised": [
+     "제기된",
+     "올린"
+    ],
+    "by": [
+     "~에 의해",
+     "~옆에"
+    ],
+    "manager": [
+     "관리자",
+     "매니저"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "where": [
+     "어디에",
+     "~하는 곳"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "positioning": [
+     "위치 선정",
+     "자리 잡기"
+    ],
+    "avoid": [
+     "피하다"
+    ],
+    "problems": [
+     "문제점들"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "holding": [
+     "개최하는",
+     "열고 있는"
+    ]
+   }
+  },
+  {
+   "part": 6,
+   "name": "Listening for Viewpoints",
+   "title": "Debate Over Mandatory Organic Waste Separation in Riverbend",
+   "instructions": "You will hear a report by a municipal policy analyst discussing the public debate surrounding mandatory organic waste separation in Riverbend. Listen to the report to answer the questions.",
+   "topic": "Community",
+   "speakers": [
+    {
+     "name": "Arthur",
+     "gender": "male",
+     "voice": "Puck"
+    }
+   ],
+   "sections": [
+    {
+     "turns": [
+      {
+       "speaker": "Arthur",
+       "text": "Good evening, everyone. Tonight, we are examining the ongoing public debate surrounding the municipal council proposal to mandate organic waste separation for all residential properties in Riverbend, effective this coming autumn. As you know, the city currently relies on a voluntary green bin program, which has achieved a modest thirty-five percent participation rate over the past three years. Proponents of the new mandate argue that making food scrap diversion compulsory is an urgent and necessary step to extend the lifespan of our regional landfill, which is projected to reach maximum capacity within seven years. Supporters, including the Riverbend Environmental Coalition, emphasize that diverting organic matter significantly reduces methane emissions, a potent greenhouse gas generated when food robs in anaerobic landfill conditions. Furthermore, advocates point out that neighboring municipalities like Oakville successfully implemented mandatory programs years ago, achieving diversion rates exceeding seventy percent without incurring prohibitive municipal costs. They contend that clear enforcement, backed by nominal fines for non-compliance, is the only reliable way to shift deeply ingrained household habits."
+      },
+      {
+       "speaker": "Arthur",
+       "text": "On the other hand, a vocal group of residents and property owners strongly opposes the measure, raising several practical and financial concerns. Critics argue that mandatory separation imposes an unfair burden on fixed-income seniors and residents living in multi-family complexes where kitchen space for multiple sorting bins is severely limited. Another prominent argument against the policy focuses on hygiene and pest control. Opponents contend that mandatory green bins will inevitably attract rodents and raccoons, particularly during the humid summer months, creating health hazards and unpleasant odors right outside residential doorways. Moreover, some small landlords express frustration over potential disputes regarding who is responsible for bin maintenance and compliance penalties in rental properties. Rather than imposing punitive mandates, critics suggest that the city should invest more heavily in public education campaigns and financial incentives, such as property tax credits for households that voluntarily adopt composting practices. As the council prepares for the final vote next month, weighing these compelling arguments will undoubtedly test our community's commitment to sustainability against practical everyday realities."
+      }
+     ],
+     "questions": [
+      {
+       "question": "What is the current participation rate for Riverbend's green bin program?",
+       "options": [
+        "Eighty-five percent",
+        "Thirty-five percent",
+        "Fifty percent",
+        "Seventy percent"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "자발적 그린 빈 프로그램이 지난 3년간 35퍼센트의 참여율을 기록했다고 언급했습니다 (\"achieved a modest thirty-five percent participation rate\").",
+       "optionNotesKo": [
+        "본문에 전혀 언급되지 않은 임의의 수치입니다.",
+        "지난 3년 동안 프로그램 참여율이 35퍼센트였다고 정확히 언급되었습니다.",
+        "본문에 전혀 언급되지 않은 임의의 수치입니다.",
+        "오크빌 같은 인근 지자체의 전환율이 70퍼센트를 넘는다고 언급된 수치이며, 리버벤드의 참여율은 아닙니다."
+       ],
+       "evidence": "which has achieved a modest thirty-five percent participation rate over the past three years."
+      },
+      {
+       "question": "What primary reason do supporters give for implementing the mandatory organic waste policy?",
+       "options": [
+        "To extend the lifespan of the regional landfill",
+        "To create local jobs in composting facilities",
+        "To lower municipal water consumption",
+        "To reduce the cost of municipal road repairs"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "옹호론자들은 강제 분리가 지역 매립지의 수명을 연장하기 위한 시급한 조치라고 주장합니다 (\"extend the lifespan of our regional landfill\").",
+       "optionNotesKo": [
+        "지역 매립지가 향후 7년 내에 포화될 것이므로 매립지 수명을 연장하는 것이 주된 이유라고 명시되어 있습니다.",
+        "퇴비화 시설 일자리 창출에 대해서는 언급된 바가 없습니다.",
+        "수돗물 소비 절감은 본문에 언급된 정책의 목적이 아닙니다.",
+        "도로 보수 비용 절감은 본문과 무관합니다."
+       ],
+       "evidence": "Proponents of the new mandate argue that making food scrap diversion compulsory is an urgent and necessary step to extend the lifespan of our regional landfill"
+      },
+      {
+       "question": "Which gas do proponents state is significantly reduced by diverting organic matter?",
+       "options": [
+        "Carbon monoxide",
+        "Ozone",
+        "Methane",
+        "Nitrous oxide"
+       ],
+       "answerIndex": 2,
+       "explanationKo": "유기물을 분리 배출하면 혐기성 매립 환경에서 생성되는 강력한 온실가스인 메탄 배출이 크게 줄어든다고 설명합니다 (\"reduces methane emissions, a potent greenhouse gas\").",
+       "optionNotesKo": [
+        "일산화탄소는 본문에서 언급되지 않았습니다.",
+        "오존은 유기물 분리와 직접적인 관련이 있는 가스로 언급되지 않았습니다.",
+        "음식물이 썩을 때 발생하는 메탄가스 배출을 줄인다고 명시되어 있습니다.",
+        "아산화질소는 본문에서 다루지 않았습니다."
+       ],
+       "evidence": "significantly reduces methane emissions, a potent greenhouse gas generated when food robs in anaerobic landfill conditions."
+      },
+      {
+       "question": "What practical concern do critics raise regarding multi-family complexes?",
+       "options": [
+        "High utility bills for common areas",
+        "Frequent elevator breakdowns due to heavy bins",
+        "Lack of parking spaces for collection trucks",
+        "Limited kitchen space for multiple sorting bins"
+       ],
+       "answerIndex": 3,
+       "explanationKo": "비판론자들은 여러 분류용 통을 둘 주방 공간이 턱없이 부족하다고 지적합니다 (\"kitchen space for multiple sorting bins is severely limited\").",
+       "optionNotesKo": [
+        "공용 구역 공공요금 인상에 대한 내용은 언급되지 않았습니다.",
+        "엘리베이터 고장은 언급된 적이 없습니다.",
+        "수거 트럭 주차 공간 부족 역시 언급되지 않았습니다.",
+        "다세대 주택 거주자들에게 여러 개의 통을 둘 주방 공간이 부족하다고 비판론자들이 지적했습니다."
+       ],
+       "evidence": "residents living in multi-family complexes where kitchen space for multiple sorting bins is severely limited."
+      },
+      {
+       "question": "What alternative solution do critics suggest instead of punitive mandates?",
+       "options": [
+        "Banning all packaging materials in grocery stores",
+        "Investing in public education and financial incentives",
+        "Closing the landfill immediately",
+        "Outsourcing waste collection to private international firms"
+       ],
+       "answerIndex": 1,
+       "explanationKo": "처벌적 명령 대신 대중 교육과 재정적 인센티브에 투자해야 한다고 제안합니다 (\"invest more heavily in public education campaigns and financial incentives\").",
+       "optionNotesKo": [
+        "식료품점 포장재 금지는 제안되지 않았습니다.",
+        "벌을 부과하는 대신 공공 교육과 재정적 인센티브에 투자할 것을 제안한다고 명시되어 있습니다.",
+        "매립지 즉시 폐쇄는 현실성 없는 주장입니다.",
+        "폐기물 수거 민영화는 언급되지 않았습니다."
+       ],
+       "evidence": "critics suggest that the city should invest more heavily in public education campaigns and financial incentives"
+      },
+      {
+       "question": "What is the speaker's overall attitude toward the proposed policy debate?",
+       "options": [
+        "Impartial and balanced, highlighting both sides of the issue",
+        "Enthusiastically in favor of immediate mandatory enforcement",
+        "Dismissive and overly critical of the city council",
+        "Pessimistic about the future of recycling in Canada"
+       ],
+       "answerIndex": 0,
+       "explanationKo": "화자는 양측의 타당한 논거를 균형 있게 전달하면서 중립적인 태도를 유지하고 있습니다 (\"weighing these compelling arguments will undoubtedly test our community's commitment\").",
+       "optionNotesKo": [
+        "찬반 양측의 의견과 우려를 공정하고 균형 있게 소개하고 있습니다.",
+        "즉각적인 강제 시행을 열렬히 지지하는 입장이 아니라 중립적인 분석가 역할을 하고 있습니다.",
+        "시의회에 대해 일방적으로 비판하거나 무시하는 태도를 취하지 않고 객관적으로 보도하고 있습니다.",
+        "캐나다 재활용의 미래 전반에 대해 비관하고 있지 않습니다."
+       ],
+       "evidence": "As the council prepares for the final vote next month, weighing these compelling arguments will undoubtedly test our community's commitment to sustainability against practical everyday realities."
+      }
+     ],
+     "audio": "part6-1.mp3",
+     "times": [
+      [
+       0,
+       64.45
+      ],
+      [
+       64.960917,
+       132.8
+      ]
+     ]
+    }
+   ],
+   "glossary": {
+    "good": [
+     "좋은",
+     "기분 좋은"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "everyone": [
+     "모든 사람",
+     "여러분"
+    ],
+    "tonight": [
+     "오늘 밤"
+    ],
+    "we": [
+     "우리"
+    ],
+    "are": [
+     "이다",
+     "있다"
+    ],
+    "examining": [
+     "조사하는",
+     "검토하는"
+    ],
+    "the": [
+     "그"
+    ],
+    "ongoing": [
+     "계속 진행 중인"
+    ],
+    "public": [
+     "공공의",
+     "대중의"
+    ],
+    "debate": [
+     "토론",
+     "논쟁"
+    ],
+    "surrounding": [
+     "둘러싼",
+     "관련된"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치제의"
+    ],
+    "council": [
+     "의회",
+     "평의회"
+    ],
+    "proposal": [
+     "제안"
+    ],
+    "to": [
+     "~하기 위해",
+     "~하는"
+    ],
+    "mandate": [
+     "의무화하다",
+     "지시하다"
+    ],
+    "organic": [
+     "유기농의",
+     "유기물의"
+    ],
+    "waste": [
+     "폐기물",
+     "쓰레기"
+    ],
+    "separation": [
+     "분리",
+     "분할"
+    ],
+    "for": [
+     "~를 위한",
+     "~에 대해"
+    ],
+    "all": [
+     "모든"
+    ],
+    "residential": [
+     "주거의"
+    ],
+    "properties": [
+     "부동산",
+     "건물"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "riverbend": [
+     "강변 (지명)",
+     "리버벤드 (고유명사)"
+    ],
+    "effective": [
+     "효과적인",
+     "시행되는"
+    ],
+    "this": [
+     "이",
+     "이번"
+    ],
+    "coming": [
+     "다가오는"
+    ],
+    "autumn": [
+     "가을"
+    ],
+    "as": [
+     "~처럼",
+     "~할 때"
+    ],
+    "you": [
+     "당신",
+     "여러분"
+    ],
+    "know": [
+     "알다"
+    ],
+    "city": [
+     "도시"
+    ],
+    "currently": [
+     "현재"
+    ],
+    "relies": [
+     "의존하다",
+     "기대다"
+    ],
+    "on": [
+     "~에 의존하여",
+     "~위에"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "voluntary": [
+     "자발적인"
+    ],
+    "green": [
+     "초록색의",
+     "친환경적인"
+    ],
+    "bin": [
+     "통",
+     "쓰레기통"
+    ],
+    "program": [
+     "프로그램",
+     "제도"
+    ],
+    "which": [
+     "어떤",
+     "~한 것"
+    ],
+    "has": [
+     "가지다",
+     "~해 왔다"
+    ],
+    "achieved": [
+     "달성한",
+     "이룬"
+    ],
+    "modest": [
+     "수수한",
+     "보통의"
+    ],
+    "thirty-five": [
+     "35의"
+    ],
+    "percent": [
+     "퍼센트",
+     "%"
+    ],
+    "participation": [
+     "참여"
+    ],
+    "rate": [
+     "비율",
+     "속도"
+    ],
+    "over": [
+     "~동안",
+     "~를 넘어"
+    ],
+    "past": [
+     "지나간",
+     "과거의"
+    ],
+    "three": [
+     "셋",
+     "3"
+    ],
+    "years": [
+     "년",
+     "해"
+    ],
+    "proponents": [
+     "지지자",
+     "옹호자"
+    ],
+    "of": [
+     "~의"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "argue": [
+     "주장하다",
+     "논쟁하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "making": [
+     "만드는 것"
+    ],
+    "food": [
+     "음식"
+    ],
+    "scrap": [
+     "찌꺼기",
+     "조각"
+    ],
+    "diversion": [
+     "방향 전환",
+     "우회"
+    ],
+    "compulsory": [
+     "필수의",
+     "의무적인"
+    ],
+    "is": [
+     "이다",
+     "있다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "urgent": [
+     "긴급한",
+     "시급한"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "necessary": [
+     "필요한"
+    ],
+    "step": [
+     "단계",
+     "조치"
+    ],
+    "extend": [
+     "연장하다",
+     "늘리다"
+    ],
+    "lifespan": [
+     "수명"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "regional": [
+     "지역의"
+    ],
+    "landfill": [
+     "쓰레기 매립지"
+    ],
+    "projected": [
+     "예상되는",
+     "기획된"
+    ],
+    "reach": [
+     "도달하다",
+     "이르다"
+    ],
+    "maximum": [
+     "최대의"
+    ],
+    "capacity": [
+     "용량",
+     "수용력"
+    ],
+    "within": [
+     "~이내에"
+    ],
+    "seven": [
+     "일곱",
+     "7"
+    ],
+    "supporters": [
+     "지지자들"
+    ],
+    "including": [
+     "~을 포함하여"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "coalition": [
+     "연합",
+     "연대"
+    ],
+    "emphasize": [
+     "강조하다"
+    ],
+    "diverting": [
+     "우회시키는",
+     "다른 곳으로 돌리는"
+    ],
+    "matter": [
+     "물질",
+     "문제"
+    ],
+    "significantly": [
+     "상당히",
+     "크게"
+    ],
+    "reduces": [
+     "줄인다",
+     "감소시킨다"
+    ],
+    "methane": [
+     "메탄"
+    ],
+    "emissions": [
+     "배출",
+     "배출가스"
+    ],
+    "potent": [
+     "강력한"
+    ],
+    "greenhouse": [
+     "온실"
+    ],
+    "gas": [
+     "가스",
+     "기체"
+    ],
+    "generated": [
+     "생성된",
+     "발생된"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "robs": [
+     "빼앗다",
+     "도둑질하다"
+    ],
+    "anaerobic": [
+     "무산소의",
+     "혐기성의"
+    ],
+    "conditions": [
+     "조건",
+     "환경"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "advocates": [
+     "옹호자",
+     "지지자"
+    ],
+    "point": [
+     "지적하다",
+     "가리키다"
+    ],
+    "out": [
+     "밖으로",
+     "드러내어"
+    ],
+    "neighboring": [
+     "인접한",
+     "이웃의"
+    ],
+    "municipalities": [
+     "지방 자치 단체들"
+    ],
+    "like": [
+     "~처럼",
+     "좋아하다"
+    ],
+    "oakville": [
+     "오크빌 (지명)",
+     "오크빌 (고유명사)"
+    ],
+    "successfully": [
+     "성공적으로"
+    ],
+    "implemented": [
+     "시행한",
+     "적용한"
+    ],
+    "mandatory": [
+     "의무적인"
+    ],
+    "programs": [
+     "프로그램",
+     "제도들"
+    ],
+    "ago": [
+     "~전에"
+    ],
+    "achieving": [
+     "달성하는",
+     "이루는"
+    ],
+    "rates": [
+     "비율들"
+    ],
+    "exceeding": [
+     "초과하는"
+    ],
+    "seventy": [
+     "칠십",
+     "70"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "incurring": [
+     "초래하는",
+     "발생시키는"
+    ],
+    "prohibitive": [
+     "엄청난",
+     "금지하는"
+    ],
+    "costs": [
+     "비용",
+     "대가"
+    ],
+    "they": [
+     "그들",
+     "그것들"
+    ],
+    "contend": [
+     "주장하다",
+     "다투다"
+    ],
+    "clear": [
+     "명확한",
+     "확실한"
+    ],
+    "enforcement": [
+     "집행",
+     "시행"
+    ],
+    "backed": [
+     "지원받는",
+     "후원받는"
+    ],
+    "by": [
+     "~에 의해",
+     "~옆에"
+    ],
+    "nominal": [
+     "명목상의",
+     "아주 적은"
+    ],
+    "fines": [
+     "벌금"
+    ],
+    "non-compliance": [
+     "불이행",
+     "위반"
+    ],
+    "only": [
+     "유일한",
+     "오직"
+    ],
+    "reliable": [
+     "믿을 만한",
+     "신뢰할 수 있는"
+    ],
+    "way": [
+     "방법",
+     "길"
+    ],
+    "shift": [
+     "변화시키다",
+     "바꾸다"
+    ],
+    "deeply": [
+     "깊이",
+     "깊게"
+    ],
+    "ingrained": [
+     "배인",
+     "뿌리 깊은"
+    ],
+    "household": [
+     "가정의",
+     "가구"
+    ],
+    "habits": [
+     "습관"
+    ],
+    "other": [
+     "다른"
+    ],
+    "hand": [
+     "손",
+     "측"
+    ],
+    "vocal": [
+     "목소리를 높이는",
+     "목소리의"
+    ],
+    "group": [
+     "집단",
+     "단체"
+    ],
+    "residents": [
+     "주민"
+    ],
+    "property": [
+     "재산",
+     "부동산"
+    ],
+    "owners": [
+     "소유자"
+    ],
+    "strongly": [
+     "강하게",
+     "극렬히"
+    ],
+    "opposes": [
+     "반대하다"
+    ],
+    "measure": [
+     "조치",
+     "대책"
+    ],
+    "raising": [
+     "제기하는",
+     "올리는"
+    ],
+    "several": [
+     "여러",
+     "몇몇의"
+    ],
+    "practical": [
+     "실용적인",
+     "현실적인"
+    ],
+    "financial": [
+     "재정적의",
+     "재무의"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "critics": [
+     "비평가",
+     "반대자"
+    ],
+    "imposes": [
+     "부과하다",
+     "지우다"
+    ],
+    "unfair": [
+     "불공평한",
+     "부당한"
+    ],
+    "burden": [
+     "부담"
+    ],
+    "fixed-income": [
+     "고정 소득의"
+    ],
+    "seniors": [
+     "고령자",
+     "노인"
+    ],
+    "living": [
+     "사는",
+     "거주하는"
+    ],
+    "multi-family": [
+     "다세대의",
+     "공동 주택의"
+    ],
+    "complexes": [
+     "단지",
+     "복합 건물"
+    ],
+    "where": [
+     "~곳",
+     "어디에"
+    ],
+    "kitchen": [
+     "부엌",
+     "주방"
+    ],
+    "space": [
+     "공간"
+    ],
+    "multiple": [
+     "여러 개의",
+     "다수의"
+    ],
+    "sorting": [
+     "분리",
+     "분류"
+    ],
+    "bins": [
+     "통",
+     "함"
+    ],
+    "severely": [
+     "심하게",
+     "매우"
+    ],
+    "limited": [
+     "제한된"
+    ],
+    "another": [
+     "또 다른"
+    ],
+    "prominent": [
+     "두드러진",
+     "주요한"
+    ],
+    "argument": [
+     "주장",
+     "논쟁"
+    ],
+    "against": [
+     "~에 반대하여",
+     "~에 대항하여"
+    ],
+    "policy": [
+     "정책"
+    ],
+    "focuses": [
+     "초점을 맞추다",
+     "집중하다"
+    ],
+    "hygiene": [
+     "위생"
+    ],
+    "pest": [
+     "해충"
+    ],
+    "control": [
+     "제어",
+     "관리"
+    ],
+    "opponents": [
+     "반대자"
+    ],
+    "will": [
+     "~할 것이다",
+     "의지"
+    ],
+    "inevitably": [
+     "필연적으로",
+     "반드시"
+    ],
+    "attract": [
+     "끌어들이다",
+     "유인하다"
+    ],
+    "rodents": [
+     "설치류"
+    ],
+    "raccoons": [
+     "너구리"
+    ],
+    "particularly": [
+     "특히"
+    ],
+    "during": [
+     "~ 동안"
+    ],
+    "humid": [
+     "습한"
+    ],
+    "summer": [
+     "여름"
+    ],
+    "months": [
+     "달",
+     "개월"
+    ],
+    "creating": [
+     "만들어내는",
+     "유발하는"
+    ],
+    "health": [
+     "건강"
+    ],
+    "hazards": [
+     "위해 요소",
+     "위험"
+    ],
+    "unpleasant": [
+     "불쾌한"
+    ],
+    "odors": [
+     "냄새",
+     "악취"
+    ],
+    "right": [
+     "바로",
+     "권리"
+    ],
+    "outside": [
+     "바깥에",
+     "밖에서"
+    ],
+    "doorways": [
+     "출입구"
+    ],
+    "moreover": [
+     "게다가",
+     "더욱이"
+    ],
+    "some": [
+     "일부의",
+     "조금의"
+    ],
+    "small": [
+     "소규모의",
+     "작은"
+    ],
+    "landlords": [
+     "집주인",
+     "임대인"
+    ],
+    "express": [
+     "표명하다",
+     "나타내다"
+    ],
+    "frustration": [
+     "불만",
+     "좌절감"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "disputes": [
+     "분쟁",
+     "다툼"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "who": [
+     "누가",
+     "~하는 사람"
+    ],
+    "responsible": [
+     "책임이 있는"
+    ],
+    "maintenance": [
+     "관리",
+     "유지보수"
+    ],
+    "compliance": [
+     "준수"
+    ],
+    "penalties": [
+     "벌칙",
+     "처벌"
+    ],
+    "rental": [
+     "임대의",
+     "대여의"
+    ],
+    "rather": [
+     "오히려"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "imposing": [
+     "부과하는"
+    ],
+    "punitive": [
+     "징벌적인"
+    ],
+    "mandates": [
+     "명령",
+     "지시"
+    ],
+    "suggest": [
+     "제안하다"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "invest": [
+     "투자하다"
+    ],
+    "more": [
+     "더"
+    ],
+    "heavily": [
+     "크게",
+     "많이"
+    ],
+    "education": [
+     "교육"
+    ],
+    "campaigns": [
+     "캠페인",
+     "운동"
+    ],
+    "incentives": [
+     "인센티브",
+     "장려책"
+    ],
+    "such": [
+     "~와 같은"
+    ],
+    "tax": [
+     "세금"
+    ],
+    "credits": [
+     "세액 공제",
+     "크레딧"
+    ],
+    "households": [
+     "가구"
+    ],
+    "voluntarily": [
+     "자발적으로"
+    ],
+    "adopt": [
+     "채택하다",
+     "들여오다"
+    ],
+    "composting": [
+     "퇴비화"
+    ],
+    "practices": [
+     "관행",
+     "실천"
+    ],
+    "prepares": [
+     "준비하다"
+    ],
+    "final": [
+     "최종의"
+    ],
+    "vote": [
+     "투표"
+    ],
+    "next": [
+     "다음의"
+    ],
+    "month": [
+     "달",
+     "이번 달"
+    ],
+    "weighing": [
+     "고려하는",
+     "따져보는"
+    ],
+    "these": [
+     "이러한",
+     "이"
+    ],
+    "compelling": [
+     "설득력 있는",
+     "강력한"
+    ],
+    "arguments": [
+     "주장",
+     "논거"
+    ],
+    "undoubtedly": [
+     "틀림없이",
+     "의심할 여지 없이"
+    ],
+    "test": [
+     "시험하다",
+     "테스트하다"
+    ],
+    "community's": [
+     "지역사회의",
+     "공동체의"
+    ],
+    "commitment": [
+     "헌신",
+     "약속"
+    ],
+    "sustainability": [
+     "지속 가능성"
+    ],
+    "everyday": [
+     "매일의",
+     "일상적인"
+    ],
+    "realities": [
+     "현실"
+    ],
+    "what": [
+     "무엇",
+     "～하는 것"
+    ],
+    "current": [
+     "현재의",
+     "지금의"
+    ],
+    "riverbend's": [
+     "리버벤드의 (지명)"
+    ],
+    "primary": [
+     "주요한",
+     "우선적인"
+    ],
+    "reason": [
+     "이유",
+     "근거"
+    ],
+    "do": [
+     "하다",
+     "행하다"
+    ],
+    "give": [
+     "주다",
+     "제공하다"
+    ],
+    "implementing": [
+     "시행하는",
+     "구현하는"
+    ],
+    "state": [
+     "상태",
+     "말하다"
+    ],
+    "reduced": [
+     "줄어든",
+     "감소된"
+    ],
+    "concern": [
+     "걱정",
+     "우려"
+    ],
+    "raise": [
+     "제기하다",
+     "올리다"
+    ],
+    "alternative": [
+     "대안의",
+     "대체 가능한"
+    ],
+    "solution": [
+     "해결책",
+     "해법"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "speaker's": [
+     "화자의",
+     "연설자의"
+    ],
+    "overall": [
+     "전반적인",
+     "종합적인"
+    ],
+    "attitude": [
+     "태도",
+     "자세"
+    ],
+    "toward": [
+     "～을 향해",
+     "～에 대한"
+    ],
+    "proposed": [
+     "제안된"
+    ]
+   }
+  }
+ ]
+}

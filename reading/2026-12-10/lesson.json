@@ -1,0 +1,6701 @@
+{
+ "date": "2026-12-10",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Reading Correspondence",
+   "title": "Inquiry Regarding Sunset Ridge Community Garden Expansion",
+   "topic": "Community",
+   "minutes": 11,
+   "layout": "correspondence",
+   "passage": {
+    "heading": "message.",
+    "paragraphs": [
+     "Dear Ms. Kensington, I hope this correspondence finds you well. I am writing to you on behalf of the Sunset Ridge Residents' Association regarding the proposed expansion of the municipal garden plots located adjacent to our subdivision. As you may recall from our brief introduction at the municipal town hall last month, our community has experienced an unprecedented surge in resident participation, leaving our current allotment completely exhausted with a substantial waiting list.",
+     "While we are immensely grateful for the city's initial endorsement of the expansion project, recent communications from the public works department have raised several operational concerns among our executive committee. Specifically, the revised blueprint indicates a relocation of the proposed tool shed to the eastern perimeter, which would unfortunately impede natural drainage patterns during heavy seasonal precipitation and place the structure dangerously close to the heritage oak trees protected by municipal bylaws.",
+     "Furthermore, the proposed timeline stipulates that construction must commence by the middle of next month, failing which the allocated provincial grant funding could be rescinded. Given that our landscaping subcommittee is currently operating at reduced capacity due to seasonal illnesses and scheduling conflicts, meeting this aggressive deadline without compromising the quality of the installation seems increasingly improbable.",
+     "We would deeply appreciate your intervention in clarifying whether a modest extension of the commencement deadline might be negotiated with the provincial granting agency. Additionally, we would welcome the opportunity to review alternative positioning for the storage shed with a senior municipal engineer to ensure both environmental compliance and operational convenience for our members.",
+     "Thank you for your continued dedication to enhancing our neighbourhood's green spaces. I look forward to hearing your insights on how we might best navigate these procedural hurdles while keeping our community garden initiative moving steadily forward."
+    ],
+    "segments": [
+     {
+      "text": "Dear Arthur, Thank you for reaching out to the Sunset Ridge Residents' Association regarding the garden expansion project. I completely understand your concerns ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": " given the recent adjustments to the layout. Regarding your request for ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": ", I have already initiated a preliminary dialogue with our provincial liaisons to explore potential flexibility. Furthermore, I agree that consulting with a senior engineer ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": " is a prudent step to ensure environmental compliance and protect the heritage trees. While our timeline remains tight, we might be able to accommodate ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": " if your subcommittee can submit a revised progress estimate by Friday. Please let me know when you would be ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 11
+     },
+     {
+      "text": " to conduct a joint site inspection next week. Best regards, Margaret Kensington",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "Arthur is writing primarily to",
+     "options": [
+      "demand additional provincial funding for the residents' association",
+      "complain about the poor maintenance of the current garden plots",
+      "request an adjustment to a project deadline and propose a site meeting",
+      "cancel the community garden expansion due to severe weather risks"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "저자는 보조금 집행 시한 연장과 창고 위치 재검토를 요청하고 있습니다. 본문에서 이러한 수정 사항에 대한 중재를 부탁한다고 언급합니다.",
+     "optionNotesKo": [
+      "추가 자금을 요구하는 것이 아니라 기존 보조금의 시한 연장을 논의하는 것입니다.",
+      "현재 정원의 유지보수 불량에 대한 불만이 아니라 확장 프로젝트의 운영 우려를 다루고 있습니다.",
+      "시한 연장과 현장 미팅을 요청하는 내용이 본문과 정확히 일치합니다.",
+      "프로젝트를 취소하려는 것이 아니라 절차적 난관을 극복하고자 합니다."
+     ],
+     "evidence": "clarifying whether a modest extension of the commencement deadline might be negotiated"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "The primary cause of the current waiting list is",
+     "options": [
+      "an unexpected and sharp rise in neighborhood participation",
+      "delays caused by the public works department's revised blueprints",
+      "strict municipal bylaws protecting heritage oak trees on site",
+      "the sudden reduction of active landscaping subcommittee members"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "주민 참여가 급증하여 기존 할당량이 소진되었다고 언급되어 있습니다. 이는 대기자 명단 발생의 원인입니다.",
+     "optionNotesKo": [
+      "주민 참여의 급격한 증가로 인해 대기자가 발생했다고 설명합니다.",
+      "공공부서의 도면 수정은 최근에 발생한 우려 사항입니다.",
+      "고목 보호 법규는 창고 위치 문제와 관련이 있습니다.",
+      "위원회의 인력 부족은 공사 일정 문제와 관련이 있으며 대기자 명단의 원인은 아닙니다."
+     ],
+     "evidence": "an unprecedented surge in resident participation"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "The association's executive committee feels about the public works department's revised blueprint",
+     "options": [
+      "indifferent as long as the construction begins by next month",
+      "apprehensive due to potential drainage and environmental compliance issues",
+      "completely satisfied with the relocation of the utility structure",
+      "confused by the complex terminology used in the municipal bylaws"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "수정된 도면이 배수 문제를 일으키고 보호수를 위협할 수 있어 우려를 표명하고 있습니다. 이는 환경 규정 준수와 관련된 문제입니다.",
+     "optionNotesKo": [
+      "시한만 맞추면 무관심하다는 내용은 사실과 다릅니다.",
+      "배수 문제와 환경 규정 준수에 대한 우려가 잘 반영되어 있습니다.",
+      "위치 변경에 대해 만족하는 것이 아니라 우려하고 있습니다.",
+      "전문 용어 때문에 혼란스러워한다는 언급은 없습니다."
+     ],
+     "evidence": "impede natural drainage patterns during heavy seasonal precipitation and place the structure dangerously close to the heritage oak trees"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "Regarding the landscaping subcommittee's current operational status, Arthur implies that",
+     "options": [
+      "they are hindered by staff shortages and scheduling conflicts",
+      "they are fully prepared to commence construction immediately",
+      "they have successfully secured additional volunteers for the project",
+      "they have permanently suspended all community outreach activities"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "조경 소위원회가 계절적 질병과 일정 충돌로 인해 축소된 역량으로 운영되고 있다고 지적합니다.",
+     "optionNotesKo": [
+      "인력 부족과 일정 충돌로 인해 역량이 축소되었다는 내용과 부합합니다.",
+      "즉시 공사를 시작할 준비가 되었다는 진술은 본문과 반대됩니다.",
+      "자원봉사자를 추가로 확보했다는 언급은 없습니다.",
+      "모든 활동을 영구 중단했다는 내용은 사실이 아닙니다."
+     ],
+     "evidence": "operating at reduced capacity due to seasonal illnesses and scheduling conflicts"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "In terms of tone, the message is best described as",
+     "options": [
+      "pessimistic and resigned to project cancellation",
+      "diplomatic yet firm regarding logistical challenges",
+      "casual and indifferent about project timelines",
+      "hostile and demanding toward municipal authorities"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "이 메일은 공손하고 격식 있는 어조를 유지하면서도 물류 및 일정상의 문제를 명확히 제기하고 있습니다.",
+     "optionNotesKo": [
+      "프로젝트 취소에 체념한 것이 아니라 해결책을 모색하고 있습니다.",
+      "외교적이면서도 물류적 과제에 대해 확고한 태도를 보여줍니다.",
+      "일정에 대해 캐주얼하거나 무관심하지 않습니다.",
+      "시당국에 대해 적대적이거나 강요하는 어조가 아닙니다."
+     ],
+     "evidence": "We would deeply appreciate your intervention in clarifying whether"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "Arthur hopes Ms. Kensington will ultimately help them",
+     "options": [
+      "completely bypass municipal bylaws regarding heritage trees",
+      "secure an entirely new location outside the Sunset Ridge subdivision",
+      "take over the daily maintenance responsibilities of the community plots",
+      "navigate procedural obstacles while preserving the garden initiative"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "저자는 커뮤니티 정원 사업을 진척시키면서 절차적 장애물을 헤쳐 나가는 데 도움을 주기를 바랍니다.",
+     "optionNotesKo": [
+      "보호수 관련 시 조례를 완전히 우회하겠다는 내용은 없습니다.",
+      "새로운 위치를 외부에서 찾겠다는 언급은 없습니다.",
+      "시당국이 일상적인 유지관리를 맡아달라는 요청은 없습니다.",
+      "절차적 난관을 극복하고 정원 사업을 계속 추진하기를 바란다는 내용과 일치합니다."
+     ],
+     "evidence": "how we might best navigate these procedural hurdles while keeping our community garden initiative moving steadily forward"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "I completely understand your concerns ______ given the recent adjustments to the layout.",
+     "options": [
+      "related to the permanent closure of the resident allotments",
+      "regarding the proposed storage shed relocation",
+      "about the lack of funding from municipal authorities",
+      "concerning the sudden cancellation of the town hall"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "창고 재배치와 관련된 주민들의 우려를 이해한다는 맥락이 가장 적절합니다.",
+     "optionNotesKo": [
+      "주민 할당구역의 영구 폐쇄는 사실이 아닙니다.",
+      "제안된 창고 위치 변경에 대한 우려를 이해한다는 내용과 일치합니다.",
+      "시당국의 자금 부족에 대한 내용은 본문의 핵심 우려가 아닙니다.",
+      "타운홀 취소에 대한 언급은 본문에 없습니다."
+     ],
+     "evidence": "relocation of the proposed tool shed to the eastern perimeter"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "Regarding your request for ______, I have already initiated a preliminary dialogue with our provincial liaisons to explore potential flexibility.",
+     "options": [
+      "additional financial support from the provincial government",
+      "a timeline extension for the grant funding",
+      "an immediate cancellation of the public works contract",
+      "a permanent waiver of all municipal environmental bylaws"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "보조금지금 시한 연장 요청에 대해 지방 정부 연락관과 대화를 시작했다는 내용이 문맥상 자연스럽습니다.",
+     "optionNotesKo": [
+      "추가 재정 지원을 요구한 것이 아니라 시한 연장을 요청한 것입니다.",
+      "보조금 자금 지원에 대한 일정 연장 요청을 의미합니다.",
+      "공공 계약의 즉각적인 취소를 요구하지 않았습니다.",
+      "환경 조례의 영구 면제를 요청한 것은 아닙니다."
+     ],
+     "evidence": "modest extension of the commencement deadline might be negotiated with the provincial granting agency"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "Furthermore, I agree that consulting with a senior engineer ______ is a prudent step to ensure environmental compliance and protect the heritage trees.",
+     "options": [
+      "to supervise the daily construction activities of the volunteers",
+      "to assess the structural stability of the residential subdivision",
+      "to redesign the entire municipal water drainage system",
+      "to review alternative positioning for the storage shed"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "보호수를 보호하고 환경 규정을 준수하기 위해 창고의 대체 위치를 검토해야 한다는 내용입니다.",
+     "optionNotesKo": [
+      "자원봉사자들의 일일 건설 활동을 감독하기 위함이 아닙니다.",
+      "주거 세분화의 구조적 안정성을 평가하는 것이 아닙니다.",
+      "전체 수계 배수 시스템을 재설계하는 것은 범위를 벗어납니다.",
+      "창고의 대안적 배치를 검토하기 위한 엔지니어와의 상담 내용과 일치합니다."
+     ],
+     "evidence": "review alternative positioning for the storage shed with a senior municipal engineer"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "While our timeline remains tight, we might be able to accommodate ______ if your subcommittee can submit a revised progress estimate by Friday.",
+     "options": [
+      "a slight modification to the commencement deadline",
+      "an exemption from all future municipal inspection requirements",
+      "a complete reallocation of the project budget to next year",
+      "an indefinite postponement of the entire landscaping project"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "소위원회가 수정된 진척도를 제출한다면 착수 시한을 약간 수정하는 것을 수용할 수 있다는 내용입니다.",
+     "optionNotesKo": [
+      "착수 시한의 약간의 수정을 수용할 수 있다는 맥락과 부합합니다.",
+      "향후 모든 검사 면제를 의미하지 않습니다.",
+      "예산의 전면 재배치를 의미하지 않습니다.",
+      "전체 프로젝트의 무기한 연기를 허용한다는 의미는 아닙니다."
+     ],
+     "evidence": "modest extension of the commencement deadline"
+    },
+    {
+     "n": 11,
+     "role": "blank",
+     "question": "Please let me know when you would be ______ to conduct a joint site inspection next week.",
+     "options": [
+      "unresponsive to inquiries",
+      "available and willing",
+      "reluctant and unable",
+      "hesitant about traveling"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "다음 주 공동 현장 조사를 위해 언제 시간이 되시는지 묻는 표현이 자연스럽습니다.",
+     "optionNotesKo": [
+      "문의에 응답하지 않는다는 의미는 타당하지 않습니다.",
+      "현장 조사를 수행할 시간적 여유와 의향이 있는지 묻는 적절한 표현입니다.",
+      "마음이 내키지 않고 할 수 없다는 뜻은 부적절합니다.",
+      "여행에 대해 망설인다는 것은 문맥에 맞지 않습니다."
+     ],
+     "evidence": "welcome the opportunity to review alternative positioning"
+    }
+   ],
+   "glossary": {
+    "dear": [
+     "친애하는",
+     "소중한"
+    ],
+    "ms": [
+     "~씨",
+     "여성 성함 앞의 경칭"
+    ],
+    "kensington": [
+     "켄싱턴(이름)"
+    ],
+    "i": [
+     "나",
+     "저는"
+    ],
+    "hope": [
+     "바라다",
+     "희망하다"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "correspondence": [
+     "서한",
+     "연락"
+    ],
+    "finds": [
+     "~한 상태에 있게 하다",
+     "발견하다"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "well": [
+     "잘",
+     "건강하게"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰고 있다",
+     "편지를 쓰다"
+    ],
+    "to": [
+     "~에게",
+     "~로"
+    ],
+    "on": [
+     "~를 대표하여",
+     "~에 관하여"
+    ],
+    "behalf": [
+     "대표",
+     "이익"
+    ],
+    "of": [
+     "~의"
+    ],
+    "the": [
+     "그"
+    ],
+    "sunset": [
+     "일몰",
+     "석양"
+    ],
+    "ridge": [
+     "산등성이",
+     "능선"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "association": [
+     "협회",
+     "조합"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "proposed": [
+     "제안된",
+     "계획된"
+    ],
+    "expansion": [
+     "확장",
+     "확대"
+    ],
+    "municipal": [
+     "시의",
+     "지자체의"
+    ],
+    "garden": [
+     "정원",
+     "텃밭"
+    ],
+    "plots": [
+     "구획",
+     "땅 조각"
+    ],
+    "located": [
+     "위치한"
+    ],
+    "adjacent": [
+     "인접한",
+     "가까운"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "subdivision": [
+     "주택 단지",
+     "소구역"
+    ],
+    "as": [
+     "~와 같이",
+     "~할 때"
+    ],
+    "may": [
+     "~할지도 모른다",
+     "~해도 좋다"
+    ],
+    "recall": [
+     "기억해 내다",
+     "상기하다"
+    ],
+    "from": [
+     "~로부터",
+     "~에서"
+    ],
+    "brief": [
+     "간단한",
+     "잠깐의"
+    ],
+    "introduction": [
+     "소개",
+     "가입"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "town": [
+     "소도시",
+     "마을"
+    ],
+    "hall": [
+     "시청",
+     "회관"
+    ],
+    "last": [
+     "지난",
+     "마지막의"
+    ],
+    "month": [
+     "달",
+     "한 달"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "has": [
+     "가지고 있다",
+     "~한 적이 있다"
+    ],
+    "experienced": [
+     "경험한",
+     "겪은"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "unprecedented": [
+     "전례 없는",
+     "유례 없는"
+    ],
+    "surge": [
+     "급증",
+     "밀려듦"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "resident": [
+     "주민"
+    ],
+    "participation": [
+     "참여",
+     "참가"
+    ],
+    "leaving": [
+     "남기다",
+     "~한 상태로 두다"
+    ],
+    "current": [
+     "현재의",
+     "지금의"
+    ],
+    "allotment": [
+     "할당지",
+     "분양 텃밭"
+    ],
+    "completely": [
+     "완전히",
+     "전적으로"
+    ],
+    "exhausted": [
+     "포화 상태인",
+     "지친"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가지고"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "substantial": [
+     "상당한",
+     "많은"
+    ],
+    "waiting": [
+     "기다리는",
+     "대기"
+    ],
+    "list": [
+     "목록",
+     "명부"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "we": [
+     "우리",
+     "우리는"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "immensely": [
+     "대단히",
+     "매우"
+    ],
+    "grateful": [
+     "감사하는",
+     "고마워하는"
+    ],
+    "for": [
+     "~를 위하여",
+     "~에 대해"
+    ],
+    "city's": [
+     "도시의",
+     "시의"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "endorsement": [
+     "지지",
+     "승인"
+    ],
+    "project": [
+     "프로젝트",
+     "계획"
+    ],
+    "recent": [
+     "최근의"
+    ],
+    "communications": [
+     "연락",
+     "통신"
+    ],
+    "public": [
+     "공공의",
+     "대중의"
+    ],
+    "works": [
+     "공공사업",
+     "작업"
+    ],
+    "department": [
+     "부서",
+     "과"
+    ],
+    "have": [
+     "가지다",
+     "~한 적이 있다"
+    ],
+    "raised": [
+     "제기했다",
+     "들어 올렸다"
+    ],
+    "several": [
+     "여러",
+     "몇몇의"
+    ],
+    "operational": [
+     "운영상의",
+     "실무적인"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "among": [
+     "~ 사이에서"
+    ],
+    "executive": [
+     "임원의",
+     "간부"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "specifically": [
+     "구체적으로",
+     "특히"
+    ],
+    "revised": [
+     "수정된",
+     "개정된"
+    ],
+    "blueprint": [
+     "청사진",
+     "설계도"
+    ],
+    "indicates": [
+     "나타내다",
+     "가리키다"
+    ],
+    "relocation": [
+     "이전",
+     "재배치"
+    ],
+    "tool": [
+     "도구",
+     "연장"
+    ],
+    "shed": [
+     "창고",
+     "헛간"
+    ],
+    "eastern": [
+     "동쪽의",
+     "동부의"
+    ],
+    "perimeter": [
+     "주변부",
+     "경계선"
+    ],
+    "which": [
+     "어떤 것",
+     "~한 것"
+    ],
+    "would": [
+     "~하곤 했다",
+     "~일 것이다"
+    ],
+    "unfortunately": [
+     "불행히도",
+     "유감스럽게도"
+    ],
+    "impede": [
+     "방해하다",
+     "지연시키다"
+    ],
+    "natural": [
+     "자연의",
+     "천연의"
+    ],
+    "drainage": [
+     "배수",
+     "배수로"
+    ],
+    "patterns": [
+     "양상",
+     "패턴"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "heavy": [
+     "많은",
+     "심한"
+    ],
+    "seasonal": [
+     "계절적인"
+    ],
+    "precipitation": [
+     "강수",
+     "강수량"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "place": [
+     "놓다",
+     "위치시키다"
+    ],
+    "structure": [
+     "구조물",
+     "건축물"
+    ],
+    "dangerously": [
+     "위험하게"
+    ],
+    "close": [
+     "가까운",
+     "근접한"
+    ],
+    "heritage": [
+     "유산",
+     "전통"
+    ],
+    "oak": [
+     "참나무",
+     "떡갈나무"
+    ],
+    "trees": [
+     "나무들"
+    ],
+    "protected": [
+     "보호되는"
+    ],
+    "by": [
+     "~에 의해",
+     "~에 의해"
+    ],
+    "bylaws": [
+     "내규",
+     "자치 법규"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "timeline": [
+     "일정",
+     "시간표"
+    ],
+    "stipulates": [
+     "규정하다",
+     "명시하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "construction": [
+     "건설",
+     "공사"
+    ],
+    "must": [
+     "~해야 한다",
+     "반드시"
+    ],
+    "commence": [
+     "시작하다",
+     "착수하다"
+    ],
+    "middle": [
+     "중간",
+     "중순"
+    ],
+    "next": [
+     "다음의",
+     "다가오는"
+    ],
+    "failing": [
+     "실패할 경우",
+     "~하지 않으면"
+    ],
+    "allocated": [
+     "할당된",
+     "배정된"
+    ],
+    "provincial": [
+     "주(州)의",
+     "지방의"
+    ],
+    "grant": [
+     "보조금",
+     "수여하다"
+    ],
+    "funding": [
+     "자금 지원",
+     "자금"
+    ],
+    "could": [
+     "~할 수 있었다",
+     "~할 수도 있다"
+    ],
+    "be": [
+     "~이다",
+     "되다"
+    ],
+    "rescinded": [
+     "철회된",
+     "폐지된"
+    ],
+    "given": [
+     "~을 고려하여",
+     "주어진"
+    ],
+    "landscaping": [
+     "조경",
+     "조경 공사"
+    ],
+    "subcommittee": [
+     "소위원회"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "currently": [
+     "현재"
+    ],
+    "operating": [
+     "운영되는",
+     "작동하는"
+    ],
+    "reduced": [
+     "축소된",
+     "감소한"
+    ],
+    "capacity": [
+     "역량",
+     "수용 인원"
+    ],
+    "due": [
+     "~ 때문에",
+     "예정된"
+    ],
+    "illnesses": [
+     "질병들",
+     "환자 발생"
+    ],
+    "scheduling": [
+     "일정 조정",
+     "스케줄링"
+    ],
+    "conflicts": [
+     "충돌",
+     "시간 겹침"
+    ],
+    "meeting": [
+     "맞추다",
+     "충족하다",
+     "회의"
+    ],
+    "aggressive": [
+     "촉박한",
+     "의욕적인"
+    ],
+    "deadline": [
+     "마감일",
+     "기한"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "compromising": [
+     "손상시키다",
+     "타협하다"
+    ],
+    "quality": [
+     "품질",
+     "질"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "seems": [
+     "~처럼 보이다"
+    ],
+    "increasingly": [
+     "점점 더"
+    ],
+    "improbable": [
+     "있음직하지 않은",
+     "어려운"
+    ],
+    "deeply": [
+     "깊이",
+     "대단히"
+    ],
+    "appreciate": [
+     "감사하다",
+     "환영하다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "intervention": [
+     "개입"
+    ],
+    "clarifying": [
+     "명확히 하는 것",
+     "해명하는"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "modest": [
+     "적당한",
+     "소박한"
+    ],
+    "extension": [
+     "연장"
+    ],
+    "commencement": [
+     "시작",
+     "개시"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "negotiated": [
+     "협상된",
+     "협의된"
+    ],
+    "granting": [
+     "보조금을 주는",
+     "승인하는"
+    ],
+    "agency": [
+     "기관",
+     "대행사"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "welcome": [
+     "환영하다"
+    ],
+    "opportunity": [
+     "기회"
+    ],
+    "review": [
+     "검토하다",
+     "재검토"
+    ],
+    "alternative": [
+     "대안의",
+     "대체용의"
+    ],
+    "positioning": [
+     "위치 선정",
+     "배치"
+    ],
+    "storage": [
+     "저장소",
+     "창고"
+    ],
+    "senior": [
+     "선임의",
+     "고급의"
+    ],
+    "engineer": [
+     "엔지니어",
+     "기술자"
+    ],
+    "ensure": [
+     "보장하다",
+     "확인하다"
+    ],
+    "both": [
+     "양쪽 모두의",
+     "둘 다"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "compliance": [
+     "준수"
+    ],
+    "convenience": [
+     "편의"
+    ],
+    "members": [
+     "회원들"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "continued": [
+     "지속적인"
+    ],
+    "dedication": [
+     "헌신"
+    ],
+    "enhancing": [
+     "향상시키는",
+     "높이는"
+    ],
+    "neighbourhood's": [
+     "동네의",
+     "인근 지역의"
+    ],
+    "green": [
+     "녹색의",
+     "친환경적인"
+    ],
+    "spaces": [
+     "공간들"
+    ],
+    "look": [
+     "기대하다",
+     "보다"
+    ],
+    "forward": [
+     "앞으로",
+     "기대하며"
+    ],
+    "hearing": [
+     "소식을 듣는 것",
+     "청취"
+    ],
+    "insights": [
+     "통찰",
+     "의견"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "best": [
+     "가장 잘",
+     "최고의"
+    ],
+    "navigate": [
+     "헤쳐 나가다",
+     "길을 찾다"
+    ],
+    "these": [
+     "이러한"
+    ],
+    "procedural": [
+     "절차상의"
+    ],
+    "hurdles": [
+     "장애물",
+     "난관"
+    ],
+    "keeping": [
+     "유지하는 것",
+     "계속하는"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "moving": [
+     "나아가는",
+     "움직이는"
+    ],
+    "steadily": [
+     "꾸준히",
+     "안정적으로"
+    ],
+    "arthur": [
+     "아서 (인명)"
+    ],
+    "reaching": [
+     "연락하는",
+     "손을 뻗는"
+    ],
+    "out": [
+     "~에게 연락하다",
+     "밖으로"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "adjustments": [
+     "조정",
+     "수정"
+    ],
+    "layout": [
+     "배치",
+     "도면"
+    ],
+    "request": [
+     "요청"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "initiated": [
+     "시작한",
+     "개시한"
+    ],
+    "preliminary": [
+     "예비의"
+    ],
+    "dialogue": [
+     "대화",
+     "협의"
+    ],
+    "liaisons": [
+     "연락 담당자들"
+    ],
+    "explore": [
+     "모색하다",
+     "탐색하다"
+    ],
+    "potential": [
+     "잠재적인",
+     "가능성"
+    ],
+    "flexibility": [
+     "융통성"
+    ],
+    "agree": [
+     "동의하다"
+    ],
+    "consulting": [
+     "상담하는",
+     "자문하는"
+    ],
+    "prudent": [
+     "신중한"
+    ],
+    "step": [
+     "조치",
+     "단계"
+    ],
+    "protect": [
+     "보호하다"
+    ],
+    "remains": [
+     "여전하다",
+     "남아 있다"
+    ],
+    "tight": [
+     "촉박한",
+     "빠듯한"
+    ],
+    "able": [
+     "~할 수 있는"
+    ],
+    "accommodate": [
+     "수용하다",
+     "들어주다"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "submit": [
+     "제출하다"
+    ],
+    "progress": [
+     "진행 상황",
+     "진전"
+    ],
+    "estimate": [
+     "견적서",
+     "추정치"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "please": [
+     "제발",
+     "~해 주세요"
+    ],
+    "let": [
+     "~하게 하다",
+     "알려주다"
+    ],
+    "me": [
+     "나를",
+     "에게"
+    ],
+    "know": [
+     "알다"
+    ],
+    "when": [
+     "언제"
+    ],
+    "conduct": [
+     "실시하다",
+     "행하다"
+    ],
+    "joint": [
+     "공동의"
+    ],
+    "site": [
+     "현장",
+     "부지",
+     "위치"
+    ],
+    "inspection": [
+     "점검",
+     "검사",
+     "조사"
+    ],
+    "week": [
+     "주",
+     "일주일"
+    ],
+    "regards": [
+     "안부",
+     "관련",
+     "안부 인사를 전하며"
+    ],
+    "margaret": [
+     "마거릿(사람 이름)"
+    ],
+    "primarily": [
+     "주로",
+     "근본적으로"
+    ],
+    "demand": [
+     "요구하다",
+     "수요"
+    ],
+    "additional": [
+     "추가의",
+     "부가적인"
+    ],
+    "complain": [
+     "불평하다",
+     "항의하다"
+    ],
+    "about": [
+     "~에 관하여",
+     "대략"
+    ],
+    "poor": [
+     "나쁜",
+     "빈약한",
+     "가난한"
+    ],
+    "maintenance": [
+     "유지보수",
+     "관리"
+    ],
+    "adjustment": [
+     "조정",
+     "수정"
+    ],
+    "propose": [
+     "제안하다",
+     "청혼하다"
+    ],
+    "cancel": [
+     "취소하다"
+    ],
+    "severe": [
+     "극심한",
+     "엄격한"
+    ],
+    "weather": [
+     "날씨",
+     "기상"
+    ],
+    "risks": [
+     "위험",
+     "리스크"
+    ],
+    "primary": [
+     "주된",
+     "최우의"
+    ],
+    "cause": [
+     "원인",
+     "야기하다"
+    ],
+    "unexpected": [
+     "예기치 않은",
+     "뜻밖의"
+    ],
+    "sharp": [
+     "급격한",
+     "날카로운"
+    ],
+    "rise": [
+     "상승",
+     "오르다"
+    ],
+    "neighborhood": [
+     "이웃",
+     "인근 지역"
+    ],
+    "delays": [
+     "지연",
+     "연기"
+    ],
+    "caused": [
+     "야기된",
+     "초래된"
+    ],
+    "department's": [
+     "부서의"
+    ],
+    "blueprints": [
+     "청사진",
+     "도면"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "protecting": [
+     "보호하는"
+    ],
+    "sudden": [
+     "갑작스러운"
+    ],
+    "reduction": [
+     "축소",
+     "감소"
+    ],
+    "active": [
+     "활동적인",
+     "능동적인"
+    ],
+    "association's": [
+     "협회의"
+    ],
+    "feels": [
+     "느끼다"
+    ],
+    "indifferent": [
+     "무관심한"
+    ],
+    "long": [
+     "긴",
+     "오랫동안"
+    ],
+    "begins": [
+     "시작하다"
+    ],
+    "apprehensive": [
+     "염려하는",
+     "불안한"
+    ],
+    "issues": [
+     "문제점",
+     "사안"
+    ],
+    "satisfied": [
+     "만족하는"
+    ],
+    "utility": [
+     "공익사업",
+     "다용도의"
+    ],
+    "confused": [
+     "혼란스러운"
+    ],
+    "complex": [
+     "복잡한",
+     "복합 단지"
+    ],
+    "terminology": [
+     "전문 용어"
+    ],
+    "used": [
+     "사용되는",
+     "익숙한"
+    ],
+    "subcommittee's": [
+     "소위원회의"
+    ],
+    "status": [
+     "상태",
+     "지위"
+    ],
+    "implies": [
+     "암시하다",
+     "시사하다"
+    ],
+    "they": [
+     "그들",
+     "그것들"
+    ],
+    "hindered": [
+     "방해받은",
+     "지장 받는"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "shortages": [
+     "부족"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "prepared": [
+     "준비된"
+    ],
+    "immediately": [
+     "즉시"
+    ],
+    "successfully": [
+     "성공적으로"
+    ],
+    "secured": [
+     "확보한",
+     "안전한"
+    ],
+    "volunteers": [
+     "자원봉사자"
+    ],
+    "permanently": [
+     "영구적으로"
+    ],
+    "suspended": [
+     "중단된",
+     "정직된"
+    ],
+    "all": [
+     "모든"
+    ],
+    "outreach": [
+     "봉사 활동",
+     "접점 확대"
+    ],
+    "activities": [
+     "활동"
+    ],
+    "terms": [
+     "관점",
+     "조건",
+     "용어"
+    ],
+    "tone": [
+     "어조",
+     "분위기"
+    ],
+    "message": [
+     "메시지",
+     "전달 내용"
+    ],
+    "described": [
+     "묘사된",
+     "설명된"
+    ],
+    "pessimistic": [
+     "비관적인"
+    ],
+    "resigned": [
+     "단념한",
+     "사직한"
+    ],
+    "cancellation": [
+     "취소"
+    ],
+    "diplomatic": [
+     "외교적인",
+     "완곡한"
+    ],
+    "yet": [
+     "하지만",
+     "아직"
+    ],
+    "firm": [
+     "단호한",
+     "회사"
+    ],
+    "logistical": [
+     "물류의",
+     "실행 계획의"
+    ],
+    "challenges": [
+     "난제",
+     "도전 과제"
+    ],
+    "casual": [
+     "캐주얼한",
+     "평소의"
+    ],
+    "timelines": [
+     "일정표",
+     "시간표"
+    ],
+    "hostile": [
+     "적대적인"
+    ],
+    "demanding": [
+     "요구가 많은",
+     "힘든"
+    ],
+    "toward": [
+     "~를 향해",
+     "~에 대하여"
+    ],
+    "authorities": [
+     "당국",
+     "관계 기관"
+    ],
+    "hopes": [
+     "희망하다"
+    ],
+    "will": [
+     "~할 것이다",
+     "의지"
+    ],
+    "ultimately": [
+     "결국",
+     "궁극적으로"
+    ],
+    "help": [
+     "돕다"
+    ],
+    "them": [
+     "그들을",
+     "그것들을"
+    ],
+    "bypass": [
+     "우회하다",
+     "피하다"
+    ],
+    "secure": [
+     "확보하다",
+     "안전한"
+    ],
+    "entirely": [
+     "전적으로",
+     "완전히"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "location": [
+     "위치",
+     "장소"
+    ],
+    "outside": [
+     "~외에",
+     "밖의"
+    ],
+    "take": [
+     "맡다",
+     "가지다"
+    ],
+    "over": [
+     "인수하다",
+     "~걸쳐"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "responsibilities": [
+     "책임",
+     "업무"
+    ],
+    "obstacles": [
+     "장애물"
+    ],
+    "preserving": [
+     "보존하는"
+    ],
+    "related": [
+     "관련된"
+    ],
+    "permanent": [
+     "영구적인"
+    ],
+    "closure": [
+     "폐쇄"
+    ],
+    "allotments": [
+     "할당지",
+     "텃밭"
+    ],
+    "lack": [
+     "부족"
+    ],
+    "concerning": [
+     "~에 관하여"
+    ],
+    "financial": [
+     "재정적의",
+     "금융의"
+    ],
+    "support": [
+     "지원"
+    ],
+    "government": [
+     "정부"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "contract": [
+     "계약"
+    ],
+    "waiver": [
+     "포기",
+     "면제서"
+    ],
+    "supervise": [
+     "감독하다"
+    ],
+    "assess": [
+     "평가하다"
+    ],
+    "structural": [
+     "구조적인"
+    ],
+    "stability": [
+     "안정성"
+    ],
+    "residential": [
+     "주거의"
+    ],
+    "redesign": [
+     "재설계하다"
+    ],
+    "entire": [
+     "전체의"
+    ],
+    "water": [
+     "물"
+    ],
+    "system": [
+     "시스템",
+     "체계"
+    ],
+    "slight": [
+     "약간의",
+     "사소한"
+    ],
+    "modification": [
+     "수정",
+     "변경"
+    ],
+    "exemption": [
+     "면제"
+    ],
+    "future": [
+     "미래",
+     "장래의"
+    ],
+    "requirements": [
+     "요건",
+     "필요조건"
+    ],
+    "complete": [
+     "완전한",
+     "완료하다"
+    ],
+    "reallocation": [
+     "재할당",
+     "재배치"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "year": [
+     "해",
+     "년"
+    ],
+    "indefinite": [
+     "무기한의",
+     "불명확한"
+    ],
+    "postponement": [
+     "연기",
+     "유예"
+    ],
+    "unresponsive": [
+     "응답 없는",
+     "반응이 없는"
+    ],
+    "inquiries": [
+     "문의",
+     "조사"
+    ],
+    "available": [
+     "시간이 되는",
+     "이용 가능한"
+    ],
+    "willing": [
+     "기꺼이 하는"
+    ],
+    "reluctant": [
+     "마음 내키지 않는",
+     "꺼리는"
+    ],
+    "unable": [
+     "할 수 없는"
+    ],
+    "hesitant": [
+     "주저하는",
+     "망설이는"
+    ],
+    "traveling": [
+     "여행하는",
+     "이동하는"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Reading to Apply a Diagram",
+   "title": "Veridian Wellness Centre Weekly Schedule",
+   "topic": "Health",
+   "minutes": 9,
+   "layout": "diagram",
+   "passage": {
+    "diagram": {
+     "kind": "schedule",
+     "title": "Veridian Wellness Centre Timetable",
+     "subtitle": "Autumn 2024 Specialized Fitness and Therapy Program",
+     "blocks": [
+      {
+       "title": "Aquatic Therapy & Hydro-Fit",
+       "badge": "HEATED POOL",
+       "lines": [
+        "Mon, Wed, Fri 06:00 - 08:00 | Main Lap Pool | Instructor: Dr. Evelyn Vance",
+        "Tue, Thu 19:30 - 21:00 | Hydrotherapy Basin | Instructor: Marcus Thorne",
+        "Standard Session Fee: $32 per visit (Equipment included)",
+        "Monthly Unlimited Pass: $185 (Auto-renewal required)",
+        "Prerequisite: Mandatory initial aquatic clearance assessment",
+        "Age Restriction: Strictly 18 years and older",
+        "Locker rental fee: $2 per session (Padlock not provided)"
+       ]
+      },
+      {
+       "title": "Advanced Spine & Posture Correction",
+       "badge": "CLINICAL WING",
+       "lines": [
+        "Mon, Wed 12:00 - 13:30 | Studio B | Specialist: Dr. Sarah Lin",
+        "Friday 14:00 - 15:30 | Studio B | Specialist: Dr. Sarah Lin",
+        "Session Fee: $45 per visit (Includes posture diagnostic report)",
+        "Package Deal: $200 for a 5-session punch card (Non-transferable)",
+        "Prerequisite: Physiotherapist referral letter mandatory",
+        "Capacity: Maximum 10 participants per session",
+        "Cancellation Policy: 24-hour notice required to avoid full charge"
+       ]
+      },
+      {
+       "title": "Mindfulness & Nervous System Reset",
+       "badge": "ZEN STUDIO",
+       "lines": [
+        "Tue, Thu 08:30 - 10:00 | Zen Room C | Instructor: Maya Lin",
+        "Saturday 10:00 - 11:30 | Zen Room C | Instructor: Maya Lin",
+        "Session Fee: $25 per visit (Mats and bolsters provided)",
+        "Monthly Unlimited Pass: $140 (Includes herbal tea lounge access)",
+        "Prerequisite: None required for general admission",
+        "Dress Code: Loose, unrestrictive clothing; barefoot policy",
+        "Arrival Protocol: Doors lock strictly at session start time"
+       ]
+      },
+      {
+       "title": "Cardiorespiratory Endurance Lab",
+       "badge": "HIGH INTENSITY",
+       "lines": [
+        "Wed, Fri 17:00 - 18:30 | Fitness Annex 1 | Coach: Liam Gallagher",
+        "Sunday 09:00 - 10:30 | Fitness Annex 1 | Coach: Liam Gallagher",
+        "Session Fee: $38 per visit (Heart rate monitor strap required)",
+        "Package Deal: $170 for a 5-session bundle (Valid for 60 days)",
+        "Prerequisite: Signed liability waiver and ECG screening",
+        "Age Restriction: Ages 16 to 75 only",
+        "Locker rental fee: Included in session fee"
+       ]
+      }
+     ],
+     "note": "Note: All monthly passes and multi-session punch cards exclude statutory holidays and annual maintenance shutdowns. Punch cards expire exactly 60 days from the date of purchase regardless of remaining sessions. Private insurance receipts are issued only upon completion of a minimum of three consecutive sessions."
+    },
+    "segments": [
+     {
+      "text": "Dear Reception Team, I am writing to finalize my autumn wellness schedule at Veridian Wellness Centre. My physician recently provided me with a formal physiotherapist referral letter, which means I can finally register for the specialized spinal alignment program on Mondays at noon. ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 1
+     },
+     {
+      "text": " Given that I also want to improve my cardiovascular health without spending excessively on individual entries, I plan to purchase the multi-session bundle for Liam Gallagher's high-intensity conditioning sessions, noting that these bundles come with a strict sixty-day validity window. ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 2
+     },
+     {
+      "text": " Furthermore, I need to know the exact hourly slot for my hydrotherapy sessions in the heated pool on Tuesdays, as I have conflicting work commitments in the morning. ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 3
+     },
+     {
+      "text": " Additionally, I am curious about the complimentary perks included with the monthly unlimited pass for Maya Lin's mindfulness classes, beyond just the standard equipment provision. ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 4
+     },
+     {
+      "text": " Lastly, please confirm if I need to bring my own padlock for securing my belongings in the locker room during my aquatic therapy visits, or if those are provided on-site. ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 5
+     },
+     {
+      "text": " Sincerely, Julian Vance",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "blank",
+     "question": "My physician recently provided me with a formal physiotherapist referral letter, which means I can finally register for the specialized spinal alignment program on Mondays at noon. _____",
+     "options": [
+      "Specialist: Dr. Sarah Lin",
+      "Prerequisite: Physiotherapist referral letter mandatory",
+      "Capacity: Maximum 10 participants per session",
+      "Session Fee: $45 per visit (Includes posture diagnostic report)"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "척추 교정 프로그램 등록을 위해 의사의 의뢰서가 필수적이라는 조건과 일치합니다. 'Prerequisite: Physiotherapist referral letter mandatory'",
+     "optionNotesKo": [
+      "담당 전문가의 이름일 뿐 프로그램 참여 자격 요건을 설명하지 않습니다.",
+      "올바른 정답입니다. 의뢰서가 필수 조건임을 나타냅니다.",
+      "참가 인원 제한에 대한 내용으로 의뢰서 제출과 무관합니다.",
+      "세션 비용에 대한 언급이나 문맥적 근거가 아닙니다."
+     ],
+     "evidence": "Prerequisite: Physiotherapist referral letter mandatory"
+    },
+    {
+     "n": 2,
+     "role": "blank",
+     "question": "Given that I also want to improve my cardiovascular health without spending excessively on individual entries, I plan to purchase the multi-session bundle for Liam Gallagher's high-intensity conditioning sessions, noting that these bundles come with a strict sixty-day validity window. _____",
+     "options": [
+      "Locker rental fee: Included in session fee",
+      "Age Restriction: Ages 16 to 75 only",
+      "Package Deal: $170 for a 5-session bundle (Valid for 60 days)",
+      "Coach: Liam Gallagher"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "유산소 운동 세션을 위한 다회권 가격과 60일 유효기간 규정을 정확히 반영합니다. 'Package Deal: $170 for a 5-session bundle (Valid for 60 days)'",
+     "optionNotesKo": [
+      "사물함 이용료에 관한 내용으로 유효기간과 무관합니다.",
+      "연령 제한에 관한 내용으로 유효기간과 관계가 없습니다.",
+      "올바른 정답입니다. 5회권 가격과 60일 유효기간 조건을 명시합니다.",
+      "코치 이름만 언급되어 있으며 유효기간에 대한 정보가 없습니다."
+     ],
+     "evidence": "Package Deal: $170 for a 5-session bundle (Valid for 60 days)"
+    },
+    {
+     "n": 3,
+     "role": "blank",
+     "question": "Furthermore, I need to know the exact hourly slot for my hydrotherapy sessions in the heated pool on Tuesdays, as I have conflicting work commitments in the morning. _____",
+     "options": [
+      "Tue, Thu 19:30 - 21:00 | Hydrotherapy Basin | Instructor: Marcus Thorne",
+      "Mon, Wed, Fri 06:00 - 08:00 | Main Lap Pool | Instructor: Dr. Evelyn Vance",
+      "Standard Session Fee: $32 per visit (Equipment included)",
+      "Monthly Unlimited Pass: $185 (Auto-renewal required)"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "화요일 수중 치료 세션의 정확한 저녁 시간대를 보여줍니다. 'Tue, Thu 19:30 - 21:00 | Hydrotherapy Basin | Instructor: Marcus Thorne'",
+     "optionNotesKo": [
+      "올바른 정답입니다. 화요일 저녁 시간대 일정을 정확히 보여줍니다.",
+      "월, 수, 금 오전 일정으로 화요일 문의 내용과 맞지 않습니다.",
+      "세션 비용에 대한 내용으로 시간대와 관련이 없습니다.",
+      "월간 이용권 가격에 대한 내용으로 시간 일정이 아닙니다."
+     ],
+     "evidence": "Tue, Thu 19:30 - 21:00 | Hydrotherapy Basin | Instructor: Marcus Thorne"
+    },
+    {
+     "n": 4,
+     "role": "blank",
+     "question": "Additionally, I am curious about the complimentary perks included with the monthly unlimited pass for Maya Lin's mindfulness classes, beyond just the standard equipment provision. _____",
+     "options": [
+      "Session Fee: $25 per visit (Mats and bolsters provided)",
+      "Prerequisite: None required for general admission",
+      "Dress Code: Loose, unrestrictive clothing; barefoot policy",
+      "Monthly Unlimited Pass: $140 (Includes herbal tea lounge access)"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "월간 무제한 패스에 허브티 라운지 이용 혜택이 포함되어 있음을 보여줍니다. 'Monthly Unlimited Pass: $140 (Includes herbal tea lounge access)'",
+     "optionNotesKo": [
+      "기본 장비 제공에 대한 내용으로 추가 혜택 항목이 아닙니다.",
+      "일반 입장 시 사전 조건이 없음을 나타냅니다.",
+      "복장 규정에 대한 설명으로 추가 혜택과 무관합니다.",
+      "올바른 정답입니다. 허브티 라운지 이용이라는 추가 혜택을 명시합니다."
+     ],
+     "evidence": "Monthly Unlimited Pass: $140 (Includes herbal tea lounge access)"
+    },
+    {
+     "n": 5,
+     "role": "blank",
+     "question": "Lastly, please confirm if I need to bring my own padlock for securing my belongings in the locker room during my aquatic therapy visits, or if those are provided on-site. _____",
+     "options": [
+      "Locker rental fee: Included in session fee",
+      "Locker rental fee: $2 per session (Padlock not provided)",
+      "Prerequisite: Mandatory initial aquatic clearance assessment",
+      "Age Restriction: Strictly 18 years and older"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "수중 치료 세션의 사물함 대여 시 자물쇠가 제공되지 않는다는 규정을 보여줍니다. 'Locker rental fee: $2 per session (Padlock not provided)'",
+     "optionNotesKo": [
+      "다른 프로그램의 사물함 포함 조건으로 수중 치료 구역과 다릅니다.",
+      "올바른 정답입니다. 자물쇠가 제공되지 않음을 명확히 보여줍니다.",
+      "사전 평가에 대한 요건으로 자물쇠와 관련이 없습니다.",
+      "연령 제한에 관한 내용으로 사물함과 무관합니다."
+     ],
+     "evidence": "Locker rental fee: $2 per session (Padlock not provided)"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "What can be inferred about the multi-session package deals offered across different programs based on the fine print?",
+     "options": [
+      "They carry strict expiration timelines that cannot be bypassed regardless of usage.",
+      "They automatically renew every sixty days unless canceled in writing.",
+      "They remain fully active and extendable during annual centre maintenance shutdowns.",
+      "They are completely refundable if canceled within twenty-four hours of purchase."
+     ],
+     "answerIndex": 0,
+     "explanationKo": "다회권은 잔여 횟수와 상관없이 구매일로부터 정확히 60일이 지나면 소멸한다는 조건에서 유추할 수 있습니다. 'Punch cards expire exactly 60 days from the date of purchase regardless of remaining sessions.'",
+     "optionNotesKo": [
+      "올바른 정답입니다. 남은 횟수와 상관없이 60일 만료 규정이 적용됨을 시사합니다.",
+      "자동 갱신은 월간 패스에 적용되는 사항이며 다회권 유효기간과는 다릅니다.",
+      "유지보수 기간 동안 정지된다는 본문 내용과 상반됩니다.",
+      "환불 규정은 척추 교정 프로그램의 개별 세션 취소에만 해당하며 24시간 규정입니다."
+     ],
+     "evidence": "Punch cards expire exactly 60 days from the date of purchase regardless of remaining sessions."
+    },
+    {
+     "n": 7,
+     "role": "q",
+     "question": "Why might Julian face a potential scheduling conflict or limitation with his planned Tuesday evening hydrotherapy session?",
+     "options": [
+      "The hydrotherapy basin is exclusively reserved for aquatic therapy instructors on Tuesday evenings.",
+      "Statutory holidays and facility maintenance shutdowns may occasionally interrupt regular weekday schedules.",
+      "He must complete a mandatory ECG screening before stepping onto the pool deck.",
+      "Private insurance receipts will only be issued if he attends morning sessions instead."
+     ],
+     "answerIndex": 1,
+     "explanationKo": "모든 월간 패스 및 다회권은 공휴일과 유지보수 기간에 제외된다는 단서 조항에서 유추할 수 있습니다. 'All monthly passes and multi-session punch cards exclude statutory holidays and annual maintenance shutdowns.'",
+     "optionNotesKo": [
+      "강사 전용이라는 내용은 표에 존재하지 않습니다.",
+      "올바른 정답입니다. 공휴일이나 정비 기간으로 인해 일정에 차질이 생길 수 있습니다.",
+      "심전도 검사는 유산소 프로그램의 필수 조건입니다.",
+      "보험 영수증 발급 조건은 연속 세션 횟수와 관련이 있습니다."
+     ],
+     "evidence": "All monthly passes and multi-session punch cards exclude statutory holidays and annual maintenance shutdowns."
+    },
+    {
+     "n": 8,
+     "role": "q",
+     "question": "What is the primary reason Julian must carefully verify prerequisites before registering for his chosen fitness tracks?",
+     "options": [
+      "Insurance companies demand proof of equipment rental before processing medical claims.",
+      "Every studio enforces a strict barefoot policy and locks its doors immediately when sessions begin.",
+      "All participants are required to purchase monthly unlimited passes across all four zones simultaneously.",
+      "Different programs demand specific medical clearances, professional referrals, or safety screenings."
+     ],
+     "answerIndex": 3,
+     "explanationKo": "각 프로그램마다 의뢰서 제출, 수중 적합성 평가, 심전도 검사 등 서로 다른 사전 요건이 존재함을 알 수 있습니다. 'Prerequisite: Physiotherapist referral letter mandatory'",
+     "optionNotesKo": [
+      "장비 대여 증명과 보험 청구 간의 직접적 연관성은 언급되지 않았습니다.",
+      "맨발 정책과 문 잠금은 명상 스튜디오의 특정 규정일 뿐 전체 사전 조건이 아닙니다.",
+      "동시에 모든 패스를 구매해야 한다는 규정은 존재하지 않습니다.",
+      "올바른 정답입니다. 프로그램별로 의학적 승인이나 전문의 의뢰서 등 상이한 사전 조건이 요구됩니다."
+     ],
+     "evidence": "Prerequisite: Physiotherapist referral letter mandatory"
+    }
+   ],
+   "glossary": {
+    "veridian": [
+     "이름"
+    ],
+    "wellness": [
+     "건강",
+     "웰니스"
+    ],
+    "centre": [
+     "센터",
+     "시설"
+    ],
+    "timetable": [
+     "시간표"
+    ],
+    "autumn": [
+     "가을"
+    ],
+    "specialized": [
+     "특화된",
+     "전문적인"
+    ],
+    "fitness": [
+     "피트니스",
+     "운동"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "therapy": [
+     "치료",
+     "요법"
+    ],
+    "program": [
+     "프로그램"
+    ],
+    "note": [
+     "참고",
+     "유의사항"
+    ],
+    "all": [
+     "모든"
+    ],
+    "monthly": [
+     "월간의",
+     "한 달짜리"
+    ],
+    "passes": [
+     "이용권",
+     "패스"
+    ],
+    "multi-session": [
+     "다회권",
+     "여러 세션의"
+    ],
+    "punch": [
+     "펀치",
+     "도장"
+    ],
+    "cards": [
+     "카드",
+     "이용권"
+    ],
+    "exclude": [
+     "제외하다"
+    ],
+    "statutory": [
+     "법정의"
+    ],
+    "holidays": [
+     "공휴일",
+     "휴일"
+    ],
+    "annual": [
+     "연례의",
+     "매년의"
+    ],
+    "maintenance": [
+     "유지 보수",
+     "보수 공사"
+    ],
+    "shutdowns": [
+     "운영 중단",
+     "휴무"
+    ],
+    "expire": [
+     "만료되다"
+    ],
+    "exactly": [
+     "정확히"
+    ],
+    "days": [
+     "일",
+     "날"
+    ],
+    "from": [
+     "로부터"
+    ],
+    "the": [
+     "그"
+    ],
+    "date": [
+     "날짜"
+    ],
+    "of": [
+     "의"
+    ],
+    "purchase": [
+     "구매"
+    ],
+    "regardless": [
+     "관계없이"
+    ],
+    "remaining": [
+     "남은"
+    ],
+    "sessions": [
+     "세션",
+     "횟수"
+    ],
+    "private": [
+     "사설의",
+     "민간의"
+    ],
+    "insurance": [
+     "보험"
+    ],
+    "receipts": [
+     "영수증"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "issued": [
+     "발급되다"
+    ],
+    "only": [
+     "오직"
+    ],
+    "upon": [
+     "~시에",
+     "~하자마자"
+    ],
+    "completion": [
+     "완료"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "minimum": [
+     "최소"
+    ],
+    "three": [
+     "셋",
+     "3"
+    ],
+    "consecutive": [
+     "연속적인"
+    ],
+    "aquatic": [
+     "수중의"
+    ],
+    "hydro-fit": [
+     "하이드로핏"
+    ],
+    "heated": [
+     "온수의",
+     "난방된"
+    ],
+    "pool": [
+     "수영장"
+    ],
+    "mon": [
+     "월요일"
+    ],
+    "wed": [
+     "수요일"
+    ],
+    "fri": [
+     "금요일"
+    ],
+    "main": [
+     "메인",
+     "주요한"
+    ],
+    "lap": [
+     "랩",
+     "왕복 코스"
+    ],
+    "instructor": [
+     "강사"
+    ],
+    "dr": [
+     "박사"
+    ],
+    "evelyn": [
+     "이름"
+    ],
+    "vance": [
+     "이름"
+    ],
+    "tue": [
+     "화요일"
+    ],
+    "thu": [
+     "목요일"
+    ],
+    "hydrotherapy": [
+     "수중 치료"
+    ],
+    "basin": [
+     "풀장",
+     "욕조"
+    ],
+    "marcus": [
+     "이름"
+    ],
+    "thorne": [
+     "이름"
+    ],
+    "standard": [
+     "표준의",
+     "기본의"
+    ],
+    "session": [
+     "세션",
+     "수업"
+    ],
+    "fee": [
+     "요금"
+    ],
+    "per": [
+     "~당",
+     "~마다"
+    ],
+    "visit": [
+     "방문"
+    ],
+    "equipment": [
+     "장비"
+    ],
+    "included": [
+     "포함된"
+    ],
+    "unlimited": [
+     "무제한의"
+    ],
+    "pass": [
+     "이용권"
+    ],
+    "auto-renewal": [
+     "자동 갱신"
+    ],
+    "required": [
+     "필요한",
+     "요구되는"
+    ],
+    "prerequisite": [
+     "선수 조건",
+     "필수 조건"
+    ],
+    "mandatory": [
+     "의무적인",
+     "필수의"
+    ],
+    "initial": [
+     "초기의"
+    ],
+    "clearance": [
+     "승인",
+     "허가"
+    ],
+    "assessment": [
+     "평가"
+    ],
+    "age": [
+     "나이"
+    ],
+    "restriction": [
+     "제한"
+    ],
+    "strictly": [
+     "엄격히"
+    ],
+    "years": [
+     "년",
+     "세"
+    ],
+    "older": [
+     "이상의",
+     "더 나이 많은"
+    ],
+    "locker": [
+     "사물함"
+    ],
+    "rental": [
+     "대여"
+    ],
+    "padlock": [
+     "자물쇠"
+    ],
+    "not": [
+     "않는"
+    ],
+    "provided": [
+     "제공되는"
+    ],
+    "advanced": [
+     "고급의",
+     "심화된"
+    ],
+    "spine": [
+     "척추"
+    ],
+    "posture": [
+     "자세"
+    ],
+    "correction": [
+     "교정"
+    ],
+    "clinical": [
+     "임상의"
+    ],
+    "wing": [
+     "별관",
+     "동"
+    ],
+    "studio": [
+     "스튜디오"
+    ],
+    "b": [
+     "비"
+    ],
+    "specialist": [
+     "전문가"
+    ],
+    "sarah": [
+     "이름"
+    ],
+    "lin": [
+     "이름"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "includes": [
+     "포함한다"
+    ],
+    "diagnostic": [
+     "진단의"
+    ],
+    "report": [
+     "보고서"
+    ],
+    "package": [
+     "패키지",
+     "묶음"
+    ],
+    "deal": [
+     "거래",
+     "상품"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "5-session": [
+     "5회권"
+    ],
+    "card": [
+     "카드"
+    ],
+    "non-transferable": [
+     "양도 불가한"
+    ],
+    "physiotherapist": [
+     "물리치료사"
+    ],
+    "referral": [
+     "소견서",
+     "추천"
+    ],
+    "letter": [
+     "편지",
+     "문서"
+    ],
+    "capacity": [
+     "수용 인원",
+     "용량"
+    ],
+    "maximum": [
+     "최대"
+    ],
+    "participants": [
+     "참가자"
+    ],
+    "cancellation": [
+     "취소"
+    ],
+    "policy": [
+     "정책",
+     "규정"
+    ],
+    "24-hour": [
+     "24시간의"
+    ],
+    "notice": [
+     "통지",
+     "알림"
+    ],
+    "to": [
+     "~하기 위해"
+    ],
+    "avoid": [
+     "피하다"
+    ],
+    "full": [
+     "전액의",
+     "가득 찬"
+    ],
+    "charge": [
+     "요금",
+     "청구"
+    ],
+    "mindfulness": [
+     "마음챙김",
+     "명상"
+    ],
+    "nervous": [
+     "신경의"
+    ],
+    "system": [
+     "체계",
+     "시스템"
+    ],
+    "reset": [
+     "재설정",
+     "회복"
+    ],
+    "zen": [
+     "선(禪)",
+     "젠"
+    ],
+    "room": [
+     "방",
+     "실"
+    ],
+    "c": [
+     "C (알파벳/구역 이름)"
+    ],
+    "maya": [
+     "마야 (인명)"
+    ],
+    "saturday": [
+     "토요일"
+    ],
+    "mats": [
+     "매트"
+    ],
+    "bolsters": [
+     "보조 쿠션",
+     "받침 쿠션"
+    ],
+    "herbal": [
+     "허브의"
+    ],
+    "tea": [
+     "차"
+    ],
+    "lounge": [
+     "라운지",
+     "휴게실"
+    ],
+    "access": [
+     "이용 권한",
+     "출입"
+    ],
+    "none": [
+     "없음"
+    ],
+    "general": [
+     "일반의"
+    ],
+    "admission": [
+     "입장",
+     "가입"
+    ],
+    "dress": [
+     "복장"
+    ],
+    "code": [
+     "규정"
+    ],
+    "loose": [
+     "헐렁한"
+    ],
+    "unrestrictive": [
+     "활동에 제약이 없는",
+     "편안한"
+    ],
+    "clothing": [
+     "의류",
+     "옷"
+    ],
+    "barefoot": [
+     "맨발의"
+    ],
+    "arrival": [
+     "도착"
+    ],
+    "protocol": [
+     "절차",
+     "규칙"
+    ],
+    "doors": [
+     "문"
+    ],
+    "lock": [
+     "잠기다",
+     "잠그다"
+    ],
+    "at": [
+     "~에"
+    ],
+    "start": [
+     "시작"
+    ],
+    "time": [
+     "시간"
+    ],
+    "cardiorespiratory": [
+     "심폐의"
+    ],
+    "endurance": [
+     "지구력"
+    ],
+    "lab": [
+     "실험실",
+     "실"
+    ],
+    "high": [
+     "고강도의",
+     "높은"
+    ],
+    "intensity": [
+     "강도"
+    ],
+    "annex": [
+     "별관"
+    ],
+    "coach": [
+     "코치"
+    ],
+    "liam": [
+     "리암 (인명)"
+    ],
+    "gallagher": [
+     "갤러거 (성명)"
+    ],
+    "sunday": [
+     "일요일"
+    ],
+    "heart": [
+     "심장"
+    ],
+    "rate": [
+     "박동수",
+     "비율"
+    ],
+    "monitor": [
+     "모니터",
+     "측정기"
+    ],
+    "strap": [
+     "스트랩",
+     "끈"
+    ],
+    "bundle": [
+     "묶음 상품",
+     "패키지"
+    ],
+    "valid": [
+     "유효한"
+    ],
+    "signed": [
+     "서명된"
+    ],
+    "liability": [
+     "법적 책임"
+    ],
+    "waiver": [
+     "면책 동의서",
+     "포기각서"
+    ],
+    "ecg": [
+     "심전도"
+    ],
+    "screening": [
+     "검사",
+     "선별"
+    ],
+    "ages": [
+     "연령"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "reception": [
+     "접수처"
+    ],
+    "team": [
+     "팀"
+    ],
+    "i": [
+     "나"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "작성하고 있다",
+     "쓰다"
+    ],
+    "finalize": [
+     "확정하다"
+    ],
+    "my": [
+     "나의"
+    ],
+    "schedule": [
+     "일정"
+    ],
+    "physician": [
+     "의사"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "with": [
+     "~와 함께",
+     "~로"
+    ],
+    "formal": [
+     "공식적인"
+    ],
+    "which": [
+     "어떤",
+     "그리고 그것은"
+    ],
+    "means": [
+     "의미하다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "finally": [
+     "마침내"
+    ],
+    "register": [
+     "등록하다"
+    ],
+    "spinal": [
+     "척추의"
+    ],
+    "alignment": [
+     "정렬",
+     "교정"
+    ],
+    "on": [
+     "~에 (요일 앞)"
+    ],
+    "mondays": [
+     "월요일마다"
+    ],
+    "noon": [
+     "정오"
+    ],
+    "given": [
+     "~을 고려할 때"
+    ],
+    "that": [
+     "~라는 것"
+    ],
+    "also": [
+     "또한"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "improve": [
+     "개선하다",
+     "향상시키다"
+    ],
+    "cardiovascular": [
+     "심혈관의"
+    ],
+    "health": [
+     "건강"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "spending": [
+     "지출하는 것",
+     "소비"
+    ],
+    "excessively": [
+     "과도하게"
+    ],
+    "individual": [
+     "개별의"
+    ],
+    "entries": [
+     "입장권",
+     "등록"
+    ],
+    "plan": [
+     "계획하다",
+     "계획"
+    ],
+    "gallagher's": [
+     "갤러거의"
+    ],
+    "high-intensity": [
+     "고강도의"
+    ],
+    "conditioning": [
+     "체력 단련",
+     "컨디셔닝"
+    ],
+    "noting": [
+     "주목하며",
+     "언급하며"
+    ],
+    "these": [
+     "이들"
+    ],
+    "bundles": [
+     "묶음 상품들",
+     "패키지들"
+    ],
+    "come": [
+     "딸려 나오다",
+     "제공되다"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "sixty-day": [
+     "60일간의"
+    ],
+    "validity": [
+     "유효기간"
+    ],
+    "window": [
+     "기간",
+     "창구"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "know": [
+     "알다"
+    ],
+    "exact": [
+     "정확한"
+    ],
+    "hourly": [
+     "시간대의",
+     "매시간의"
+    ],
+    "slot": [
+     "시간대",
+     "자리"
+    ],
+    "tuesdays": [
+     "화요일마다"
+    ],
+    "as": [
+     "~ 때문에",
+     "~로서"
+    ],
+    "have": [
+     "가지다",
+     "있다"
+    ],
+    "conflicting": [
+     "상충하는",
+     "겹치는"
+    ],
+    "work": [
+     "업무",
+     "일"
+    ],
+    "commitments": [
+     "일정",
+     "약속",
+     "책무"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "curious": [
+     "궁금한",
+     "호기심이 많은"
+    ],
+    "about": [
+     "~에 대하여",
+     "대략"
+    ],
+    "complimentary": [
+     "무료의",
+     "칭찬하는"
+    ],
+    "perks": [
+     "특전",
+     "혜택"
+    ],
+    "lin's": [
+     "린의 (이름 관련)"
+    ],
+    "classes": [
+     "수업들",
+     "강좌들"
+    ],
+    "beyond": [
+     "~를 넘어서",
+     "이상으로"
+    ],
+    "just": [
+     "단지",
+     "방금"
+    ],
+    "provision": [
+     "제공",
+     "조항"
+    ],
+    "lastly": [
+     "마지막으로",
+     "끝으로"
+    ],
+    "please": [
+     "제발",
+     "부디",
+     "기쁘게 하다"
+    ],
+    "confirm": [
+     "확인하다",
+     "확정하다"
+    ],
+    "if": [
+     "만약 ~라면",
+     "~인지 아닌지"
+    ],
+    "bring": [
+     "가져오다",
+     "데려오다"
+    ],
+    "own": [
+     "자신의",
+     "소유하다"
+    ],
+    "securing": [
+     "안전하게 보관하는",
+     "확보하는"
+    ],
+    "belongings": [
+     "소지품",
+     "소유물"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "visits": [
+     "방문들",
+     "찾아감"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "those": [
+     "저것들",
+     "그 사람들"
+    ],
+    "on-site": [
+     "구내의",
+     "현장의"
+    ],
+    "sincerely": [
+     "진심으로",
+     "진정으로"
+    ],
+    "julian": [
+     "사람 이름 (줄리언)"
+    ],
+    "what": [
+     "무엇",
+     "어떤"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "inferred": [
+     "추론된",
+     "유추된"
+    ],
+    "deals": [
+     "거래",
+     "혜택 상품"
+    ],
+    "offered": [
+     "제공되는",
+     "주어진"
+    ],
+    "across": [
+     "~ 전반에 걸쳐",
+     "가로질러"
+    ],
+    "different": [
+     "다른",
+     "다양한"
+    ],
+    "programs": [
+     "프로그램",
+     "과정"
+    ],
+    "based": [
+     "기반을 둔",
+     "근거한"
+    ],
+    "fine": [
+     "세부적인",
+     "좋은"
+    ],
+    "print": [
+     "인쇄물",
+     "세부 약관"
+    ],
+    "they": [
+     "그들은",
+     "그것들은"
+    ],
+    "carry": [
+     "지니고 있다",
+     "포함하다"
+    ],
+    "expiration": [
+     "만료",
+     "만기"
+    ],
+    "timelines": [
+     "일정표",
+     "기간"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "bypassed": [
+     "우회되는",
+     "무시되는"
+    ],
+    "usage": [
+     "사용",
+     "이용"
+    ],
+    "automatically": [
+     "자동으로"
+    ],
+    "renew": [
+     "갱신하다",
+     "연장하다"
+    ],
+    "every": [
+     "모든",
+     "매 ~마다"
+    ],
+    "sixty": [
+     "예순의",
+     "60의"
+    ],
+    "unless": [
+     "~가 아니라면",
+     "만약 ~가 아니면"
+    ],
+    "canceled": [
+     "취소된"
+    ],
+    "remain": [
+     "남아 있다",
+     "~ 상태로 남다"
+    ],
+    "fully": [
+     "완전히",
+     "충분히"
+    ],
+    "active": [
+     "활동적인",
+     "유효한"
+    ],
+    "extendable": [
+     "연장 가능한"
+    ],
+    "completely": [
+     "완전히",
+     "전적으로"
+    ],
+    "refundable": [
+     "환불 가능한"
+    ],
+    "within": [
+     "~ 이내에",
+     "안에"
+    ],
+    "twenty-four": [
+     "24의"
+    ],
+    "hours": [
+     "시간들",
+     "시간"
+    ],
+    "why": [
+     "왜",
+     "어째서"
+    ],
+    "might": [
+     "~일지도 모른다",
+     "조금"
+    ],
+    "face": [
+     "직면하다",
+     "마주하다"
+    ],
+    "potential": [
+     "잠재적인",
+     "가능성 있는"
+    ],
+    "scheduling": [
+     "일정 잡기",
+     "스케줄링"
+    ],
+    "conflict": [
+     "갈등",
+     "충돌"
+    ],
+    "limitation": [
+     "제한",
+     "한계"
+    ],
+    "his": [
+     "그의"
+    ],
+    "planned": [
+     "계획된",
+     "예정된"
+    ],
+    "tuesday": [
+     "화요일"
+    ],
+    "evening": [
+     "저녁",
+     "밤"
+    ],
+    "is": [
+     "~이다 (be동사)"
+    ],
+    "exclusively": [
+     "독점적으로",
+     "전적으로"
+    ],
+    "reserved": [
+     "예약된",
+     "지정된"
+    ],
+    "instructors": [
+     "강사들",
+     "지도자들"
+    ],
+    "evenings": [
+     "저녁들",
+     "저녁 시간마다"
+    ],
+    "facility": [
+     "시설",
+     "기관"
+    ],
+    "may": [
+     "~일지도 모른다",
+     "허락하다"
+    ],
+    "occasionally": [
+     "가끔",
+     "종종"
+    ],
+    "interrupt": [
+     "중단시키다",
+     "방해하다"
+    ],
+    "regular": [
+     "정기적인",
+     "규칙적인"
+    ],
+    "weekday": [
+     "평일의"
+    ],
+    "schedules": [
+     "일정들",
+     "스케줄"
+    ],
+    "he": [
+     "그는"
+    ],
+    "must": [
+     "~해야 한다",
+     "필수적인"
+    ],
+    "complete": [
+     "완료하다",
+     "완벽한"
+    ],
+    "before": [
+     "~ 전에",
+     "앞서"
+    ],
+    "stepping": [
+     "발을 디디는",
+     "걷는"
+    ],
+    "onto": [
+     "~ 위로"
+    ],
+    "deck": [
+     "갑판",
+     "수영장가 바닥"
+    ],
+    "will": [
+     "~할 것이다",
+     "의지"
+    ],
+    "attends": [
+     "참석하다",
+     "다니다"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "primary": [
+     "주된",
+     "기본적인"
+    ],
+    "reason": [
+     "이유",
+     "근거"
+    ],
+    "carefully": [
+     "주의 깊게",
+     "조심스럽게"
+    ],
+    "verify": [
+     "확인하다",
+     "입증하다"
+    ],
+    "prerequisites": [
+     "선수 조건들",
+     "필수 조건"
+    ],
+    "registering": [
+     "등록하는",
+     "기록하는"
+    ],
+    "chosen": [
+     "선택된",
+     "고른"
+    ],
+    "tracks": [
+     "과정들",
+     "선로"
+    ],
+    "companies": [
+     "회사들"
+    ],
+    "demand": [
+     "요구하다",
+     "수요"
+    ],
+    "proof": [
+     "증거",
+     "증명"
+    ],
+    "processing": [
+     "처리",
+     "가공"
+    ],
+    "medical": [
+     "의학의",
+     "의료의"
+    ],
+    "claims": [
+     "청구",
+     "주장"
+    ],
+    "enforces": [
+     "시행하다",
+     "강요하다"
+    ],
+    "locks": [
+     "잠그다",
+     "자물쇠들"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "immediately": [
+     "즉시",
+     "곧바로"
+    ],
+    "when": [
+     "~할 때",
+     "언제"
+    ],
+    "begin": [
+     "시작하다"
+    ],
+    "four": [
+     "넷의",
+     "4"
+    ],
+    "zones": [
+     "구역들",
+     "지대"
+    ],
+    "simultaneously": [
+     "동시에"
+    ],
+    "specific": [
+     "구체적인",
+     "특정한"
+    ],
+    "clearances": [
+     "승인들",
+     "허가증"
+    ],
+    "professional": [
+     "전문적인",
+     "전문가"
+    ],
+    "referrals": [
+     "추천",
+     "의뢰서"
+    ],
+    "safety": [
+     "안전",
+     "보안"
+    ],
+    "screenings": [
+     "검진",
+     "심사",
+     "상영"
+    ]
+   }
+  },
+  {
+   "part": 3,
+   "name": "Reading for Information",
+   "title": "Municipal Implementation of Automated Organic Waste Sorting",
+   "topic": "Community",
+   "minutes": 10,
+   "layout": "information",
+   "passage": {
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "The municipal administration of Silver Creek recently introduced an automated organic waste sorting initiative, aiming to divert residential compostables from overcrowded municipal landfills. Under the revised civic sanitation framework, households are equipped with specialized optical-scanner bins that automatically categorize discarded materials. This technological overhaul seeks to minimize human sorting error, which has historically plagued municipal composting streams with non-compostable contaminants like soft plastics and heavy metals. City planners project that the automated sorting infrastructure will decrease household landfill contributions by roughly forty percent within the initial eighteen months of statewide rollout."
+     },
+     {
+      "label": "B",
+      "text": "Operational mechanics of the new receptacles rely on near-infrared spectroscopy and high-resolution optical cameras housed within the bin lid. When residents deposit organic waste, internal sensors analyze the molecular signature and surface morphology of the item in real time. If an item is deemed acceptable, an internal solenoid latch releases, allowing the material to drop into the primary storage compartment. Conversely, if a prohibited item is detected, the lid remains locked, and an exterior LED indicator flashes amber to prompt the resident to remove the non-compliant material before completing disposal."
+     },
+     {
+      "label": "C",
+      "text": "Despite the sophisticated engineering, municipal authorities encountered notable resistance from neighborhood demographics during the pilot phase. Privacy advocates voiced concerns regarding the data collected by optical scanners, questioning whether household consumption habits could be mapped through discarded packaging. In response, municipal officials enacted strict data minimization protocols, ensuring that sensor telemetry is permanently anonymized at the local hardware level without transmitting individual household profiles to central municipal servers. Furthermore, municipal outreach teams conducted localized workshops to demonstrate the mechanical reliability and sanitary safety of the optical sorting lids."
+     },
+     {
+      "label": "D",
+      "text": "Looking ahead, the city council has earmarked capital funding for a second-phase expansion that integrates automated sorting data with regional agricultural biogas facilities. By streamlining the purity of incoming organic feedstock, Silver Creek expects to generate higher-grade compost suitable for commercial agricultural resale, thereby subsidizing the operational maintenance of the sorting fleet. Independent environmental auditors have been retained to measure longitudinal efficacy, with preliminary quarterly reports indicating a steady downward trend in municipal refuse contamination rates since the mandatory rollout commenced."
+     }
+    ],
+    "segments": []
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "statement",
+     "question": "The primary objective of the new waste management strategy is to reduce the volume of household refuse reaching municipal disposal sites.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "시청은 가정용 퇴비성 폐기물이 과밀화된 매립지로 가는 것을 전환하는 것을 목표로 한다고 명시되어 있습니다.",
+     "optionNotesKo": [
+      "지문에서 매립지 폐기물 감축 목표를 직접적으로 설명합니다.",
+      "기계적 작동 방식은 다른 단락에 설명되어 있습니다.",
+      "주민들의 우려와 대응은 다른 단락에 기술되어 있습니다.",
+      "향후 재정 계획과 농업 바이오가스 연계는 다른 단락에 언급되어 있습니다.",
+      "해당 내용은 지문에 명시되어 있습니다."
+     ],
+     "evidence": "aiming to divert residential compostables from overcrowded municipal landfills"
+    },
+    {
+     "n": 2,
+     "role": "statement",
+     "question": "The bin utilizes advanced optical technology and spectroscopy to evaluate the composition of discarded items instantly.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "쓰레기통의 내부 센서가 실시간으로 물질의 분자 서명과 표면 형태를 분석한다고 언급되어 있습니다.",
+     "optionNotesKo": [
+      "전반적인 정책 도입 배경은 다른 단락에 있습니다.",
+      "적외선 분광학과 광학 카메라를 통한 실시간 분석 과정을 설명합니다.",
+      "주민들의 개인정보 보호 우려는 다른 단락에 나와 있습니다.",
+      "농업 바이오가스 시설과의 통합 계획은 다른 단락에 있습니다.",
+      "해당 내용은 지문에 명시되어 있습니다."
+     ],
+     "evidence": "internal sensors analyze the molecular signature and surface morphology of the item in real time"
+    },
+    {
+     "n": 3,
+     "role": "statement",
+     "question": "Local residents raised objections concerning potential surveillance and the tracking of personal consumption patterns through the device.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "프라이버시 옹호자들이 폐기된 포장재를 통해 가계 소비 습관이 매핑될 수 있는지 의문을 제기했다고 설명합니다.",
+     "optionNotesKo": [
+      "초기 정책 도입 목적은 다른 단락에 설명되어 있습니다.",
+      "기기의 기계적 작동 원리는 다른 단락에 기술되어 있습니다.",
+      "개인정보 보호와 소비 습관 추적에 대한 주민들의 우려를 다룹니다.",
+      "장기적인 환경 감사 및 재정 보조 계획은 다른 단락에 있습니다.",
+      "해당 내용은 지문에 명시되어 있습니다."
+     ],
+     "evidence": "questioning whether household consumption habits could be mapped through discarded packaging"
+    },
+    {
+     "n": 4,
+     "role": "statement",
+     "question": "Independent environmental auditors confirmed that contamination rates have decreased consistently since the mandatory implementation.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "독립적인 환경 감사관들이 의무 시행 이후 오염률의 지속적인 하락 추세를 보고했다고 명시되어 있습니다.",
+     "optionNotesKo": [
+      "도입 취지는 다른 단락에 언급되어 있습니다.",
+      "센서의 물리적 작동 방식은 다른 단락에 설명되어 있습니다.",
+      "시민 반발과 대응은 다른 단락에 기술되어 있습니다.",
+      "독립 감사관들의 예비 분기별 보고서가 오염률 감소를 나타내고 있음을 설명합니다.",
+      "해당 내용은 지문에 명시되어 있습니다."
+     ],
+     "evidence": "preliminary quarterly reports indicating a steady downward trend in municipal refuse contamination rates since the mandatory rollout commenced"
+    },
+    {
+     "n": 5,
+     "role": "statement",
+     "question": "City officials decided to fine households that repeatedly failed to remove non-compliant items from their optical-scanner bins.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "지문에는 규정 위반 가구에 대한 벌금 부과 조치에 대한 내용이 언급되어 있지 않습니다.",
+     "optionNotesKo": [
+      "단락 A는 쓰레기 전환 목표와 시스템 도입 배경을 다룹니다.",
+      "단락 B는 쓰레기통 센서의 작동 원리를 설명합니다.",
+      "단락 C는 주민 프라이버시 우려와 시의 대응을 다룹니다.",
+      "단락 D는 향후 확장 계획과 환경 감사를 설명합니다.",
+      "가구에 대한 벌금 부과 제도는 지문에 언급되지 않은 내용입니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 6,
+     "role": "statement",
+     "question": "The municipal administration originally tested the optical-scanner bins in commercial hospitality venues before deploying them residentially.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "상업 시설에서의 사전 테스트에 대한 내용은 지문에 존재하지 않습니다.",
+     "optionNotesKo": [
+      "단락 A는 가정용 유기 폐기물 감축을 설명합니다.",
+      "단락 B는 광학 센서의 작동 방식을 설명합니다.",
+      "단락 C는 주민들의 반발과 워크숍 개최를 다룹니다.",
+      "단락 D는 농업용 바이오가스 시설과의 연계를 설명합니다.",
+      "상업용 장소에서의 사전 테스트는 지문에서 다루지 않습니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 7,
+     "role": "statement",
+     "question": "Residents are required to pay a monthly maintenance fee to cover the high manufacturing costs of the specialized optical-scanner bins.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "쓰레기통 유지비를 주민이 부담한다는 내용은 지문에 전혀 언급되지 않았습니다.",
+     "optionNotesKo": [
+      "단락 A는 재정적 비용 부담이 아닌 폐기물 전환 목표를 다룹니다.",
+      "단락 B는 기계의 물리적 작동 메커니즘을 설명합니다.",
+      "단락 C는 프라이버시 우려와 시의 익명화 조치를 설명합니다.",
+      "단락 D는 농업용 퇴비 재판매를 통한 운영비 보전을 다룹니다.",
+      "주민이 월 유지비를 납부한다는 내용은 지문에 없습니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 8,
+     "role": "statement",
+     "question": "The optical sorting lids rely entirely on solar power panels mounted externally to operate their internal sensors and solenoids.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "태양광 패널을 전원으로 사용한다는 내용은 지문에 나와 있지 않습니다.",
+     "optionNotesKo": [
+      "단락 A는 광학 스캐너의 목적을 설명합니다.",
+      "단락 B는 센서와 카메라 작동을 다루지만 전원 공급원에 대해서는 언급하지 않습니다.",
+      "단락 C는 데이터 익명화 프로토콜을 설명합니다.",
+      "단락 D는 바이오가스 시설과의 통합을 다룹니다.",
+      "태양광 패널 사용은 지문에서 언급된 바가 없습니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 9,
+     "role": "statement",
+     "question": "Silver Creek’s waste initiative was modeled directly after a successful organic sorting program implemented in a neighboring province.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "인근 주의 프로그램을 모델로 삼았다는 역사적 배경은 지문에 포함되어 있지 않습니다.",
+     "optionNotesKo": [
+      "단락 A는 실버 크릭 시의 독자적인 폐기물 전환 계획을 소개합니다.",
+      "단락 B는 센서의 작동 방식을 설명합니다.",
+      "단락 C는 파일럿 단계에서의 주민 반발과 대응을 다룹니다.",
+      "단락 D는 향후 확장과 환경 감사 결과를 설명합니다.",
+      "타 지역 모델 차용 여부는 지문에 전혀 언급되지 않았습니다."
+     ],
+     "evidence": ""
+    }
+   ],
+   "glossary": {
+    "the": [
+     "그"
+    ],
+    "municipal": [
+     "시의",
+     "자치시의"
+    ],
+    "administration": [
+     "행정부",
+     "관리"
+    ],
+    "of": [
+     "~의"
+    ],
+    "silver": [
+     "은",
+     "실버"
+    ],
+    "creek": [
+     "시냇물",
+     "크릭"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "introduced": [
+     "도입했다",
+     "소개했다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "automated": [
+     "자동화된"
+    ],
+    "organic": [
+     "유기농의",
+     "유기물의"
+    ],
+    "waste": [
+     "폐기물",
+     "쓰레기"
+    ],
+    "sorting": [
+     "분류"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "aiming": [
+     "목표로 하는"
+    ],
+    "to": [
+     "~하기 위해"
+    ],
+    "divert": [
+     "돌리다",
+     "우회시키다"
+    ],
+    "residential": [
+     "주거지의",
+     "가정의"
+    ],
+    "compostables": [
+     "퇴비화할 수 있는 것들"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "overcrowded": [
+     "포화 상태인",
+     "초과된"
+    ],
+    "landfills": [
+     "매립지"
+    ],
+    "under": [
+     "~ 하에",
+     "밑에"
+    ],
+    "revised": [
+     "개정된",
+     "수정된"
+    ],
+    "civic": [
+     "도시의",
+     "시민의"
+    ],
+    "sanitation": [
+     "위생",
+     "청결"
+    ],
+    "framework": [
+     "체계",
+     "틀"
+    ],
+    "households": [
+     "가구",
+     "세대"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "equipped": [
+     "장착된",
+     "갖춘"
+    ],
+    "with": [
+     "~를 갖춘",
+     "~와 함께"
+    ],
+    "specialized": [
+     "특수 제작된",
+     "전문의"
+    ],
+    "optical-scanner": [
+     "광학 스캐너의"
+    ],
+    "bins": [
+     "통",
+     "쓰레기통"
+    ],
+    "that": [
+     "~하는",
+     "그것"
+    ],
+    "automatically": [
+     "자동으로"
+    ],
+    "categorize": [
+     "분류하다"
+    ],
+    "discarded": [
+     "폐기된",
+     "버려진"
+    ],
+    "materials": [
+     "물질",
+     "재료"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "technological": [
+     "기술적인"
+    ],
+    "overhaul": [
+     "전면 개편",
+     "점검"
+    ],
+    "seeks": [
+     "모색하다",
+     "추구하다"
+    ],
+    "minimize": [
+     "최소화하다"
+    ],
+    "human": [
+     "인간의",
+     "사람의"
+    ],
+    "error": [
+     "실수",
+     "오류"
+    ],
+    "which": [
+     "어떤",
+     "~것"
+    ],
+    "has": [
+     "가지다",
+     "~해 왔다"
+    ],
+    "historically": [
+     "역사적으로",
+     "그동안"
+    ],
+    "plagued": [
+     "괴롭혀온",
+     "시달리게 한"
+    ],
+    "composting": [
+     "퇴비화"
+    ],
+    "streams": [
+     "흐름",
+     "처리 계통"
+    ],
+    "non-compostable": [
+     "퇴비화할 수 없는"
+    ],
+    "contaminants": [
+     "오염 물질"
+    ],
+    "like": [
+     "~ 같은",
+     "처럼"
+    ],
+    "soft": [
+     "부드러운",
+     "연질의"
+    ],
+    "plastics": [
+     "플라스틱류"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "heavy": [
+     "중(重)의",
+     "무거운"
+    ],
+    "metals": [
+     "금속"
+    ],
+    "city": [
+     "도시의",
+     "시"
+    ],
+    "planners": [
+     "계획가",
+     "설계자"
+    ],
+    "project": [
+     "예상하다",
+     "계획하다"
+    ],
+    "infrastructure": [
+     "기반 시설"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "decrease": [
+     "감소시키다"
+    ],
+    "household": [
+     "가정의",
+     "가구"
+    ],
+    "landfill": [
+     "매립지"
+    ],
+    "contributions": [
+     "기여",
+     "투입량"
+    ],
+    "by": [
+     "~만큼",
+     "~에 의해"
+    ],
+    "roughly": [
+     "대략",
+     "거의"
+    ],
+    "forty": [
+     "40의",
+     "마흔의"
+    ],
+    "percent": [
+     "퍼센트"
+    ],
+    "within": [
+     "이내에",
+     "~ 안에"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "eighteen": [
+     "18의",
+     "열여덟의"
+    ],
+    "months": [
+     "개월"
+    ],
+    "statewide": [
+     "주 전역에 걸친"
+    ],
+    "rollout": [
+     "출시",
+     "배포"
+    ],
+    "operational": [
+     "작동상의",
+     "운영상의"
+    ],
+    "mechanics": [
+     "역학",
+     "작동 원리"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "receptacles": [
+     "용기",
+     "통"
+    ],
+    "rely": [
+     "의존하다",
+     "기반을 두다"
+    ],
+    "on": [
+     "~에"
+    ],
+    "near-infrared": [
+     "근적외선의"
+    ],
+    "spectroscopy": [
+     "분광법"
+    ],
+    "high-resolution": [
+     "고해상도의"
+    ],
+    "optical": [
+     "광학의"
+    ],
+    "cameras": [
+     "카메라"
+    ],
+    "housed": [
+     "내장된",
+     "수용된"
+    ],
+    "bin": [
+     "통",
+     "쓰레기통"
+    ],
+    "lid": [
+     "뚜껑"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "residents": [
+     "주민"
+    ],
+    "deposit": [
+     "넣다",
+     "예치하다"
+    ],
+    "internal": [
+     "내부의"
+    ],
+    "sensors": [
+     "센서"
+    ],
+    "analyze": [
+     "분석하다"
+    ],
+    "molecular": [
+     "분자의"
+    ],
+    "signature": [
+     "특성",
+     "서명"
+    ],
+    "surface": [
+     "표면의",
+     "표면"
+    ],
+    "morphology": [
+     "형태학",
+     "형태"
+    ],
+    "item": [
+     "물품",
+     "항목"
+    ],
+    "in": [
+     "~에서",
+     "~안에"
+    ],
+    "real": [
+     "실제의"
+    ],
+    "time": [
+     "시간",
+     "실시간"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "deemed": [
+     "간주되는",
+     "여겨지는"
+    ],
+    "acceptable": [
+     "허용되는",
+     "적절한"
+    ],
+    "solenoid": [
+     "솔레노이드"
+    ],
+    "latch": [
+     "걸쇠",
+     "잠금장치"
+    ],
+    "releases": [
+     "열리다",
+     "풀어주다"
+    ],
+    "allowing": [
+     "허용하는"
+    ],
+    "material": [
+     "물질",
+     "재료"
+    ],
+    "drop": [
+     "떨어지다"
+    ],
+    "into": [
+     "~ 안으로"
+    ],
+    "primary": [
+     "주요한",
+     "1차의"
+    ],
+    "storage": [
+     "저장소",
+     "보관함"
+    ],
+    "compartment": [
+     "구획",
+     "칸"
+    ],
+    "conversely": [
+     "반대로",
+     "역으로"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "prohibited": [
+     "금지된"
+    ],
+    "detected": [
+     "감지된",
+     "발견된"
+    ],
+    "remains": [
+     "상태를 유지하다",
+     "남아 있다"
+    ],
+    "locked": [
+     "잠긴"
+    ],
+    "exterior": [
+     "외부의"
+    ],
+    "led": [
+     "발광 다이오드",
+     "LED"
+    ],
+    "indicator": [
+     "표시기",
+     "지표"
+    ],
+    "flashes": [
+     "깜빡이다",
+     "빛나다"
+    ],
+    "amber": [
+     "황색의",
+     "호박색"
+    ],
+    "prompt": [
+     "촉구하다",
+     "유도하다"
+    ],
+    "resident": [
+     "거주자",
+     "주민"
+    ],
+    "remove": [
+     "제거하다",
+     "치우다"
+    ],
+    "non-compliant": [
+     "규정을 따르지 않는",
+     "부적합한"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "completing": [
+     "완료하는",
+     "마치는"
+    ],
+    "disposal": [
+     "처분",
+     "폐기"
+    ],
+    "despite": [
+     "~에도 불구하고"
+    ],
+    "sophisticated": [
+     "정교한",
+     "고성능의"
+    ],
+    "engineering": [
+     "공학",
+     "설계"
+    ],
+    "authorities": [
+     "당국",
+     "관계자들"
+    ],
+    "encountered": [
+     "마주하다",
+     "부딪히다"
+    ],
+    "notable": [
+     "주목할 만한",
+     "상당한"
+    ],
+    "resistance": [
+     "저항",
+     "반발"
+    ],
+    "neighborhood": [
+     "지역",
+     "이웃"
+    ],
+    "demographics": [
+     "인구통계",
+     "주민 집단"
+    ],
+    "during": [
+     "~동안"
+    ],
+    "pilot": [
+     "시범적인",
+     "파일럿"
+    ],
+    "phase": [
+     "단계"
+    ],
+    "privacy": [
+     "사생활",
+     "프라이버시"
+    ],
+    "advocates": [
+     "옹호자들",
+     "지지자들"
+    ],
+    "voiced": [
+     "표명했다",
+     "나타냈다"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "regarding": [
+     "~에 관한"
+    ],
+    "data": [
+     "데이터",
+     "자료"
+    ],
+    "collected": [
+     "수집된"
+    ],
+    "scanners": [
+     "스캐너"
+    ],
+    "questioning": [
+     "의문을 제기하는"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "consumption": [
+     "소비"
+    ],
+    "habits": [
+     "습관"
+    ],
+    "could": [
+     "~할 수 있다"
+    ],
+    "be": [
+     "~되다",
+     "이다"
+    ],
+    "mapped": [
+     "매핑되다",
+     "파악되다"
+    ],
+    "through": [
+     "~을 통해"
+    ],
+    "packaging": [
+     "포장재",
+     "포장"
+    ],
+    "response": [
+     "응답",
+     "반응"
+    ],
+    "officials": [
+     "관리들",
+     "관계자"
+    ],
+    "enacted": [
+     "제정했다",
+     "시행했다"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "minimization": [
+     "최소화"
+    ],
+    "protocols": [
+     "규약",
+     "프로토콜"
+    ],
+    "ensuring": [
+     "보장하는",
+     "확인하는"
+    ],
+    "sensor": [
+     "센서"
+    ],
+    "telemetry": [
+     "원격 측정 데이터"
+    ],
+    "permanently": [
+     "영구적으로"
+    ],
+    "anonymized": [
+     "익명화된"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "local": [
+     "지역의",
+     "로컬의"
+    ],
+    "hardware": [
+     "하드웨어"
+    ],
+    "level": [
+     "수준"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "transmitting": [
+     "전송하는"
+    ],
+    "individual": [
+     "개인의",
+     "개별의"
+    ],
+    "profiles": [
+     "프로필",
+     "정보"
+    ],
+    "central": [
+     "중앙의"
+    ],
+    "servers": [
+     "서버"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "outreach": [
+     "지원 활동",
+     "접점 활동"
+    ],
+    "teams": [
+     "팀"
+    ],
+    "conducted": [
+     "실시했다",
+     "행했다"
+    ],
+    "localized": [
+     "지역화된"
+    ],
+    "workshops": [
+     "워크숍",
+     "연수"
+    ],
+    "demonstrate": [
+     "시연하다",
+     "보여주다"
+    ],
+    "mechanical": [
+     "기계적의"
+    ],
+    "reliability": [
+     "신뢰성"
+    ],
+    "sanitary": [
+     "위생적인"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "lids": [
+     "뚜껑"
+    ],
+    "looking": [
+     "바라보는",
+     "앞을 내다보는"
+    ],
+    "ahead": [
+     "앞으로",
+     "미래에"
+    ],
+    "council": [
+     "의회",
+     "협의회"
+    ],
+    "earmarked": [
+     "책정된",
+     "배정된"
+    ],
+    "capital": [
+     "자본의",
+     "자금"
+    ],
+    "funding": [
+     "자금 지원"
+    ],
+    "for": [
+     "~를 위한"
+    ],
+    "second-phase": [
+     "2단계의"
+    ],
+    "expansion": [
+     "확장"
+    ],
+    "integrates": [
+     "통합하다"
+    ],
+    "regional": [
+     "지역의"
+    ],
+    "agricultural": [
+     "농업의"
+    ],
+    "biogas": [
+     "바이오가스"
+    ],
+    "facilities": [
+     "시설"
+    ],
+    "streamlining": [
+     "간소화하는",
+     "효율화하는"
+    ],
+    "purity": [
+     "순도"
+    ],
+    "incoming": [
+     "들어오는"
+    ],
+    "feedstock": [
+     "원료",
+     "투입물"
+    ],
+    "expects": [
+     "기대하다",
+     "예상하다"
+    ],
+    "generate": [
+     "생산하다",
+     "발생시키다"
+    ],
+    "higher-grade": [
+     "고품급의",
+     "더 높은 등급의"
+    ],
+    "compost": [
+     "퇴비"
+    ],
+    "suitable": [
+     "적합한"
+    ],
+    "commercial": [
+     "상업적인"
+    ],
+    "resale": [
+     "재판매"
+    ],
+    "thereby": [
+     "그렇게 함으로써"
+    ],
+    "subsidizing": [
+     "보조하는",
+     "지원하는"
+    ],
+    "maintenance": [
+     "유지 보수"
+    ],
+    "fleet": [
+     "차량 보유 대수",
+     "함대"
+    ],
+    "independent": [
+     "독립적인"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "auditors": [
+     "감사관",
+     "회계감사원"
+    ],
+    "have": [
+     "가지다",
+     "~해왔다"
+    ],
+    "been": [
+     "~되어 왔다"
+    ],
+    "retained": [
+     "고용된",
+     "유지된"
+    ],
+    "measure": [
+     "측정하다"
+    ],
+    "longitudinal": [
+     "종단간의",
+     "장기적인"
+    ],
+    "efficacy": [
+     "효과",
+     "효효성"
+    ],
+    "preliminary": [
+     "예비의",
+     "임시의"
+    ],
+    "quarterly": [
+     "분기별의",
+     "연 4회의"
+    ],
+    "reports": [
+     "보고서",
+     "보도"
+    ],
+    "indicating": [
+     "나타내는",
+     "보여주는"
+    ],
+    "steady": [
+     "꾸준한",
+     "안정된"
+    ],
+    "downward": [
+     "하향의",
+     "아래쪽의"
+    ],
+    "trend": [
+     "추세",
+     "경향"
+    ],
+    "refuse": [
+     "쓰레기",
+     "거절하다"
+    ],
+    "contamination": [
+     "오염"
+    ],
+    "rates": [
+     "비율",
+     "요금"
+    ],
+    "since": [
+     "~ 이후로",
+     "~ 때문에"
+    ],
+    "mandatory": [
+     "의무적인",
+     "필수의"
+    ],
+    "commenced": [
+     "시작된",
+     "시작했다"
+    ],
+    "objective": [
+     "목표",
+     "객관적인"
+    ],
+    "management": [
+     "관리",
+     "경영"
+    ],
+    "strategy": [
+     "전략"
+    ],
+    "reduce": [
+     "줄이다",
+     "감소시키다"
+    ],
+    "volume": [
+     "양",
+     "부피",
+     "음량"
+    ],
+    "reaching": [
+     "도달하는",
+     "이르는"
+    ],
+    "sites": [
+     "장소",
+     "부지"
+    ],
+    "b": [
+     "보기 B (이름/기호)",
+     "영어 알파벳 B"
+    ],
+    "c": [
+     "보기 C (이름/기호)",
+     "영어 알파벳 C"
+    ],
+    "d": [
+     "보기 D (이름/기호)",
+     "영어 알파벳 D"
+    ],
+    "e": [
+     "보기 E (이름/기호)",
+     "영어 알파벳 E"
+    ],
+    "not": [
+     "아니다",
+     "않다"
+    ],
+    "given": [
+     "주어진",
+     "특정의"
+    ],
+    "utilizes": [
+     "이용한다",
+     "활용한다"
+    ],
+    "advanced": [
+     "고도의",
+     "선진의",
+     "진보한"
+    ],
+    "technology": [
+     "기술"
+    ],
+    "evaluate": [
+     "평가하다"
+    ],
+    "composition": [
+     "구성",
+     "작곡",
+     "성분"
+    ],
+    "items": [
+     "물품",
+     "항목"
+    ],
+    "instantly": [
+     "즉시",
+     "즉각"
+    ],
+    "raised": [
+     "제기했다",
+     "올렸다"
+    ],
+    "objections": [
+     "이의",
+     "반대"
+    ],
+    "concerning": [
+     "~에 관한",
+     "~에 대하여"
+    ],
+    "potential": [
+     "잠재적인",
+     "가능성"
+    ],
+    "surveillance": [
+     "감시"
+    ],
+    "tracking": [
+     "추적"
+    ],
+    "personal": [
+     "개인의",
+     "개인적인"
+    ],
+    "patterns": [
+     "유형",
+     "양상",
+     "패턴"
+    ],
+    "device": [
+     "장치",
+     "기기"
+    ],
+    "confirmed": [
+     "확인했다",
+     "확정했다"
+    ],
+    "decreased": [
+     "감소했다",
+     "줄어들었다"
+    ],
+    "consistently": [
+     "지속적으로",
+     "일관되게"
+    ],
+    "implementation": [
+     "시행",
+     "실행"
+    ],
+    "decided": [
+     "결정했다"
+    ],
+    "fine": [
+     "벌금을 부과하다",
+     "좋은"
+    ],
+    "repeatedly": [
+     "반복해서",
+     "거듭"
+    ],
+    "failed": [
+     "실패했다",
+     "~하지 못했다"
+    ],
+    "their": [
+     "그들의",
+     "그것들의"
+    ],
+    "originally": [
+     "원래",
+     "당초에"
+    ],
+    "tested": [
+     "시험했다",
+     "테스트했다"
+    ],
+    "hospitality": [
+     "요식업계의",
+     "환대"
+    ],
+    "venues": [
+     "장소",
+     "시설"
+    ],
+    "deploying": [
+     "배치하는",
+     "활용하는"
+    ],
+    "them": [
+     "그들을",
+     " 그것들을"
+    ],
+    "residentially": [
+     "주거 지역에",
+     "주거용으로"
+    ],
+    "required": [
+     "요구되는",
+     "필요한"
+    ],
+    "pay": [
+     "지불하다",
+     "내다"
+    ],
+    "monthly": [
+     "월간의",
+     "매달의"
+    ],
+    "fee": [
+     "요금",
+     "수수료"
+    ],
+    "cover": [
+     "충당하다",
+     "덮다"
+    ],
+    "high": [
+     "높은",
+     "고도의"
+    ],
+    "manufacturing": [
+     "제조의",
+     "생산의"
+    ],
+    "costs": [
+     "비용",
+     "원가"
+    ],
+    "entirely": [
+     "온전히",
+     "전적으로"
+    ],
+    "solar": [
+     "태양광의",
+     "태양의"
+    ],
+    "power": [
+     "전력",
+     "동력",
+     "힘"
+    ],
+    "panels": [
+     "패널",
+     "판"
+    ],
+    "mounted": [
+     "장착된",
+     "설치된"
+    ],
+    "externally": [
+     "외부에",
+     "외적으로"
+    ],
+    "operate": [
+     "작동시키다",
+     "운영하다"
+    ],
+    "solenoids": [
+     "솔레노이드",
+     "전자기 코일 장치"
+    ],
+    "creek's": [
+     "크리크의 (고유명사 소유격)",
+     "시냇물의"
+    ],
+    "was": [
+     "~였다",
+     "~이었다"
+    ],
+    "modeled": [
+     "본뜬",
+     "모델로 한"
+    ],
+    "directly": [
+     "직접",
+     "곧바로"
+    ],
+    "after": [
+     "~을 본따서",
+     "~ 후에"
+    ],
+    "successful": [
+     "성공적인"
+    ],
+    "program": [
+     "프로그램",
+     "계획"
+    ],
+    "implemented": [
+     "시행된",
+     "구현된"
+    ],
+    "neighboring": [
+     "인근의",
+     "이웃하는"
+    ],
+    "province": [
+     "주",
+     "도 (행정 구역)"
+    ]
+   }
+  },
+  {
+   "part": 4,
+   "name": "Reading for Viewpoints",
+   "title": "Debating Urban Densification and Heritage Preservation in Silver Creek",
+   "topic": "Community",
+   "minutes": 13,
+   "layout": "viewpoints",
+   "passage": {
+    "paragraphs": [
+     "The picturesque municipality of Silver Creek has long prided itself on its Victorian-era streetscapes, low-rise residential character, and tight-knit neighbourhood culture. However, as housing affordability reaches unprecedented crises across the region, municipal planners have introduced the Silver Creek Comprehensive Growth Strategy. This ambitious blueprint proposes rezoning major transit corridors for mid-rise multi-family housing, aiming to inject thousands of new residential units into the historically protected core. While all stakeholders acknowledge the pressing need for housing solutions, the community remains profoundly polarized over the extent to which heritage preservation should be compromised to accommodate modern urban expansion.",
+     "Dr. Alistair Vance, a prominent architectural historian and spokesperson for the Silver Creek Heritage Conservancy, argues that the municipality's unique architectural identity is an irreplaceable cultural asset that anchors civic pride. Vance contends that allowing contemporary five-storey developments along Heritage Avenue will permanently compromise the district's cohesive Victorian aesthetic, turning a historic enclave into a homogenized suburb. Furthermore, he suggests that density increases do not automatically translate into affordability without rigorous inclusionary zoning mandates. Vance advocates for directing growth toward underutilized industrial brownfields on the periphery rather than encroaching upon established heritage zones, maintaining that urban vitality can be achieved without sacrificing historical integrity.",
+     "Conversely, urban planning professor Dr. Maya Lin champions the comprehensive growth strategy as an overdue imperative for social equity and environmental sustainability. Lin asserts that preserving architectural façades at the expense of human habitation exacerbates exclusionary zoning, pushing working-class families and young professionals entirely out of the municipality. She points out that distributed infill along transit arteries promotes active transportation, reduces municipal carbon footprints, and optimizes existing infrastructure rather than encouraging environmentally costly urban sprawl. Lin maintains that contemporary architectural interventions can complement historical contexts through thoughtful design standards, rendering the false dichotomy between heritage and housing a barrier to progressive community evolution.",
+     "While both scholars agree that Silver Creek must navigate population pressures prudently, their fundamental divergence lies in risk prioritization. Vance prioritizes the intangible value of place-attachment and cultural continuity, fearing that irreversible alterations will permanently erode the town's distinctiveness. Lin, on the other hand, prioritizes systemic accessibility and ecological efficiency, contending that freezing neighbourhoods in amber serves only affluent property owners while locking out future generations. This ideological clash encapsulates the broader Canadian municipal dilemma: how to balance the nostalgic allure of our built heritage with the urgent humanitarian mandate of equitable shelter."
+    ],
+    "segments": [
+     {
+      "text": "This municipal debate encapsulates a deeply entrenched dilemma that many Canadian towns face today. On one hand, protecting our architectural history provides a sense of community identity, which ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 6
+     },
+     {
+      "text": " can help anchor civic pride. Dr. Vance makes a compelling case for safeguarding these intangible values against hasty overdevelopment. However, dismissing densification entirely ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": " ignores the acute housing affordability crisis facing younger generations. Dr. Lin rightly points out that exclusionary zoning policies ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": " disproportionately benefit affluent property owners while locking out working-class families. Rather than viewing this as an impossible binary choice, municipal leaders should pursue hybrid planning models. By enforcing stringent design guidelines, we can ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": " integrate modern infill housing without erasing local heritage. Ultimately, Silver Creek must evolve dynamically because ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": " freezing neighbourhoods in amber fails to address pressing social realities.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "What is Dr. Alistair Vance's primary concern regarding the proposed mid-rise developments?",
+     "options": [
+      "The total elimination of all industrial brownfield sites on the town's outer edges.",
+      "The immediate displacement of all current Victorian-era homeowners from their properties.",
+      "The immediate financial bankruptcy of local municipal infrastructure due to increased users.",
+      "The permanent destruction of the district's uniform historical charm and character."
+     ],
+     "answerIndex": 3,
+     "explanationKo": "밴스 박사는 Heritage Avenue를 따라 들어서는 현대식 건물이 빅토리아 시대의 일관된 미적 감각을 영구히 손상시킬 것이라고 우려합니다. 원문에서 'permanently compromise the district's cohesive Victorian aesthetic'이라고 언급하고 있습니다.",
+     "optionNotesKo": [
+      "오히려 산업용 브라운필드 개발을 지지하므로 이 주장은 틀렸습니다.",
+      "현재 주택 소유자의 즉각적인 강제 퇴거에 대해서는 언급된 바 없습니다.",
+      "기반 시설의 재정적 파산에 대한 언급은 본문에 없습니다.",
+      "지구의 일관된 역사적 매력과 특성의 영구적인 손상을 우려한다는 점을 정확히 패러프레이징했습니다."
+     ],
+     "evidence": "permanently compromise the district's cohesive Victorian aesthetic"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "How does Dr. Maya Lin view the relationship between architectural heritage and housing availability?",
+     "options": [
+      "She argues that historical architecture should be entirely demolished to build public parks.",
+      "She feels that heritage conservation and high-density housing are completely compatible without any design standards.",
+      "She believes that protecting historical façades while ignoring housing needs worsens exclusionary zoning.",
+      "She maintains that housing is less important than preserving the aesthetic of older neighbourhoods."
+     ],
+     "answerIndex": 2,
+     "explanationKo": "린 박사는 역사적 파사드 보호가 인간 거주의 희생을 치르게 되면 배타적 용도 지역제를 악화시킨다고 주장합니다. 원문에서 'preserving architectural façades at the expense of human habitation exacerbates exclusionary zoning'이라고 명시되어 있습니다.",
+     "optionNotesKo": [
+      "공공 공원을 만들기 위해 역사적 건물을 철거해야 한다는 내용은 없습니다.",
+      "디자인 기준이 전혀 필요 없다고 주장한 적이 없으며, 사려 깊은 디자인 표준을 강조했습니다.",
+      "역사적 외관 보호가 주거 수요를 무시할 경우 배타적 구역제를 악화시킨다는 저자의 주장을 정확히 담고 있습니다.",
+      "주거보다 미관이 더 중요하다고 주장하기는커녕 정반대의 입장을 취합니다."
+     ],
+     "evidence": "preserving architectural façades at the expense of human habitation exacerbates exclusionary zoning"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "What alternative growth strategy does Dr. Vance propose instead of building in heritage zones?",
+     "options": [
+      "Constructing high-rise apartment complexes directly within municipal parks and green spaces.",
+      "Expanding highway systems to connect Silver Creek with larger neighbouring cities.",
+      "Halting all population growth and closing the municipal borders to new residents.",
+      "Directing new urban expansion toward underutilized industrial lands on the town's outskirts."
+     ],
+     "answerIndex": 3,
+     "explanationKo": "밴스 박사는 역사 지구 침해 대신 주변부의 활용되지 않는 산업용 브라운필드로 성장을 유도할 것을 제안합니다. 원문은 'directing growth toward underutilized industrial brownfields on the periphery'라고 언급합니다.",
+     "optionNotesKo": [
+      "공원이나 녹지 공간에 고층 아파트를 짓자고 한 적이 없습니다.",
+      "고속도로 시스템 확장에 관한 내용은 언급되지 않았습니다.",
+      "인구 성장을 완전히 중단하자는 주장은 본문에 없습니다.",
+      "마을 외곽의 활용도가 낮은 산업 부지로 성장을 유도해야 한다는 주장을 올바르게 재구성했습니다."
+     ],
+     "evidence": "directing growth toward underutilized industrial brownfields on the periphery"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "According to the passage, what is the core ideological clash between the two scholars?",
+     "options": [
+      "A fierce debate regarding the taxation rates applied to industrial property owners versus residents.",
+      "A fundamental disagreement over whether to prioritize cultural continuity or systemic accessibility and efficiency.",
+      "A financial dispute concerning the budget allocation for public transit infrastructure.",
+      "An irreconcilable argument about the best architectural style for municipal public schools."
+     ],
+     "answerIndex": 1,
+     "explanationKo": "두 학자의 근본적인 충돌은 문화적 연속성을 우선시할 것인가, 아니면 체계적 접근성과 생태적 효율성을 우선시할 것인가에 있습니다. 원문은 'Vance prioritizes the intangible value of place-attachment... Lin... prioritizes systemic accessibility and ecological efficiency'라고 밝힙니다.",
+     "optionNotesKo": [
+      "재산세율에 대한 논쟁은 본문에 등장하지 않습니다.",
+      "장소 애착과 문화적 연속성 대 체계적 접근성과 효율성의 대립이라는 본문의 핵심 요지를 정확히 반영합니다.",
+      "대중교통 예산 배분에 관한 재정적 분쟁이 핵심 갈등이 아닙니다.",
+      "공립학교 건축 양식에 대한 논쟁은 다루어지지 않았습니다."
+     ],
+     "evidence": "Vance prioritizes the intangible value of place-attachment and cultural continuity, fearing that irreversible alterations will permanently erode the town's distinctiveness. Lin, on the other hand, prioritizes systemic accessibility and ecological efficiency"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "How does Dr. Lin respond to the claim that mid-rise developments will destroy Silver Creek's character?",
+     "options": [
+      "She argues that modern architectural interventions can integrate harmoniously with historical contexts through thoughtful design.",
+      "She suggests that historical character should be preserved only for wealthy property owners.",
+      "She believes that architectural character is entirely irrelevant to community well-being.",
+      "She claims that the town's historical character is completely fake and lacks any genuine cultural value."
+     ],
+     "answerIndex": 0,
+     "explanationKo": "린 박사는 사려 깊은 디자인 기준을 통해 현대적 건축 개입이 역사적 맥락과 조화를 이룰 수 있다고 주장합니다. 원문은 'contemporary architectural interventions can complement historical contexts through thoughtful design standards'라고 전합니다.",
+     "optionNotesKo": [
+      "사려 깊은 디자인 표준을 통해 현대 건축이 역사적 맥락을 보완할 수 있다는 주장을 정확히 요약했습니다.",
+      "부유한 재산 소유자만을 위해 보존해야 한다는 주장은 오히려 린 박사가 비판하는 대상입니다.",
+      "건축적 성격이 지역사회 복지와 무관하다고 말한 적이 없습니다.",
+      "역사적 성격이 가짜라고 주장한 바 없습니다."
+     ],
+     "evidence": "contemporary architectural interventions can complement historical contexts through thoughtful design standards"
+    },
+    {
+     "n": 6,
+     "role": "blank",
+     "question": "On one hand, protecting our architectural history provides a sense of community identity, which ______.",
+     "options": [
+      "can help anchor civic pride",
+      "destroys the local natural ecosystem",
+      "causes immediate municipal bankruptcy",
+      "drives away all prospective tourists"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "역사 보존이 지역사회 정체성을 제공하며 시민적 자부심을 고취하는 데 기여한다는 점을 나타냅니다. 원문에서 'anchors civic pride'라고 언급했습니다.",
+     "optionNotesKo": [
+      "시민적 자부심을 고정시키는 역할을 한다는 본문의 내용을 올바르게 패러프레이징했습니다.",
+      "자연 생태계 파괴에 대한 언급은 없습니다.",
+      "지자체 파산과는 관련이 없습니다.",
+      "관광객을 쫓아낸다는 내용은 본문에 없습니다."
+     ],
+     "evidence": "anchors civic pride"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "However, dismissing densification entirely ______.",
+     "options": [
+      "guarantees lower property taxes for every single resident",
+      "solves the town's long-term environmental degradation problems",
+      "preserves the natural industrial brownfields perfectly",
+      "ignores the acute housing affordability crisis facing younger generations"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "밀집화를 완전히 배제하는 것은 젊은 세대가 직면한 심각한 주택 구입난을 무시하는 처사라는 린 박사의 주장과 일맥상통합니다. 원문은 주택 구입난을 해결해야 함을 시사합니다.",
+     "optionNotesKo": [
+      "재산세 인하를 보장한다는 내용은 없습니다.",
+      "환경 파괴 문제를 해결한다는 주장과는 거리가 멉니다.",
+      "브라운필드 보존과는 관련이 없습니다.",
+      "젊은 세대가 직면한 주택 구입 능력 위기를 무시한다는 본문의 맥락과 일치합니다."
+     ],
+     "evidence": "housing affordability reaches unprecedented crises"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "Dr. Lin rightly points out that exclusionary zoning policies ______.",
+     "options": [
+      "encourage the immediate expansion of industrial brownfields on the outskirts",
+      "create endless opportunities for low-income tenants to purchase historic estates",
+      "disproportionately benefit affluent property owners while locking out working-class families",
+      "protect the Victorian streetscapes from any form of modern contamination"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "배타적 용도 지역제가 부유한 건물주에게 이익을 주고 근로자 계층을 배제한다고 지적합니다. 원문은 'serves only affluent property owners while locking out future generations'라고 말합니다.",
+     "optionNotesKo": [
+      "주변부 산업용지의 확장을 장려한다는 내용은 틀렸습니다.",
+      "저소득 임차인의 역사적 저택 구입 기회를 만든다는 내용은 거짓입니다.",
+      "부유한 소유자에게 이익이 되고 미래 세대나 근로 계층을 소외시킨다는 본문 내용을 반영합니다.",
+      "현대적 오염으로부터 빅토리아 가로 경관을 보호한다는 주장은 밴스 박사의 입장과 유사합니다."
+     ],
+     "evidence": "serves only affluent property owners while locking out future generations"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "By enforcing stringent design guidelines, we can ______.",
+     "options": [
+      "prevent any new residents from moving into Silver Creek",
+      "demolish all historical Victorian buildings across the municipality",
+      "integrate modern infill housing without erasing local heritage",
+      "transform every residential street into an industrial brownfield"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "엄격한 디자인 지침을 시행함으로써 지역 유산을 지우지 않고 현대식 채움 주택을 통합할 수 있습니다. 원문에서 'contemporary architectural interventions can complement historical contexts through thoughtful design standards'라고 언급했습니다.",
+     "optionNotesKo": [
+      "신규 전입을 막는 것은 주택 위기 해결책에 반합니다.",
+      "모든 역사적 건물을 철거하자는 주장은 양측 모두의 입장이 아닙니다.",
+      "지역 유산을 훼손하지 않고 현대식 주택을 조화시킬 수 있다는 의미를 정확히 담고 있습니다.",
+      "모든 주거용 거리를 산업 단지로 바꾼다는 것은 왜곡된 주장입니다."
+     ],
+     "evidence": "contemporary architectural interventions can complement historical contexts through thoughtful design standards"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "Ultimately, Silver Creek must evolve dynamically because ______.",
+     "options": [
+      "the municipal government has unlimited funds for urban expansion",
+      "freezing neighbourhoods in amber fails to address pressing social realities",
+      "historic preservation is universally recognized as illegal",
+      "all historical buildings have already been completely destroyed by storms"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "동네를 호박 속에 가두어 두는 것은 시급한 사회적 현실을 해결하지 못하므로 진화해야 합니다. 원문은 'freezing neighbourhoods in amber serves only affluent property owners while locking out future generations'라고 지적합니다.",
+     "optionNotesKo": [
+      "지자체 자금이 무제한이라는 언급은 없습니다.",
+      "마을을 과거에 박제해 두는 것이 긴박한 사회적 현실 해결에 도움이 되지 않는다는 본문의 비판을 반영합니다.",
+      "역사 보존이 불법이라는 내용은 사실이 아닙니다.",
+      "폭풍으로 건물이 파괴되었다는 내용은 본문에 없습니다."
+     ],
+     "evidence": "freezing neighbourhoods in amber serves only affluent property owners while locking out future generations"
+    }
+   ],
+   "glossary": {
+    "the": [
+     "그",
+     "정관사"
+    ],
+    "picturesque": [
+     "그림 같이 아름다운",
+     "풍경이 좋은"
+    ],
+    "municipality": [
+     "지방자치단체",
+     "시 자치구"
+    ],
+    "of": [
+     "의",
+     "...의"
+    ],
+    "silver": [
+     "은",
+     "은색"
+    ],
+    "creek": [
+     "시내",
+     "개울"
+    ],
+    "has": [
+     "가지다",
+     "있다"
+    ],
+    "long": [
+     "오랫동안",
+     "긴"
+    ],
+    "prided": [
+     "자랑하다",
+     "자부하다"
+    ],
+    "itself": [
+     "스스로",
+     "그 자체"
+    ],
+    "on": [
+     "...에 대하여",
+     "...위에"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "victorian-era": [
+     "빅토리아 시대의"
+    ],
+    "streetscapes": [
+     "거리 풍경"
+    ],
+    "low-rise": [
+     "저층의"
+    ],
+    "residential": [
+     "주거의",
+     "주택가의"
+    ],
+    "character": [
+     "특징",
+     "성격"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "tight-knit": [
+     "긴밀한",
+     "단단히 결합된"
+    ],
+    "neighbourhood": [
+     "이웃",
+     "동네"
+    ],
+    "culture": [
+     "문화"
+    ],
+    "however": [
+     "그러나",
+     "그렇지만"
+    ],
+    "as": [
+     "...때문에",
+     "...함에 따라"
+    ],
+    "housing": [
+     "주택",
+     "주거"
+    ],
+    "affordability": [
+     "부담 가능한 비용",
+     "감당 능력"
+    ],
+    "reaches": [
+     "도달하다",
+     "이르다"
+    ],
+    "unprecedented": [
+     "전례 없는",
+     "유례 없는"
+    ],
+    "crises": [
+     "위기들"
+    ],
+    "across": [
+     "전걸쳐",
+     "가로질러"
+    ],
+    "region": [
+     "지역"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치의"
+    ],
+    "planners": [
+     "계획가들"
+    ],
+    "have": [
+     "가지다",
+     "완료 조동사"
+    ],
+    "introduced": [
+     "도입하다",
+     "소개하다"
+    ],
+    "comprehensive": [
+     "포괄적인",
+     "종합적인"
+    ],
+    "growth": [
+     "성장",
+     "발전"
+    ],
+    "strategy": [
+     "전략"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "ambitious": [
+     "야심 찬"
+    ],
+    "blueprint": [
+     "청사진",
+     "계획"
+    ],
+    "proposes": [
+     "제안하다"
+    ],
+    "rezoning": [
+     "용도 변경",
+     "구역 재지정"
+    ],
+    "major": [
+     "주요한",
+     "대형의"
+    ],
+    "transit": [
+     "대중교통",
+     "교통"
+    ],
+    "corridors": [
+     "회랑",
+     "통로 구역"
+    ],
+    "for": [
+     "...을 위해",
+     "...동안"
+    ],
+    "mid-rise": [
+     "중층의"
+    ],
+    "multi-family": [
+     "다세대의"
+    ],
+    "aiming": [
+     "겨냥하다",
+     "목표로 하다"
+    ],
+    "to": [
+     "...하기 위해",
+     "...에"
+    ],
+    "inject": [
+     "불어넣다",
+     "주입하다"
+    ],
+    "thousands": [
+     "수천의"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "units": [
+     "가구",
+     "유닛"
+    ],
+    "into": [
+     "...안으로"
+    ],
+    "historically": [
+     "역사적으로"
+    ],
+    "protected": [
+     "보호되는"
+    ],
+    "core": [
+     "핵심",
+     "중심부"
+    ],
+    "while": [
+     "...인 반면",
+     "...동안에"
+    ],
+    "all": [
+     "모든"
+    ],
+    "stakeholders": [
+     "이해관계자들"
+    ],
+    "acknowledge": [
+     "인정하다"
+    ],
+    "pressing": [
+     "시급한",
+     "절박한"
+    ],
+    "need": [
+     "필요성",
+     "요구"
+    ],
+    "solutions": [
+     "해결책들"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "remains": [
+     "남아 있다"
+    ],
+    "profoundly": [
+     "깊이",
+     "대단히"
+    ],
+    "polarized": [
+     "양극화된"
+    ],
+    "over": [
+     "...을 두고",
+     "...에 대해"
+    ],
+    "extent": [
+     "정도",
+     "범위"
+    ],
+    "which": [
+     "...하는"
+    ],
+    "heritage": [
+     "유산"
+    ],
+    "preservation": [
+     "보존"
+    ],
+    "should": [
+     "...해야 한다"
+    ],
+    "be": [
+     "...이다",
+     "되다"
+    ],
+    "compromised": [
+     "훼손되다",
+     "타협하다"
+    ],
+    "accommodate": [
+     "수용하다",
+     "충족하다"
+    ],
+    "modern": [
+     "현대의"
+    ],
+    "urban": [
+     "도시의"
+    ],
+    "expansion": [
+     "확장",
+     "팽창"
+    ],
+    "dr": [
+     "박사"
+    ],
+    "alistair": [
+     "인명"
+    ],
+    "vance": [
+     "인명"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "prominent": [
+     "저명한",
+     "두드러진"
+    ],
+    "architectural": [
+     "건축의"
+    ],
+    "historian": [
+     "역사가"
+    ],
+    "spokesperson": [
+     "대변인"
+    ],
+    "conservancy": [
+     "보존 협회",
+     "보호구역"
+    ],
+    "argues": [
+     "주장하다"
+    ],
+    "that": [
+     "...라는 것을",
+     "저"
+    ],
+    "municipality's": [
+     "지방자치단체의"
+    ],
+    "unique": [
+     "독특한"
+    ],
+    "identity": [
+     "정체성"
+    ],
+    "is": [
+     "이다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "irreplaceable": [
+     "대체 불가능한"
+    ],
+    "cultural": [
+     "문화적"
+    ],
+    "asset": [
+     "자산"
+    ],
+    "anchors": [
+     "지탱하다",
+     "고정하다"
+    ],
+    "civic": [
+     "시민의"
+    ],
+    "pride": [
+     "자부심",
+     "긍지"
+    ],
+    "contends": [
+     "주장하다"
+    ],
+    "allowing": [
+     "허용하는 것"
+    ],
+    "contemporary": [
+     "현대의",
+     "동시대의"
+    ],
+    "five-storey": [
+     "5층의"
+    ],
+    "developments": [
+     "개발",
+     "건축물"
+    ],
+    "along": [
+     "...을 따라"
+    ],
+    "avenue": [
+     "가로",
+     "대로"
+    ],
+    "will": [
+     "...일 것이다"
+    ],
+    "permanently": [
+     "영구적으로"
+    ],
+    "compromise": [
+     "손상시키다",
+     "타협하다"
+    ],
+    "district's": [
+     "지구의",
+     "구역의"
+    ],
+    "cohesive": [
+     "응집력 있는",
+     "통일성 있는"
+    ],
+    "victorian": [
+     "빅토리아 시대의"
+    ],
+    "aesthetic": [
+     "미학",
+     "미적 특성"
+    ],
+    "turning": [
+     "바꾸는 것",
+     "전환"
+    ],
+    "historic": [
+     "역사적인"
+    ],
+    "enclave": [
+     "역사적 지구",
+     "거주지"
+    ],
+    "homogenized": [
+     "획일화된",
+     "균질의"
+    ],
+    "suburb": [
+     "교외",
+     "근교"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "he": [
+     "그는",
+     "그가"
+    ],
+    "suggests": [
+     "시사한다",
+     "제안한다"
+    ],
+    "density": [
+     "밀도"
+    ],
+    "increases": [
+     "증가",
+     "증가하다"
+    ],
+    "do": [
+     "하다"
+    ],
+    "not": [
+     "~가 아닌",
+     "아니다"
+    ],
+    "automatically": [
+     "자동적으로"
+    ],
+    "translate": [
+     "이어지다",
+     "번역하다"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "rigorous": [
+     "엄격한"
+    ],
+    "inclusionary": [
+     "포용적인"
+    ],
+    "zoning": [
+     "용도 지역 지정"
+    ],
+    "mandates": [
+     "의무 규정",
+     "명령"
+    ],
+    "advocates": [
+     "옹호하다",
+     "지지하다"
+    ],
+    "directing": [
+     "돌리다",
+     "향하게 하다"
+    ],
+    "toward": [
+     "~쪽으로"
+    ],
+    "underutilized": [
+     "저활용된",
+     "제대로 활용되지 않는"
+    ],
+    "industrial": [
+     "산업의"
+    ],
+    "brownfields": [
+     "유휴 부지",
+     "오염된 산업 부지"
+    ],
+    "periphery": [
+     "주변부",
+     "외곽"
+    ],
+    "rather": [
+     "~보다는",
+     "오히려"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "encroaching": [
+     "침해하는",
+     "잠식하는"
+    ],
+    "upon": [
+     "~에"
+    ],
+    "established": [
+     "기존의",
+     "확립된"
+    ],
+    "zones": [
+     "구역",
+     "지역"
+    ],
+    "maintaining": [
+     "유지하는"
+    ],
+    "vitality": [
+     "활력"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "achieved": [
+     "달성되는",
+     "이뤄진"
+    ],
+    "sacrificing": [
+     "희생하는"
+    ],
+    "historical": [
+     "역사적인"
+    ],
+    "integrity": [
+     "무결성",
+     "온전함"
+    ],
+    "conversely": [
+     "반면에",
+     "역으로"
+    ],
+    "planning": [
+     "계획",
+     "설계"
+    ],
+    "professor": [
+     "교수"
+    ],
+    "maya": [
+     "마야 (이름)"
+    ],
+    "lin": [
+     "린 (이름)"
+    ],
+    "champions": [
+     "옹호하다",
+     "지지자"
+    ],
+    "overdue": [
+     "시기 적절한",
+     "기한이 지난"
+    ],
+    "imperative": [
+     "필수 과제",
+     "반드시 해야 하는"
+    ],
+    "social": [
+     "사회적"
+    ],
+    "equity": [
+     "공평성",
+     "공정성"
+    ],
+    "environmental": [
+     "환경적"
+    ],
+    "sustainability": [
+     "지속 가능성"
+    ],
+    "asserts": [
+     "주장하다"
+    ],
+    "preserving": [
+     "보존하는"
+    ],
+    "façades": [
+     "건물의 정면",
+     "파사드"
+    ],
+    "at": [
+     "~를 희생하여",
+     "~에서"
+    ],
+    "expense": [
+     "비용",
+     "희생"
+    ],
+    "human": [
+     "인간의",
+     "사람의"
+    ],
+    "habitation": [
+     "거주"
+    ],
+    "exacerbates": [
+     "악화시키다"
+    ],
+    "exclusionary": [
+     "배제하는",
+     "배타적인"
+    ],
+    "pushing": [
+     "몰아넣는",
+     "밀어내는"
+    ],
+    "working-class": [
+     "근로 계층의",
+     "노동자의"
+    ],
+    "families": [
+     "가족들"
+    ],
+    "young": [
+     "젊은"
+    ],
+    "professionals": [
+     "전문직 종사자들"
+    ],
+    "entirely": [
+     "완전히"
+    ],
+    "out": [
+     "밖으로",
+     "내쫓는"
+    ],
+    "she": [
+     "그녀는"
+    ],
+    "points": [
+     "지적하다",
+     "점"
+    ],
+    "distributed": [
+     "분산된"
+    ],
+    "infill": [
+     "공간 채우기",
+     "나지 개발"
+    ],
+    "arteries": [
+     "간선 도로",
+     "동맥"
+    ],
+    "promotes": [
+     "촉진하다",
+     "장려하다"
+    ],
+    "active": [
+     "활동적인"
+    ],
+    "transportation": [
+     "교통",
+     "이동"
+    ],
+    "reduces": [
+     "줄이다",
+     "감소시키다"
+    ],
+    "carbon": [
+     "탄소"
+    ],
+    "footprints": [
+     "발자국",
+     "배출량"
+    ],
+    "optimizes": [
+     "최적화하다"
+    ],
+    "existing": [
+     "기존의"
+    ],
+    "infrastructure": [
+     "기반 시설",
+     "인프라"
+    ],
+    "encouraging": [
+     "부추기는",
+     "장려하는"
+    ],
+    "environmentally": [
+     "환경적으로"
+    ],
+    "costly": [
+     "비용이 많이 드는"
+    ],
+    "sprawl": [
+     "스프롤 현상",
+     "무분별한 확장"
+    ],
+    "maintains": [
+     "주장하다",
+     "유지하다"
+    ],
+    "interventions": [
+     "개입"
+    ],
+    "complement": [
+     "보완하다"
+    ],
+    "contexts": [
+     "맥락",
+     "환경"
+    ],
+    "through": [
+     "통해"
+    ],
+    "thoughtful": [
+     "사려 깊은"
+    ],
+    "design": [
+     "디자인",
+     "설계"
+    ],
+    "standards": [
+     "기준"
+    ],
+    "rendering": [
+     "만드는",
+     "표현"
+    ],
+    "false": [
+     "잘못된",
+     "거짓된"
+    ],
+    "dichotomy": [
+     "이분법"
+    ],
+    "between": [
+     "~ 사이의"
+    ],
+    "barrier": [
+     "장벽"
+    ],
+    "progressive": [
+     "진보적인"
+    ],
+    "evolution": [
+     "발전",
+     "진화"
+    ],
+    "both": [
+     "양쪽 모두의",
+     "둘 다"
+    ],
+    "scholars": [
+     "학자들"
+    ],
+    "agree": [
+     "동의하다"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "navigate": [
+     "헤쳐 나가다",
+     "탐색하다"
+    ],
+    "population": [
+     "인구"
+    ],
+    "pressures": [
+     "압박"
+    ],
+    "prudently": [
+     "신중하게"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "fundamental": [
+     "근본적인"
+    ],
+    "divergence": [
+     "의견 차이",
+     "갈라짐"
+    ],
+    "lies": [
+     "있다",
+     "놓여 있다"
+    ],
+    "in": [
+     "~에"
+    ],
+    "risk": [
+     "위험"
+    ],
+    "prioritization": [
+     "우선순위 설정"
+    ],
+    "prioritizes": [
+     "우선시하다"
+    ],
+    "intangible": [
+     "무형의"
+    ],
+    "value": [
+     "가치"
+    ],
+    "place-attachment": [
+     "장소 애착"
+    ],
+    "continuity": [
+     "연속성"
+    ],
+    "fearing": [
+     "두려워하며"
+    ],
+    "irreversible": [
+     "돌이킬 수 없는"
+    ],
+    "alterations": [
+     "변화",
+     "변경"
+    ],
+    "erode": [
+     "침식하다",
+     "약화시키다",
+     "훼손하다"
+    ],
+    "town's": [
+     "마을의",
+     "도시의"
+    ],
+    "distinctiveness": [
+     "독특성",
+     "개성"
+    ],
+    "other": [
+     "다른",
+     "반면에"
+    ],
+    "hand": [
+     "측",
+     "손",
+     "입장"
+    ],
+    "systemic": [
+     "체계적인",
+     "전체적인"
+    ],
+    "accessibility": [
+     "접근성"
+    ],
+    "ecological": [
+     "생태학적",
+     "친환경적"
+    ],
+    "efficiency": [
+     "효율성"
+    ],
+    "contending": [
+     "주장하는",
+     "다투는"
+    ],
+    "freezing": [
+     "동결하는",
+     "얼어붙은"
+    ],
+    "neighbourhoods": [
+     "동네들",
+     "주거 지역들"
+    ],
+    "amber": [
+     "호박색",
+     "호박(수지 화석)"
+    ],
+    "serves": [
+     "역할을 하다",
+     "제공하다",
+     "도움이 되다"
+    ],
+    "only": [
+     "~에 불과한",
+     "오직"
+    ],
+    "affluent": [
+     "부유한",
+     "유복한"
+    ],
+    "property": [
+     "부동산",
+     "재산"
+    ],
+    "owners": [
+     "소유자들",
+     "집주인들"
+    ],
+    "locking": [
+     "가두는",
+     "잠그는"
+    ],
+    "future": [
+     "미래의",
+     "장래의"
+    ],
+    "generations": [
+     "세대들"
+    ],
+    "ideological": [
+     "이념적인",
+     "사상적인"
+    ],
+    "clash": [
+     "충돌",
+     "대립"
+    ],
+    "encapsulates": [
+     "요약하다",
+     "압축하여 보여주다"
+    ],
+    "broader": [
+     "더 넓은",
+     "광범위한"
+    ],
+    "canadian": [
+     "캐나다의",
+     "캐나다인"
+    ],
+    "dilemma": [
+     "딜레마",
+     "진퇴양난"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "balance": [
+     "균형을 잡다",
+     "조화시키다"
+    ],
+    "nostalgic": [
+     "향수를 불러일으키는",
+     "추억의"
+    ],
+    "allure": [
+     "매력"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "built": [
+     "건축된",
+     "지어진"
+    ],
+    "with": [
+     "~와 함께",
+     "~를 가진"
+    ],
+    "urgent": [
+     "긴급한",
+     "시급한"
+    ],
+    "humanitarian": [
+     "인도주의적인"
+    ],
+    "mandate": [
+     "요구",
+     "위임",
+     "권한"
+    ],
+    "equitable": [
+     "공평한",
+     "공정한"
+    ],
+    "shelter": [
+     "주거지",
+     "피난처"
+    ],
+    "debate": [
+     "토론",
+     "논쟁"
+    ],
+    "deeply": [
+     "깊이",
+     "대단히"
+    ],
+    "entrenched": [
+     "확고히 자리 잡은",
+     "깊이 뿌리 박힌"
+    ],
+    "many": [
+     "많은"
+    ],
+    "towns": [
+     "마을들",
+     "소도시들"
+    ],
+    "face": [
+     "직면하다",
+     "마주하다"
+    ],
+    "today": [
+     "오늘날",
+     "현재"
+    ],
+    "one": [
+     "하나",
+     "일부"
+    ],
+    "protecting": [
+     "보호하는"
+    ],
+    "history": [
+     "역사"
+    ],
+    "provides": [
+     "제공하다",
+     "공급하다"
+    ],
+    "sense": [
+     "의식",
+     "감각",
+     "느낌"
+    ],
+    "help": [
+     "돕다",
+     "기여하다"
+    ],
+    "anchor": [
+     "확고히 하다",
+     "붙들어 매다"
+    ],
+    "makes": [
+     "만들다",
+     "제기하다"
+    ],
+    "compelling": [
+     "설득력 있는",
+     "강력한"
+    ],
+    "case": [
+     "근거",
+     "사례",
+     "주장"
+    ],
+    "safeguarding": [
+     "보호하는",
+     "지키는"
+    ],
+    "these": [
+     "이러한",
+     "이들"
+    ],
+    "values": [
+     "가치들"
+    ],
+    "against": [
+     "~에 맞서",
+     "~에 대항하여"
+    ],
+    "hasty": [
+     "성급한",
+     "경솔한"
+    ],
+    "overdevelopment": [
+     "과도한 개발"
+    ],
+    "dismissing": [
+     "일축하는",
+     "무시하는"
+    ],
+    "densification": [
+     "고밀도화"
+    ],
+    "ignores": [
+     "무시하다",
+     "간과하다"
+    ],
+    "acute": [
+     "심각한",
+     "급성의"
+    ],
+    "crisis": [
+     "위기"
+    ],
+    "facing": [
+     "직면한",
+     "마주한"
+    ],
+    "younger": [
+     "더 젊은",
+     "젊은 세대의"
+    ],
+    "rightly": [
+     "당연히",
+     "올바르게"
+    ],
+    "policies": [
+     "정책들"
+    ],
+    "disproportionately": [
+     "불균형하게",
+     "지나치게"
+    ],
+    "benefit": [
+     "이익을 주다",
+     "혜택을 주다"
+    ],
+    "viewing": [
+     "바라보는",
+     "간주하는"
+    ],
+    "impossible": [
+     "불가능한"
+    ],
+    "binary": [
+     "이원적인",
+     "이진의"
+    ],
+    "choice": [
+     "선택"
+    ],
+    "leaders": [
+     "지도자들"
+    ],
+    "pursue": [
+     "추구하다"
+    ],
+    "hybrid": [
+     "혼합형의",
+     "하이브리드"
+    ],
+    "models": [
+     "모형들",
+     "모델들"
+    ],
+    "by": [
+     "~함으로써",
+     "~에 의해"
+    ],
+    "enforcing": [
+     "시행하는",
+     "강제하는"
+    ],
+    "stringent": [
+     "엄격한",
+     "엄중한"
+    ],
+    "guidelines": [
+     "지침들",
+     "가이드라인"
+    ],
+    "we": [
+     "우리는"
+    ],
+    "integrate": [
+     "통합하다",
+     "조화시키다"
+    ],
+    "erasing": [
+     "지우는",
+     "말살하는"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "ultimately": [
+     "궁극적으로",
+     "결국"
+    ],
+    "evolve": [
+     "진화하다",
+     "발전하다"
+    ],
+    "dynamically": [
+     "역동적으로"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "fails": [
+     "실패하다",
+     "하지 못하다"
+    ],
+    "address": [
+     "다루다",
+     "고심하다",
+     "해결하려 들다"
+    ],
+    "realities": [
+     "현실들"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "vance's": [
+     "밴스의 (인명 소유격)"
+    ],
+    "primary": [
+     "주요한",
+     "우선적인"
+    ],
+    "concern": [
+     "우려",
+     "걱정"
+    ],
+    "regarding": [
+     "~에 관하여",
+     "~에 대한"
+    ],
+    "proposed": [
+     "제안된"
+    ],
+    "total": [
+     "전면적인",
+     "총",
+     "전체의"
+    ],
+    "elimination": [
+     "제거",
+     "철폐"
+    ],
+    "brownfield": [
+     "브라운필드(오염된 산업 유휴 부지)"
+    ],
+    "sites": [
+     "부지들",
+     "장소들"
+    ],
+    "outer": [
+     "바깥쪽의",
+     "주변부의"
+    ],
+    "edges": [
+     "가장자리들",
+     "외곽"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "displacement": [
+     "축출",
+     "강제 이주",
+     "쫓겨남"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "homeowners": [
+     "주택 소유자들"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "properties": [
+     "부동산들",
+     "재산들"
+    ],
+    "financial": [
+     "재정적인",
+     "재무의"
+    ],
+    "bankruptcy": [
+     "파산"
+    ],
+    "due": [
+     "~로 인한",
+     "기한이 된"
+    ],
+    "increased": [
+     "증가한"
+    ],
+    "users": [
+     "이용자들",
+     "사용자들"
+    ],
+    "permanent": [
+     "영구적인"
+    ],
+    "destruction": [
+     "파괴",
+     "말살"
+    ],
+    "uniform": [
+     "획일적인",
+     "제복"
+    ],
+    "charm": [
+     "매력"
+    ],
+    "does": [
+     "하다"
+    ],
+    "view": [
+     "보다",
+     "관점"
+    ],
+    "relationship": [
+     "관계"
+    ],
+    "availability": [
+     "가용성",
+     "이용 가능성"
+    ],
+    "architecture": [
+     "건축",
+     "건축 양식"
+    ],
+    "demolished": [
+     "철거된",
+     "허물어진"
+    ],
+    "build": [
+     "짓다",
+     "건설하다"
+    ],
+    "public": [
+     "공공의"
+    ],
+    "parks": [
+     "공원들"
+    ],
+    "feels": [
+     "느끼다"
+    ],
+    "conservation": [
+     "보존"
+    ],
+    "high-density": [
+     "고밀도의"
+    ],
+    "are": [
+     "이다",
+     "있다"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "compatible": [
+     "양립할 수 있는",
+     "조화되는"
+    ],
+    "any": [
+     "어떤",
+     "조금도"
+    ],
+    "believes": [
+     "믿다",
+     "생각하다"
+    ],
+    "ignoring": [
+     "무시하기",
+     "외면하기"
+    ],
+    "needs": [
+     "필요성",
+     "요구"
+    ],
+    "worsens": [
+     "악화시키다"
+    ],
+    "less": [
+     "더 적은",
+     "덜"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "older": [
+     "더 오래된",
+     "나이가 더든"
+    ],
+    "alternative": [
+     "대안의",
+     "대안"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "instead": [
+     "대신에"
+    ],
+    "building": [
+     "건설",
+     "건물"
+    ],
+    "constructing": [
+     "건설하는",
+     "짓는"
+    ],
+    "high-rise": [
+     "고층의"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "complexes": [
+     "단지들"
+    ],
+    "directly": [
+     "직접적으로"
+    ],
+    "within": [
+     "~안에",
+     "~이내에"
+    ],
+    "green": [
+     "녹지의",
+     "초록색의"
+    ],
+    "spaces": [
+     "공간들"
+    ],
+    "expanding": [
+     "확장하는"
+    ],
+    "highway": [
+     "고속도로"
+    ],
+    "systems": [
+     "체계들",
+     "시스템"
+    ],
+    "connect": [
+     "연결하다"
+    ],
+    "larger": [
+     "더 큰"
+    ],
+    "neighbouring": [
+     "이웃하는",
+     "인근의"
+    ],
+    "cities": [
+     "도시들"
+    ],
+    "halting": [
+     "중단하는"
+    ],
+    "closing": [
+     "폐쇄하는",
+     "닫는"
+    ],
+    "borders": [
+     "경계",
+     "국경"
+    ],
+    "residents": [
+     "주민들"
+    ],
+    "lands": [
+     "토지들",
+     "땅"
+    ],
+    "outskirts": [
+     "변두리",
+     "교외"
+    ],
+    "according": [
+     "~에 따르면"
+    ],
+    "passage": [
+     "지문",
+     "통과"
+    ],
+    "two": [
+     "둘"
+    ],
+    "fierce": [
+     "치열한",
+     "맹렬한"
+    ],
+    "taxation": [
+     "과세",
+     "조세"
+    ],
+    "rates": [
+     "비율",
+     "요율"
+    ],
+    "applied": [
+     "적용되는"
+    ],
+    "versus": [
+     "~대(對)",
+     "~와 대조하여"
+    ],
+    "disagreement": [
+     "의견 충돌",
+     "의견 차이"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "prioritize": [
+     "우선시하다"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "dispute": [
+     "분쟁",
+     "논쟁"
+    ],
+    "concerning": [
+     "~에 관한"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "allocation": [
+     "배정",
+     "할당"
+    ],
+    "irreconcilable": [
+     "화해할 수 없는",
+     "타협할 수 없는"
+    ],
+    "argument": [
+     "논쟁",
+     "주장"
+    ],
+    "about": [
+     "~에 대한"
+    ],
+    "best": [
+     "가장 좋은",
+     "최고의"
+    ],
+    "style": [
+     "양식",
+     "스타일"
+    ],
+    "schools": [
+     "학교들"
+    ],
+    "respond": [
+     "응답하다",
+     "대답하다"
+    ],
+    "claim": [
+     "주장하다",
+     "주장"
+    ],
+    "destroy": [
+     "파괴하다"
+    ],
+    "creek's": [
+     "크릭의",
+     "시내의"
+    ],
+    "harmoniously": [
+     "조화롭게"
+    ],
+    "preserved": [
+     "보존된"
+    ],
+    "wealthy": [
+     "부유한"
+    ],
+    "irrelevant": [
+     "무관한",
+     "상관없는"
+    ],
+    "well-being": [
+     "복지",
+     "행복"
+    ],
+    "claims": [
+     "주장들",
+     "주장한다"
+    ],
+    "fake": [
+     "가짜의"
+    ],
+    "lacks": [
+     "부족하다"
+    ],
+    "genuine": [
+     "진짜의",
+     "진정한"
+    ],
+    "destroys": [
+     "파괴한다"
+    ],
+    "natural": [
+     "자연의"
+    ],
+    "ecosystem": [
+     "생태계"
+    ],
+    "causes": [
+     "원인이 되다",
+     "유발하다"
+    ],
+    "drives": [
+     "몰아내다",
+     "운전하다"
+    ],
+    "away": [
+     "멀리"
+    ],
+    "prospective": [
+     "장래의",
+     "잠재적인"
+    ],
+    "tourists": [
+     "관광객들"
+    ],
+    "guarantees": [
+     "보장하다"
+    ],
+    "lower": [
+     "더 낮은",
+     "낮추다"
+    ],
+    "taxes": [
+     "세금들"
+    ],
+    "every": [
+     "모든"
+    ],
+    "single": [
+     "단 하나의",
+     "홀로의"
+    ],
+    "resident": [
+     "주민"
+    ],
+    "solves": [
+     "해결하다"
+    ],
+    "long-term": [
+     "장기적인"
+    ],
+    "degradation": [
+     "저하",
+     "퇴화"
+    ],
+    "problems": [
+     "문제들"
+    ],
+    "preserves": [
+     "보존하다"
+    ],
+    "perfectly": [
+     "완벽하게"
+    ],
+    "encourage": [
+     "장려하다",
+     "권장하다"
+    ],
+    "create": [
+     "만들다",
+     "창출하다"
+    ],
+    "endless": [
+     "끝없는"
+    ],
+    "opportunities": [
+     "기회들"
+    ],
+    "low-income": [
+     "저소득의"
+    ],
+    "tenants": [
+     "세입자들"
+    ],
+    "purchase": [
+     "구매하다",
+     "매입하다"
+    ],
+    "estates": [
+     "부동산",
+     "토지"
+    ],
+    "protect": [
+     "보호하다"
+    ],
+    "form": [
+     "형태",
+     "구성하다"
+    ],
+    "contamination": [
+     "오염"
+    ],
+    "prevent": [
+     "막다",
+     "예방하다"
+    ],
+    "moving": [
+     "이동하는",
+     "이사하는"
+    ],
+    "demolish": [
+     "철거하다",
+     "허물다"
+    ],
+    "buildings": [
+     "건물",
+     "건축물"
+    ],
+    "transform": [
+     "변화시키다",
+     "변형하다"
+    ],
+    "street": [
+     "거리",
+     "도로"
+    ],
+    "government": [
+     "정부",
+     "지방 자치체"
+    ],
+    "unlimited": [
+     "무제한의",
+     "한계가 없는"
+    ],
+    "funds": [
+     "자금",
+     "기금"
+    ],
+    "universally": [
+     "보편적으로",
+     "일반적으로"
+    ],
+    "recognized": [
+     "인정받는",
+     "인식된"
+    ],
+    "illegal": [
+     "불법의"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "been": [
+     "~였다",
+     "~가 된"
+    ],
+    "destroyed": [
+     "파괴된",
+     "말살된"
+    ],
+    "storms": [
+     "폭풍",
+     "폭풍우"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2522 @@
+{
+ "date": "2026-12-25",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Request for Extended Hours at the Local Cooling Centre",
+   "topic": "Community",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "An extreme summer heat wave has recently settled over your municipality, creating hazardous indoor temperatures for local residents without air conditioning. The nearby municipal community centre has been designated as an official cooling station, but its operating hours remain limited on evenings and weekends. Many vulnerable individuals in your neighbourhood, especially seniors and families with infants, are struggling to find relief during the hottest parts of the day.",
+   "samples": {
+    "weak": "Dear Mr. Henderson,\nI am writing to talk about the very hot weather in our town right now. The heat is terrible and my apartment does not have air conditioner. Many neighbours also feel very sick and uncomfortable.\nThe community centre is good cooling place, but it closes too early at 5:00 PM. The sun is still very hot after dinner time, so people need a cool place to sit. Seniors cannot sleep because of the heat.\nCould you please open the centre until 9:00 PM and also open on Sunday? We need more drinking water and chairs inside too. I can come and help clean chairs on Saturday morning if you need helpers. Thank you for reading my email.\nSincerely,\nDaniel",
+    "normal": "Dear Mr. Henderson,\nI am writing to express my concern regarding the extreme heat wave currently affecting our neighbourhood and to suggest expanding the hours at the Northview Community Centre cooling station.\nWhile residents appreciate having the facility designated as a cooling site, closing at 5:00 PM leaves many people vulnerable. In my building, numerous seniors and young families lack air conditioning, and indoor temperatures remain dangerously high well into the evening hours. Leaving these individuals without access to relief puts their health at serious risk.\nI kindly request that the township extend the centre's operating schedule until 9:00 PM throughout this weather warning, including weekends. Additionally, setting up extra water stations and quiet seating areas would be immensely helpful for those resting. To support your staff, several neighbours and I would be glad to volunteer our time to assist with greeting visitors or distributing water bottles.\nThank you for considering this urgent request for our community's safety.\nWarm regards,\nDaniel Park",
+    "top": "Dear Mr. Henderson,\nI am writing to address the urgent safety concerns posed by the prolonged heat wave currently impacting our township, particularly regarding the operating schedule of the Northview Community Centre cooling station.\nAlthough establishing the centre as a designated cooling sanctuary is a commendable initiative, the current 5:00 PM closure significantly undermines its effectiveness. Residential units in our older complex absorb immense heat throughout the afternoon, rendering indoor conditions unbearable and potentially hazardous during the evening. This poses severe health risks to our vulnerable population, particularly isolated seniors and infants who have no alternative means of escaping the stifling temperatures.\nI urge management to extend the cooling centre's hours until 9:00 PM daily for the duration of the heat advisory. It would also be beneficial to provide chilled electrolyte beverages and additional resting cots for those experiencing mild heat exhaustion. Furthermore, I would gladly coordinate a team of neighbourhood volunteers to manage visitor check-ins and replenish supplies, thereby alleviating pressure on your municipal staff.\nThank you for your proactive leadership in keeping our community safe.\nSincerely,\nDaniel Park"
+   },
+   "keywords": [
+    {
+     "phrase": "prolonged heat wave",
+     "meaningKo": "장기화된 폭염"
+    },
+    {
+     "phrase": "cooling sanctuary",
+     "meaningKo": "무더위 쉼터 (대피처)"
+    },
+    {
+     "phrase": "undermines its effectiveness",
+     "meaningKo": "그 효과를 저해하다"
+    },
+    {
+     "phrase": "hazardous",
+     "meaningKo": "위험한"
+    },
+    {
+     "phrase": "vulnerable population",
+     "meaningKo": "취약 계층"
+    },
+    {
+     "phrase": "stifling temperatures",
+     "meaningKo": "숨 막히는 (답답한) 기온"
+    },
+    {
+     "phrase": "heat advisory",
+     "meaningKo": "폭염 주의보"
+    },
+    {
+     "phrase": "alleviating pressure",
+     "meaningKo": "부담을 덜어주다"
+    }
+   ],
+   "tipsKo": [
+    "공공시설 관리자에게 보내는 공식 이메일이므로 정중하고 설득력 있는 어조(formal tone)를 유지하세요.",
+    "폭염의 위험성과 이른 운영 종료로 인한 취약 계층의 실제 불편함을 구체적이고 논리적으로 묘사하세요.",
+    "단순히 요구만 하기보다 봉사활동이나 자원 제공 등 현실적인 지원 의사를 함께 밝히면 높은 점수를 받을 수 있습니다."
+   ],
+   "recipient": "community centre manager",
+   "instructions": [
+    "Explain how the current heat wave is affecting local residents.",
+    "Request extended operating hours and additional amenities at the cooling centre.",
+    "Offer practical assistance or volunteer support to help manage the facility."
+   ],
+   "seed": "a heat wave and cooling centres",
+   "level": "CELPIP 8",
+   "glossary": {
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "extreme": [
+     "극심한",
+     "극도의"
+    ],
+    "summer": [
+     "여름",
+     "여름의"
+    ],
+    "heat": [
+     "열기",
+     "더위",
+     "열"
+    ],
+    "wave": [
+     "파도",
+     "물결",
+     "밀려옴"
+    ],
+    "has": [
+     "~했다",
+     "가지고 있다"
+    ],
+    "recently": [
+     "최근에",
+     "요즘에"
+    ],
+    "settled": [
+     "자리 잡은",
+     "정착한"
+    ],
+    "over": [
+     "~의 전역에",
+     "~위에",
+     "~동안에"
+    ],
+    "your": [
+     "당신의",
+     "너의"
+    ],
+    "municipality": [
+     "지방자치단체",
+     "시당국"
+    ],
+    "creating": [
+     "만들어내는",
+     "유발하는"
+    ],
+    "hazardous": [
+     "위험한",
+     "유해한"
+    ],
+    "indoor": [
+     "실내의",
+     "내부의"
+    ],
+    "temperatures": [
+     "기온들",
+     "온도들"
+    ],
+    "for": [
+     "~에게",
+     "~를 위한",
+     "~동안"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "residents": [
+     "주민들",
+     "거주자들"
+    ],
+    "without": [
+     "~없이",
+     "~가 없는"
+    ],
+    "air": [
+     "공기",
+     "공중"
+    ],
+    "conditioning": [
+     "냉방",
+     "조절"
+    ],
+    "the": [
+     "그"
+    ],
+    "nearby": [
+     "인근의",
+     "가까운"
+    ],
+    "municipal": [
+     "시의",
+     "지방자치의"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "centre": [
+     "센터",
+     "중심지"
+    ],
+    "been": [
+     "~이었다",
+     "있었다"
+    ],
+    "designated": [
+     "지정된",
+     "임명된"
+    ],
+    "as": [
+     "~로서",
+     "~처럼",
+     "~할 때"
+    ],
+    "official": [
+     "공식적인",
+     "공무원"
+    ],
+    "cooling": [
+     "냉방의",
+     "식히는"
+    ],
+    "station": [
+     "시설",
+     "소",
+     "역"
+    ],
+    "but": [
+     "그러나",
+     "하지만"
+    ],
+    "its": [
+     "그것의"
+    ],
+    "operating": [
+     "운영의",
+     "영업의",
+     "작동하는"
+    ],
+    "hours": [
+     "시간들",
+     "영업 시간"
+    ],
+    "remain": [
+     "여전히 ~이다",
+     "남아 있다"
+    ],
+    "limited": [
+     "제한된",
+     "한정된"
+    ],
+    "on": [
+     "~에",
+     "~위에"
+    ],
+    "evenings": [
+     "저녁들"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "weekends": [
+     "주말들"
+    ],
+    "many": [
+     "많은",
+     "다수의"
+    ],
+    "vulnerable": [
+     "취약한",
+     "상처받기 쉬운"
+    ],
+    "individuals": [
+     "사람들",
+     "개인들"
+    ],
+    "in": [
+     "~에",
+     "~안에"
+    ],
+    "neighbourhood": [
+     "동네",
+     "이웃"
+    ],
+    "especially": [
+     "특히",
+     "특별히"
+    ],
+    "seniors": [
+     "어르신들",
+     "고령자들"
+    ],
+    "families": [
+     "가족들",
+     "가정들"
+    ],
+    "with": [
+     "~를 가진",
+     "~와 함께"
+    ],
+    "infants": [
+     "영유아들",
+     "유아들"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "struggling": [
+     "고군분투하는",
+     "애쓰는"
+    ],
+    "to": [
+     "~하기 위해",
+     "~로"
+    ],
+    "find": [
+     "찾다",
+     "발견하다"
+    ],
+    "relief": [
+     "안도",
+     "완화",
+     "구호"
+    ],
+    "during": [
+     "~동안에",
+     "~중에"
+    ],
+    "hottest": [
+     "가장 더운",
+     "가장 뜨거운"
+    ],
+    "parts": [
+     "부분들",
+     "시간대들"
+    ],
+    "of": [
+     "~의"
+    ],
+    "day": [
+     "낮",
+     "하루",
+     "날"
+    ],
+    "explain": [
+     "설명하다",
+     "해명하다"
+    ],
+    "how": [
+     "어떻게",
+     "얼마나"
+    ],
+    "current": [
+     "현재의",
+     "지금의"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "affecting": [
+     "영향을 미치는"
+    ],
+    "request": [
+     "요청하다",
+     "요청"
+    ],
+    "extended": [
+     "연장된",
+     "확장된"
+    ],
+    "additional": [
+     "추가의",
+     "더한"
+    ],
+    "amenities": [
+     "편의시설들",
+     "편의용품들"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "offer": [
+     "제안하다",
+     "제공하다"
+    ],
+    "practical": [
+     "실질적인",
+     "실용적인"
+    ],
+    "assistance": [
+     "지원",
+     "도움"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "volunteer": [
+     "자원봉사의",
+     "자원봉사자",
+     "자원봉사하다"
+    ],
+    "support": [
+     "지원",
+     "지지",
+     "도움"
+    ],
+    "help": [
+     "돕다",
+     "도움"
+    ],
+    "manage": [
+     "관리하다",
+     "운영하다"
+    ],
+    "facility": [
+     "시설",
+     "기관"
+    ],
+    "dear": [
+     "친애하는",
+     "소중한"
+    ],
+    "mr": [
+     "~씨",
+     "~선생님"
+    ],
+    "henderson": [
+     "헨더슨 (인명)"
+    ],
+    "i": [
+     "나",
+     "저"
+    ],
+    "am": [
+     "~이다",
+     "있다"
+    ],
+    "writing": [
+     "편지 등을 쓰는",
+     "글쓰기"
+    ],
+    "talk": [
+     "이야기하다",
+     "말하다"
+    ],
+    "about": [
+     "~에 대해",
+     "약"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "hot": [
+     "더운",
+     "뜨거운"
+    ],
+    "weather": [
+     "날씨",
+     "기상"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "town": [
+     "동네",
+     "마을"
+    ],
+    "right": [
+     "바로",
+     "오른쪽의",
+     "옳은"
+    ],
+    "now": [
+     "지금",
+     "현재"
+    ],
+    "terrible": [
+     "끔찍한",
+     "지독한"
+    ],
+    "my": [
+     "나의",
+     "내"
+    ],
+    "apartment": [
+     "아파트"
+    ],
+    "does": [
+     "한다"
+    ],
+    "not": [
+     "~않다",
+     "아니다"
+    ],
+    "have": [
+     "가지고 있다",
+     "있다"
+    ],
+    "conditioner": [
+     "에어컨 (air conditioner의 일부)",
+     "조절기"
+    ],
+    "neighbours": [
+     "이웃들",
+     "이웃 주민들"
+    ],
+    "also": [
+     "또한",
+     "역시"
+    ],
+    "feel": [
+     "느끼다"
+    ],
+    "sick": [
+     "아픈",
+     "메스꺼운"
+    ],
+    "uncomfortable": [
+     "불편한",
+     "불쾌한"
+    ],
+    "good": [
+     "좋은",
+     "훌륭한"
+    ],
+    "place": [
+     "장소",
+     "곳"
+    ],
+    "it": [
+     "그것"
+    ],
+    "closes": [
+     "문을 닫는다",
+     "끝난다"
+    ],
+    "too": [
+     "너무",
+     "또한"
+    ],
+    "early": [
+     "일찍",
+     "이른"
+    ],
+    "pm": [
+     "오후"
+    ],
+    "sun": [
+     "태양",
+     "햇볕"
+    ],
+    "still": [
+     "여전히",
+     "아직도"
+    ],
+    "after": [
+     "~이후에",
+     "~뒤에"
+    ],
+    "dinner": [
+     "저녁식사",
+     "만찬"
+    ],
+    "time": [
+     "시간",
+     "때"
+    ],
+    "so": [
+     "그래서",
+     "너무"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "need": [
+     "필요로 하다",
+     "필요"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "cool": [
+     "시원한",
+     "서늘한"
+    ],
+    "sit": [
+     "앉다"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "sleep": [
+     "자다",
+     "잠"
+    ],
+    "because": [
+     "~때문에",
+     "~라서"
+    ],
+    "could": [
+     "~해 주실 수 있나요",
+     "~할 수 있었다"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "please": [
+     "부디",
+     "제발"
+    ],
+    "open": [
+     "열다",
+     "영업하다",
+     "열린"
+    ],
+    "until": [
+     "~까지"
+    ],
+    "sunday": [
+     "일요일"
+    ],
+    "we": [
+     "우리"
+    ],
+    "more": [
+     "더 많은",
+     "더욱"
+    ],
+    "drinking": [
+     "마시는 것",
+     "음용의"
+    ],
+    "water": [
+     "물"
+    ],
+    "chairs": [
+     "의자들"
+    ],
+    "inside": [
+     "안에",
+     "내부에"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "come": [
+     "오다"
+    ],
+    "clean": [
+     "청소하다",
+     "깨끗한"
+    ],
+    "saturday": [
+     "토요일"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "helpers": [
+     "도우미들",
+     "도와주는 사람들"
+    ],
+    "thank": [
+     "감사하다",
+     "고마움"
+    ],
+    "reading": [
+     "읽기",
+     "읽는 것"
+    ],
+    "email": [
+     "이메일",
+     "전자우편"
+    ],
+    "sincerely": [
+     "진심으로",
+     "올림",
+     "배상"
+    ],
+    "daniel": [
+     "대니얼 (인명)"
+    ],
+    "express": [
+     "표현하다",
+     "나타내다",
+     "신속한"
+    ],
+    "concern": [
+     "우려",
+     "걱정",
+     "관심사"
+    ],
+    "regarding": [
+     "~에 관하여",
+     "~에 대하여"
+    ],
+    "currently": [
+     "현재",
+     "지금"
+    ],
+    "suggest": [
+     "제안하다",
+     "추천하다",
+     "암시하다"
+    ],
+    "expanding": [
+     "확대하는",
+     "확장하는"
+    ],
+    "northview": [
+     "노스뷰 (지명/시설명)"
+    ],
+    "while": [
+     "~이지만",
+     "~하는 동안에"
+    ],
+    "appreciate": [
+     "감사해하다",
+     "고맙게 생각하다",
+     "인식하다"
+    ],
+    "having": [
+     "가지는 것",
+     "보유함"
+    ],
+    "site": [
+     "장소",
+     "시설",
+     "위치"
+    ],
+    "closing": [
+     "폐관하는 것",
+     "문 닫는 것",
+     "마감"
+    ],
+    "leaves": [
+     "남겨두다",
+     "떠나다"
+    ],
+    "building": [
+     "건물",
+     "빌딩"
+    ],
+    "numerous": [
+     "수많은",
+     "다수의"
+    ],
+    "young": [
+     "어린",
+     "젊은"
+    ],
+    "lack": [
+     "부족하다",
+     "~이 없다",
+     "결핍"
+    ],
+    "dangerously": [
+     "위험하게",
+     "위태롭게"
+    ],
+    "high": [
+     "높은",
+     "고도의"
+    ],
+    "well": [
+     "훨씬",
+     "잘",
+     "충분히"
+    ],
+    "into": [
+     "~까지 계속",
+     "~속으로"
+    ],
+    "evening": [
+     "저녁",
+     "밤"
+    ],
+    "leaving": [
+     "남겨두는 것",
+     "떠나는 것"
+    ],
+    "these": [
+     "이들",
+     "이런 사람들",
+     "이것들"
+    ],
+    "access": [
+     "접근",
+     "이용권",
+     "이용하다"
+    ],
+    "puts": [
+     "(위험 등에) 빠뜨리다",
+     "놓다"
+    ],
+    "their": [
+     "그들의",
+     "그 사람들의"
+    ],
+    "health": [
+     "건강",
+     "보건"
+    ],
+    "serious": [
+     "심각한",
+     "진지한"
+    ],
+    "risk": [
+     "위험",
+     "모험"
+    ],
+    "kindly": [
+     "부디",
+     "친절하게",
+     "정중히"
+    ],
+    "that": [
+     "~라는 점을",
+     "저것",
+     "그"
+    ],
+    "township": [
+     "지방자치단체",
+     "면",
+     "읍"
+    ],
+    "extend": [
+     "연장하다",
+     "늘리다",
+     "확장하다"
+    ],
+    "centre's": [
+     "센터의",
+     "중앙의"
+    ],
+    "schedule": [
+     "일정",
+     "운영시간표",
+     "계획"
+    ],
+    "throughout": [
+     "~동안 내내",
+     "~전역에"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "warning": [
+     "경보",
+     "주의보",
+     "경고"
+    ],
+    "including": [
+     "~을 포함하여"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "setting": [
+     "마련하기",
+     "설치",
+     "배경"
+    ],
+    "up": [
+     "완전히",
+     "설치하여",
+     "위로"
+    ],
+    "extra": [
+     "추가의",
+     "여분의"
+    ],
+    "stations": [
+     "구역",
+     "장소",
+     "소"
+    ],
+    "quiet": [
+     "조용한",
+     "한적한"
+    ],
+    "seating": [
+     "좌석",
+     "자리"
+    ],
+    "areas": [
+     "공간들",
+     "구역들",
+     "지역들"
+    ],
+    "would": [
+     "~일 것이다",
+     "~할 것이다"
+    ],
+    "be": [
+     "되다",
+     "있다",
+     "존재하다"
+    ],
+    "immensely": [
+     "엄청나게",
+     "대단히"
+    ],
+    "helpful": [
+     "도움이 되는",
+     "유용한"
+    ],
+    "those": [
+     "사람들",
+     "저것들"
+    ],
+    "resting": [
+     "휴식을 취하는",
+     "쉬는"
+    ],
+    "staff": [
+     "직원",
+     "근무자"
+    ],
+    "several": [
+     "몇몇의",
+     "여러 명의"
+    ],
+    "glad": [
+     "기꺼이 ~하는",
+     "기쁜"
+    ],
+    "assist": [
+     "돕다",
+     "조력하다"
+    ],
+    "greeting": [
+     "맞이하기",
+     "인사하기"
+    ],
+    "visitors": [
+     "방문객들",
+     "방문자들"
+    ],
+    "distributing": [
+     "나누어주는",
+     "배부하는"
+    ],
+    "bottles": [
+     "병들",
+     "물병들"
+    ],
+    "considering": [
+     "고려해 주는 것",
+     "생각하는 것"
+    ],
+    "urgent": [
+     "긴급한",
+     "시급한"
+    ],
+    "community's": [
+     "지역사회의",
+     "주민들의"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "warm": [
+     "따뜻한",
+     "온난한"
+    ],
+    "regards": [
+     "안부",
+     "인사"
+    ],
+    "park": [
+     "박 (성씨)",
+     "공원"
+    ],
+    "address": [
+     "다루다",
+     "대처하다",
+     "주소"
+    ],
+    "concerns": [
+     "우려사항들",
+     "염려들"
+    ],
+    "posed": [
+     "(위협 등을) 제기된",
+     "야기된"
+    ],
+    "by": [
+     "~에 의해",
+     "~으로"
+    ],
+    "prolonged": [
+     "장기화된",
+     "오래 끄는"
+    ],
+    "impacting": [
+     "영향을 미치는",
+     "충격을 주는"
+    ],
+    "particularly": [
+     "특히",
+     "특별히"
+    ],
+    "although": [
+     "비록 ~이지만",
+     "~일지라도"
+    ],
+    "establishing": [
+     "지정하는 것",
+     "설립하는 것",
+     "구축하는 것"
+    ],
+    "sanctuary": [
+     "안식처",
+     "피난처",
+     "보호구역"
+    ],
+    "commendable": [
+     "칭찬할 만한",
+     "훌륭한"
+    ],
+    "initiative": [
+     "계획",
+     "조치",
+     "주도권"
+    ],
+    "closure": [
+     "폐관",
+     "폐쇄",
+     "마감"
+    ],
+    "significantly": [
+     "상당히",
+     "현저하게"
+    ],
+    "undermines": [
+     "약화시키다",
+     "훼손하다"
+    ],
+    "effectiveness": [
+     "효과성",
+     "유효성"
+    ],
+    "residential": [
+     "주거의",
+     "거주지의"
+    ],
+    "units": [
+     "세대들",
+     "가구들",
+     "단위들"
+    ],
+    "older": [
+     "오래된",
+     "더 나이 든"
+    ],
+    "complex": [
+     "단지",
+     "복합건물",
+     "복잡한"
+    ],
+    "absorb": [
+     "흡수하다",
+     "빨아들이다"
+    ],
+    "immense": [
+     "막대한",
+     "엄청난"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "rendering": [
+     "(어떤 상태로) 만드는",
+     "되게 하는"
+    ],
+    "conditions": [
+     "환경",
+     "상태",
+     "조건"
+    ],
+    "unbearable": [
+     "견딜 수 없는",
+     "참기 힘든"
+    ],
+    "potentially": [
+     "잠재적으로",
+     "어쩌면"
+    ],
+    "poses": [
+     "(위험을) 초래하다",
+     "제기하다"
+    ],
+    "severe": [
+     "심각한",
+     "극심한"
+    ],
+    "risks": [
+     "위험들",
+     "위협들"
+    ],
+    "population": [
+     "주민들",
+     "인구",
+     "집단"
+    ],
+    "isolated": [
+     "고립된",
+     "외딴"
+    ],
+    "who": [
+     "~하는 사람들",
+     "누구"
+    ],
+    "no": [
+     "전혀 없는",
+     "어떤 ~도 없는"
+    ],
+    "alternative": [
+     "대안의",
+     "다른",
+     "대체물"
+    ],
+    "means": [
+     "수단",
+     "방법"
+    ],
+    "escaping": [
+     "벗어나는 것",
+     "탈출하는 것"
+    ],
+    "stifling": [
+     "숨 막히는",
+     "답답한"
+    ],
+    "urge": [
+     "촉구하다",
+     "강력히 권고하다"
+    ],
+    "management": [
+     "운영진",
+     "관리 부서",
+     "경영"
+    ],
+    "daily": [
+     "매일",
+     "날마다"
+    ],
+    "duration": [
+     "기간",
+     "지속 시간"
+    ],
+    "advisory": [
+     "주의보",
+     "경보",
+     "자문의"
+    ],
+    "beneficial": [
+     "유익한",
+     "도움이 되는"
+    ],
+    "provide": [
+     "제공하다",
+     "공급하다"
+    ],
+    "chilled": [
+     "시원한",
+     "냉장된"
+    ],
+    "electrolyte": [
+     "전해질"
+    ],
+    "beverages": [
+     "음료",
+     "마실 것"
+    ],
+    "cots": [
+     "간이침대들",
+     "접이식 침대들"
+    ],
+    "experiencing": [
+     "겪고 있는",
+     "경험하는"
+    ],
+    "mild": [
+     "가벼운",
+     "경미한",
+     "순한"
+    ],
+    "exhaustion": [
+     "탈진",
+     "기진맥진",
+     "소진"
+    ],
+    "furthermore": [
+     "뿐만 아니라",
+     "더욱이"
+    ],
+    "gladly": [
+     "기꺼이",
+     "흔쾌히"
+    ],
+    "coordinate": [
+     "통솔하다",
+     "조정하다",
+     "조직하다"
+    ],
+    "team": [
+     "팀",
+     "조",
+     "무리"
+    ],
+    "volunteers": [
+     "자원봉사자들"
+    ],
+    "visitor": [
+     "방문객",
+     "방문자"
+    ],
+    "check-ins": [
+     "입장 확인",
+     "출석 등록"
+    ],
+    "replenish": [
+     "보충하다",
+     "다시 채우다"
+    ],
+    "supplies": [
+     "물품들",
+     "보급품들"
+    ],
+    "thereby": [
+     "그렇게 함으로써",
+     "그것에 의해"
+    ],
+    "alleviating": [
+     "완화하는",
+     "덜어주는"
+    ],
+    "pressure": [
+     "부담",
+     "압박",
+     "압력"
+    ],
+    "proactive": [
+     "적극적인",
+     "사전 예방적인"
+    ],
+    "leadership": [
+     "리더십",
+     "지도력"
+    ],
+    "keeping": [
+     "유지하는 것",
+     "지키는 것"
+    ],
+    "safe": [
+     "안전한",
+     "무사한"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Township Citizenship Ceremony and Preparation Program Survey",
+   "topic": "Community",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "The Township of Lakeview is organizing an annual citizenship celebration alongside preparatory study sessions for local permanent residents. Municipal organizers are seeking resident feedback on whether to conduct these events in person at the civic center or transition them to a virtual format. The council aims to determine which model best supports prospective citizens and engages the broader community.",
+   "samples": {
+    "weak": "I think the township should hold in-person citizenship study sessions and ceremony. First reason is because people can make friends easier. When I prepared my test before, studying alone was very boring and difficult to understand Canadian history. Meeting neighbors helps everybody feel welcome in the town.\n\nAlso, the citizenship ceremony is once in a lifetime event. Taking the oath on a computer screen does not feel special or exciting. Being inside the town hall with family and having coffee together makes people proud. Online meetings have bad internet connection sometimes, so people will miss important words from the judge.\n\nTherefore, in-person is much better for everyone. Thank you for reading my opinion.",
+    "normal": "I strongly support holding the citizenship preparation workshops and the official ceremony in person at Lakeview Civic Centre. \n\nFirst, interactive preparation classes create a collaborative learning environment. Prospective citizens often struggle with complex topics such as Canadian governance and Indigenous history. Being in a classroom enables participants to engage in meaningful discussions, ask immediate follow-up questions, and build lasting support networks with fellow newcomers.\n\nFurthermore, receiving citizenship is an extraordinarily momentous milestone that deserves a dignified, communal setting. Reciting the oath in front of a judge alongside family members and neighbors evokes deep civic pride that a computer monitor simply cannot replicate. While virtual sessions might offer convenience for individuals with hectic schedules, they lack the emotional resonance and community cohesion inherent in a shared physical gathering.\n\nFor these reasons, I believe an in-person format provides far greater personal and civic value. Thank you for considering my perspective on this important community matter.",
+    "top": "I firmly believe the township should deliver in-person citizenship preparation workshops followed by an on-site ceremony at the civic centre.\n\nFirst, collaborative study environments substantially improve comprehension and civic literacy. Preparing for the citizenship examination involves mastering intricate themes, including parliamentary systems and treaty history. In-person facilitators can immediately clarify misunderstandings, facilitate peer dialogue, and foster camaraderie among newcomers who might otherwise feel isolated during their integration journey.\n\nMoreover, the final oath is a monumental life milestone that merits shared celebration. Walking across the dais to receive one's certificate in the presence of loved ones and municipal leaders creates an unforgettable sense of belonging. While online sessions undeniably offer scheduling flexibility for busy professionals, a digital broadcast pales in comparison to the solemnity and warmth of a traditional gathering.\n\nUltimately, convening prospective citizens in person strengthens Lakeview's social fabric and honors the gravity of this transition. I encourage council to preserve this traditional approach."
+   },
+   "keywords": [
+    {
+     "phrase": "civic literacy",
+     "meaningKo": "시민적 소양, 시민 의식"
+    },
+    {
+     "phrase": "mastering intricate themes",
+     "meaningKo": "복잡한 주제들을 완전히 이해하기"
+    },
+    {
+     "phrase": "foster camaraderie",
+     "meaningKo": "동지애 및 유대감을 형성하다"
+    },
+    {
+     "phrase": "monumental life milestone",
+     "meaningKo": "인생의 중대한 이정표"
+    },
+    {
+     "phrase": "pales in comparison to",
+     "meaningKo": "~에 비하면 무색해지다, 훨씬 못하다"
+    },
+    {
+     "phrase": "strengthens social fabric",
+     "meaningKo": "사회의 결속과 구조를 강화하다"
+    },
+    {
+     "phrase": "honors the gravity of",
+     "meaningKo": "~의 엄숙함과 중대성을 존중하다"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 자신이 선택한 옵션을 명확하고 단호하게 밝히며 글을 시작하세요.",
+    "준비 과정(스터디)과 실제 행사(선서식) 두 가지 측면을 아우르는 구체적인 논거와 이유를 제시하세요.",
+    "상대 선택지의 장점(온라인의 편의성 등)을 짧게 인정한 뒤, 자신이 고른 옵션의 가치가 더 크다는 점을 대조하여 설득력을 높이세요."
+   ],
+   "options": [
+    "The township should organize in-person citizenship study sessions and an on-site ceremony at the civic center.",
+    "The township should deliver citizenship study classes and the official oath ceremony virtually via video conference."
+   ],
+   "seed": "a citizenship ceremony and preparation",
+   "level": "CELPIP 12",
+   "glossary": {
+    "the": [
+     "그",
+     "해당"
+    ],
+    "township": [
+     "읍",
+     "자치구",
+     "면"
+    ],
+    "of": [
+     "~의",
+     "~에 관한"
+    ],
+    "lakeview": [
+     "레이크뷰 (지명)"
+    ],
+    "is": [
+     "~이다",
+     "있다"
+    ],
+    "organizing": [
+     "준비하고 있는",
+     "조직하고 있는",
+     "기획하고 있는"
+    ],
+    "an": [
+     "하나의",
+     "어떤"
+    ],
+    "annual": [
+     "연례의",
+     "매년의",
+     "연간의"
+    ],
+    "citizenship": [
+     "시민권",
+     "시민의 신분"
+    ],
+    "celebration": [
+     "축하 행사",
+     "기념회",
+     "축하"
+    ],
+    "alongside": [
+     "~와 함께",
+     "~와 나란히"
+    ],
+    "preparatory": [
+     "준비의",
+     "예비의"
+    ],
+    "study": [
+     "공부",
+     "학습",
+     "연구"
+    ],
+    "sessions": [
+     "과정들",
+     "기간들",
+     "수업들"
+    ],
+    "for": [
+     "~를 위한",
+     "~에 대해"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "permanent": [
+     "영구적인",
+     "영속하는"
+    ],
+    "residents": [
+     "거주자들",
+     "주민들"
+    ],
+    "municipal": [
+     "지방 자치제의",
+     "시의"
+    ],
+    "organizers": [
+     "주최자들",
+     "기획자들"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "seeking": [
+     "구하고 있는",
+     "찾고 있는"
+    ],
+    "resident": [
+     "주민의",
+     "거주자의"
+    ],
+    "feedback": [
+     "의견",
+     "피드백",
+     "반응"
+    ],
+    "on": [
+     "~에 관한",
+     "~에 대해"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "to": [
+     "~하기 위해",
+     "~로"
+    ],
+    "conduct": [
+     "진행하다",
+     "실시하다",
+     "지휘하다"
+    ],
+    "these": [
+     "이러한",
+     "이들"
+    ],
+    "events": [
+     "행사들",
+     "사건들"
+    ],
+    "in": [
+     "~에",
+     "~안에"
+    ],
+    "person": [
+     "직접 (in person)",
+     "사람",
+     "개인"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "civic": [
+     "시민의",
+     "도시의"
+    ],
+    "center": [
+     "센터",
+     "회관",
+     "중심지"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "transition": [
+     "전환하다",
+     "전환",
+     "변화"
+    ],
+    "them": [
+     "그것들을",
+     "그들을"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "virtual": [
+     "가상의",
+     "온라인의",
+     "사실상의"
+    ],
+    "format": [
+     "형식",
+     "방식",
+     "포맷"
+    ],
+    "council": [
+     "의회",
+     "위원회"
+    ],
+    "aims": [
+     "목표로 하다",
+     "지향하다"
+    ],
+    "determine": [
+     "결정하다",
+     "밝히다",
+     "확정하다"
+    ],
+    "which": [
+     "어느",
+     "어떤"
+    ],
+    "model": [
+     "방식",
+     "모델",
+     "모형"
+    ],
+    "best": [
+     "가장 잘",
+     "최선의",
+     "최고의"
+    ],
+    "supports": [
+     "지원하다",
+     "지지하다",
+     "도움을 주다"
+    ],
+    "prospective": [
+     "장래의",
+     "예비의",
+     "유망한"
+    ],
+    "citizens": [
+     "시민들",
+     "국민들"
+    ],
+    "and": [
+     "그리고",
+     "~와"
+    ],
+    "engages": [
+     "참여시키다",
+     "관여시키다",
+     "끌어들이다"
+    ],
+    "broader": [
+     "더 넓은",
+     "더 폭넓은"
+    ],
+    "community": [
+     "지역 사회",
+     "공동체"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "organize": [
+     "주최하다",
+     "준비하다",
+     "조직하다"
+    ],
+    "in-person": [
+     "대면의",
+     "직접 만나는"
+    ],
+    "on-site": [
+     "현장의",
+     "현지의"
+    ],
+    "ceremony": [
+     "의식",
+     "기념식",
+     "식"
+    ],
+    "deliver": [
+     "제공하다",
+     "전달하다",
+     "수행하다"
+    ],
+    "classes": [
+     "수업들",
+     "강좌들",
+     "학급들"
+    ],
+    "official": [
+     "공식적인",
+     "공무상의"
+    ],
+    "oath": [
+     "선서",
+     "맹세"
+    ],
+    "virtually": [
+     "가상으로",
+     "온라인으로",
+     "사실상"
+    ],
+    "via": [
+     "~을 통해",
+     "~을 거쳐"
+    ],
+    "video": [
+     "화상",
+     "영상",
+     "비디오"
+    ],
+    "conference": [
+     "회의",
+     "회담"
+    ],
+    "i": [
+     "나",
+     "저"
+    ],
+    "think": [
+     "생각하다",
+     "여기다"
+    ],
+    "hold": [
+     "열다",
+     "개최하다",
+     "붙잡다"
+    ],
+    "first": [
+     "첫째의",
+     "첫 번째",
+     "우선"
+    ],
+    "reason": [
+     "이유",
+     "까닭",
+     "이성"
+    ],
+    "because": [
+     "~때문에",
+     "왜냐하면"
+    ],
+    "people": [
+     "사람들",
+     "국민"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "make": [
+     "만들다",
+     "맺다"
+    ],
+    "friends": [
+     "친구들"
+    ],
+    "easier": [
+     "더 쉽게",
+     "더 편하게",
+     "더 쉬운"
+    ],
+    "when": [
+     "~할 때",
+     "언제"
+    ],
+    "prepared": [
+     "준비했다",
+     "대비했다",
+     "준비된"
+    ],
+    "my": [
+     "나의",
+     "내"
+    ],
+    "test": [
+     "시험",
+     "검사"
+    ],
+    "before": [
+     "이전에",
+     "전에",
+     "~앞에"
+    ],
+    "studying": [
+     "공부하는 것",
+     "학습하기"
+    ],
+    "alone": [
+     "혼자",
+     "홀로",
+     "외롭게"
+    ],
+    "was": [
+     "~이었다",
+     "있었다"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "boring": [
+     "지루한",
+     "따분한"
+    ],
+    "difficult": [
+     "어려운",
+     "힘든"
+    ],
+    "understand": [
+     "이해하다",
+     "알아듣다"
+    ],
+    "canadian": [
+     "캐나다의",
+     "캐나다 사람"
+    ],
+    "history": [
+     "역사"
+    ],
+    "meeting": [
+     "만나는 것",
+     "모임",
+     "회의"
+    ],
+    "neighbors": [
+     "이웃들"
+    ],
+    "helps": [
+     "돕다",
+     "도움이 되다"
+    ],
+    "everybody": [
+     "모든 사람",
+     "모두"
+    ],
+    "feel": [
+     "느끼다",
+     "기분이 들다"
+    ],
+    "welcome": [
+     "환영받는",
+     "반가운",
+     "환영하다"
+    ],
+    "town": [
+     "동네",
+     "마을",
+     "도시"
+    ],
+    "also": [
+     "또한",
+     "게다가"
+    ],
+    "once": [
+     "한 번",
+     "일단 ~하면"
+    ],
+    "lifetime": [
+     "평생",
+     "일생"
+    ],
+    "event": [
+     "행사",
+     "사건"
+    ],
+    "taking": [
+     "치르는 것",
+     "(선서를) 하는 것",
+     "가져가는 것"
+    ],
+    "computer": [
+     "컴퓨터"
+    ],
+    "screen": [
+     "화면",
+     "스크린"
+    ],
+    "does": [
+     "하다 (조동사/동사)"
+    ],
+    "not": [
+     "않다",
+     "아니다"
+    ],
+    "special": [
+     "특별한",
+     "특수한"
+    ],
+    "exciting": [
+     "신나는",
+     "흥미진진한"
+    ],
+    "being": [
+     "있는 것",
+     "존재"
+    ],
+    "inside": [
+     "~안에",
+     "내부에"
+    ],
+    "hall": [
+     "홀",
+     "회관",
+     "복도"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가지고"
+    ],
+    "family": [
+     "가족"
+    ],
+    "having": [
+     "마시는 것",
+     "갖는 것"
+    ],
+    "coffee": [
+     "커피"
+    ],
+    "together": [
+     "함께",
+     "같이"
+    ],
+    "makes": [
+     "만들다",
+     "~하게 하다"
+    ],
+    "proud": [
+     "자랑스러운",
+     "자부심이 있는"
+    ],
+    "online": [
+     "온라인의",
+     "인터넷상의"
+    ],
+    "meetings": [
+     "회의들",
+     "모임들"
+    ],
+    "have": [
+     "가지다",
+     "겪다"
+    ],
+    "bad": [
+     "나쁜",
+     "좋지 않은"
+    ],
+    "internet": [
+     "인터넷"
+    ],
+    "connection": [
+     "연결",
+     "접속"
+    ],
+    "sometimes": [
+     "때때로",
+     "가끔"
+    ],
+    "so": [
+     "그래서",
+     "너무"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "miss": [
+     "놓치다",
+     "그리워하다"
+    ],
+    "important": [
+     "중요한"
+    ],
+    "words": [
+     "말",
+     "단어들"
+    ],
+    "from": [
+     "~로부터",
+     "~에서"
+    ],
+    "judge": [
+     "판사",
+     "심사위원",
+     "판단하다"
+    ],
+    "therefore": [
+     "그러므로",
+     "따라서"
+    ],
+    "much": [
+     "훨씬",
+     "많이",
+     "많은"
+    ],
+    "better": [
+     "더 좋은",
+     "더 나은"
+    ],
+    "everyone": [
+     "모든 사람",
+     "모두"
+    ],
+    "thank": [
+     "감사하다",
+     "고마워하다"
+    ],
+    "you": [
+     "당신",
+     "여러분",
+     "너"
+    ],
+    "reading": [
+     "읽어 주는 것",
+     "읽기"
+    ],
+    "opinion": [
+     "의견",
+     "견해"
+    ],
+    "strongly": [
+     "강하게",
+     "강력히"
+    ],
+    "support": [
+     "지지하다",
+     "지원하다"
+    ],
+    "holding": [
+     "개최하는 것",
+     "여는 것",
+     "잡는 것"
+    ],
+    "preparation": [
+     "준비",
+     "대비"
+    ],
+    "workshops": [
+     "워크숍들",
+     "연수회들"
+    ],
+    "centre": [
+     "센터",
+     "회관",
+     "중심지"
+    ],
+    "interactive": [
+     "상호작용하는",
+     "쌍방향의"
+    ],
+    "create": [
+     "만들다",
+     "조성하다",
+     "창출하다"
+    ],
+    "collaborative": [
+     "협력적인",
+     "공동의"
+    ],
+    "learning": [
+     "학습",
+     "배움"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "often": [
+     "자주",
+     "종종"
+    ],
+    "struggle": [
+     "애먹다",
+     "고군분투하다",
+     "힘겨워하다"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "topics": [
+     "주제들",
+     "화제들"
+    ],
+    "such": [
+     "그러한",
+     "~와 같은"
+    ],
+    "as": [
+     "~와 같은",
+     "~로서",
+     "~할 때"
+    ],
+    "governance": [
+     "국정 운영",
+     "통치",
+     "관리 체제"
+    ],
+    "indigenous": [
+     "원주민의",
+     "토착의"
+    ],
+    "classroom": [
+     "교실"
+    ],
+    "enables": [
+     "가능하게 하다",
+     "도움을 주다"
+    ],
+    "participants": [
+     "참가자들"
+    ],
+    "engage": [
+     "참여하다",
+     "몰두하다",
+     "관계를 맺다"
+    ],
+    "meaningful": [
+     "의미 있는",
+     "유의미한"
+    ],
+    "discussions": [
+     "토론들",
+     "논의들"
+    ],
+    "ask": [
+     "질문하다",
+     "묻다"
+    ],
+    "immediate": [
+     "즉각적인",
+     "직접적인"
+    ],
+    "follow-up": [
+     "후속의",
+     "추가의"
+    ],
+    "questions": [
+     "질문들"
+    ],
+    "build": [
+     "구축하다",
+     "쌓다"
+    ],
+    "lasting": [
+     "지속되는",
+     "오래가는"
+    ],
+    "networks": [
+     "네트워크",
+     "인적 연결망"
+    ],
+    "fellow": [
+     "동료의",
+     "같은 처지의"
+    ],
+    "newcomers": [
+     "신규 이민자들",
+     "새로 온 사람들"
+    ],
+    "furthermore": [
+     "더욱이",
+     "게다가"
+    ],
+    "receiving": [
+     "받는 것",
+     "수령하는 것"
+    ],
+    "extraordinarily": [
+     "대단히",
+     "유난히"
+    ],
+    "momentous": [
+     "중대한",
+     "역사적으로 중요한"
+    ],
+    "milestone": [
+     "중대한 시점",
+     "이정표"
+    ],
+    "that": [
+     "~하는 (관계대명사)",
+     "그것",
+     "저것"
+    ],
+    "deserves": [
+     "~을 받을 만하다",
+     "~할 가치가 있다"
+    ],
+    "dignified": [
+     "품위 있는",
+     "위엄 있는"
+    ],
+    "communal": [
+     "공동체의",
+     "공동의"
+    ],
+    "setting": [
+     "환경",
+     "장소",
+     "배경"
+    ],
+    "reciting": [
+     "낭독하는 것",
+     "암송하는 것"
+    ],
+    "front": [
+     "앞",
+     "정면"
+    ],
+    "members": [
+     "구성원들",
+     "회원들"
+    ],
+    "evokes": [
+     "불러일으키다",
+     "자아내다"
+    ],
+    "deep": [
+     "깊은"
+    ],
+    "pride": [
+     "자부심",
+     "긍지"
+    ],
+    "monitor": [
+     "모니터",
+     "화면"
+    ],
+    "simply": [
+     "단지",
+     "그저"
+    ],
+    "cannot": [
+     "~할 수 없다"
+    ],
+    "replicate": [
+     "재현하다",
+     "복제하다"
+    ],
+    "while": [
+     "~인 반면에",
+     "~하는 동안"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "offer": [
+     "제공하다",
+     "제안하다"
+    ],
+    "convenience": [
+     "편리함",
+     "편의"
+    ],
+    "individuals": [
+     "개인들",
+     "사람들"
+    ],
+    "hectic": [
+     "몹시 바쁜",
+     "빡빡한"
+    ],
+    "schedules": [
+     "일정들"
+    ],
+    "they": [
+     "그들은",
+     "그것들은"
+    ],
+    "lack": [
+     "부족하다",
+     "결여되다"
+    ],
+    "emotional": [
+     "정서적인",
+     "감정적인"
+    ],
+    "resonance": [
+     "울림",
+     "공명"
+    ],
+    "cohesion": [
+     "결속력",
+     "유대감"
+    ],
+    "inherent": [
+     "내재된",
+     "고유한"
+    ],
+    "shared": [
+     "공유된",
+     "함께하는"
+    ],
+    "physical": [
+     "직접 대면하는",
+     "물리적인",
+     "신체의"
+    ],
+    "gathering": [
+     "모임",
+     "집회"
+    ],
+    "reasons": [
+     "이유들"
+    ],
+    "believe": [
+     "생각하다",
+     "믿다"
+    ],
+    "provides": [
+     "제공하다",
+     "주다"
+    ],
+    "far": [
+     "훨씬",
+     "멀리"
+    ],
+    "greater": [
+     "더 큰",
+     "더 대단한"
+    ],
+    "personal": [
+     "개인적인"
+    ],
+    "value": [
+     "가치"
+    ],
+    "considering": [
+     "고려해 주는 것",
+     "감안할 때"
+    ],
+    "perspective": [
+     "시각",
+     "관점"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "matter": [
+     "문제",
+     "사안"
+    ],
+    "firmly": [
+     "확고하게",
+     "단호히"
+    ],
+    "followed": [
+     "뒤이어지는",
+     "따라오는"
+    ],
+    "by": [
+     "~에 의해",
+     "~를 통해"
+    ],
+    "environments": [
+     "환경들"
+    ],
+    "substantially": [
+     "상당히",
+     "크게"
+    ],
+    "improve": [
+     "향상시키다",
+     "개선하다"
+    ],
+    "comprehension": [
+     "이해",
+     "이해력"
+    ],
+    "literacy": [
+     "소양",
+     "지식",
+     "문해력"
+    ],
+    "preparing": [
+     "준비하는 것"
+    ],
+    "examination": [
+     "시험",
+     "검사"
+    ],
+    "involves": [
+     "수반하다",
+     "포함하다"
+    ],
+    "mastering": [
+     "숙달하는 것",
+     "완전히 익히는 것"
+    ],
+    "intricate": [
+     "복잡한",
+     "난해한"
+    ],
+    "themes": [
+     "주제들"
+    ],
+    "including": [
+     "~을 포함하여"
+    ],
+    "parliamentary": [
+     "의회의",
+     "의회 제도의"
+    ],
+    "systems": [
+     "체제들",
+     "제도들"
+    ],
+    "treaty": [
+     "조약"
+    ],
+    "facilitators": [
+     "진행자들",
+     "조력자들"
+    ],
+    "immediately": [
+     "즉시",
+     "즉각"
+    ],
+    "clarify": [
+     "명확히 하다",
+     "설명하다"
+    ],
+    "misunderstandings": [
+     "오해들"
+    ],
+    "facilitate": [
+     "촉진하다",
+     "돕다",
+     "용이하게 하다"
+    ],
+    "peer": [
+     "동료",
+     "또래"
+    ],
+    "dialogue": [
+     "대화"
+    ],
+    "foster": [
+     "함양하다",
+     "기르다",
+     "촉진하다"
+    ],
+    "camaraderie": [
+     "동료애",
+     "우정"
+    ],
+    "among": [
+     "~ 사이에",
+     "~ 중에서"
+    ],
+    "who": [
+     "~하는 사람들 (관계대명사)",
+     "누구"
+    ],
+    "otherwise": [
+     "그렇지 않았다면",
+     "다른 방식으로는"
+    ],
+    "isolated": [
+     "고립된",
+     "외딴"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "integration": [
+     "통합",
+     "적응",
+     "융화"
+    ],
+    "journey": [
+     "여정",
+     "과정"
+    ],
+    "moreover": [
+     "게다가",
+     "더욱이"
+    ],
+    "final": [
+     "최종의",
+     "마지막의"
+    ],
+    "monumental": [
+     "기념비적인",
+     "중대한"
+    ],
+    "life": [
+     "삶",
+     "인생"
+    ],
+    "merits": [
+     "~을 받을 가치가 있다",
+     "자격이 있다"
+    ],
+    "walking": [
+     "걸어가는 것",
+     "걷는 것"
+    ],
+    "across": [
+     "가로질러",
+     "건너서"
+    ],
+    "dais": [
+     "단상",
+     "연단"
+    ],
+    "receive": [
+     "받다",
+     "수령하다"
+    ],
+    "one's": [
+     "자신의",
+     "사람의"
+    ],
+    "certificate": [
+     "증명서",
+     "증서"
+    ],
+    "presence": [
+     "면전",
+     "참석",
+     "있음"
+    ],
+    "loved": [
+     "사랑하는"
+    ],
+    "ones": [
+     "사람들",
+     "것들"
+    ],
+    "leaders": [
+     "지도자들"
+    ],
+    "creates": [
+     "창출하다",
+     "만들다"
+    ],
+    "unforgettable": [
+     "잊을 수 없는"
+    ],
+    "sense": [
+     "감각",
+     "느낌"
+    ],
+    "belonging": [
+     "소속감",
+     "소속"
+    ],
+    "undeniably": [
+     "명백하게",
+     "부인할 수 없이"
+    ],
+    "scheduling": [
+     "일정 조정",
+     "일정 계획"
+    ],
+    "flexibility": [
+     "유연성",
+     "융통성"
+    ],
+    "busy": [
+     "바쁜"
+    ],
+    "professionals": [
+     "직장인들",
+     "전문가들"
+    ],
+    "digital": [
+     "디지털의"
+    ],
+    "broadcast": [
+     "방송"
+    ],
+    "pales": [
+     "빛이 바래다",
+     "무색해지다"
+    ],
+    "comparison": [
+     "비교"
+    ],
+    "solemnity": [
+     "엄숙함",
+     "장엄함"
+    ],
+    "warmth": [
+     "따뜻함",
+     "온기"
+    ],
+    "traditional": [
+     "전통적인"
+    ],
+    "ultimately": [
+     "궁극적으로",
+     "결국"
+    ],
+    "convening": [
+     "모이는 것",
+     "소집하는 것"
+    ],
+    "strengthens": [
+     "강화하다",
+     "튼튼하게 하다"
+    ],
+    "lakeview's": [
+     "레이크뷰의 (지명 Lakeview의 소유격)"
+    ],
+    "social": [
+     "사회적인",
+     "사회의"
+    ],
+    "fabric": [
+     "구조",
+     "기틀",
+     "직물"
+    ],
+    "honors": [
+     "기리다",
+     "예우하다",
+     "존중하다"
+    ],
+    "gravity": [
+     "중대함",
+     "엄숙함",
+     "중력"
+    ],
+    "encourage": [
+     "권장하다",
+     "격려하다"
+    ],
+    "preserve": [
+     "유지하다",
+     "지키다",
+     "보존하다"
+    ],
+    "approach": [
+     "방식",
+     "접근법"
+    ]
+   }
+  }
+ ]
+}

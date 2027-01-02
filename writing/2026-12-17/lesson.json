@@ -1,0 +1,1767 @@
+{
+ "date": "2026-12-17",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Writing an Email",
+   "title": "Request for Community Composting Bin Installation",
+   "topic": "Community",
+   "minutes": 27,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "You live in the Cedar Creek residential complex in Vancouver and have noticed a significant amount of organic waste being discarded in regular garbage bins. You want the strata council to install communal composting bins on the property to promote sustainability.",
+   "samples": {
+    "weak": "Dear strata council, I am writing this email because I want to talk about garbage at Cedar Creek. Lately, I see many food scraps in the normal trash bins. This is not good for the environment and attracts bugs to our building. I think we need to start composting. Can we buy some composting bins for the residents to use? It will reduce our waste a lot. We can put them near the parking area or the garden. Please let me know what you think about my idea. Thank you for reading my email. Best regards, Alex.",
+    "normal": "Dear Strata Council Members, I am writing to propose the installation of communal composting bins here at Cedar Creek. Over the past few months, I have noticed a substantial amount of organic waste being thrown into our standard waste and recycling bins. This not only increases our environmental footprint but also causes unpleasant odors and pest issues near the back entrance. Installing dedicated composting bins would greatly benefit our community by reducing landfill waste and providing nutrient-rich soil for our garden beds. I suggest placing them discreetly near the east garden area. I would be more than happy to help research affordable models or assist in educating residents on proper sorting methods. Thank you for considering this eco-friendly initiative. Sincerely, Alex Morgan.",
+    "top": "Dear Strata Council, I am writing to formally propose the introduction of a communal composting program at Cedar Creek to address our rising organic waste volume. Recently, I have observed a considerable amount of food waste improperly discarded in our general refuse bins, which creates persistent odor issues and attracts local wildlife. Implementing a dedicated composting system would align with our city's green initiatives and significantly reduce our collective environmental impact. I recommend installing two secure, rodent-proof bins near the east garden perimeter, as this location is easily accessible yet sufficiently removed from ground-floor windows. Furthermore, I am fully prepared to volunteer my time to draft a simple sorting guide for our residents and help monitor the bins during the initial rollout phase. Thank you for your time and dedication to maintaining a sustainable community. Sincerely, Alex Morgan."
+   },
+   "keywords": [
+    {
+     "phrase": "communal composting program",
+     "meaningKo": "공동 퇴비화 프로그램"
+    },
+    {
+     "phrase": "organic waste volume",
+     "meaningKo": "유기 폐기물량"
+    },
+    {
+     "phrase": "environmental impact",
+     "meaningKo": "환경적 영향"
+    },
+    {
+     "phrase": "rodent-proof bins",
+     "meaningKo": "설치류 방지 통"
+    },
+    {
+     "phrase": "sufficiently removed",
+     "meaningKo": "충분히 떨어진"
+    },
+    {
+     "phrase": "sorting guide",
+     "meaningKo": "분리배출 가이드"
+    },
+    {
+     "phrase": "initial rollout phase",
+     "meaningKo": "초기 도입 단계"
+    }
+   ],
+   "tipsKo": [
+    "이메일 첫 부분에서 제안의 목적과 배경 상황을 명확하게 밝히세요.",
+    "퇴비화 시설 설치가 가져다줄 구체적인 이점과 예상 장소를 상세히 설명하세요.",
+    "자원봉사나 자료 작성 등 적극적인 참여 의사를 밝혀 설득력을 높이세요."
+   ],
+   "recipient": "strata council",
+   "instructions": [
+    "Explain the current issue regarding organic waste at the residential complex.",
+    "Propose the installation of composting bins and suggest a suitable location.",
+    "Offer to help with the implementation or management of the composting system."
+   ],
+   "glossary": {
+    "you": [
+     "당신",
+     "너"
+    ],
+    "live": [
+     "살다",
+     "거주하다"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "the": [
+     "그"
+    ],
+    "cedar": [
+     "시더",
+     "삼나무"
+    ],
+    "creek": [
+     "크릭",
+     "시내"
+    ],
+    "residential": [
+     "주거의",
+     "주택가의"
+    ],
+    "complex": [
+     "단지",
+     "복합건물"
+    ],
+    "vancouver": [
+     "밴쿠버"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "have": [
+     "가지다",
+     "~해왔다"
+    ],
+    "noticed": [
+     "알아차리다",
+     "발견하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "significant": [
+     "상당한",
+     "중대한"
+    ],
+    "amount": [
+     "양",
+     "총액"
+    ],
+    "of": [
+     "~의"
+    ],
+    "organic": [
+     "유기농의",
+     "유기물의"
+    ],
+    "waste": [
+     "쓰레기",
+     "폐기물"
+    ],
+    "being": [
+     "~되는 중인",
+     "존재"
+    ],
+    "discarded": [
+     "버려진",
+     "폐기된"
+    ],
+    "regular": [
+     "일반의",
+     "정규의"
+    ],
+    "garbage": [
+     "쓰레기"
+    ],
+    "bins": [
+     "통",
+     "함"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "strata": [
+     "스트라타",
+     "층"
+    ],
+    "council": [
+     "위원회",
+     "협의회"
+    ],
+    "to": [
+     "~에게",
+     "~하기 위해"
+    ],
+    "install": [
+     "설치하다"
+    ],
+    "communal": [
+     "공동의",
+     "공용의"
+    ],
+    "composting": [
+     "퇴비화"
+    ],
+    "on": [
+     "~위에",
+     "~에"
+    ],
+    "property": [
+     "부지",
+     "재산"
+    ],
+    "promote": [
+     "홍보하다",
+     "증진하다"
+    ],
+    "sustainability": [
+     "지속 가능성"
+    ],
+    "explain": [
+     "설명하다"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "issue": [
+     "문제",
+     "안건"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "at": [
+     "~에서",
+     "~에"
+    ],
+    "propose": [
+     "제안하다"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "suggest": [
+     "제안하다",
+     "시사하다"
+    ],
+    "suitable": [
+     "적절한",
+     "알맞은"
+    ],
+    "location": [
+     "장소",
+     "위치"
+    ],
+    "offer": [
+     "제안하다",
+     "자원하다"
+    ],
+    "help": [
+     "도움",
+     "돕다"
+    ],
+    "with": [
+     "~와 함께",
+     "~을 가지고"
+    ],
+    "implementation": [
+     "실행",
+     "시행"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "management": [
+     "관리",
+     "경영"
+    ],
+    "system": [
+     "시스템",
+     "제도"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "i": [
+     "나",
+     "저는"
+    ],
+    "am": [
+     "~이다"
+    ],
+    "writing": [
+     "쓰는 중이다",
+     "작성하다"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "email": [
+     "이메일"
+    ],
+    "because": [
+     "왜냐하면",
+     "~이기 때문에"
+    ],
+    "talk": [
+     "이야기하다",
+     "말하다"
+    ],
+    "about": [
+     "~에 대해"
+    ],
+    "lately": [
+     "최근에"
+    ],
+    "see": [
+     "보다",
+     "알다"
+    ],
+    "many": [
+     "많은"
+    ],
+    "food": [
+     "음식"
+    ],
+    "scraps": [
+     "찌꺼기",
+     "조각"
+    ],
+    "normal": [
+     "일반적인",
+     "정상적인"
+    ],
+    "trash": [
+     "쓰레기"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "not": [
+     "~아니다"
+    ],
+    "good": [
+     "좋은"
+    ],
+    "for": [
+     "~을 위해",
+     "~에 좋은"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "attracts": [
+     "끌어들이다",
+     "유인하다"
+    ],
+    "bugs": [
+     "벌레"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "building": [
+     "건물"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "we": [
+     "우리",
+     "우리는"
+    ],
+    "need": [
+     "필요하다",
+     "~할 필요가 있다"
+    ],
+    "start": [
+     "시작하다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "buy": [
+     "사다",
+     "구매하다"
+    ],
+    "some": [
+     "몇 가지의",
+     "일부의"
+    ],
+    "residents": [
+     "주민"
+    ],
+    "use": [
+     "사용하다"
+    ],
+    "it": [
+     "그것"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "reduce": [
+     "줄이다"
+    ],
+    "lot": [
+     "많이",
+     "많음"
+    ],
+    "put": [
+     "놓다",
+     "두다"
+    ],
+    "them": [
+     "그들을",
+     "그것들을"
+    ],
+    "near": [
+     "~근처에"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "area": [
+     "구역",
+     "지역"
+    ],
+    "garden": [
+     "정원"
+    ],
+    "please": [
+     "제발",
+     "~해 주세요"
+    ],
+    "let": [
+     "~하게 하다",
+     "알려주다"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "know": [
+     "알다"
+    ],
+    "what": [
+     "무엇",
+     "어떤"
+    ],
+    "idea": [
+     "아이디어",
+     "생각"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "reading": [
+     "읽기",
+     "읽어주기"
+    ],
+    "best": [
+     "최고의"
+    ],
+    "regards": [
+     "안부",
+     "인사"
+    ],
+    "alex": [
+     "이름 (알렉스)"
+    ],
+    "members": [
+     "회원",
+     "구성원"
+    ],
+    "here": [
+     "여기서",
+     "여기에"
+    ],
+    "over": [
+     "~동안",
+     "~넘게"
+    ],
+    "past": [
+     "지나간",
+     "최근의"
+    ],
+    "few": [
+     "소수의",
+     "몇몇의"
+    ],
+    "months": [
+     "달",
+     "개월"
+    ],
+    "substantial": [
+     "상당한",
+     "많은"
+    ],
+    "thrown": [
+     "던져진",
+     "버려진"
+    ],
+    "into": [
+     "~안으로"
+    ],
+    "standard": [
+     "표준의",
+     "일반적인"
+    ],
+    "recycling": [
+     "재활용"
+    ],
+    "only": [
+     "오직",
+     "단지"
+    ],
+    "increases": [
+     "증가시키다"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "footprint": [
+     "발자국",
+     "영향"
+    ],
+    "but": [
+     "그러나",
+     "~하지만"
+    ],
+    "also": [
+     "또한"
+    ],
+    "causes": [
+     "일으키다",
+     "원인이 되다"
+    ],
+    "unpleasant": [
+     "불쾌한"
+    ],
+    "odors": [
+     "냄새",
+     "악취"
+    ],
+    "pest": [
+     "해충"
+    ],
+    "back": [
+     "뒤의",
+     "뒷문"
+    ],
+    "entrance": [
+     "입구"
+    ],
+    "installing": [
+     "설치하기",
+     "설치하는 것"
+    ],
+    "dedicated": [
+     "전용의",
+     "헌신적인"
+    ],
+    "would": [
+     "~할 것이다",
+     "~하겠다"
+    ],
+    "greatly": [
+     "크게",
+     ") 대단히"
+    ],
+    "benefit": [
+     "이익이 되다",
+     "혜택"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "by": [
+     "~함으로써",
+     "~에 의해"
+    ],
+    "reducing": [
+     "줄이는 것",
+     "감소시키는"
+    ],
+    "landfill": [
+     "매립지"
+    ],
+    "providing": [
+     "제공하는",
+     "공급하는"
+    ],
+    "nutrient-rich": [
+     "영양분이 풍부한"
+    ],
+    "soil": [
+     "흙",
+     "토양"
+    ],
+    "beds": [
+     "화단",
+     "침대"
+    ],
+    "placing": [
+     "놓기",
+     "배치하기"
+    ],
+    "discreetly": [
+     "눈에 띄지 않게",
+     "신중하게"
+    ],
+    "east": [
+     "동쪽의",
+     "동쪽"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "more": [
+     "더",
+     "더욱"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "happy": [
+     "행복한",
+     "기쁜"
+    ],
+    "research": [
+     "조사하다",
+     "연구하다"
+    ],
+    "affordable": [
+     "가격이 알맞은",
+     "저렴한"
+    ],
+    "models": [
+     "모델",
+     "종류"
+    ],
+    "assist": [
+     "돕다",
+     "지원하다"
+    ],
+    "educating": [
+     "교육하는",
+     "가르치는"
+    ],
+    "proper": [
+     "올바른",
+     "적절한"
+    ],
+    "sorting": [
+     "분류",
+     "선별"
+    ],
+    "methods": [
+     "방법",
+     "방식"
+    ],
+    "considering": [
+     "고려하여",
+     "생각하여"
+    ],
+    "eco-friendly": [
+     "친환경적인"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "sincerely": [
+     "진심으로",
+     "진지하게"
+    ],
+    "morgan": [
+     "사람 이름 (모건)"
+    ],
+    "formally": [
+     "정식으로",
+     "공식적으로"
+    ],
+    "introduction": [
+     "도입",
+     "소개"
+    ],
+    "program": [
+     "프로그램",
+     "계획"
+    ],
+    "address": [
+     "다루다",
+     "주소"
+    ],
+    "rising": [
+     "증가하는",
+     "상승하는"
+    ],
+    "volume": [
+     "양",
+     "부피"
+    ],
+    "recently": [
+     "최근에"
+    ],
+    "observed": [
+     "목격하다",
+     "관찰하다"
+    ],
+    "considerable": [
+     "상당한"
+    ],
+    "improperly": [
+     "부적절하게",
+     "잘못되게"
+    ],
+    "general": [
+     "일반적인"
+    ],
+    "refuse": [
+     "쓰레기",
+     "거절하다"
+    ],
+    "which": [
+     "그리고 그것은",
+     "어떤"
+    ],
+    "creates": [
+     "만들다",
+     "일으키다"
+    ],
+    "persistent": [
+     "지속되는",
+     "끈질긴"
+    ],
+    "odor": [
+     "악취",
+     "냄새"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "wildlife": [
+     "야생 동물"
+    ],
+    "implementing": [
+     "시행하는",
+     "실행하는"
+    ],
+    "align": [
+     "부합하다",
+     "일치시키다"
+    ],
+    "city's": [
+     "도시의"
+    ],
+    "green": [
+     "친환경적인",
+     "초록색의"
+    ],
+    "initiatives": [
+     "계획들",
+     "시책들"
+    ],
+    "significantly": [
+     "크게",
+     "상당히"
+    ],
+    "collective": [
+     "공동의",
+     "집단의"
+    ],
+    "impact": [
+     "영향",
+     "충격"
+    ],
+    "recommend": [
+     "추천하다"
+    ],
+    "two": [
+     "둘",
+     "2개의"
+    ],
+    "secure": [
+     "안전한",
+     "확보하다"
+    ],
+    "rodent-proof": [
+     "설치류(쥐 등) 방지용의"
+    ],
+    "perimeter": [
+     "주변",
+     "경계"
+    ],
+    "as": [
+     "왜냐하면",
+     "~처럼"
+    ],
+    "easily": [
+     "쉽게"
+    ],
+    "accessible": [
+     "접근하기 쉬운"
+    ],
+    "yet": [
+     "그렇지만",
+     "아직"
+    ],
+    "sufficiently": [
+     "충분히"
+    ],
+    "removed": [
+     "떨어져 있는",
+     "제거된"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "ground-floor": [
+     "1층의"
+    ],
+    "windows": [
+     "창문들"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "fully": [
+     "완전히",
+     "충분히"
+    ],
+    "prepared": [
+     "준비된"
+    ],
+    "volunteer": [
+     "자원하다",
+     "자원봉사자"
+    ],
+    "time": [
+     "시간"
+    ],
+    "draft": [
+     "초안을 작성하다",
+     "초안"
+    ],
+    "simple": [
+     "간단한"
+    ],
+    "guide": [
+     "안내서",
+     "지침"
+    ],
+    "monitor": [
+     "관찰하다",
+     "모니터링하다"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "initial": [
+     "초기의"
+    ],
+    "rollout": [
+     "출시",
+     "개시"
+    ],
+    "phase": [
+     "단계"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "dedication": [
+     "헌신",
+     "노력"
+    ],
+    "maintaining": [
+     "유지하는"
+    ],
+    "sustainable": [
+     "지속 가능한"
+    ],
+    "my": [
+     "나의",
+     "내"
+    ],
+    "issues": [
+     "문제들",
+     "골칫거리"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Responding to Survey Questions",
+   "title": "Proposed Employee Flexible Remote Work Policy",
+   "topic": "Work",
+   "minutes": 26,
+   "minWords": 150,
+   "maxWords": 200,
+   "situation": "Apex Technologies is reviewing its workplace policy for the upcoming year. Management has circulated a survey to all staff members to determine the future direction of daily operations and employee attendance requirements.",
+   "samples": {
+    "weak": "Dear Management, I am writing this survey to tell you my opinion about the new work policy. I choose Option A because I like working from home. When I work from home, I do not need to drive in the busy traffic every morning. It saves a lot of time and money for gas. Also, my home office is very quiet so I can focus on my tasks much better than in the loud office. Option B is bad because coming to the office every day is too tiring. Some workers might want Option B, but I think remote work is better for everyone's happiness. Thank you for reading my survey response.",
+    "normal": "Dear Management Team, I am writing to share my feedback regarding the upcoming workplace policy survey. Between the two choices provided, I strongly support Option A, which allows employees to work remotely three days a week. First, this schedule drastically reduces daily commuting stress. Spending two hours in traffic every day drains my energy before I even arrive at work. By working from home part of the week, I can channel that saved energy directly into my projects. Second, remote days offer a quiet environment that boosts my productivity and concentration for complex tasks. While I understand that Option B ensures constant face-to-face collaboration, I believe that modern communication tools easily bridge that gap. Thank you for considering my perspective.",
+    "top": "Dear Management Team, I am writing to express my strong support for Option A, which establishes a hybrid work model allowing three days of remote work per week. This policy strikes the ideal balance between individual focus and team collaboration. First, a hybrid schedule significantly enhances my daily productivity. Working from home eliminates the exhausting daily commute, allowing me to redirect that time and energy into completing complex analytical tasks without office distractions. Second, this flexibility greatly improves employee well-being and job satisfaction, which helps retain top talent in a competitive market. Although I recognize that Option B guarantees spontaneous in-person interaction, daily attendance is unnecessary given our advanced digital collaboration platforms. Implementing Option A will foster a motivated, efficient, and loyal workforce. Thank you for conducting this survey and valuing our input."
+   },
+   "keywords": [
+    {
+     "phrase": "hybrid work model",
+     "meaningKo": "하이브리드 근무 형태"
+    },
+    {
+     "phrase": "strikes the ideal balance",
+     "meaningKo": "이상적인 균형을 맞추다"
+    },
+    {
+     "phrase": "exhausting daily commute",
+     "meaningKo": "지치는 매일의 출퇴근길"
+    },
+    {
+     "phrase": "analytical tasks",
+     "meaningKo": "분석적 업무"
+    },
+    {
+     "phrase": "employee well-being",
+     "meaningKo": "직원 복지"
+    },
+    {
+     "phrase": "spontaneous in-person interaction",
+     "meaningKo": "즉흥적인 대면 상호작용"
+    },
+    {
+     "phrase": "digital collaboration platforms",
+     "meaningKo": "디지털 협업 플랫폼"
+    }
+   ],
+   "tipsKo": [
+    "첫 문장에서 명확하게 어떤 옵션을 선택했는지 밝히세요.",
+    "선택한 옵션을 뒷받침할 구체적인 이유 두 가지를 제시하고 상세 설명을 덧붙이세요.",
+    "반대 옵션의 장점을 짧게 언급하고 이를 논리적으로 반박하여 주장을 강화하세요."
+   ],
+   "options": [
+    "The company should implement a hybrid work model allowing employees to work remotely three days a week.",
+    "The company should require all employees to work from the corporate office five days a week."
+   ],
+   "glossary": {
+    "apex": [
+     "정점",
+     "최고점",
+     "이름"
+    ],
+    "technologies": [
+     "기술",
+     "테크놀로지",
+     "이름"
+    ],
+    "is": [
+     "이다",
+     "있다"
+    ],
+    "reviewing": [
+     "검토하는",
+     "살펴보는"
+    ],
+    "its": [
+     "그것의",
+     "회사의"
+    ],
+    "workplace": [
+     "직장",
+     "근무지"
+    ],
+    "policy": [
+     "정책",
+     "방침"
+    ],
+    "for": [
+     "위한",
+     "동안"
+    ],
+    "the": [
+     "그"
+    ],
+    "upcoming": [
+     "다가오는",
+     "다가올"
+    ],
+    "year": [
+     "해",
+     "년"
+    ],
+    "management": [
+     "경영진",
+     "관리"
+    ],
+    "has": [
+     "가지고 있다",
+     "했다"
+    ],
+    "circulated": [
+     "배포한",
+     "돌린"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "survey": [
+     "설문조사",
+     "조사"
+    ],
+    "to": [
+     "에게",
+     "으로"
+    ],
+    "all": [
+     "모든",
+     "전부"
+    ],
+    "staff": [
+     "직원",
+     "스태프"
+    ],
+    "members": [
+     "구성원들",
+     "회원들"
+    ],
+    "determine": [
+     "결정하다",
+     "파악하다"
+    ],
+    "future": [
+     "미래의",
+     "장래"
+    ],
+    "direction": [
+     "방향",
+     "방향성"
+    ],
+    "of": [
+     "의",
+     "관한"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "operations": [
+     "운영",
+     "업무"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "employee": [
+     "직원",
+     "종업원"
+    ],
+    "attendance": [
+     "출근",
+     "참석"
+    ],
+    "requirements": [
+     "요건",
+     "필요 조건"
+    ],
+    "company": [
+     "회사",
+     "기업"
+    ],
+    "should": [
+     "해야 한다",
+     "하는 편이다"
+    ],
+    "implement": [
+     "시행하다",
+     "도입하다"
+    ],
+    "hybrid": [
+     "하이브리드의",
+     "혼합형의"
+    ],
+    "work": [
+     "근무",
+     "일"
+    ],
+    "model": [
+     "모델",
+     "방식"
+    ],
+    "allowing": [
+     "허용하는",
+     "하게 하는"
+    ],
+    "employees": [
+     "직원들",
+     "종업원들"
+    ],
+    "remotely": [
+     "원격으로",
+     "재택으로"
+    ],
+    "three": [
+     "셋",
+     "3"
+    ],
+    "days": [
+     "일",
+     "날들"
+    ],
+    "week": [
+     "주",
+     "일주일"
+    ],
+    "require": [
+     "요구하다",
+     "필요로 하다"
+    ],
+    "from": [
+     "에서",
+     "부터"
+    ],
+    "corporate": [
+     "기업의",
+     "회사의"
+    ],
+    "office": [
+     "사무실",
+     "회사"
+    ],
+    "five": [
+     "다섯",
+     "5"
+    ],
+    "dear": [
+     "친애하는",
+     "귀하"
+    ],
+    "i": [
+     "나는",
+     "제가"
+    ],
+    "am": [
+     "이다",
+     "하고 있다"
+    ],
+    "writing": [
+     "쓰고 있는",
+     "작성하는"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "tell": [
+     "말하다",
+     "전하다"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "my": [
+     "나의",
+     "제"
+    ],
+    "opinion": [
+     "의견",
+     "생각"
+    ],
+    "about": [
+     "관한",
+     "대한"
+    ],
+    "new": [
+     "새로운",
+     "신규의"
+    ],
+    "choose": [
+     "선택하다",
+     "고르다"
+    ],
+    "option": [
+     "선택지",
+     "옵션"
+    ],
+    "because": [
+     "왜냐하면",
+     "때문에"
+    ],
+    "like": [
+     "좋아하다",
+     "처럼"
+    ],
+    "working": [
+     "근무하는",
+     "일하는"
+    ],
+    "home": [
+     "집",
+     "가정"
+    ],
+    "when": [
+     "때",
+     "언제"
+    ],
+    "do": [
+     "하다",
+     "한다"
+    ],
+    "not": [
+     "않다",
+     "아니다"
+    ],
+    "need": [
+     "필요하다",
+     "필요로 하다"
+    ],
+    "drive": [
+     "운전하다",
+     "차로 가다"
+    ],
+    "in": [
+     "안에",
+     "에서"
+    ],
+    "busy": [
+     "복잡한",
+     "바쁜"
+    ],
+    "traffic": [
+     "교통량",
+     "교통체증"
+    ],
+    "every": [
+     "매",
+     "모든"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "it": [
+     "그것",
+     "이는"
+    ],
+    "saves": [
+     "절약해 준다",
+     "아껴준다"
+    ],
+    "lot": [
+     "많이",
+     "많은"
+    ],
+    "time": [
+     "시간"
+    ],
+    "money": [
+     "돈",
+     "비용"
+    ],
+    "gas": [
+     "휘발유",
+     "가스"
+    ],
+    "also": [
+     "또한",
+     "역시"
+    ],
+    "very": [
+     "매우",
+     "아주"
+    ],
+    "quiet": [
+     "조용한",
+     "한적한"
+    ],
+    "so": [
+     "그래서",
+     "매우"
+    ],
+    "can": [
+     "할 수 있다",
+     "가능하다"
+    ],
+    "focus": [
+     "집중하다",
+     "초점을 맞추다"
+    ],
+    "on": [
+     "에",
+     "위에"
+    ],
+    "tasks": [
+     "업무",
+     "일"
+    ],
+    "much": [
+     "훨씬",
+     "많이"
+    ],
+    "better": [
+     "더 나은",
+     "더 잘"
+    ],
+    "than": [
+     "보다"
+    ],
+    "loud": [
+     "시끄러운",
+     "소란스러운"
+    ],
+    "b": [
+     "B",
+     "이름"
+    ],
+    "bad": [
+     "나쁜",
+     "별로인"
+    ],
+    "coming": [
+     "오는",
+     "출근하는"
+    ],
+    "day": [
+     "날",
+     "하루"
+    ],
+    "too": [
+     "너무",
+     "지나치게"
+    ],
+    "tiring": [
+     "피곤한",
+     "힘든"
+    ],
+    "some": [
+     "어떤",
+     "일부"
+    ],
+    "workers": [
+     "근로자들",
+     "직원들"
+    ],
+    "might": [
+     "할지도 모른다",
+     "일도 있다"
+    ],
+    "want": [
+     "원하다",
+     "바라다"
+    ],
+    "but": [
+     "하지만",
+     "그러나"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "remote": [
+     "원격의",
+     "재택의"
+    ],
+    "everyone's": [
+     "모든 이의",
+     "모두의"
+    ],
+    "happiness": [
+     "행복",
+     "만족감"
+    ],
+    "thank": [
+     "감사하다",
+     "고맙다"
+    ],
+    "reading": [
+     "읽어주신",
+     "읽기"
+    ],
+    "response": [
+     "응답",
+     "답변"
+    ],
+    "team": [
+     "팀",
+     "부서"
+    ],
+    "share": [
+     "공유하다",
+     "나누다"
+    ],
+    "feedback": [
+     "피드백",
+     "의견"
+    ],
+    "regarding": [
+     "관한",
+     "대한"
+    ],
+    "between": [
+     "사이에",
+     "사이에서"
+    ],
+    "two": [
+     "둘",
+     "2"
+    ],
+    "choices": [
+     "선택지들",
+     "대안들"
+    ],
+    "provided": [
+     "제공된",
+     "주어진"
+    ],
+    "strongly": [
+     "강하게",
+     "극히"
+    ],
+    "support": [
+     "지지하다",
+     "지원하다"
+    ],
+    "which": [
+     "어떤",
+     "그것은"
+    ],
+    "allows": [
+     "허용한다",
+     "할 수 있게 하다"
+    ],
+    "first": [
+     "첫째로",
+     "첫 번째"
+    ],
+    "schedule": [
+     "일정",
+     "스케줄"
+    ],
+    "drastically": [
+     "대폭",
+     "과감하게"
+    ],
+    "reduces": [
+     "줄여준다",
+     "감소시킨다"
+    ],
+    "commuting": [
+     "통근",
+     "출퇴근"
+    ],
+    "stress": [
+     "스트레스",
+     "압박"
+    ],
+    "spending": [
+     "보내는 것",
+     "소비"
+    ],
+    "hours": [
+     "시간들",
+     "시간"
+    ],
+    "drains": [
+     "소모시킨다",
+     "빼앗아 간다"
+    ],
+    "energy": [
+     "에너지",
+     "활력"
+    ],
+    "before": [
+     "전에",
+     "앞서"
+    ],
+    "even": [
+     "심지어",
+     "조차"
+    ],
+    "arrive": [
+     "도착하다"
+    ],
+    "at": [
+     "에"
+    ],
+    "by": [
+     "통해",
+     "의해"
+    ],
+    "part": [
+     "일부",
+     "부분"
+    ],
+    "channel": [
+     "쏟다",
+     "채널"
+    ],
+    "that": [
+     "그",
+     "저"
+    ],
+    "saved": [
+     "아낀",
+     "저축된"
+    ],
+    "directly": [
+     "직접",
+     "곧바로"
+    ],
+    "projects": [
+     "프로젝트",
+     "과제"
+    ],
+    "second": [
+     "둘째로",
+     "두 번째"
+    ],
+    "offer": [
+     "제공하다"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "boosts": [
+     "높여준다",
+     "향상시킨다"
+    ],
+    "productivity": [
+     "생산성"
+    ],
+    "concentration": [
+     "집중력",
+     "집중"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "while": [
+     "반면에",
+     "동안"
+    ],
+    "understand": [
+     "이해하다"
+    ],
+    "ensures": [
+     "보장하다",
+     "확실히 하다"
+    ],
+    "constant": [
+     "끊임없는",
+     "상시의"
+    ],
+    "face-to-face": [
+     "대면의"
+    ],
+    "collaboration": [
+     "협업",
+     "협력"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "modern": [
+     "현대의"
+    ],
+    "communication": [
+     "소통",
+     "통신"
+    ],
+    "tools": [
+     "도구"
+    ],
+    "easily": [
+     "쉽게"
+    ],
+    "bridge": [
+     "메우다",
+     "다리"
+    ],
+    "gap": [
+     "간격",
+     "차이"
+    ],
+    "considering": [
+     "고려하면",
+     "~을 생각하면"
+    ],
+    "perspective": [
+     "관점",
+     "시각"
+    ],
+    "express": [
+     "표명하다",
+     "표 표현하다"
+    ],
+    "strong": [
+     "강한",
+     "확고한"
+    ],
+    "establishes": [
+     "확립하다",
+     "설정하다"
+    ],
+    "per": [
+     "~당",
+     "마다"
+    ],
+    "strikes": [
+     "이루다",
+     "잡다"
+    ],
+    "ideal": [
+     "이상적인"
+    ],
+    "balance": [
+     "균형"
+    ],
+    "individual": [
+     "개인의",
+     "개인"
+    ],
+    "significantly": [
+     "상당히",
+     "크게"
+    ],
+    "enhances": [
+     "향상시키다"
+    ],
+    "eliminates": [
+     "없애다",
+     "제거하다"
+    ],
+    "exhausting": [
+     "지치게 하는",
+     "고된"
+    ],
+    "commute": [
+     "통근"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "redirect": [
+     "돌리다",
+     "전용하다"
+    ],
+    "completing": [
+     "완료하는"
+    ],
+    "analytical": [
+     "분석적인"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "distractions": [
+     "방해 요소들",
+     "정신을 산만하게 하는 것"
+    ],
+    "flexibility": [
+     "유연성"
+    ],
+    "greatly": [
+     "크게",
+     "매우"
+    ],
+    "improves": [
+     "향상시키다",
+     "개선하다"
+    ],
+    "well-being": [
+     "복지",
+     "안녕"
+    ],
+    "job": [
+     "직무",
+     "일"
+    ],
+    "satisfaction": [
+     "만족"
+    ],
+    "helps": [
+     "돕다"
+    ],
+    "retain": [
+     "유지하다",
+     "보유하다"
+    ],
+    "top": [
+     "최고의",
+     "우수한"
+    ],
+    "talent": [
+     "인재",
+     "재능"
+    ],
+    "competitive": [
+     "경쟁력 있는"
+    ],
+    "market": [
+     "시장"
+    ],
+    "although": [
+     "비록 ~일지라도"
+    ],
+    "recognize": [
+     "인정하다",
+     "알아보다"
+    ],
+    "guarantees": [
+     "보장하다"
+    ],
+    "spontaneous": [
+     "자발적인",
+     "즉흥적인"
+    ],
+    "in-person": [
+     "대면의",
+     "직접 참여하는"
+    ],
+    "interaction": [
+     "상호작용"
+    ],
+    "unnecessary": [
+     "불필요한"
+    ],
+    "given": [
+     "고려해 볼 때",
+     "주어진"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "advanced": [
+     "고도의",
+     "선진적인"
+    ],
+    "digital": [
+     "디지털의"
+    ],
+    "platforms": [
+     "플랫폼들"
+    ],
+    "implementing": [
+     "시행하는",
+     "구현하는"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "foster": [
+     "조성하다",
+     "발전시키다"
+    ],
+    "motivated": [
+     "의욕이 넘치는",
+     "동기부여된"
+    ],
+    "efficient": [
+     "효율적인"
+    ],
+    "loyal": [
+     "충성스러운",
+     "소속감이 투철한"
+    ],
+    "workforce": [
+     "인력",
+     "직원들"
+    ],
+    "conducting": [
+     "실시하는",
+     "행하는"
+    ],
+    "valuing": [
+     "소중히 여기는",
+     "존중하는"
+    ],
+    "input": [
+     "의견",
+     "투입"
+    ],
+    "into": [
+     "~ 안으로",
+     "~ 에 대하여"
+    ]
+   }
+  }
+ ]
+}

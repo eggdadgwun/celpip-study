@@ -1,0 +1,6793 @@
+{
+ "date": "2026-12-25",
+ "parts": [
+  {
+   "part": 1,
+   "name": "Reading Correspondence",
+   "title": "Proposal for Urban Tree Canopy Enhancement on Maplewood Avenue",
+   "topic": "Community",
+   "minutes": 11,
+   "layout": "correspondence",
+   "passage": {
+    "heading": "message.",
+    "paragraphs": [
+     "Dear Councillor Henderson, I am writing to you today on behalf of the Maplewood Merchants Association to formally submit a comprehensive proposal for planting native shade trees along the commercial stretch of Maplewood Avenue, specifically between 4th Street and 12th Street. As our district continues to attract more pedestrian traffic, local business owners have grown increasingly concerned about the lack of natural shelter and greenery during the scorching summer months. The current streetscape consists primarily of concrete pavement and utility poles, which absorbs immense amounts of heat and creates an uninviting environment for shoppers.",
+     "Our proposed initiative, titled the Green Canopy Initiative, aims to install forty mature disease-resistant trees, such as sugar maples and northern red oaks, spaced evenly along both sides of the roadway. According to our preliminary consultations with certified arborists at GreenLeaf Landscaping, these species are exceptionally resilient to urban soil compaction and require minimal structural maintenance once established. Furthermore, planting these trees will significantly improve air quality, dampen traffic noise from the adjacent transit route, and enhance the overall aesthetic appeal of our storefronts, ultimately encouraging visitors to linger longer in the local business district.",
+     "Funding for this multi-phase project has already been partially secured through a provincial municipal beautification grant of fifteen thousand dollars. To cover the remaining projected costs of eight thousand dollars, the association is respectfully requesting matching financial support from the municipal discretionary infrastructure fund. We believe this modest public investment will yield substantial long-term savings by reducing urban heat island effects and mitigating stormwater runoff during heavy autumn downpours, thereby decreasing strain on local drainage infrastructure.",
+     "We understand that subterranean utility lines pose a potential logistical challenge, but our engineering subcommittee has already coordinated with BC Hydro and local telecommunications providers to map out safe excavation zones. These preliminary surveys indicate that sufficient clearance exists behind the curb lines, meaning underground infrastructure will remain entirely undisturbed throughout the installation process. Additionally, participating downtown merchants have formally signed a cooperative maintenance pledge, committing volunteer hours and private water access to irrigate the saplings during their critical first two dry summers.",
+     "We sincerely hope the municipal council will review our submission ahead of the upcoming urban planning committee meeting on November fourteenth. The merchants association is eager to present these detailed blueprints in person and answer any technical questions committee members might raise regarding traffic visibility or sidewalk clearance. Thank you for your continued dedication to our community's sustainable growth and neighborhood revitalization efforts."
+    ],
+    "segments": [
+     {
+      "text": "Dear members of the Maplewood Merchants Association, Thank you for submitting the Green Canopy Initiative proposal for our consideration. The urban planning committee has reviewed your detailed plans, and we appreciate the thoroughness of your research regarding utility clearance. We agree that adding shade trees ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": ". However, before we can approve the allocation from the municipal discretionary fund, the committee requires clarification on ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": ". Furthermore, we want to ensure that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": ". Regarding the timeline, we look forward to your presentation on November fourteenth, where we can discuss ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": ". Please let us know if ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 11
+     },
+     {
+      "text": ", and we will make sure the appropriate staff members are available to assist you prior to the meeting.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "The primary objective of the Maplewood Merchants Association is to",
+     "options": [
+      "introduce greenery to improve the commercial area",
+      "install utility poles along the downtown roadway",
+      "expand parking spaces between 4th and 12th Street",
+      "repave the concrete sidewalks on Maplewood Avenue"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "상가 번영회는 상업 지구 환경 개선을 위해 가로수를 심고자 합니다. 원문에서는 'submit a comprehensive proposal for planting native shade trees'라고 언급하고 있습니다.",
+     "optionNotesKo": [
+      "도심 지역의 환경을 개선하기 위한 나무 식재가 올바른 목적입니다.",
+      "유틸리티 전신주 설치는 본문에서 다루어지지 않았으며 현재 상태를 설명한 것입니다.",
+      "주차 공간 확장은 제안서의 목적과 무관합니다.",
+      "콘크리트 보도 재포장은 제안의 내용이 아닙니다."
+     ],
+     "evidence": "submit a comprehensive proposal for planting native shade trees"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "Regarding the financial requirements for the project, the association",
+     "options": [
+      "expects local merchants to pay the full eight thousand dollars",
+      "plans to fund the entire initiative using a provincial grant alone",
+      "has secured the entire budget independently without municipal help",
+      "requires a municipal contribution to cover the funding shortfall"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "총 비용 중 일부는 보조금으로 충당되었으며 부족한 금액을 시의회 기금으로 충당하려 합니다. 원문은 'requesting matching financial support'라고 밝힙니다.",
+     "optionNotesKo": [
+      "상인들이 전액을 부담하는 것이 아니라 시의 지원을 구하고 있습니다.",
+      "지방 자치 단체 보조금만으로는 전체 비용을 충당하지 못합니다.",
+      "시의회의 지원 없이 예산을 충당했다는 내용은 틀렸습니다.",
+      "부족한 비용을 메우기 위해 시의 재정 지원을 요청하고 있습니다."
+     ],
+     "evidence": "requesting matching financial support from the municipal discretionary infrastructure fund"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "The association addressed potential issues with underground utilities by",
+     "options": [
+      "collaborating with utility providers to identify safe digging areas",
+      "ignoring utility lines because they are located too deep underground",
+      "hiring independent contractors to relocate all water pipes",
+      "delaying the project until new utility lines are installed"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "지하 매립 시설물 문제를 해결하기 위해 유틸리티 회사들과 협력하여 안전한 발굴 구역을 지도화했습니다. 원문은 'coordinated with BC Hydro and local telecommunications providers to map out safe excavation zones'라고 설명합니다.",
+     "optionNotesKo": [
+      "공급업체들과 협력하여 안전한 굴착 구역을 파악했습니다.",
+      "지하 시설물을 무시한다는 것은 사실이 아닙니다.",
+      "상수도관을 이전한다는 내용은 언급된 적이 없습니다.",
+      "유틸리티 설치를 위해 프로젝트를 연기한다는 내용은 거짓입니다."
+     ],
+     "evidence": "coordinated with BC Hydro and local telecommunications providers to map out safe excavation zones"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "The writer reveals an attitude toward the municipal council that is best described as",
+     "options": [
+      "doubtful concerning the council's ability to understand botany",
+      "respectful and collaborative regarding community development",
+      "demanding and impatient regarding grant approval deadlines",
+      "indifferent about whether the project receives funding or not"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "필자는 시의회에 대해 존중하는 태도를 유지하며 협력을 강조합니다. 원문에서 'respectfully requesting'과 'sustainable growth'라는 표현을 사용합니다.",
+     "optionNotesKo": [
+      "의회의 식물학 이해도를 의심하는 내용은 없습니다.",
+      "지역 사회 발전을 위해 공손하고 협력적인 태도를 보여줍니다.",
+      "보조금 승인 마감에 대해 무례하거나 조급한 태도가 아닙니다.",
+      "프로젝트 자금 지원 여부에 무관심하지 않고 매우 적극적입니다."
+     ],
+     "evidence": "respectfully requesting matching financial support"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "Local business owners have demonstrated their commitment to the plan by",
+     "options": [
+      "donating their private retail spaces for nursery storage",
+      "agreeing to pay higher property taxes for urban renewal",
+      "hiring full-time professional gardeners for the downtown core",
+      "signing an agreement to help water and maintain the trees"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "지역 상인들은 자원봉사 시간을 할애하고 물을 공급하겠다는 유지보수 서약에 서명했습니다. 원문은 'signed a cooperative maintenance pledge, committing volunteer hours and private water access'라고 언급합니다.",
+     "optionNotesKo": [
+      "소매 공간을 보관소로 기부한다는 내용은 없습니다.",
+      "재산세 인상에 동의했다는 내용은 언급되지 않았습니다.",
+      "정원사를 풀타임으로 고용한다는 내용은 사실이 아닙니다.",
+      "나무에 물을 주고 관리하겠다는 서약에 서명했습니다."
+     ],
+     "evidence": "signed a cooperative maintenance pledge, committing volunteer hours and private water access"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "The proposed tree planting initiative is expected to provide a secondary benefit by",
+     "options": [
+      "increasing vehicular traffic speed along the main street",
+      "mitigating stormwater runoff during heavy rainfall events",
+      "providing extra parking space for large commercial vehicles",
+      "lowering municipal electricity bills for street lighting"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "나무 식재는 폭우 시 빗물 유출을 줄이는 추가적인 이점을 제공합니다. 원문은 'mitigating stormwater runoff during heavy autumn downpours'라고 명시합니다.",
+     "optionNotesKo": [
+      "차량 통행 속도를 증가시키는 것은 목적이 아닙니다.",
+      "폭우 시 빗물 유출을 완화하는 부수적 효과가 있습니다.",
+      "대형 상용차를 위한 주차 공간 제공은 언급되지 않았습니다.",
+      "가로등 전기세를 낮춘다는 내용은 없습니다."
+     ],
+     "evidence": "mitigating stormwater runoff during heavy autumn downpours"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "We agree that adding shade trees ______.",
+     "options": [
+      "requires removing all existing concrete from the sidewalks",
+      "must be fully funded through provincial tax revenues",
+      "should be postponed until the spring construction season",
+      "will greatly benefit the downtown shopping atmosphere"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "시의회 위원회는 가로수 추가가 쇼핑 환경에 큰 도움이 될 것이라는 점에 동의합니다.",
+     "optionNotesKo": [
+      "모든 콘크리트를 제거해야 한다는 언급은 없습니다.",
+      "지방세로 전액 충당해야 한다는 내용은 사실과 다릅니다.",
+      "봄 건설 시즌까지 연기되어야 한다는 내용은 틀렸습니다.",
+      "시내 쇼핑 분위기에 큰 도움이 될 것이라는 점에 동의합니다."
+     ],
+     "evidence": "enhance the overall aesthetic appeal of our storefronts, ultimately encouraging visitors to linger longer"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "...the committee requires clarification on ______.",
+     "options": [
+      "the exact tree species selected by GreenLeaf Landscaping arborists",
+      "the specific dates when BC Hydro will excavate the sidewalk",
+      "why the provincial grant amount was reduced by local authorities",
+      "how merchants will handle long-term irrigation during dry periods"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "위원회는 조경사들이 선택한 정확한 수종에 대한 명확한 설명을 요구합니다.",
+     "optionNotesKo": [
+      "조경사들이 선택한 정확한 수종에 대해 위원회가 추가 설명을 요구할 수 있습니다.",
+      "BC Hydro가 언제 굴착하는지는 이미 제안서에 설명되어 있습니다.",
+      "보조금이 감액되었다는 내용은 본문에 없습니다.",
+      "가뭄 시 장기 관개는 상인들이 이미 서약서에서 약속한 부분입니다."
+     ],
+     "evidence": "forty mature disease-resistant trees, such as sugar maples and northern red oaks"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "...we want to ensure that ______.",
+     "options": [
+      "pedestrian pathways remain unobstructed for disabled residents",
+      "all participating merchants pay an equal municipal tax levy",
+      "storefront signage is completely hidden by mature foliage",
+      "traffic visibility is not compromised at major street intersections"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "위원회는 주요 교차점에서 교통 시야가 가리지 않도록 보장하고자 합니다.",
+     "optionNotesKo": [
+      "장애인 거주자를 위한 보행로에 대한 언급은 직접적으로 다뤄지지 않았습니다.",
+      "동등한 시세 부과는 본문 제안 내용에 없습니다.",
+      "간판이 가려지는 것은 상인들이 원하지 않는 결과입니다.",
+      "주요 교차로에서 교통 시야가 손상되지 않도록 보장하는 것이 중요합니다."
+     ],
+     "evidence": "answer any technical questions committee members might raise regarding traffic visibility"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "...where we can discuss ______.",
+     "options": [
+      "the exact architectural blueprints of local retail stores",
+      "private property tax exemptions for participating businesses",
+      "relocating the merchants association office to city hall",
+      "potential funding adjustments and maintenance schedules"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "11월 14일 회의에서는 잠재적 자금 조정 및 유지보수 일정에 대해 논의할 수 있습니다.",
+     "optionNotesKo": [
+      "상점의 건축 도면을 논의한다는 내용은 틀렸습니다.",
+      "사유 재산세 면제는 본문 내용과 무관합니다.",
+      "상인 협회 사무실 이전은 회의 안건이 아닙니다.",
+      "잠재적인 자금 조달 조정 및 유지보수 일정을 논의할 수 있습니다."
+     ],
+     "evidence": "present these detailed blueprints in person and answer any technical questions"
+    },
+    {
+     "n": 11,
+     "role": "blank",
+     "question": "Please let us know if ______.",
+     "options": [
+      "you need any specialized equipment for your presentation",
+      "you prefer to conduct the committee session online instead",
+      "local businesses refuse to sign the maintenance pledge",
+      "your association requires any additional time adjustments"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "협회 측에 추가적인 시간 조정이 필요한지 알려달라는 내용입니다.",
+     "optionNotesKo": [
+      "프레젠테이션용 특수 장비가 필요한지 묻는 것은 일반적이지 않습니다.",
+      "온라인 세션 진행 여부는 본문의 맥락과 다릅니다.",
+      "상인들이 서약을 거부했는지는 이미 해결된 사항입니다.",
+      "협회에 추가적인 시간 조정이 필요한지 알려달라고 요청할 수 있습니다."
+     ],
+     "evidence": "review our submission ahead of the upcoming urban planning committee meeting"
+    }
+   ],
+   "seed": "a proposal to plant trees along a main street",
+   "level": "CELPIP 8",
+   "glossary": {
+    "dear": [
+     "친애하는",
+     "귀하의"
+    ],
+    "councillor": [
+     "의원",
+     "시의원"
+    ],
+    "henderson": [
+     "헨더슨(이름)"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "am": [
+     "~이다",
+     "있다"
+    ],
+    "writing": [
+     "쓰는 중인",
+     "집필"
+    ],
+    "to": [
+     "~에게",
+     "~로"
+    ],
+    "you": [
+     "당신",
+     "너"
+    ],
+    "today": [
+     "오늘"
+    ],
+    "on": [
+     "~에 관하여",
+     "~위에"
+    ],
+    "behalf": [
+     "대표하여",
+     "이익"
+    ],
+    "of": [
+     "~의"
+    ],
+    "the": [
+     "그"
+    ],
+    "maplewood": [
+     "메이플우드(지명)"
+    ],
+    "merchants": [
+     "상인들"
+    ],
+    "association": [
+     "협회",
+     "조합"
+    ],
+    "formally": [
+     "공식적으로"
+    ],
+    "submit": [
+     "제출하다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "comprehensive": [
+     "포괄적인",
+     "종합적인"
+    ],
+    "proposal": [
+     "제안서",
+     "제안"
+    ],
+    "for": [
+     "~을 위한",
+     "~동안"
+    ],
+    "planting": [
+     "심기",
+     "식재"
+    ],
+    "native": [
+     "토종의",
+     "자생의"
+    ],
+    "shade": [
+     "그늘"
+    ],
+    "trees": [
+     "나무들"
+    ],
+    "along": [
+     "~를 따라"
+    ],
+    "commercial": [
+     "상업의",
+     "상업적인"
+    ],
+    "stretch": [
+     "구간",
+     "거리"
+    ],
+    "avenue": [
+     "가로수길",
+     "대로"
+    ],
+    "specifically": [
+     "구체적으로",
+     "특히"
+    ],
+    "between": [
+     "~ 사이에"
+    ],
+    "4th": [
+     "제4의",
+     "4번가"
+    ],
+    "street": [
+     "거리",
+     "가"
+    ],
+    "and": [
+     "그리고",
+     "와/과"
+    ],
+    "12th": [
+     "12번째의",
+     "12번가"
+    ],
+    "as": [
+     "~함에 따라",
+     "~로서"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "district": [
+     "지구",
+     "구역"
+    ],
+    "continues": [
+     "계속하다"
+    ],
+    "attract": [
+     "끌어들이다",
+     "유치하다"
+    ],
+    "more": [
+     "더 많은"
+    ],
+    "pedestrian": [
+     "보행자"
+    ],
+    "traffic": [
+     "통행량",
+     "교통"
+    ],
+    "local": [
+     "지역의",
+     "현지의"
+    ],
+    "business": [
+     "사업",
+     "상점"
+    ],
+    "owners": [
+     "소유자들",
+     "점주들"
+    ],
+    "have": [
+     "가지다",
+     "~해 왔다"
+    ],
+    "grown": [
+     "자란",
+     "~하게 된"
+    ],
+    "increasingly": [
+     "점점 더",
+     "갈수록"
+    ],
+    "concerned": [
+     "우려하는",
+     "걱정하는"
+    ],
+    "about": [
+     "~에 관하여",
+     "~에 대해"
+    ],
+    "lack": [
+     "부족",
+     "결핍"
+    ],
+    "natural": [
+     "자연의",
+     "천연의"
+    ],
+    "shelter": [
+     "피난처",
+     "보호소"
+    ],
+    "greenery": [
+     "녹지",
+     "푸른 초목"
+    ],
+    "during": [
+     "~ 동안"
+    ],
+    "scorching": [
+     "타는 듯이 더운",
+     "맹렬한"
+    ],
+    "summer": [
+     "여름"
+    ],
+    "months": [
+     "달들",
+     "기간"
+    ],
+    "current": [
+     "현재의"
+    ],
+    "streetscape": [
+     "가로 경관"
+    ],
+    "consists": [
+     "구성되다"
+    ],
+    "primarily": [
+     "주로"
+    ],
+    "concrete": [
+     "콘크리트"
+    ],
+    "pavement": [
+     "포장도로",
+     "보도"
+    ],
+    "utility": [
+     "공공물",
+     "유틸리티 전봇대"
+    ],
+    "poles": [
+     "전봇대들",
+     "기둥들"
+    ],
+    "which": [
+     "어떤 것",
+     "~하는"
+    ],
+    "absorbs": [
+     "흡수하다"
+    ],
+    "immense": [
+     "엄청난",
+     "막대한"
+    ],
+    "amounts": [
+     "양들"
+    ],
+    "heat": [
+     "열",
+     "더위"
+    ],
+    "creates": [
+     "만들다",
+     "창출하다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "uninviting": [
+     "마음이 내키지 않는",
+     "매력 없는"
+    ],
+    "environment": [
+     "환경"
+    ],
+    "shoppers": [
+     "쇼핑객들"
+    ],
+    "proposed": [
+     "제안된"
+    ],
+    "initiative": [
+     "계획",
+     "주도권"
+    ],
+    "titled": [
+     "제목이 붙은"
+    ],
+    "green": [
+     "녹색의",
+     "친환경적인"
+    ],
+    "canopy": [
+     "캐노피",
+     "나뭇가지 지붕"
+    ],
+    "aims": [
+     "목표로 하다"
+    ],
+    "install": [
+     "설치하다"
+    ],
+    "forty": [
+     "마흔",
+     "40"
+    ],
+    "mature": [
+     "다 자란",
+     "성숙한"
+    ],
+    "disease-resistant": [
+     "병충해에 강한"
+    ],
+    "such": [
+     "~와 같은"
+    ],
+    "sugar": [
+     "설탕",
+     "단풍나무 종류"
+    ],
+    "maples": [
+     "단풍나무들"
+    ],
+    "northern": [
+     "북쪽의"
+    ],
+    "red": [
+     "붉은"
+    ],
+    "oaks": [
+     "참나무들"
+    ],
+    "spaced": [
+     "간격을 둔"
+    ],
+    "evenly": [
+     "고르게",
+     "균등하게"
+    ],
+    "both": [
+     "양쪽의",
+     "둘 다"
+    ],
+    "sides": [
+     "면들",
+     "측면"
+    ],
+    "roadway": [
+     "도로"
+    ],
+    "according": [
+     "~에 따라"
+    ],
+    "preliminary": [
+     "예비의",
+     "사전의"
+    ],
+    "consultations": [
+     "협의들",
+     "상담"
+    ],
+    "certified": [
+     "공인된",
+     "자격증이 있는"
+    ],
+    "arborists": [
+     "수목 관리사들"
+    ],
+    "at": [
+     "~에서"
+    ],
+    "greenleaf": [
+     "그린리프(회사명)"
+    ],
+    "landscaping": [
+     "조경"
+    ],
+    "these": [
+     "이들",
+     "이것들"
+    ],
+    "species": [
+     "종(生物)"
+    ],
+    "are": [
+     "~이다",
+     "있다"
+    ],
+    "exceptionally": [
+     "유례없이",
+     "유난히"
+    ],
+    "resilient": [
+     "회복력 있는",
+     "강한"
+    ],
+    "urban": [
+     "도시의"
+    ],
+    "soil": [
+     "토양",
+     "흙"
+    ],
+    "compaction": [
+     "다지기",
+     "압축"
+    ],
+    "require": [
+     "필요로 하다"
+    ],
+    "minimal": [
+     "최소한의"
+    ],
+    "structural": [
+     "구조상의"
+    ],
+    "maintenance": [
+     "유지 관리"
+    ],
+    "once": [
+     "일단 ~하면",
+     "한 번"
+    ],
+    "established": [
+     "자리를 잡은",
+     "확립된"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "will": [
+     "~할 것이다",
+     "의지"
+    ],
+    "significantly": [
+     "크게",
+     "상당히"
+    ],
+    "improve": [
+     "개선하다",
+     "향상시키다"
+    ],
+    "air": [
+     "공기",
+     "대기"
+    ],
+    "quality": [
+     "질",
+     "품질"
+    ],
+    "dampen": [
+     "줄이다",
+     "축축하게 하다"
+    ],
+    "noise": [
+     "소음",
+     "잡음"
+    ],
+    "from": [
+     "~로부터",
+     "~에서"
+    ],
+    "adjacent": [
+     "인접한",
+     "가까운"
+    ],
+    "transit": [
+     "교통",
+     "운송"
+    ],
+    "route": [
+     "노선",
+     "경로"
+    ],
+    "enhance": [
+     "높이다",
+     "향상시키다"
+    ],
+    "overall": [
+     "전반적인",
+     "전체의"
+    ],
+    "aesthetic": [
+     "미적",
+     "미학의"
+    ],
+    "appeal": [
+     "매력",
+     "호소"
+    ],
+    "storefronts": [
+     "상가 앞면",
+     "점포 전면"
+    ],
+    "ultimately": [
+     "결국",
+     "궁극적으로"
+    ],
+    "encouraging": [
+     "유도하는",
+     "격려하는"
+    ],
+    "visitors": [
+     "방문객",
+     "손님"
+    ],
+    "linger": [
+     "머무르다",
+     "지체하다"
+    ],
+    "longer": [
+     "더 오래",
+     "더 길게"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "funding": [
+     "자금",
+     "자금 지원"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "multi-phase": [
+     "다단계의",
+     "여러 단계로 이루어진"
+    ],
+    "project": [
+     "프로젝트",
+     "사업"
+    ],
+    "has": [
+     "가지다",
+     "~이다 (완료 조동사)"
+    ],
+    "already": [
+     "이미",
+     "벌써"
+    ],
+    "been": [
+     "~이었다",
+     "되어 왔다"
+    ],
+    "partially": [
+     "부분적으로"
+    ],
+    "secured": [
+     "확보된",
+     "안전한"
+    ],
+    "through": [
+     "통해",
+     "~을 통해"
+    ],
+    "provincial": [
+     "지방의",
+     "도의"
+    ],
+    "municipal": [
+     "시의",
+     "지방 자치제의"
+    ],
+    "beautification": [
+     "미화",
+     "미화 작업"
+    ],
+    "grant": [
+     "보조금",
+     "승인하다"
+    ],
+    "fifteen": [
+     "십오",
+     "15"
+    ],
+    "thousand": [
+     "천",
+     "1,000"
+    ],
+    "dollars": [
+     "달러"
+    ],
+    "cover": [
+     "충당하다",
+     "덮다"
+    ],
+    "remaining": [
+     "남은",
+     "잔여의"
+    ],
+    "projected": [
+     "예상되는",
+     "추정된"
+    ],
+    "costs": [
+     "비용"
+    ],
+    "eight": [
+     "여덟",
+     "8"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "respectfully": [
+     "정중하게",
+     "공경하여"
+    ],
+    "requesting": [
+     "요청하는"
+    ],
+    "matching": [
+     "대응하는",
+     "맞추는"
+    ],
+    "financial": [
+     "재정적",
+     "재무의"
+    ],
+    "support": [
+     "지원",
+     "지지"
+    ],
+    "discretionary": [
+     "임의의",
+     "자유 재량의"
+    ],
+    "infrastructure": [
+     "기반 시설",
+     "인프라"
+    ],
+    "fund": [
+     "기금",
+     "자금"
+    ],
+    "we": [
+     "우리",
+     "우리는"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "modest": [
+     "적당한",
+     "수수한"
+    ],
+    "public": [
+     "공공의",
+     "대중의"
+    ],
+    "investment": [
+     "투자"
+    ],
+    "yield": [
+     "내다",
+     "산출하다",
+     "양보하다"
+    ],
+    "substantial": [
+     "상당한",
+     "많은"
+    ],
+    "long-term": [
+     "장기적인"
+    ],
+    "savings": [
+     "절감",
+     "저축"
+    ],
+    "by": [
+     "~함으로써",
+     "~에 의해"
+    ],
+    "reducing": [
+     "줄이는",
+     "감소시키는"
+    ],
+    "island": [
+     "섬"
+    ],
+    "effects": [
+     "효과",
+     "영향"
+    ],
+    "mitigating": [
+     "완화하는",
+     "경감하는"
+    ],
+    "stormwater": [
+     "빗물",
+     "우수"
+    ],
+    "runoff": [
+     "유출수",
+     "지표면 유출"
+    ],
+    "heavy": [
+     "심한",
+     "많은",
+     "무거운"
+    ],
+    "autumn": [
+     "가을"
+    ],
+    "downpours": [
+     "폭우",
+     "쏟아지는 비"
+    ],
+    "thereby": [
+     "그리하여",
+     "그것에 의해"
+    ],
+    "decreasing": [
+     "감소시키는",
+     "줄이는"
+    ],
+    "strain": [
+     "부담",
+     "압박"
+    ],
+    "drainage": [
+     "배수",
+     "배수 시설"
+    ],
+    "understand": [
+     "이해하다",
+     "알다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "subterranean": [
+     "지중의",
+     "땅속의"
+    ],
+    "lines": [
+     "선",
+     "배관",
+     "선로"
+    ],
+    "pose": [
+     "제기하다",
+     "포즈를 취하다"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "logistical": [
+     "물류의",
+     "실행 계획의"
+    ],
+    "challenge": [
+     "난제",
+     "도전"
+    ],
+    "but": [
+     "그러나",
+     "하지만"
+    ],
+    "engineering": [
+     "엔지니어링",
+     "공학"
+    ],
+    "subcommittee": [
+     "소위원회"
+    ],
+    "coordinated": [
+     "조율된",
+     "협력한"
+    ],
+    "bc": [
+     "고유명사 (BC Hydro 기업명)"
+    ],
+    "hydro": [
+     "수력",
+     "전력회사 이름의 일부"
+    ],
+    "telecommunications": [
+     "통신",
+     "전기 통신"
+    ],
+    "providers": [
+     "제공업체",
+     "공급자"
+    ],
+    "map": [
+     "지도에 그리다",
+     "파악하다"
+    ],
+    "out": [
+     "밖으로",
+     "상세히"
+    ],
+    "safe": [
+     "안전한"
+    ],
+    "excavation": [
+     "굴착",
+     "발굴"
+    ],
+    "zones": [
+     "구역",
+     "지대"
+    ],
+    "surveys": [
+     "조사",
+     "측량"
+    ],
+    "indicate": [
+     "나타내다",
+     "보여주다"
+    ],
+    "sufficient": [
+     "충분한"
+    ],
+    "clearance": [
+     "여유 공간",
+     "승인"
+    ],
+    "exists": [
+     "존재하다"
+    ],
+    "behind": [
+     "뒤에"
+    ],
+    "curb": [
+     "연석",
+     "경계석"
+    ],
+    "meaning": [
+     "~라는 의미이다",
+     "의미"
+    ],
+    "underground": [
+     "지하의"
+    ],
+    "remain": [
+     "남아 있다",
+     "유지되다"
+    ],
+    "entirely": [
+     "완전히"
+    ],
+    "undisturbed": [
+     "방해받지 않는",
+     "건드리지 않은"
+    ],
+    "throughout": [
+     "동안 내내",
+     "전에 걸쳐"
+    ],
+    "installation": [
+     "설치"
+    ],
+    "process": [
+     "과정",
+     "진행"
+    ],
+    "additionally": [
+     "게다가",
+     "추가로"
+    ],
+    "participating": [
+     "참여하는"
+    ],
+    "downtown": [
+     "시내의",
+     "도심의"
+    ],
+    "signed": [
+     "서명한"
+    ],
+    "cooperative": [
+     "협력적인"
+    ],
+    "pledge": [
+     "서약",
+     "약속"
+    ],
+    "committing": [
+     "약속하는",
+     "헌신하는"
+    ],
+    "volunteer": [
+     "자원봉사의",
+     "자원봉사자"
+    ],
+    "hours": [
+     "시간"
+    ],
+    "private": [
+     "사유의",
+     "개인의"
+    ],
+    "water": [
+     "물",
+     "물주다"
+    ],
+    "access": [
+     "접근",
+     "이용 권한"
+    ],
+    "irrigate": [
+     "물을 대다",
+     "관개하다"
+    ],
+    "saplings": [
+     "묘목"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "critical": [
+     "중대한",
+     "결정적인"
+    ],
+    "first": [
+     "첫",
+     "처음의"
+    ],
+    "two": [
+     "둘",
+     "2"
+    ],
+    "dry": [
+     "건조한"
+    ],
+    "summers": [
+     "여름"
+    ],
+    "sincerely": [
+     "진심으로"
+    ],
+    "hope": [
+     "바라다",
+     "희망"
+    ],
+    "council": [
+     "의회",
+     "위원회"
+    ],
+    "review": [
+     "검토하다",
+     "심사하다"
+    ],
+    "submission": [
+     "제출",
+     "제출물"
+    ],
+    "ahead": [
+     "앞서",
+     "전에"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "planning": [
+     "계획",
+     "기획"
+    ],
+    "committee": [
+     "위원회"
+    ],
+    "meeting": [
+     "회의"
+    ],
+    "november": [
+     "11월"
+    ],
+    "fourteenth": [
+     "14일의",
+     "14번째"
+    ],
+    "eager": [
+     "열심인",
+     "간절히 바라는"
+    ],
+    "present": [
+     "제시하다",
+     "출석한"
+    ],
+    "detailed": [
+     "상세한"
+    ],
+    "blueprints": [
+     "청사진",
+     "계획"
+    ],
+    "person": [
+     "직접",
+     "사람"
+    ],
+    "answer": [
+     "답하다",
+     "대답"
+    ],
+    "any": [
+     "어떤",
+     "어느"
+    ],
+    "technical": [
+     "기술적인"
+    ],
+    "questions": [
+     "질문"
+    ],
+    "members": [
+     "구성원",
+     "회원"
+    ],
+    "might": [
+     "~일지도 모른다"
+    ],
+    "raise": [
+     "제기하다",
+     "올리다"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "visibility": [
+     "시야",
+     "가시성"
+    ],
+    "or": [
+     "또는",
+     "혹은"
+    ],
+    "sidewalk": [
+     "보도",
+     "인도"
+    ],
+    "thank": [
+     "감사하다"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "continued": [
+     "지속적인"
+    ],
+    "dedication": [
+     "헌신"
+    ],
+    "community's": [
+     "지역사회의"
+    ],
+    "sustainable": [
+     "지속 가능한"
+    ],
+    "growth": [
+     "성장"
+    ],
+    "neighborhood": [
+     "이웃 지역",
+     "동네"
+    ],
+    "revitalization": [
+     "재활성화",
+     "부흥"
+    ],
+    "efforts": [
+     "노력"
+    ],
+    "submitting": [
+     "제출하는"
+    ],
+    "consideration": [
+     "고려",
+     "검토"
+    ],
+    "reviewed": [
+     "검토했다"
+    ],
+    "plans": [
+     "계획"
+    ],
+    "appreciate": [
+     "감사하다",
+     "가치를 알아주다"
+    ],
+    "thoroughness": [
+     "철저함"
+    ],
+    "research": [
+     "연구",
+     "조사"
+    ],
+    "agree": [
+     "동의하다"
+    ],
+    "adding": [
+     "추가하는 것",
+     "더하는"
+    ],
+    "however": [
+     "그러나"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "approve": [
+     "승인하다"
+    ],
+    "allocation": [
+     "할당",
+     "배부"
+    ],
+    "requires": [
+     "요구하다"
+    ],
+    "clarification": [
+     "명확한 설명",
+     "해명"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "ensure": [
+     "보장하다",
+     "확인하다"
+    ],
+    "timeline": [
+     "일정 표",
+     "시간 계획"
+    ],
+    "look": [
+     "기대하다",
+     "보다"
+    ],
+    "forward": [
+     "앞으로"
+    ],
+    "presentation": [
+     "발표"
+    ],
+    "where": [
+     "~하는 곳",
+     "어디에"
+    ],
+    "discuss": [
+     "논의하다"
+    ],
+    "please": [
+     "제발",
+     "기쁘게 하다"
+    ],
+    "let": [
+     "~하게 하다",
+     "알려주다"
+    ],
+    "us": [
+     "우리에게",
+     "우리를"
+    ],
+    "know": [
+     "알다"
+    ],
+    "if": [
+     "만약 ~라면",
+     "~인지 아닌지"
+    ],
+    "make": [
+     "만들다"
+    ],
+    "sure": [
+     "확신하는",
+     "반드시 ~하게 하다"
+    ],
+    "appropriate": [
+     "적절한"
+    ],
+    "staff": [
+     "직원"
+    ],
+    "available": [
+     "이용 가능한",
+     "시간이 되는"
+    ],
+    "assist": [
+     "돕다",
+     "지원하다"
+    ],
+    "prior": [
+     "~보다 앞선",
+     "사전의"
+    ],
+    "primary": [
+     "주된",
+     "기본적인"
+    ],
+    "objective": [
+     "목표",
+     "객관적인"
+    ],
+    "introduce": [
+     "도입하다",
+     "소개하다"
+    ],
+    "area": [
+     "지역",
+     "구역"
+    ],
+    "expand": [
+     "확장하다"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "spaces": [
+     "공간",
+     "장소"
+    ],
+    "repave": [
+     "포장 도로를 다시 깔다"
+    ],
+    "sidewalks": [
+     "보도",
+     "인도"
+    ],
+    "requirements": [
+     "요건",
+     "필수 조건"
+    ],
+    "expects": [
+     "기대하다",
+     "예상하다"
+    ],
+    "pay": [
+     "지불하다"
+    ],
+    "full": [
+     "전체의",
+     "가득 찬"
+    ],
+    "entire": [
+     "전체의"
+    ],
+    "using": [
+     "사용하여"
+    ],
+    "alone": [
+     "홀로",
+     "단독으로"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "independently": [
+     "독립적으로"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "help": [
+     "도움"
+    ],
+    "contribution": [
+     "기여",
+     "기부금"
+    ],
+    "shortfall": [
+     "부족액",
+     "적자"
+    ],
+    "addressed": [
+     "다루어진",
+     "해결된"
+    ],
+    "issues": [
+     "문제점",
+     "사항"
+    ],
+    "utilities": [
+     "공공 시설",
+     "공익 사업"
+    ],
+    "collaborating": [
+     "협력하는"
+    ],
+    "identify": [
+     "확인하다",
+     "찾아내다"
+    ],
+    "digging": [
+     "굴착",
+     "파기"
+    ],
+    "areas": [
+     "구역",
+     "지역"
+    ],
+    "ignoring": [
+     "무시하는"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "they": [
+     "그들",
+     "그것들"
+    ],
+    "located": [
+     "위치한",
+     "있는"
+    ],
+    "too": [
+     "너무",
+     "너무 깊게"
+    ],
+    "deep": [
+     "깊은",
+     "깊게"
+    ],
+    "hiring": [
+     "고용",
+     "채용"
+    ],
+    "independent": [
+     "독립된",
+     "자립적인"
+    ],
+    "contractors": [
+     "계약자",
+     "업자"
+    ],
+    "relocate": [
+     "이전하다",
+     "위치를 바꾸다"
+    ],
+    "all": [
+     "모든",
+     "전부"
+    ],
+    "pipes": [
+     "파이프",
+     "관"
+    ],
+    "delaying": [
+     "연기하는",
+     "지연시키는"
+    ],
+    "until": [
+     "~까지",
+     "~때까지"
+    ],
+    "new": [
+     "새로운",
+     "신형의"
+    ],
+    "installed": [
+     "설치된"
+    ],
+    "writer": [
+     "작성자",
+     "필자"
+    ],
+    "reveals": [
+     "드러내다",
+     "보여주다"
+    ],
+    "attitude": [
+     "태도",
+     "자세"
+    ],
+    "toward": [
+     "~을 향한",
+     "~에 대한"
+    ],
+    "best": [
+     "가장 잘",
+     "최고의"
+    ],
+    "described": [
+     "묘사되는",
+     "표현되는"
+    ],
+    "doubtful": [
+     "의심하는",
+     "미심쩍어하는"
+    ],
+    "concerning": [
+     "~에 관한",
+     "~에 대하여"
+    ],
+    "council's": [
+     "의회의",
+     "협의회의"
+    ],
+    "ability": [
+     "능력",
+     "역량"
+    ],
+    "botany": [
+     "식물학"
+    ],
+    "respectful": [
+     "존중하는",
+     "예의 바른"
+    ],
+    "collaborative": [
+     "협력적인"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "development": [
+     "발전",
+     "개발"
+    ],
+    "demanding": [
+     "요구하는",
+     "까다로운"
+    ],
+    "impatient": [
+     "참을성 없는",
+     "조급한"
+    ],
+    "approval": [
+     "승인",
+     "인가"
+    ],
+    "deadlines": [
+     "마감일",
+     "시한"
+    ],
+    "indifferent": [
+     "무관심한"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "receives": [
+     "받다",
+     "수령하다"
+    ],
+    "not": [
+     "아니다",
+     "않다"
+    ],
+    "demonstrated": [
+     "보여주었다",
+     "입증했다"
+    ],
+    "commitment": [
+     "헌신",
+     "약속"
+    ],
+    "plan": [
+     "계획"
+    ],
+    "donating": [
+     "기부하는"
+    ],
+    "retail": [
+     "소매의"
+    ],
+    "nursery": [
+     "묘목장",
+     "탁아소"
+    ],
+    "storage": [
+     "보관",
+     "저장"
+    ],
+    "agreeing": [
+     "동의하는"
+    ],
+    "higher": [
+     "더 높은"
+    ],
+    "property": [
+     "재산",
+     "부동산"
+    ],
+    "taxes": [
+     "세금"
+    ],
+    "renewal": [
+     "갱신",
+     "재개발"
+    ],
+    "full-time": [
+     "전임의",
+     "상근의"
+    ],
+    "professional": [
+     "전문적인",
+     "프로의"
+    ],
+    "gardeners": [
+     "정원사"
+    ],
+    "core": [
+     "핵심"
+    ],
+    "signing": [
+     "서명하는"
+    ],
+    "agreement": [
+     "합의",
+     "협약"
+    ],
+    "maintain": [
+     "유지하다",
+     "관리하다"
+    ],
+    "tree": [
+     "나무"
+    ],
+    "expected": [
+     "예상되는",
+     "기대되는"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "secondary": [
+     "부수적인",
+     "이차적인"
+    ],
+    "benefit": [
+     "혜택",
+     "이점"
+    ],
+    "increasing": [
+     "증가시키는",
+     "늘리는"
+    ],
+    "vehicular": [
+     "차량의"
+    ],
+    "speed": [
+     "속도"
+    ],
+    "main": [
+     "주요한"
+    ],
+    "rainfall": [
+     "강우량",
+     "비"
+    ],
+    "events": [
+     "사건",
+     "행사"
+    ],
+    "providing": [
+     "제공하는"
+    ],
+    "extra": [
+     "여분의",
+     "추가의"
+    ],
+    "space": [
+     "공간"
+    ],
+    "large": [
+     "큰",
+     "대형의"
+    ],
+    "vehicles": [
+     "차량"
+    ],
+    "lowering": [
+     "낮추는"
+    ],
+    "electricity": [
+     "전기"
+    ],
+    "bills": [
+     "고지서",
+     "청구서"
+    ],
+    "lighting": [
+     "조명"
+    ],
+    "removing": [
+     "제거하는"
+    ],
+    "existing": [
+     "기존의"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "fully": [
+     "완전히"
+    ],
+    "funded": [
+     "자금이 지원되는"
+    ],
+    "tax": [
+     "세금"
+    ],
+    "revenues": [
+     "세입",
+     "수익"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "postponed": [
+     "연기된"
+    ],
+    "spring": [
+     "봄",
+     "샘"
+    ],
+    "construction": [
+     "건설",
+     "공사"
+    ],
+    "season": [
+     "계절"
+    ],
+    "greatly": [
+     " 크게",
+     "대단히"
+    ],
+    "shopping": [
+     "쇼핑"
+    ],
+    "atmosphere": [
+     "분위기"
+    ],
+    "exact": [
+     "정확한"
+    ],
+    "selected": [
+     "선택된"
+    ],
+    "specific": [
+     "구체적인",
+     "특정한"
+    ],
+    "dates": [
+     "날짜"
+    ],
+    "when": [
+     "~할 때",
+     "언제"
+    ],
+    "excavate": [
+     "굴착하다",
+     "파다"
+    ],
+    "why": [
+     "왜"
+    ],
+    "amount": [
+     "금액",
+     "양"
+    ],
+    "was": [
+     "~이었다"
+    ],
+    "reduced": [
+     "축소된",
+     "줄어든"
+    ],
+    "authorities": [
+     "당국",
+     "관계 기관"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "handle": [
+     "다루다",
+     "처리하다"
+    ],
+    "irrigation": [
+     "관수",
+     "물주기"
+    ],
+    "periods": [
+     "기간"
+    ],
+    "pathways": [
+     "통로",
+     "보행로"
+    ],
+    "unobstructed": [
+     "장애물이 없는"
+    ],
+    "disabled": [
+     "장애를 가진"
+    ],
+    "residents": [
+     "주민"
+    ],
+    "equal": [
+     "동등한"
+    ],
+    "levy": [
+     "부과금",
+     "세금 부과"
+    ],
+    "storefront": [
+     "상점 앞면"
+    ],
+    "signage": [
+     "간판류"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "hidden": [
+     "숨겨진"
+    ],
+    "foliage": [
+     "나뭇잎"
+    ],
+    "compromised": [
+     "손상된",
+     "위태롭게 된"
+    ],
+    "major": [
+     "주요한",
+     "중대한"
+    ],
+    "intersections": [
+     "교차로",
+     "교차점"
+    ],
+    "architectural": [
+     "건축의",
+     "건축학적인"
+    ],
+    "stores": [
+     "가게",
+     "상점",
+     "저장하다"
+    ],
+    "exemptions": [
+     "면제",
+     "세금 면제"
+    ],
+    "businesses": [
+     "사업",
+     "기업",
+     "업체"
+    ],
+    "relocating": [
+     "이전하는",
+     "재배치하는"
+    ],
+    "office": [
+     "사무실",
+     "청",
+     "사무소"
+    ],
+    "city": [
+     "도시",
+     "시"
+    ],
+    "hall": [
+     "회관",
+     "시청",
+     "복도"
+    ],
+    "adjustments": [
+     "조정",
+     "수정"
+    ],
+    "schedules": [
+     "일정",
+     "시간표"
+    ],
+    "need": [
+     "필요하다",
+     "필요"
+    ],
+    "specialized": [
+     "전문적인",
+     "특화된"
+    ],
+    "equipment": [
+     "장비",
+     "용품"
+    ],
+    "prefer": [
+     "선호하다",
+     "더 좋아하다"
+    ],
+    "conduct": [
+     "실시하다",
+     "행동하다",
+     "지휘하다"
+    ],
+    "session": [
+     "시간",
+     "회의",
+     "세션"
+    ],
+    "online": [
+     "온라인의",
+     "온라인으로"
+    ],
+    "instead": [
+     "대신에",
+     "대신"
+    ],
+    "refuse": [
+     "거절하다",
+     "쓰레기"
+    ],
+    "sign": [
+     "서명하다",
+     "표지판",
+     "신호"
+    ],
+    "additional": [
+     "추가의",
+     "부가적인"
+    ],
+    "time": [
+     "시간",
+     "때",
+     "시기"
+    ],
+    "with": [
+     "~와 함께",
+     "~를 가지고"
+    ]
+   }
+  },
+  {
+   "part": 2,
+   "name": "Reading to Apply a Diagram",
+   "title": "Finding Relief for Sleepless Nights",
+   "topic": "Health",
+   "minutes": 9,
+   "layout": "diagram",
+   "passage": {
+    "diagram": {
+     "kind": "comparison",
+     "title": "Metro Sleep Consultation Clinics",
+     "subtitle": "Compare our four partner sleep wellness clinics across the city to find the right fit for your nightly restlessness.",
+     "blocks": [
+      {
+       "title": "RestEasy Sleep Centre",
+       "badge": "BEST VALUE",
+       "lines": [
+        "Address: 142 Pinecrest Avenue, West End",
+        "Consultation Fee: $120 per initial session",
+        "Operating Hours: Mon-Fri 8:00 AM - 6:00 PM, Sat 9:00 AM - 2:00 PM",
+        "Services: Cognitive behavioral therapy for insomnia and herbal supplement guidance",
+        "Restriction: Patients must complete a two-week sleep diary prior to the first appointment",
+        "Bonus: Free parking voucher provided for all downtown visitors"
+       ],
+       "img": "r2-b1.jpg"
+      },
+      {
+       "title": "SomnaCare Clinic",
+       "badge": "WEEKEND OPEN",
+       "lines": [
+        "Address: 885 Grand Boulevard, Downtown",
+        "Consultation Fee: $155 per initial session",
+        "Operating Hours: Tue-Sat 10:00 AM - 7:00 PM, Sun 10:00 AM - 3:00 PM",
+        "Services: Polysomnography screening and circadian rhythm realignment",
+        "Restriction: Closed on Mondays and statutory holidays without exception",
+        "Bonus: Complimentary digital sleep tracker watch included with consultation package"
+       ],
+       "img": "r2-b2.jpg"
+      },
+      {
+       "title": "Serene Slumber Hub",
+       "badge": "EVENING HOURS",
+       "lines": [
+        "Address: 310 Oakridge Parkway, North District",
+        "Consultation Fee: $135 per initial session",
+        "Operating Hours: Mon-Thu 1:00 PM - 9:00 PM, Fri 1:00 PM - 5:00 PM",
+        "Services: Guided meditation workshops and adult sleep hygiene counseling",
+        "Restriction: Clients under eighteen years of age require a guardian's written consent form",
+        "Bonus: Access to online weekly webinars on stress management"
+       ],
+       "img": "r2-b3.jpg"
+      },
+      {
+       "title": "Tranquil Nights Institute",
+       "badge": "ALL-INCLUSIVE",
+       "lines": [
+        "Address: 504 Harbour Road, Eastside",
+        "Consultation Fee: $175 per initial session",
+        "Operating Hours: Mon-Fri 9:00 AM - 5:00 PM, Sat-Sun closed",
+        "Services: Comprehensive neurological sleep study and customized breathing therapy",
+        "Restriction: Referral letter from a family physician is mandatory for booking",
+        "Bonus: Includes one follow-up virtual check-in after thirty days"
+       ],
+       "img": "r2-b4.jpg"
+      }
+     ],
+     "note": "Note: All initial consultation fees are non-refundable if cancelled less than 48 hours before the scheduled appointment time. Furthermore, note that statutory holiday closures apply universally to all listed locations, and patients carrying provincial health insurance may qualify for partial fee reimbursements through secondary extended health benefits."
+    },
+    "segments": [
+     {
+      "text": "Dear Liam, I am finally taking your advice to sort out my terrible insomnia. Since my schedule is quite hectic during standard working hours, I need a place where I can book an evening visit. Based on your suggestions, I think ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 1
+     },
+     {
+      "text": " because it stays open until nine at night from Monday to Thursday. However, my budget is a bit tight right now, so I checked the prices carefully and found that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 2
+     },
+     {
+      "text": " which suits my wallet better than the most expensive option. Another thing I noticed is that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 3
+     },
+     {
+      "text": " before attending my first appointment, so I better start tracking my rest patterns immediately. Since I want to avoid travelling too far across the city, I was glad to see that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 4
+     },
+     {
+      "text": " since I live in the West End. Finally, I should mention that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 5
+     },
+     {
+      "text": " to secure my spot according to their intake policy. Let me know what you think of my choice! Best, Clara",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "blank",
+     "question": "Based on your suggestions, I think {1} because it stays open until nine at night from Monday to Thursday.",
+     "options": [
+      "Tranquil Nights Institute charges the highest consultation fee",
+      "SomnaCare Clinic offers the best weekend schedule",
+      "RestEasy Sleep Centre provides convenient morning hours",
+      "Serene Slumber Hub is the most suitable option for me"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "목요일까지 밤 9시까지 운영하는 곳은 Serene Slumber Hub이므로 해당 선택지가 정답입니다.",
+     "optionNotesKo": [
+      "가장 비싼 상담료에 대한 언급은 질문의 이유와 맞지 않습니다.",
+      "토요일과 일요일 운영에 대한 언급이나 주말 관련 내용은 본문과 맞지 않습니다.",
+      "오전 시간에 대한 내용은 이 문맥과 맞지 않습니다.",
+      "지문의 운영 시간과 일치하여 올바른 서술입니다."
+     ],
+     "evidence": "Operating Hours: Mon-Thu 1:00 PM - 9:00 PM"
+    },
+    {
+     "n": 2,
+     "role": "blank",
+     "question": "However, my budget is a bit tight right now, so I checked the prices carefully and found that {2} which suits my wallet better than the most expensive option.",
+     "options": [
+      "SomnaCare Clinic charges one hundred seventy-five dollars per session",
+      "Tranquil Nights Institute offers free initial consultations",
+      "RestEasy Sleep Centre costs only one hundred twenty dollars",
+      "Serene Slumber Hub is more expensive than all other clinics"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "RestEasy Sleep Centre의 상담료는 120달러로 가장 저렴한 편에 속합니다.",
+     "optionNotesKo": [
+      "금액이 사실과 다르며 SomnaCare는 155달러입니다.",
+      "무료 상담이라는 내용은 사실이 아닙니다.",
+      "비용 조건에 부합하며 가장 저렴한 옵션 중 하나입니다.",
+      "가장 비싸다는 내용은 사실과 다릅니다."
+     ],
+     "evidence": "Consultation Fee: $120 per initial session"
+    },
+    {
+     "n": 3,
+     "role": "blank",
+     "question": "Another thing I noticed is that {3} before attending my first appointment, so I better start tracking my rest patterns immediately.",
+     "options": [
+      "I must fill out a two-week sleep diary",
+      "I am required to get a family doctor referral",
+      "my parents need to sign a written consent form",
+      "I have to pay a non-refundable deposit immediately"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "RestEasy Sleep Centre는 첫 방문 전에 2주간의 수면 일지를 작성해야 합니다.",
+     "optionNotesKo": [
+      "수면 일지 작성 요건을 올바르게 반영했습니다.",
+      "가정의 의뢰서는 다른 기관(Tranquil Nights Institute)의 조건입니다.",
+      "부모 동의서는 미성년자 대상 기관의 조건입니다.",
+      "보증금에 대한 내용은 본문 조건과 다릅니다."
+     ],
+     "evidence": "Patients must complete a two-week sleep diary prior to the first appointment"
+    },
+    {
+     "n": 4,
+     "role": "blank",
+     "question": "Since I want to avoid travelling too far across the city, I was glad to see that {1} since I live in the West End.",
+     "options": [
+      "SomnaCare Clinic is situated on Grand Boulevard",
+      "RestEasy Sleep Centre is located on Pinecrest Avenue",
+      "Tranquil Nights Institute operates on Harbour Road",
+      "Serene Slumber Hub can be found on Oakridge Parkway"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "RestEasy Sleep Centre는 West End의 Pinecrest Avenue에 위치해 있습니다.",
+     "optionNotesKo": [
+      "도심 지역에 위치하여 위치가 다릅니다.",
+      "West End 지역에 위치한 올바른 주소입니다.",
+      "이스트사이드에 위치하여 위치가 다릅니다.",
+      "노스 디스트릭트에 위치하여 위치가 다릅니다."
+     ],
+     "evidence": "Address: 142 Pinecrest Avenue, West End"
+    },
+    {
+     "n": 5,
+     "role": "blank",
+     "question": "Finally, I should mention that {5} to secure my spot according to their intake policy.",
+     "options": [
+      "I am mandated to provide a family physician referral letter",
+      "I need to complete a two-week sleep diary beforehand",
+      "I will receive a complimentary digital watch with my visit",
+      "I must ensure I cancel forty-eight hours in advance if needed"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "Tranquil Nights Institute 등에서 요구하는 입소 조건 및 의사 소개서 요구 사항을 반영합니다.",
+     "optionNotesKo": [
+      "의사의 소개서가 필수적이라는 조건과 일치합니다.",
+      "수면 일지는 첫 번째 선택한 센터의 조건입니다.",
+      "디지털 시계는 다른 센터의 보너스 혜택입니다.",
+      "취소 규정은 별도의 주의사항에 속합니다."
+     ],
+     "evidence": "Referral letter from a family physician is mandatory for booking"
+    },
+    {
+     "n": 6,
+     "role": "q",
+     "question": "What is the primary reason Clara likely chose RestEasy Sleep Centre over the other three options?",
+     "options": [
+      "It provides a free digital watch and online stress management webinars for all patients",
+      "It offers the cheapest consultation fee among all four clinics listed in the diagram",
+      "It allows patients to book weekend appointments without requiring any advance notice",
+      "It matches her preference for evening hours and fits her budget while being conveniently located"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "클라라는 저녁 시간 운영, 예산에 맞는 가격, 그리고 거주 지역과의 근접성을 고려하여 선택했습니다.",
+     "optionNotesKo": [
+      "디지털 시계는 다른 곳의 혜택입니다.",
+      "가장 저렴한 곳이기는 하나 그것만이 유일한 이유는 아닙니다.",
+      "주말 예약 및 사전 통지 면제는 사실과 다릅니다.",
+      "가격, 위치, 시간 등의 여러 조건을 복합적으로 만족하는 이유를 잘 설명합니다."
+     ],
+     "evidence": "Address: 142 Pinecrest Avenue, West End"
+    },
+    {
+     "n": 7,
+     "role": "q",
+     "question": "Which of the following conditions applies if Clara decides to cancel her appointment at the last minute?",
+     "options": [
+      "Her appointment will be automatically rescheduled to the following week for free",
+      "She will receive a full refund regardless of when the cancellation occurs",
+      "She will lose her consultation fee if she cancels less than 48 hours prior",
+      "She must pay a secondary penalty fee directly to her extended health insurer"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "48시간 이내에 취소할 경우 상담료가 환불되지 않는다는 주의사항이 있습니다.",
+     "optionNotesKo": [
+      "자동 재예약에 대한 언급은 본문에 없습니다.",
+      "전액 환불된다는 내용은 주의사항의 반대입니다.",
+      "하단의 주의사항에 명시된 환불 불가 조건과 정확히 일치합니다.",
+      "보험사에 벌금을 낸다는 내용은 잘못된 정보입니다."
+     ],
+     "evidence": "All initial consultation fees are non-refundable if cancelled less than 48 hours before the scheduled appointment time."
+    },
+    {
+     "n": 8,
+     "role": "q",
+     "question": "How do the operating hours of Serene Slumber Hub differ from Tranquil Nights Institute?",
+     "options": [
+      "Serene Slumber Hub opens only in the mornings, whereas Tranquil Nights Institute operates overnight",
+      "Serene Slumber Hub is open on weekends, while Tranquil Nights Institute operates exclusively on weekdays",
+      "Serene Slumber Hub closes on Thursdays, whereas Tranquil Nights Institute remains open every single day",
+      "Serene Slumber Hub offers evening hours during weekdays, whereas Tranquil Nights Institute closes by late afternoon"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "Serene Slumber Hub은 평일 저녁까지 운영하는 반면, Tranquil Nights Institute는 오후 5시에 마감합니다.",
+     "optionNotesKo": [
+      "오전 운영이나 야간 운영에 대한 설명이 사실과 다릅니다.",
+      "두 기관 모두 주말에는 문을 닫거나 주말 운영 형태가 다릅니다.",
+      "목요일 휴무나 매일 운영에 대한 내용은 사실이 아닙니다.",
+      "두 기관의 운영 시간 차이를 정확하게 대조하여 설명합니다."
+     ],
+     "evidence": "Operating Hours: Mon-Thu 1:00 PM - 9:00 PM, Fri 1:00 PM - 5:00 PM"
+    }
+   ],
+   "seed": "a sleep problem and advice from a friend",
+   "level": "CELPIP 11",
+   "glossary": {
+    "metro": [
+     "도시의",
+     "지하철"
+    ],
+    "sleep": [
+     "수면",
+     "잠"
+    ],
+    "consultation": [
+     "상담"
+    ],
+    "clinics": [
+     "클리닉",
+     "병원"
+    ],
+    "compare": [
+     "비교하다"
+    ],
+    "our": [
+     "우리의"
+    ],
+    "four": [
+     "넷의",
+     "4개의"
+    ],
+    "partner": [
+     "협력하는",
+     "파트너"
+    ],
+    "wellness": [
+     "건강",
+     "웰니스"
+    ],
+    "across": [
+     "전에",
+     "가로질러"
+    ],
+    "the": [
+     "그"
+    ],
+    "city": [
+     "도시"
+    ],
+    "to": [
+     "~하기 위해",
+     "~에게"
+    ],
+    "find": [
+     "찾다"
+    ],
+    "right": [
+     "알맞은",
+     "올바른"
+    ],
+    "fit": [
+     "맞춤",
+     "적합한"
+    ],
+    "for": [
+     "~을 위한"
+    ],
+    "your": [
+     "당신의"
+    ],
+    "nightly": [
+     "매일 밤의",
+     "야간의"
+    ],
+    "restlessness": [
+     "불면",
+     "안절부절못함"
+    ],
+    "note": [
+     "참고",
+     "주목하다"
+    ],
+    "all": [
+     "모든"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "fees": [
+     "요금",
+     "비용"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "non-refundable": [
+     "환불 불가한"
+    ],
+    "if": [
+     "만약 ~라면"
+    ],
+    "cancelled": [
+     "취소된"
+    ],
+    "less": [
+     "더 적은",
+     "~보다 적게"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "hours": [
+     "시간"
+    ],
+    "before": [
+     "~ 전에"
+    ],
+    "scheduled": [
+     "예정된"
+    ],
+    "appointment": [
+     "예약",
+     "약속"
+    ],
+    "time": [
+     "시간"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "statutory": [
+     "법정의",
+     "법에 정해진"
+    ],
+    "holiday": [
+     "휴일",
+     "공휴일"
+    ],
+    "closures": [
+     "휴업",
+     "폐쇄"
+    ],
+    "apply": [
+     "적용되다"
+    ],
+    "universally": [
+     "일반적으로",
+     "보편적으로"
+    ],
+    "listed": [
+     "기재된",
+     "목록에 있는"
+    ],
+    "locations": [
+     "위치",
+     "지점"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "patients": [
+     "환자"
+    ],
+    "carrying": [
+     "소지한",
+     "가진"
+    ],
+    "provincial": [
+     "주(州)의",
+     "지방의"
+    ],
+    "health": [
+     "건강"
+    ],
+    "insurance": [
+     "보험"
+    ],
+    "may": [
+     "~할 수도 있다"
+    ],
+    "qualify": [
+     "자격을 얻다"
+    ],
+    "partial": [
+     "부분적인"
+    ],
+    "fee": [
+     "요금"
+    ],
+    "reimbursements": [
+     "환급",
+     "상환"
+    ],
+    "through": [
+     "통해"
+    ],
+    "secondary": [
+     "부차적인",
+     "보조의"
+    ],
+    "extended": [
+     "확장된"
+    ],
+    "benefits": [
+     "혜택",
+     "수당"
+    ],
+    "resteasy": [
+     "이름 (RestEasy)"
+    ],
+    "centre": [
+     "센터",
+     "중심"
+    ],
+    "best": [
+     "최고의"
+    ],
+    "value": [
+     "가치",
+     "할인"
+    ],
+    "address": [
+     "주소"
+    ],
+    "pinecrest": [
+     "이름 (Pinecrest)"
+    ],
+    "avenue": [
+     "대로"
+    ],
+    "west": [
+     "서쪽의"
+    ],
+    "end": [
+     "지구",
+     "끝"
+    ],
+    "per": [
+     "~당",
+     "~마다"
+    ],
+    "session": [
+     "회기",
+     "시간"
+    ],
+    "operating": [
+     "운영하는"
+    ],
+    "mon-fri": [
+     "월요일부터 금요일까지"
+    ],
+    "am": [
+     "오전"
+    ],
+    "pm": [
+     "오후"
+    ],
+    "sat": [
+     "토요일"
+    ],
+    "services": [
+     "서비스"
+    ],
+    "cognitive": [
+     "인지의"
+    ],
+    "behavioral": [
+     "행동의"
+    ],
+    "therapy": [
+     "치료"
+    ],
+    "insomnia": [
+     "불면증"
+    ],
+    "herbal": [
+     "약초의",
+     "허브의"
+    ],
+    "supplement": [
+     "보조제"
+    ],
+    "guidance": [
+     "지도",
+     "안내"
+    ],
+    "restriction": [
+     "제한 사항"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "complete": [
+     "작성하다",
+     "완료하다"
+    ],
+    "a": [
+     "하나의"
+    ],
+    "two-week": [
+     "2주의"
+    ],
+    "diary": [
+     "일지"
+    ],
+    "prior": [
+     "~ 전에"
+    ],
+    "first": [
+     "첫",
+     "처음의"
+    ],
+    "bonus": [
+     "보너스",
+     "특전"
+    ],
+    "free": [
+     "무료의"
+    ],
+    "parking": [
+     "주차"
+    ],
+    "voucher": [
+     "쿠폰",
+     "이용권"
+    ],
+    "provided": [
+     "제공되는"
+    ],
+    "downtown": [
+     "시내의",
+     "도심"
+    ],
+    "visitors": [
+     "방문객"
+    ],
+    "somnacare": [
+     "이름 (SomnaCare)"
+    ],
+    "clinic": [
+     "클리닉",
+     "병원"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "open": [
+     "영업하는",
+     "여는"
+    ],
+    "grand": [
+     "그랜드"
+    ],
+    "boulevard": [
+     "대로"
+    ],
+    "tue-sat": [
+     "화요일부터 토요일까지"
+    ],
+    "sun": [
+     "일요일"
+    ],
+    "polysomnography": [
+     "수면다원검사"
+    ],
+    "screening": [
+     "검사",
+     "선별"
+    ],
+    "circadian": [
+     "일주기의"
+    ],
+    "rhythm": [
+     "리듬"
+    ],
+    "realignment": [
+     "재조정"
+    ],
+    "closed": [
+     "휴무인",
+     "닫힌"
+    ],
+    "on": [
+     "~에"
+    ],
+    "mondays": [
+     "월요일마다"
+    ],
+    "holidays": [
+     "공휴일"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "exception": [
+     "예외"
+    ],
+    "complimentary": [
+     "무료의",
+     "증정의"
+    ],
+    "digital": [
+     "디지털"
+    ],
+    "tracker": [
+     "추적기"
+    ],
+    "watch": [
+     "손목시계",
+     "보다",
+     "지켜보다"
+    ],
+    "included": [
+     "포함된"
+    ],
+    "with": [
+     "~와 함께",
+     "~를 가진"
+    ],
+    "package": [
+     "패키지",
+     "꾸러미"
+    ],
+    "serene": [
+     "고즈넉한",
+     "평온한"
+    ],
+    "slumber": [
+     "잠",
+     "수면"
+    ],
+    "hub": [
+     "중심지"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "oakridge": [
+     "오크리지 (지명)"
+    ],
+    "parkway": [
+     "도로",
+     "공원 도로"
+    ],
+    "north": [
+     "북쪽의"
+    ],
+    "district": [
+     "지구",
+     "구역"
+    ],
+    "mon-thu": [
+     "월요일부터 목요일까지"
+    ],
+    "fri": [
+     "금요일"
+    ],
+    "guided": [
+     "유도되는",
+     "안내되는"
+    ],
+    "meditation": [
+     "명상"
+    ],
+    "workshops": [
+     "워크숍",
+     "연수회"
+    ],
+    "adult": [
+     "성인"
+    ],
+    "hygiene": [
+     "위생"
+    ],
+    "counseling": [
+     "상담"
+    ],
+    "clients": [
+     "고객",
+     "내담자"
+    ],
+    "under": [
+     "~ 미만의",
+     "~ 아래에"
+    ],
+    "eighteen": [
+     "18"
+    ],
+    "years": [
+     "년",
+     "나이"
+    ],
+    "of": [
+     "~의"
+    ],
+    "age": [
+     "나이"
+    ],
+    "require": [
+     "요구하다"
+    ],
+    "guardian's": [
+     "보호자의"
+    ],
+    "written": [
+     "서면의"
+    ],
+    "consent": [
+     "동의"
+    ],
+    "form": [
+     "양식",
+     "서식"
+    ],
+    "access": [
+     "이용",
+     "접근"
+    ],
+    "online": [
+     "온라인의"
+    ],
+    "weekly": [
+     "매주 발행되는",
+     "주간의"
+    ],
+    "webinars": [
+     "웨비나",
+     "인터넷 세미나"
+    ],
+    "stress": [
+     "스트레스"
+    ],
+    "management": [
+     "관리"
+    ],
+    "tranquil": [
+     "마음이 평온한",
+     "고용한"
+    ],
+    "nights": [
+     "밤"
+    ],
+    "institute": [
+     "연구소",
+     "기관"
+    ],
+    "all-inclusive": [
+     "모든 것이 포함된"
+    ],
+    "harbour": [
+     "항구"
+    ],
+    "road": [
+     "도로"
+    ],
+    "eastside": [
+     "동쪽 지역"
+    ],
+    "sat-sun": [
+     "토요일부터 일요일까지"
+    ],
+    "comprehensive": [
+     "포괄적인",
+     "종합적인"
+    ],
+    "neurological": [
+     "신경학의"
+    ],
+    "study": [
+     "연구",
+     "검사"
+    ],
+    "customized": [
+     "맞춤형의"
+    ],
+    "breathing": [
+     "호흡"
+    ],
+    "referral": [
+     "소개",
+     "의뢰서"
+    ],
+    "letter": [
+     "편지",
+     "서한"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "family": [
+     "가족의"
+    ],
+    "physician": [
+     "내과 의사",
+     "의사"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "mandatory": [
+     "의무적인"
+    ],
+    "booking": [
+     "예약"
+    ],
+    "includes": [
+     "포함하다"
+    ],
+    "one": [
+     "하나"
+    ],
+    "follow-up": [
+     "후속의",
+     "추적의"
+    ],
+    "virtual": [
+     "가상의",
+     "비대면의"
+    ],
+    "check-in": [
+     "확인",
+     "체크인"
+    ],
+    "after": [
+     "~ 후에"
+    ],
+    "thirty": [
+     "30"
+    ],
+    "days": [
+     "일",
+     "날들"
+    ],
+    "dear": [
+     "친애하는"
+    ],
+    "liam": [
+     "리암 (이름)"
+    ],
+    "i": [
+     "나는",
+     "내가"
+    ],
+    "finally": [
+     "마침내"
+    ],
+    "taking": [
+     "받다",
+     "취하다"
+    ],
+    "advice": [
+     "조언"
+    ],
+    "sort": [
+     "해결하다",
+     "분류하다"
+    ],
+    "out": [
+     "~을 처리하다",
+     "밖으로"
+    ],
+    "my": [
+     "나의"
+    ],
+    "terrible": [
+     "지독한",
+     "끔찍한"
+    ],
+    "since": [
+     "~이므로",
+     "~ 이후로"
+    ],
+    "schedule": [
+     "일정"
+    ],
+    "quite": [
+     "꽤",
+     "상당히"
+    ],
+    "hectic": [
+     "눈코 뜰 새 없이 바쁜",
+     " 정신없는"
+    ],
+    "during": [
+     "~ 동안에"
+    ],
+    "standard": [
+     "표준의",
+     "일반적인"
+    ],
+    "working": [
+     "근무의",
+     "일하는"
+    ],
+    "need": [
+     "필요하다"
+    ],
+    "place": [
+     "장소"
+    ],
+    "where": [
+     "~하는 곳"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "book": [
+     "예약하다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "visit": [
+     "방문"
+    ],
+    "based": [
+     "기반한"
+    ],
+    "suggestions": [
+     "제안"
+    ],
+    "think": [
+     "생각하다"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "it": [
+     "그것"
+    ],
+    "stays": [
+     "유지하다",
+     "머무르다"
+    ],
+    "until": [
+     "~까지"
+    ],
+    "nine": [
+     "9"
+    ],
+    "at": [
+     "~에"
+    ],
+    "night": [
+     "밤"
+    ],
+    "monday": [
+     "월요일"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "however": [
+     "하지만"
+    ],
+    "budget": [
+     "예산"
+    ],
+    "bit": [
+     "약간",
+     "조금"
+    ],
+    "tight": [
+     "빠듯한",
+     "단단한"
+    ],
+    "now": [
+     "지금"
+    ],
+    "so": [
+     "그래서"
+    ],
+    "checked": [
+     "확인했다"
+    ],
+    "prices": [
+     "가격"
+    ],
+    "carefully": [
+     "주의 깊게",
+     "꼼꼼히"
+    ],
+    "found": [
+     "발견했다"
+    ],
+    "which": [
+     "~하는 것",
+     "어떤"
+    ],
+    "suits": [
+     "맞다",
+     "어울리다"
+    ],
+    "wallet": [
+     "지갑",
+     "자금력"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "most": [
+     "가장"
+    ],
+    "expensive": [
+     "비싼"
+    ],
+    "option": [
+     "선택권",
+     "옵션"
+    ],
+    "another": [
+     "또 다른"
+    ],
+    "thing": [
+     "것",
+     "일"
+    ],
+    "noticed": [
+     "알아차리다",
+     " 주목하다"
+    ],
+    "attending": [
+     "참석하는",
+     " 다니다"
+    ],
+    "start": [
+     "시작하다"
+    ],
+    "tracking": [
+     "추적하다",
+     " 기록하다"
+    ],
+    "rest": [
+     "휴식",
+     " 나머지"
+    ],
+    "patterns": [
+     "패턴",
+     " 양상"
+    ],
+    "immediately": [
+     "즉시"
+    ],
+    "want": [
+     "원하다"
+    ],
+    "avoid": [
+     "피하다"
+    ],
+    "travelling": [
+     "이동하는",
+     " 여행하는"
+    ],
+    "too": [
+     "너무"
+    ],
+    "far": [
+     "멀리"
+    ],
+    "was": [
+     "~였다"
+    ],
+    "glad": [
+     "기쁜"
+    ],
+    "see": [
+     "보다"
+    ],
+    "live": [
+     "살다"
+    ],
+    "in": [
+     "~안에"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "mention": [
+     "언급하다"
+    ],
+    "secure": [
+     "확보하다"
+    ],
+    "spot": [
+     "자리",
+     " 장소"
+    ],
+    "according": [
+     "~에 따라"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "intake": [
+     "접수",
+     " 섭취"
+    ],
+    "policy": [
+     "정책"
+    ],
+    "let": [
+     "~하게 하다"
+    ],
+    "me": [
+     "나를"
+    ],
+    "know": [
+     "알다"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "you": [
+     "당신"
+    ],
+    "choice": [
+     "선택"
+    ],
+    "clara": [
+     "사람 이름 (클라라)"
+    ],
+    "charges": [
+     "요금을 청구하다"
+    ],
+    "highest": [
+     "가장 높은"
+    ],
+    "offers": [
+     "제공하다"
+    ],
+    "provides": [
+     "제공하다"
+    ],
+    "convenient": [
+     "편리한"
+    ],
+    "morning": [
+     "아침"
+    ],
+    "suitable": [
+     "적절한"
+    ],
+    "hundred": [
+     "백"
+    ],
+    "seventy-five": [
+     "칠십오"
+    ],
+    "dollars": [
+     "달러"
+    ],
+    "consultations": [
+     "상담"
+    ],
+    "costs": [
+     "비용이 들다"
+    ],
+    "only": [
+     "오직"
+    ],
+    "twenty": [
+     "이십"
+    ],
+    "more": [
+     "더"
+    ],
+    "other": [
+     "다른"
+    ],
+    "fill": [
+     "채우다"
+    ],
+    "required": [
+     "필요한",
+     " 요구되는"
+    ],
+    "get": [
+     "얻다",
+     " 구하다"
+    ],
+    "doctor": [
+     "의사"
+    ],
+    "parents": [
+     "부모님"
+    ],
+    "sign": [
+     "서명하다"
+    ],
+    "have": [
+     "가지다"
+    ],
+    "pay": [
+     "지불하다"
+    ],
+    "deposit": [
+     "보증금"
+    ],
+    "situated": [
+     "위치해 있는"
+    ],
+    "located": [
+     "위치한"
+    ],
+    "operates": [
+     "운영하다"
+    ],
+    "be": [
+     "~이다"
+    ],
+    "mandated": [
+     "의무화된"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "beforehand": [
+     "사전에"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "receive": [
+     "받다"
+    ],
+    "ensure": [
+     "확인하다",
+     " 보장하다"
+    ],
+    "cancel": [
+     "취소하다"
+    ],
+    "forty-eight": [
+     "사십팔"
+    ],
+    "advance": [
+     "사전의"
+    ],
+    "needed": [
+     "필요한"
+    ],
+    "primary": [
+     "주요한"
+    ],
+    "reason": [
+     "이유"
+    ],
+    "likely": [
+     "~할 것 같다"
+    ],
+    "chose": [
+     "선택했다"
+    ],
+    "over": [
+     "~보다"
+    ],
+    "three": [
+     "셋"
+    ],
+    "options": [
+     "선택 사항"
+    ],
+    "cheapest": [
+     "가장 싼"
+    ],
+    "among": [
+     "~ 중에서"
+    ],
+    "diagram": [
+     "도표",
+     " 다이어그램"
+    ],
+    "allows": [
+     "허용하다"
+    ],
+    "appointments": [
+     "예약"
+    ],
+    "requiring": [
+     "요구하는"
+    ],
+    "any": [
+     "어떤",
+     " 조금의"
+    ],
+    "notice": [
+     "통지",
+     " 통보"
+    ],
+    "matches": [
+     "일치하다"
+    ],
+    "her": [
+     "그녀의"
+    ],
+    "preference": [
+     "선호도"
+    ],
+    "fits": [
+     "맞다"
+    ],
+    "while": [
+     "~하는 동안"
+    ],
+    "being": [
+     "~인 상태"
+    ],
+    "conveniently": [
+     "편리하게"
+    ],
+    "following": [
+     "다음의"
+    ],
+    "conditions": [
+     "조건"
+    ],
+    "applies": [
+     "적용되다"
+    ],
+    "decides": [
+     "결정하다"
+    ],
+    "last": [
+     "마지막의"
+    ],
+    "minute": [
+     "순간",
+     " 분"
+    ],
+    "automatically": [
+     "자동으로"
+    ],
+    "rescheduled": [
+     "일정이 변경된"
+    ],
+    "week": [
+     "주"
+    ],
+    "she": [
+     "그녀"
+    ],
+    "full": [
+     "전액의",
+     " 가득 찬"
+    ],
+    "refund": [
+     "환불"
+    ],
+    "regardless": [
+     "~와 상관없이"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "cancellation": [
+     "취소"
+    ],
+    "occurs": [
+     "발생하다"
+    ],
+    "lose": [
+     "잃다"
+    ],
+    "cancels": [
+     "취소하다"
+    ],
+    "penalty": [
+     "위약금",
+     " 벌칙"
+    ],
+    "directly": [
+     "직접"
+    ],
+    "insurer": [
+     "보험사"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "do": [
+     "하다"
+    ],
+    "differ": [
+     "다르다"
+    ],
+    "opens": [
+     "문을 열다"
+    ],
+    "mornings": [
+     "아침들"
+    ],
+    "whereas": [
+     "반면에",
+     "～인 반면에"
+    ],
+    "overnight": [
+     "밤사이의",
+     "야간의",
+     "하룻밤 동안"
+    ],
+    "weekends": [
+     "주말",
+     "주말들"
+    ],
+    "exclusively": [
+     "오로지",
+     "배타적으로",
+     "전적으로"
+    ],
+    "weekdays": [
+     "평일",
+     "평일들"
+    ],
+    "closes": [
+     "닫다",
+     "폐장하다",
+     "마감하다"
+    ],
+    "thursdays": [
+     "목요일",
+     "목요일들"
+    ],
+    "remains": [
+     "계속 ~이다",
+     "남다",
+     "유지되다"
+    ],
+    "every": [
+     "모든",
+     "매"
+    ],
+    "single": [
+     "단 하나의",
+     "혼자의",
+     "독신의"
+    ],
+    "day": [
+     "날",
+     "하루",
+     "낮"
+    ],
+    "by": [
+     "~까지",
+     "~에 의해",
+     "~옆에"
+    ],
+    "late": [
+     "늦은",
+     "늦게"
+    ],
+    "afternoon": [
+     "오후"
+    ]
+   }
+  },
+  {
+   "part": 3,
+   "name": "Reading for Information",
+   "title": "Resolving a Delayed Sofa Delivery with Oak & Iron Furnishing",
+   "topic": "Shopping & Services",
+   "minutes": 10,
+   "layout": "information",
+   "passage": {
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Last month, Arthur Pendelton purchased a custom sectional sofa from Oak & Iron Furnishing, a well-known retailer operating multiple outlets across the greater Vancouver area. The sales agreement stipulated that the delivery would occur on a Tuesday morning, giving Arthur ample time to rearrange his living space before hosting a family gathering that weekend. To accommodate the heavy freight, Arthur took a personal day off work, anticipating the arrival of the modular seating units within the scheduled four-hour window provided by the logistics department."
+     },
+     {
+      "label": "B",
+      "text": "When the delivery window lapsed without any communication from the transport team, Arthur contacted the customer support desk at Oak & Iron Furnishing. The representative informed him that the truck had encountered unexpected mechanical difficulties on the highway, causing a severe backlog in the morning dispatch schedule. Although the agent apologized for the oversight regarding proactive notification, she assured Arthur that his shipment had been rescheduled as a priority drop for Thursday afternoon, though no specific time slot could be guaranteed."
+     },
+     {
+      "label": "C",
+      "text": "Frustrated by the indefinite timing on Thursday, Arthur visited the original showroom to speak directly with the floor manager, Clara Vance. Clara reviewed the inventory manifest and discovered a secondary complication: while the chaise and corner modules were sitting in the regional warehouse, the primary ottoman component was currently backordered from the manufacturer and would not clear customs until the following week. She offered Arthur two alternatives: accept a temporary floor-model ottoman at no extra charge while waiting for the brand-new piece, or postpone the entire delivery until every single item could arrive together in a single consolidated shipment."
+     },
+     {
+      "label": "D",
+      "text": "Weighing his options, Arthur opted for the temporary floor model so he could have immediate seating for his upcoming weekend guests, while requesting a partial refund of the delivery fee for the initial inconvenience. Clara processed the credit adjustment immediately and coordinated with the dispatch yard to ensure the modified delivery order went out first thing Friday morning. The sectional and the temporary piece arrived safely, bringing a satisfactory resolution to an otherwise stressful logistics breakdown."
+     }
+    ],
+    "segments": []
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "statement",
+     "question": "Arthur had to use a vacation day from his job to be home for the expected freight arrival.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "아들러는 배송을 받기 위해 휴가를 썼다고 언급되어 있습니다.",
+     "optionNotesKo": [
+      "아들러가 업무 중 하루를 쉬었다는 본문의 내용과 일치합니다.",
+      "배송 차량이 고장 났다는 내용은 다른 문단에 있습니다.",
+      "가구 부품이 부족하다는 내용은 다른 문단에 있습니다.",
+      "부분 환불을 받았다는 내용은 다른 문단에 있습니다.",
+      "전체 주문이 취소되었다는 내용은 언급되지 않았습니다."
+     ],
+     "evidence": "Arthur took a personal day off work"
+    },
+    {
+     "n": 2,
+     "role": "statement",
+     "question": "The transport vehicle carrying the merchandise suffered a breakdown on the road.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "배송 차량이 고속도로에서 예상치 못한 기계적 결함을 겪었다고 나와 있습니다.",
+     "optionNotesKo": [
+      "가구를 처음 구매했다는 내용은 다른 문단에 있습니다.",
+      "차량이 고속도로에서 고장 났다는 본문의 내용과 일치합니다.",
+      "매장 관리자와 직접 대화했다는 내용은 다른 문단에 있습니다.",
+      "임시 가구를 받았다는 내용은 다른 문단에 있습니다.",
+      "직원이 즉시 부분 환불을 승인했다는 내용은 언급되지 않았습니다."
+     ],
+     "evidence": "the truck had encountered unexpected mechanical difficulties on the highway"
+    },
+    {
+     "n": 3,
+     "role": "statement",
+     "question": "An essential part of the furniture set was delayed at customs and not yet available for dispatch.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "오스만 부품이 통관 대기 중이며 아직 창고에 없다는 사실이 밝혀졌습니다.",
+     "optionNotesKo": [
+      "가구를 처음 구입했다는 내용은 다른 문단에 있습니다.",
+      "배송 차량이 고장 났다는 내용은 다른 문단에 있습니다.",
+      "부품이 통관을 거치지 못해 지연되었다는 본문의 내용과 일치합니다.",
+      "수정된 배송이 금요일 아침에 이루어졌다는 내용은 다른 문단에 있습니다.",
+      "배송비가 완전히 면제되었다는 내용은 사실이 아닙니다."
+     ],
+     "evidence": "the primary ottoman component was currently backordered from the manufacturer and would not clear customs"
+    },
+    {
+     "n": 4,
+     "role": "statement",
+     "question": "The customer received financial compensation in the form of a partial shipping charge rebate.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "초기 불편에 대해 배송비 일부를 환불받았다고 설명합니다.",
+     "optionNotesKo": [
+      "가구를 처음 구입했다는 내용은 다른 문단에 있습니다.",
+      "차량 고장 이야기는 다른 문단에 있습니다.",
+      "부품 지연 이야기는 다른 문단에 있습니다.",
+      "배송비 일부를 돌려받았다는 본문의 내용과 일치합니다.",
+      "전액 환불을 요구했다는 내용은 사실과 다릅니다."
+     ],
+     "evidence": "requesting a partial refund of the delivery fee for the initial inconvenience"
+    },
+    {
+     "n": 5,
+     "role": "statement",
+     "question": "Arthur decided to cancel the entire transaction and purchase a different sofa model from a competitor.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "아들러가 주문을 완전히 취소하고 타사 제품을 구매했다는 내용은 본문에 없습니다.",
+     "optionNotesKo": [
+      "첫 번째 문단은 구매와 휴가 사용을 다루지만 취소 내용은 없습니다.",
+      "두 번째 문단은 배송 지연과 재예약을 다룹니다.",
+      "세 번째 문단은 매장 방문과 대안 제안을 다룹니다.",
+      "네 번째 문단은 임시 가구 수령과 부분 환불을 다룹니다.",
+      "전체 구매를 취소했다는 서술은 사실이 아닙니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 6,
+     "role": "statement",
+     "question": "The retail outlet provided Arthur with a complete loaner sofa set while he waited for his custom order to be built.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "전체 소파 세트를 대여해 주었다는 내용은 본문에 언급되지 않았습니다.",
+     "optionNotesKo": [
+      "첫 번째 문단은 구매 사실만을 언급합니다.",
+      "두 번째 문단은 차량 고장과 재예약을 설명합니다.",
+      "세 번째 문단은 오스만 부품만 지연되었다고 밝힙니다.",
+      "네 번째 문단은 전시용 오스만 하나만 임시로 받았다고 설명합니다.",
+      "전체 소파 세트를 대여받았다는 내용은 거짓입니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 7,
+     "role": "statement",
+     "question": "The regional warehouse manager personally drove the missing furniture components to Arthur's residence on Tuesday evening.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "창고 매니저가 직접 가구를 배달했다는 내용은 본문에 없습니다.",
+     "optionNotesKo": [
+      "첫 번째 문단은 화물 배송 예정일을 다룹니다.",
+      "두 번째 문단은 고객센터 통화 내용을 다룹니다.",
+      "세 번째 문단은 매장 방문과 재고 확인을 다룹니다.",
+      "네 번째 문단은 금요일 아침 배송 완료를 다룹니다.",
+      "매니저가 직접 운전해 배달했다는 내용은 사실이 아닙니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 8,
+     "role": "statement",
+     "question": "Clara Vance discovered that the delay was caused by a warehouse inventory counting error rather than a shipping issue.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 4,
+     "explanationKo": "재고 조사 오류가 지연의 원인이었다는 내용은 본문에 없습니다.",
+     "optionNotesKo": [
+      "첫 번째 문단은 예정된 배송일정을 다룹니다.",
+      "두 번째 문단은 차량 기계적 결함을 원인으로 지적합니다.",
+      "세 번째 문단은 제조사 백오더와 통관 지연을 언급합니다.",
+      "네 번째 문단은 해결 과정을 설명합니다.",
+      "재고 조사 오류 때문이라는 설명은 본문에 없습니다."
+     ],
+     "evidence": ""
+    },
+    {
+     "n": 9,
+     "role": "statement",
+     "question": "Arthur originally planned to use the new seating arrangement for a family get-together happening over the weekend.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)",
+      "(E) not given"
+     ],
+     "answerIndex": 0,
+     "explanationKo": "주말에 가족 모임을 주최하기 전에 거실을 재정비하려고 했다고 언급되어 있습니다.",
+     "optionNotesKo": [
+      "주말 가족 모임을 위해 준비했다는 본문의 내용과 일치합니다.",
+      "고객센터 상담 내용은 다른 문단에 있습니다.",
+      "매장 매니저와의 대화 내용은 다른 문단에 있습니다.",
+      "최종 배송 완료 내용은 다른 문단에 있습니다.",
+      "모임이 취소되었다는 내용은 언급되지 않았습니다."
+     ],
+     "evidence": "before hosting a family gathering that weekend"
+    }
+   ],
+   "seed": "a furniture store delivery problem",
+   "level": "CELPIP 8",
+   "glossary": {
+    "last": [
+     "지난",
+     "마지막의"
+    ],
+    "month": [
+     "월",
+     "달"
+    ],
+    "arthur": [
+     "인명 (아서)"
+    ],
+    "pendelton": [
+     "성명 (펜들턴)"
+    ],
+    "purchased": [
+     "구매했다",
+     "구입했다"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "custom": [
+     "맞춤의",
+     "주문의"
+    ],
+    "sectional": [
+     "조립식의",
+     "부분적인"
+    ],
+    "sofa": [
+     "소파"
+    ],
+    "from": [
+     "~에서",
+     "~로부터"
+    ],
+    "oak": [
+     "참나무",
+     "오크"
+    ],
+    "iron": [
+     "철",
+     "다리미"
+    ],
+    "furnishing": [
+     "가구",
+     "비치"
+    ],
+    "well-known": [
+     "잘 알려진",
+     "유명한"
+    ],
+    "retailer": [
+     "소매업체",
+     "상점"
+    ],
+    "operating": [
+     "운영하는",
+     "작동하는"
+    ],
+    "multiple": [
+     "복수의",
+     "여러의"
+    ],
+    "outlets": [
+     "매장",
+     "할인점"
+    ],
+    "across": [
+     "~ 전역에",
+     "~을 가로질러"
+    ],
+    "the": [
+     "그"
+    ],
+    "greater": [
+     "대도시권의",
+     "더 큰"
+    ],
+    "vancouver": [
+     "밴쿠버"
+    ],
+    "area": [
+     "지역",
+     "구역"
+    ],
+    "sales": [
+     "판매",
+     "매출"
+    ],
+    "agreement": [
+     "계약",
+     "협정"
+    ],
+    "stipulated": [
+     "규정했다",
+     "명시했다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "delivery": [
+     "배송",
+     "배달"
+    ],
+    "would": [
+     "~할 것이다",
+     "~하곤 했다"
+    ],
+    "occur": [
+     "발생하다",
+     "일어나다"
+    ],
+    "on": [
+     "~에",
+     "~위에"
+    ],
+    "tuesday": [
+     "화요일"
+    ],
+    "morning": [
+     "아침",
+     "오전"
+    ],
+    "giving": [
+     "주는",
+     "부여하는"
+    ],
+    "ample": [
+     "충분한",
+     "넉넉한"
+    ],
+    "time": [
+     "시간",
+     "시기"
+    ],
+    "to": [
+     "~하기 위해",
+     "~에게"
+    ],
+    "rearrange": [
+     "재배치하다",
+     "정리하다"
+    ],
+    "his": [
+     "그의"
+    ],
+    "living": [
+     "거실의",
+     "생활"
+    ],
+    "space": [
+     "공간",
+     "장소"
+    ],
+    "before": [
+     "~ 전에",
+     "앞서"
+    ],
+    "hosting": [
+     "주최하는",
+     "개최하는"
+    ],
+    "family": [
+     "가족의",
+     "가족"
+    ],
+    "gathering": [
+     "모임",
+     "집회"
+    ],
+    "weekend": [
+     "주말"
+    ],
+    "accommodate": [
+     "수용하다",
+     "맞추다"
+    ],
+    "heavy": [
+     "무거운",
+     "대형의"
+    ],
+    "freight": [
+     "화물",
+     "운송"
+    ],
+    "took": [
+     "썼다",
+     "가졌다"
+    ],
+    "personal": [
+     "개인적인",
+     "휴가의"
+    ],
+    "day": [
+     "날",
+     "하루"
+    ],
+    "off": [
+     "쉬는",
+     "떨어져서"
+    ],
+    "work": [
+     "일",
+     "직장"
+    ],
+    "anticipating": [
+     "기대하며",
+     "예상하며"
+    ],
+    "arrival": [
+     "도착",
+     "도래"
+    ],
+    "of": [
+     "~의"
+    ],
+    "modular": [
+     "조립식의",
+     "모듈식의"
+    ],
+    "seating": [
+     "좌석",
+     "착석"
+    ],
+    "units": [
+     "유닛",
+     "단위"
+    ],
+    "within": [
+     "이내에",
+     "~안에"
+    ],
+    "scheduled": [
+     "예정된",
+     "계획된"
+    ],
+    "four-hour": [
+     "4시간의"
+    ],
+    "window": [
+     "시간대",
+     "창문"
+    ],
+    "provided": [
+     "제공된",
+     "주어진"
+    ],
+    "by": [
+     "~에 의해",
+     "~에 의해서"
+    ],
+    "logistics": [
+     "물류",
+     "운송"
+    ],
+    "department": [
+     "부서",
+     "학과"
+    ],
+    "when": [
+     "~할 때",
+     "언제"
+    ],
+    "lapsed": [
+     "경과한",
+     "지나간"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "any": [
+     "어떤",
+     "조금의"
+    ],
+    "communication": [
+     "연락",
+     "소통"
+    ],
+    "transport": [
+     "운송의",
+     "수송"
+    ],
+    "team": [
+     "팀",
+     "조"
+    ],
+    "contacted": [
+     "연락했다",
+     "접촉했다"
+    ],
+    "customer": [
+     "고객"
+    ],
+    "support": [
+     "지원",
+     "고객 지원"
+    ],
+    "desk": [
+     "데스크",
+     "책상"
+    ],
+    "at": [
+     "~에"
+    ],
+    "representative": [
+     "상담원",
+     "대표자"
+    ],
+    "informed": [
+     "알려주었다",
+     "통보했다"
+    ],
+    "him": [
+     "그에게"
+    ],
+    "truck": [
+     "트럭"
+    ],
+    "had": [
+     "~했다 (과거완료)",
+     "가지다"
+    ],
+    "encountered": [
+     "겪었다",
+     "마주쳤다"
+    ],
+    "unexpected": [
+     "예상치 못한",
+     "갑작스러운"
+    ],
+    "mechanical": [
+     "기계의",
+     "정비상의"
+    ],
+    "difficulties": [
+     "문제",
+     "어려움"
+    ],
+    "highway": [
+     "고속도로"
+    ],
+    "causing": [
+     "야기하는",
+     "초래하는"
+    ],
+    "severe": [
+     "심각한",
+     "극심한"
+    ],
+    "backlog": [
+     "적체",
+     "밀린 일"
+    ],
+    "in": [
+     "~의",
+     "~안에"
+    ],
+    "dispatch": [
+     "배차",
+     "발송"
+    ],
+    "schedule": [
+     "일정",
+     "스케줄"
+    ],
+    "although": [
+     "비록 ~이지만",
+     "aunque"
+    ],
+    "agent": [
+     "상담원",
+     "직원"
+    ],
+    "apologized": [
+     "사과했다"
+    ],
+    "for": [
+     "~에 대해",
+     "~를 위해"
+    ],
+    "oversight": [
+     "간과",
+     "실수"
+    ],
+    "regarding": [
+     "~에 관한",
+     "~에 대하여"
+    ],
+    "proactive": [
+     "사전 대책의",
+     "능동적인"
+    ],
+    "notification": [
+     "알림",
+     "통지"
+    ],
+    "she": [
+     "그녀는"
+    ],
+    "assured": [
+     "안심시켰다",
+     "장담했다"
+    ],
+    "shipment": [
+     "배송품",
+     "선적"
+    ],
+    "been": [
+     "~되었다"
+    ],
+    "rescheduled": [
+     "일정이 변경된",
+     "다시 잡힌"
+    ],
+    "as": [
+     "~로서",
+     "~처럼"
+    ],
+    "priority": [
+     "우선순위의",
+     "우선"
+    ],
+    "drop": [
+     "배송",
+     "하차"
+    ],
+    "thursday": [
+     "목요일"
+    ],
+    "afternoon": [
+     "오후"
+    ],
+    "though": [
+     "비록 ~이지만",
+     "하지만"
+    ],
+    "no": [
+     "어떤 ~도 아닌",
+     "아니오"
+    ],
+    "specific": [
+     "구체적인",
+     "특정한"
+    ],
+    "slot": [
+     "시간대",
+     "틈새"
+    ],
+    "could": [
+     "~할 수 있었다",
+     "~일 수도 있다"
+    ],
+    "be": [
+     "~이다",
+     "있다"
+    ],
+    "guaranteed": [
+     "보장된",
+     "확실한"
+    ],
+    "frustrated": [
+     "좌절한",
+     "불만스러운"
+    ],
+    "indefinite": [
+     "불확실한",
+     "막연한"
+    ],
+    "timing": [
+     "시기",
+     "시간"
+    ],
+    "visited": [
+     "방문했다"
+    ],
+    "original": [
+     "원래의",
+     "최초의"
+    ],
+    "showroom": [
+     "전시장"
+    ],
+    "speak": [
+     "말하다",
+     "이야기하다"
+    ],
+    "directly": [
+     "직접"
+    ],
+    "with": [
+     "~와 함께",
+     "~와"
+    ],
+    "floor": [
+     "매장",
+     "바닥"
+    ],
+    "manager": [
+     "매니저",
+     "관리자"
+    ],
+    "clara": [
+     "인명 (클라라)"
+    ],
+    "vance": [
+     "인명 (밴스)"
+    ],
+    "reviewed": [
+     "검토했다",
+     "살펴보았다"
+    ],
+    "inventory": [
+     "재고"
+    ],
+    "manifest": [
+     "적재목록",
+     "화물목록"
+    ],
+    "and": [
+     "그리고"
+    ],
+    "discovered": [
+     "발견했다",
+     "알아냈다"
+    ],
+    "secondary": [
+     "부수적인",
+     "두 번째의"
+    ],
+    "complication": [
+     "문제점",
+     "복잡한 상황"
+    ],
+    "while": [
+     "~하는 동안",
+     "반면에"
+    ],
+    "chaise": [
+     "긴 의자",
+     "셰즈"
+    ],
+    "corner": [
+     "코너의",
+     "구석"
+    ],
+    "modules": [
+     "모듈",
+     "조립 부품"
+    ],
+    "were": [
+     "~였다"
+    ],
+    "sitting": [
+     "놓여 있다",
+     "있는"
+    ],
+    "regional": [
+     "지역의"
+    ],
+    "warehouse": [
+     "창고"
+    ],
+    "primary": [
+     "주요한",
+     "주된"
+    ],
+    "ottoman": [
+     "발받침 의자",
+     "오토만"
+    ],
+    "component": [
+     "부품",
+     "구성 요소"
+    ],
+    "was": [
+     "~이었다"
+    ],
+    "currently": [
+     "현재"
+    ],
+    "backordered": [
+     "이월 주문된",
+     "품절된"
+    ],
+    "manufacturer": [
+     "제조업체"
+    ],
+    "not": [
+     "~가 아닌",
+     "아니다"
+    ],
+    "clear": [
+     "통관하다",
+     "명확한"
+    ],
+    "customs": [
+     "세관"
+    ],
+    "until": [
+     "~까지"
+    ],
+    "following": [
+     "다음의"
+    ],
+    "week": [
+     "주"
+    ],
+    "offered": [
+     "제안했다",
+     "제공했다"
+    ],
+    "two": [
+     "둘"
+    ],
+    "alternatives": [
+     "대안들"
+    ],
+    "accept": [
+     "수락하다",
+     "받아들이다"
+    ],
+    "temporary": [
+     "일시적인"
+    ],
+    "floor-model": [
+     "전시용 모델"
+    ],
+    "extra": [
+     "추가의"
+    ],
+    "charge": [
+     "요금",
+     "청구"
+    ],
+    "waiting": [
+     "기다리는"
+    ],
+    "brand-new": [
+     "새로운",
+     "신제품의"
+    ],
+    "piece": [
+     "제품",
+     "조각"
+    ],
+    "or": [
+     "또는"
+    ],
+    "postpone": [
+     "연기하다"
+    ],
+    "entire": [
+     "전체의"
+    ],
+    "every": [
+     "모든"
+    ],
+    "single": [
+     "하나의",
+     "단 하나의"
+    ],
+    "item": [
+     "품목",
+     "물품"
+    ],
+    "arrive": [
+     "도착하다"
+    ],
+    "together": [
+     "함께"
+    ],
+    "consolidated": [
+     "통합된"
+    ],
+    "weighing": [
+     "고려하는",
+     "재어보는"
+    ],
+    "options": [
+     "선택사항들"
+    ],
+    "opted": [
+     "선택했다"
+    ],
+    "model": [
+     "모델"
+    ],
+    "so": [
+     "그래서",
+     "그리하여"
+    ],
+    "he": [
+     "그는"
+    ],
+    "have": [
+     "가지다",
+     "누리다"
+    ],
+    "immediate": [
+     "즉각적인"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "guests": [
+     "손님들"
+    ],
+    "requesting": [
+     "요청하는"
+    ],
+    "partial": [
+     "부분적인"
+    ],
+    "refund": [
+     "환불"
+    ],
+    "fee": [
+     "요금",
+     "수수료"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "inconvenience": [
+     "불편"
+    ],
+    "processed": [
+     "처리했다"
+    ],
+    "credit": [
+     "크레딧",
+     "외상",
+     "입금"
+    ],
+    "adjustment": [
+     "조정"
+    ],
+    "immediately": [
+     "즉시"
+    ],
+    "coordinated": [
+     "조율했다",
+     "조정했다"
+    ],
+    "yard": [
+     "야드",
+     "마당",
+     "선적장"
+    ],
+    "ensure": [
+     "보장하다",
+     "확인하다"
+    ],
+    "modified": [
+     "수정된"
+    ],
+    "order": [
+     "주문"
+    ],
+    "went": [
+     "나갔다",
+     "진행되었다"
+    ],
+    "out": [
+     "밖으로",
+     "출발하여"
+    ],
+    "first": [
+     "첫",
+     "우선"
+    ],
+    "thing": [
+     "것",
+     "일"
+    ],
+    "friday": [
+     "금요일"
+    ],
+    "arrived": [
+     "도착했다"
+    ],
+    "safely": [
+     "안전하게"
+    ],
+    "bringing": [
+     "가져오는",
+     "이끌어내는"
+    ],
+    "satisfactory": [
+     "만족스러운"
+    ],
+    "resolution": [
+     "해결"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "otherwise": [
+     "그렇지 않으면",
+     "그 외에는"
+    ],
+    "stressful": [
+     "스트레스가 많은"
+    ],
+    "breakdown": [
+     "고장",
+     "마비"
+    ],
+    "use": [
+     "사용하다"
+    ],
+    "vacation": [
+     "휴가"
+    ],
+    "job": [
+     "직장",
+     "일"
+    ],
+    "home": [
+     "집에"
+    ],
+    "expected": [
+     "예상되는"
+    ],
+    "b": [
+     "보기 B"
+    ],
+    "c": [
+     "보기 C"
+    ],
+    "d": [
+     "보기 D"
+    ],
+    "e": [
+     "보기 E"
+    ],
+    "given": [
+     "주어진"
+    ],
+    "vehicle": [
+     "차량"
+    ],
+    "carrying": [
+     "나르는",
+     "운반하는"
+    ],
+    "merchandise": [
+     "상품"
+    ],
+    "suffered": [
+     "겪었다"
+    ],
+    "road": [
+     "도로"
+    ],
+    "essential": [
+     "필수적인"
+    ],
+    "part": [
+     "부분",
+     "부품"
+    ],
+    "furniture": [
+     "가구"
+    ],
+    "set": [
+     "세트"
+    ],
+    "delayed": [
+     "지연된",
+     "미뤄진"
+    ],
+    "yet": [
+     "아직",
+     "벌써"
+    ],
+    "available": [
+     "이용 가능한",
+     "구할 수 있는"
+    ],
+    "received": [
+     "받았다",
+     "수령했다"
+    ],
+    "financial": [
+     "재정의",
+     "금전적인"
+    ],
+    "compensation": [
+     "보상금",
+     "배상"
+    ],
+    "form": [
+     "형태",
+     "양식"
+    ],
+    "shipping": [
+     "배송",
+     "선적"
+    ],
+    "rebate": [
+     "환급",
+     "할인"
+    ],
+    "decided": [
+     "결정했다",
+     "마음먹었다"
+    ],
+    "cancel": [
+     "취소하다"
+    ],
+    "transaction": [
+     "거래"
+    ],
+    "purchase": [
+     "구매하다",
+     "구입하다"
+    ],
+    "different": [
+     "다른"
+    ],
+    "competitor": [
+     "경쟁사",
+     "경쟁자"
+    ],
+    "retail": [
+     "소매의",
+     "소매"
+    ],
+    "outlet": [
+     "매장",
+     "할인점"
+    ],
+    "complete": [
+     "완전한",
+     "완료하다"
+    ],
+    "loaner": [
+     "대여품",
+     "대여용 물건"
+    ],
+    "waited": [
+     "기다렸다"
+    ],
+    "built": [
+     "제작된",
+     "지어진"
+    ],
+    "personally": [
+     "직접",
+     "개인적으로"
+    ],
+    "drove": [
+     "운전해 갔다",
+     "몰았다"
+    ],
+    "missing": [
+     "누락된",
+     "사라진"
+    ],
+    "components": [
+     "부품",
+     "구성 요소"
+    ],
+    "arthur's": [
+     "아더의 이름"
+    ],
+    "residence": [
+     "주거지",
+     "저택"
+    ],
+    "evening": [
+     "저녁"
+    ],
+    "delay": [
+     "지연",
+     "지체"
+    ],
+    "caused": [
+     "야기된",
+     "초래된"
+    ],
+    "counting": [
+     "세기",
+     "산정"
+    ],
+    "error": [
+     "오류",
+     "착오"
+    ],
+    "rather": [
+     "오히려",
+     "~보다는"
+    ],
+    "than": [
+     "~보다"
+    ],
+    "issue": [
+     "문제",
+     "사안"
+    ],
+    "originally": [
+     "원래",
+     "당초에"
+    ],
+    "planned": [
+     "계획된"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "arrangement": [
+     "배치",
+     "준비"
+    ],
+    "get-together": [
+     "모임"
+    ],
+    "happening": [
+     "열리는",
+     "일어나는"
+    ],
+    "over": [
+     "~동안에",
+     "끝난"
+    ]
+   }
+  },
+  {
+   "part": 4,
+   "name": "Reading for Viewpoints",
+   "title": "Weighing the Economics of Independent Phone Repair Shops",
+   "topic": "Shopping & Services",
+   "minutes": 13,
+   "layout": "viewpoints",
+   "passage": {
+    "paragraphs": [
+     "Recent discussions surrounding the digital economy have brought the cost and convenience of electronic device maintenance into sharper focus, particularly regarding a phone repair shop quote. As smartphones become increasingly integral to daily life, consumers frequently find themselves weighing the decision between visiting authorized manufacturer service centres and patronizing independent technicians. This debate touches upon broader themes of consumer rights, economic sustainability, and corporate accountability in the modern marketplace.",
+     "Advocating for independent enterprise, Marcus Vance argues that local repair shops offer an essential counterweight to monopolistic pricing structures imposed by original equipment manufacturers. Vance asserts that independent technicians provide a vital service by extending the functional lifecycle of mobile devices through affordable component replacements. He points out that official service centres often levy exorbitant fees for minor fixes, effectively pushing consumers toward unnecessary upgrades. In Vance's view, supporting community-based repair businesses fosters local employment and keeps technological expertise accessible to everyday citizens who might otherwise struggle with steep manufacturer overhead costs.",
+     "Conversely, technology policy analyst Claire DuPont raises valid concerns regarding quality assurance and safety standards within the unregulated segments of the third-party repair market. DuPont contends that while independent shops may present attractive initial estimates, they frequently lack access to genuine factory-certified parts and specialized diagnostic software. This limitation, she suggests, can result in compromised device security, unpredictable battery performance, and voided warranties. Furthermore, DuPont emphasizes that authorized centres undergo rigorous training protocols to handle complex internal hardware safely, thereby protecting consumers from potential hazards such as lithium-ion battery failures.",
+     "Despite their differing stances, both analysts acknowledge the growing momentum behind right-to-repair legislation designed to compel manufacturers to supply diagnostic tools and replacement components openly. Vance views such policy shifts as a long-overdue victory for consumer autonomy, arguing that open access levels the playing field for small businesses. DuPont, on the other hand, cautions that regulatory mandates must be carefully balanced with safety certifications to ensure that amateur interventions do not inadvertently harm consumers or undermine data privacy standards.",
+     "Ultimately, the discourse over phone maintenance underscores a fundamental tension between corporate gatekeeping and open-market accessibility. Consumers navigating this landscape must weigh upfront financial savings against long-term device reliability and safety considerations. As legislative bodies deliberate on future mandates, the role of local technicians will remain a pivotal element in how society manages electronic waste and consumer expenditure."
+    ],
+    "segments": [
+     {
+      "text": "When looking at the arguments presented, I believe that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 6
+     },
+     {
+      "text": " while keeping device longevity in mind. Marcus makes a compelling point that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 7
+     },
+     {
+      "text": " because official maintenance fees are often prohibitive. At the same time, Claire raises a valid caution about ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 8
+     },
+     {
+      "text": " when dealing with unverified third-party components. It seems clear to me that ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 9
+     },
+     {
+      "text": " is essential before passing broad regulatory mandates. Ultimately, consumers must evaluate whether ",
+      "blank": 0
+     },
+     {
+      "text": "",
+      "blank": 10
+     },
+     {
+      "text": " when their mobile devices finally malfunction.",
+      "blank": 0
+     }
+    ]
+   },
+   "items": [
+    {
+     "n": 1,
+     "role": "q",
+     "question": "What is Marcus Vance's primary argument regarding independent repair shops?",
+     "options": [
+      "they always provide superior hardware quality compared to big brands",
+      "they help reduce financial burdens and promote local employment",
+      "they possess exclusive diagnostic software for modern smartphones",
+      "they eliminate the need for any future device upgrades"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "마커스 뱅스는 독립 수리점이 재정적 부담을 줄이고 지역 고용을 촉진한다고 주장합니다.",
+     "optionNotesKo": [
+      "본문은 품질이 우수하다고 한 적이 없습니다.",
+      "원문의 핵심 주장을 정확히 다른 어구로 표현했습니다.",
+      "오히려 정품 진단 소프트웨어 접근이 부족하다고 언급되었습니다.",
+      "모든 기기 업그레이드를 없앤다고 과장되었습니다."
+     ],
+     "evidence": "supporting community-based repair businesses fosters local employment and keeps technological expertise accessible"
+    },
+    {
+     "n": 2,
+     "role": "q",
+     "question": "What potential risk does Claire DuPont associate with third-party repair services?",
+     "options": [
+      "mandatory cancellation of cellular service contracts",
+      "excessive wait times caused by a shortage of local technicians",
+      "compromised security and unpredictable hardware functionality",
+      "guaranteed destruction of all stored personal data"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "클레어 듀퐁은 제3자 수리가 보안 저하와 예측 불가능한 하드웨어 성능을 초래할 수 있다고 경고합니다.",
+     "optionNotesKo": [
+      "통신사 계약 취소에 대한 내용은 언급되지 않았습니다.",
+      "기술자 부족으로 인한 대기 시간 표시는 본문에 없습니다.",
+      "보안이 손상되고 배터리 성능이 예측 불가능해질 수 있다는 우려와 일치합니다.",
+      "개인 데이터의 완전한 파괴는 지나치게 극단적인 진술입니다."
+     ],
+     "evidence": "result in compromised device security, unpredictable battery performance, and voided warranties"
+    },
+    {
+     "n": 3,
+     "role": "q",
+     "question": "How do both analysts view upcoming right-to-repair legislation?",
+     "options": [
+      "they both dismiss it as an ineffective measure that will be ignored by corporations",
+      "they both fear it will lead to widespread consumer safety hazards",
+      "they both recognize it as a significant policy shift that requires careful consideration",
+      "they both believe it will immediately eliminate all manufacturing monopolies"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "두 분석가 모두 해당 입법 움직임을 중요한 정책적 변화로 인식하며 각자의 관점에서 논의하고 있습니다.",
+     "optionNotesKo": [
+      "기업들이 무시할 것이라고 치부하지 않았습니다.",
+      "듀퐁만 안전에 대한 신중한 균형을 강조했습니다.",
+      "두 사람 모두 법안의 추진력을 인정하고 그에 따른 입장을 보입니다.",
+      "독점을 즉시 없앨 것이라고 단정하지는 않았습니다."
+     ],
+     "evidence": "both analysts acknowledge the growing momentum behind right-to-repair legislation"
+    },
+    {
+     "n": 4,
+     "role": "q",
+     "question": "What underlying assumption does Claire DuPont make about official manufacturer service centres?",
+     "options": [
+      "they charge unreasonably low prices for every minor repair",
+      "they operate entirely without any regulatory oversight",
+      "they provide superior protection and adhere to strict safety protocols",
+      "they intentionally damage customer phones to force new purchases"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "클레어 듀퐁은 공식 서비스 센터가 철저한 교육 프로토콜을 통해 안전을 보호한다고 가정합니다.",
+     "optionNotesKo": [
+      "가격을 낮게 책정한다고 말한 적이 없습니다.",
+      "규제 감독 없이 운영된다고 말하지 않았습니다.",
+      "엄격한 교육과 안전을 다룬다는 내용과 일치합니다.",
+      "의도적으로 손상시킨다는 음모론은 없습니다."
+     ],
+     "evidence": "authorized centres undergo rigorous training protocols to handle complex internal hardware safely"
+    },
+    {
+     "n": 5,
+     "role": "q",
+     "question": "How would Marcus Vance likely respond to Claire DuPont's concerns about component quality?",
+     "options": [
+      "by insisting that official service centres never experience any technical failures",
+      "by arguing that high manufacturer prices force people to seek affordable alternatives regardless of minor risks",
+      "by agreeing that all independent shops should be immediately shut down until certified",
+      "by claiming that factory-certified parts are completely unnecessary for any electronic repair"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "마커스 뱅스는 제조사의 높은 가격이 소비자들을 저렴한 대안으로 이끈다고 반박할 것입니다.",
+     "optionNotesKo": [
+      "공식 센터가 절대 고장 나지 않는다고 주장하지 않습니다.",
+      "제조사의 과도한 비용이 소비자들을 독립 매장으로 이끈다는 관점과 부합합니다.",
+      "독립 매장을 폐쇄해야 한다는 주장은 뱅스의 입장에 정반대입니다.",
+      "정품 부품이 전혀 필요 없다고 극단적으로 주장하지는 않습니다."
+     ],
+     "evidence": "official service centres often levy exorbitant fees for minor fixes, effectively pushing consumers toward unnecessary upgrades"
+    },
+    {
+     "n": 6,
+     "role": "blank",
+     "question": "When looking at the arguments presented, I believe that _____\nwhile keeping device longevity in mind.",
+     "options": [
+      "buying a brand new phone is always better",
+      "relying solely on unofficial shops is foolproof",
+      "balancing cost and safety is necessary",
+      "ignoring manufacturer guidelines is completely safe"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "기기 수명을 염두에 두면서 비용과 안전의 균형을 맞추는 것이 필요하다는 문맥입니다.",
+     "optionNotesKo": [
+      "새 폰 구매가 항상 낫다는 내용은 본문의 논지와 다릅니다.",
+      "비공식 샵만이 완벽하다고 말하지 않았습니다.",
+      "비용과 안전의 균형이 필요하다는 결론과 일치합니다.",
+      "지침을 무시해도 안전하다고 주장하지 않았습니다."
+     ],
+     "evidence": "weigh upfront financial savings against long-term device reliability and safety considerations"
+    },
+    {
+     "n": 7,
+     "role": "blank",
+     "question": "Marcus makes a compelling point that _____\nbecause official maintenance fees are often prohibitive.",
+     "options": [
+      "manufacturer service centres provide the lowest rates",
+      "independent technicians offer crucial financial relief",
+      "everyone should purchase extended warranties",
+      "community shops have exclusive access to software"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "공식 수리 비용이 너무 비싸기 때문에 독립 기술자들이 중요한 재정적 완화를 제공한다는 지적입니다.",
+     "optionNotesKo": [
+      "공식 센터가 가장 저렴하다는 것은 사실과 다릅니다.",
+      "독립 기술자가 비용 부담을 덜어준다는 내용과 일치합니다.",
+      "연장 보증 구매는 본문의 주제가 아닙니다.",
+      "독점 소프트웨어를 가졌다는 주장은 듀퐁의 우려와 상반됩니다."
+     ],
+     "evidence": "independent technicians provide a vital service by extending the functional lifecycle of mobile devices through affordable component replacements"
+    },
+    {
+     "n": 8,
+     "role": "blank",
+     "question": "At the same time, Claire raises a valid caution about _____\nwhen dealing with unverified third-party components.",
+     "options": [
+      "excessive local employment opportunities",
+      "faster diagnostic testing procedures",
+      "potential security risks and voided warranties",
+      "guaranteed savings on every single repair"
+     ],
+     "answerIndex": 2,
+     "explanationKo": "검증되지 않은 부품을 다룰 때 발생할 수 있는 보안 위험과 보증 무효화에 대한 경고입니다.",
+     "optionNotesKo": [
+      "지역 고용 증가는 뱅스가 언급한 긍정적 측면입니다.",
+      "진단 절차가 더 빠르다고 언급되지 않았습니다.",
+      "보안 위험과 보증 무효화 우려와 정확히 일치합니다.",
+      "모든 수리에서 절약이 보장된다고 말한 적이 없습니다."
+     ],
+     "evidence": "result in compromised device security, unpredictable battery performance, and voided warranties"
+    },
+    {
+     "n": 9,
+     "role": "blank",
+     "question": "It seems clear to me that _____\nis essential before passing broad regulatory mandates.",
+     "options": [
+      "increasing manufacturer repair charges",
+      "banning all independent repair workshops",
+      "eliminating consumer data privacy laws",
+      "ensuring proper safety standards and training"
+     ],
+     "answerIndex": 3,
+     "explanationKo": "광범위한 규제 명령을 통과시키기 전에 적절한 안전 기준과 교육을 보장하는 것이 필수적입니다.",
+     "optionNotesKo": [
+      "제조사 수리비를 인상하자고 하지 않았습니다.",
+      "독립 수리점을 금지하자는 주장은 없습니다.",
+      "프라이버시 법을 없애자는 내용은 없습니다.",
+      "안전 인증과 균형을 강조한 내용과 일치합니다."
+     ],
+     "evidence": "regulatory mandates must be carefully balanced with safety certifications to ensure that amateur interventions do not inadvertently harm consumers"
+    },
+    {
+     "n": 10,
+     "role": "blank",
+     "question": "Ultimately, consumers must evaluate whether _____\nwhen their mobile devices finally malfunction.",
+     "options": [
+      "third-party technicians always use genuine parts",
+      "initial savings outweigh long-term reliability",
+      "manufacturer service centres are completely free",
+      "local repair shops cause environmental disasters"
+     ],
+     "answerIndex": 1,
+     "explanationKo": "기기가 고장 났을 때 초기 절감액이 장기적 신뢰성보다 중요한지 평가해야 합니다.",
+     "optionNotesKo": [
+      "제3자 기술자가 항상 정품을 쓴다는 것은 듀퐁의 주장과 다릅니다.",
+      "초기 절감액과 장기적 신뢰성을 비교해야 한다는 내용과 일치합니다.",
+      "공식 센터가 완전히 무료라는 것은 틀린 내용입니다.",
+      "환경 재앙을 일으킨다는 언급은 없습니다."
+     ],
+     "evidence": "Consumers navigating this landscape must weigh upfront financial savings against long-term device reliability and safety considerations."
+    }
+   ],
+   "seed": "a phone repair shop quote",
+   "level": "CELPIP 8",
+   "glossary": {
+    "recent": [
+     "최근의",
+     "요즘의"
+    ],
+    "discussions": [
+     "토론",
+     "논의"
+    ],
+    "surrounding": [
+     "둘러싸인",
+     "관련된"
+    ],
+    "the": [
+     "그"
+    ],
+    "digital": [
+     "디지털의"
+    ],
+    "economy": [
+     "경제"
+    ],
+    "have": [
+     "가지다",
+     "하다"
+    ],
+    "brought": [
+     "가져왔다",
+     "불러일으켰다"
+    ],
+    "cost": [
+     "비용",
+     "대가"
+    ],
+    "and": [
+     "그리고",
+     "와"
+    ],
+    "convenience": [
+     "편리",
+     "편의"
+    ],
+    "of": [
+     "~의"
+    ],
+    "electronic": [
+     "전자의"
+    ],
+    "device": [
+     "기기",
+     "장치"
+    ],
+    "maintenance": [
+     "유지보수",
+     "수리"
+    ],
+    "into": [
+     "~안으로",
+     "~로"
+    ],
+    "sharper": [
+     "더 선명한",
+     "더 뚜렷한"
+    ],
+    "focus": [
+     "초점",
+     "중심"
+    ],
+    "particularly": [
+     "특히"
+    ],
+    "regarding": [
+     "~에 관하여"
+    ],
+    "a": [
+     "하나의",
+     "어떤"
+    ],
+    "phone": [
+     "휴대폰",
+     "전화기"
+    ],
+    "repair": [
+     "수리",
+     "고치다"
+    ],
+    "shop": [
+     "가게",
+     "상점"
+    ],
+    "quote": [
+     "견적",
+     "인용구"
+    ],
+    "as": [
+     "~함에 따라",
+     "~로서"
+    ],
+    "smartphones": [
+     "스마트폰들"
+    ],
+    "become": [
+     "~가 되다"
+    ],
+    "increasingly": [
+     "점점 더"
+    ],
+    "integral": [
+     "필수적인",
+     "없어서는 안 될"
+    ],
+    "to": [
+     "~에"
+    ],
+    "daily": [
+     "매일의",
+     "일상의"
+    ],
+    "life": [
+     "삶",
+     "생활"
+    ],
+    "consumers": [
+     "소비자들"
+    ],
+    "frequently": [
+     "자주",
+     "빈번히"
+    ],
+    "find": [
+     "발견하다",
+     "알게 되다"
+    ],
+    "themselves": [
+     "스스로들",
+     "자신들"
+    ],
+    "weighing": [
+     "저울질하는",
+     "고려하는"
+    ],
+    "decision": [
+     "결정",
+     "판단"
+    ],
+    "between": [
+     "~ 사이에서"
+    ],
+    "visiting": [
+     "방문하는"
+    ],
+    "authorized": [
+     "공인된",
+     "승인된"
+    ],
+    "manufacturer": [
+     "제조업체"
+    ],
+    "service": [
+     "서비스",
+     "수리 센터"
+    ],
+    "centres": [
+     "센터들",
+     "중심지들"
+    ],
+    "patronizing": [
+     "이용하는",
+     "애용하는"
+    ],
+    "independent": [
+     "독립적인",
+     "사설의"
+    ],
+    "technicians": [
+     "기술자들"
+    ],
+    "this": [
+     "이",
+     "이것"
+    ],
+    "debate": [
+     "토론",
+     "논쟁"
+    ],
+    "touches": [
+     "건드린다",
+     "언급하다"
+    ],
+    "upon": [
+     "~에 관하여"
+    ],
+    "broader": [
+     "더 넓은",
+     "더 포괄적인"
+    ],
+    "themes": [
+     "주제들"
+    ],
+    "consumer": [
+     "소비자"
+    ],
+    "rights": [
+     "권리들"
+    ],
+    "economic": [
+     "경제의"
+    ],
+    "sustainability": [
+     "지속 가능성"
+    ],
+    "corporate": [
+     "기업의"
+    ],
+    "accountability": [
+     "책임성",
+     "책임"
+    ],
+    "in": [
+     "~안에",
+     "~에서"
+    ],
+    "modern": [
+     "현대의"
+    ],
+    "marketplace": [
+     "시장"
+    ],
+    "advocating": [
+     "옹호하는",
+     "지지하는"
+    ],
+    "for": [
+     "~를 위해"
+    ],
+    "enterprise": [
+     "기업",
+     "사업체"
+    ],
+    "marcus": [
+     "인명 (마커스)"
+    ],
+    "vance": [
+     "인명 (밴스)"
+    ],
+    "argues": [
+     "주장하다"
+    ],
+    "that": [
+     "~라는 것",
+     "저"
+    ],
+    "local": [
+     "지역의",
+     "동네의"
+    ],
+    "shops": [
+     "가게들"
+    ],
+    "offer": [
+     "제공하다"
+    ],
+    "an": [
+     "하나의"
+    ],
+    "essential": [
+     "필수적인"
+    ],
+    "counterweight": [
+     "대항마",
+     "균형추"
+    ],
+    "monopolistic": [
+     "독점적인"
+    ],
+    "pricing": [
+     "가격 책정"
+    ],
+    "structures": [
+     "구조들"
+    ],
+    "imposed": [
+     "부과된",
+     "강요된"
+    ],
+    "by": [
+     "~에 의해"
+    ],
+    "original": [
+     "원래의",
+     "원조의"
+    ],
+    "equipment": [
+     "장비"
+    ],
+    "manufacturers": [
+     "제조업체들"
+    ],
+    "asserts": [
+     "주장하다"
+    ],
+    "provide": [
+     "제공하다"
+    ],
+    "vital": [
+     "필수적인",
+     "중대한"
+    ],
+    "extending": [
+     "연장하는",
+     "늘리는"
+    ],
+    "functional": [
+     "기능적인"
+    ],
+    "lifecycle": [
+     "수명 주기",
+     "수명"
+    ],
+    "mobile": [
+     "모바일의",
+     "이동식의"
+    ],
+    "devices": [
+     "기기들"
+    ],
+    "through": [
+     "~를 통해"
+    ],
+    "affordable": [
+     "합리적인 가격의",
+     "저렴한"
+    ],
+    "component": [
+     "부품"
+    ],
+    "replacements": [
+     "교체",
+     "대체품들"
+    ],
+    "he": [
+     "그는"
+    ],
+    "points": [
+     "지적하다",
+     "가리키다"
+    ],
+    "out": [
+     "밖으로",
+     " 드러내어"
+    ],
+    "official": [
+     "공식적인"
+    ],
+    "often": [
+     "종종",
+     "자주"
+    ],
+    "levy": [
+     "부과하다"
+    ],
+    "exorbitant": [
+     "터무니없는",
+     "과도한"
+    ],
+    "fees": [
+     "요금들",
+     "수수료들"
+    ],
+    "minor": [
+     "사소한",
+     "작은"
+    ],
+    "fixes": [
+     "수리들",
+     "고침"
+    ],
+    "effectively": [
+     "효과적으로",
+     "사실상"
+    ],
+    "pushing": [
+     "밀어내는",
+     "유도하는"
+    ],
+    "toward": [
+     "~쪽으로"
+    ],
+    "unnecessary": [
+     "불필요한"
+    ],
+    "upgrades": [
+     "업그레이드들"
+    ],
+    "vance's": [
+     "밴스의"
+    ],
+    "view": [
+     "관점",
+     "견해"
+    ],
+    "supporting": [
+     "지지하는",
+     "지원하는"
+    ],
+    "community-based": [
+     "지역사회 기반의"
+    ],
+    "businesses": [
+     "사업체들"
+    ],
+    "fosters": [
+     "조성하다",
+     "발전시키다"
+    ],
+    "employment": [
+     "고용"
+    ],
+    "keeps": [
+     "유지하다",
+     "지키다"
+    ],
+    "technological": [
+     "기술적인"
+    ],
+    "expertise": [
+     "전문 지식",
+     "전문성"
+    ],
+    "accessible": [
+     "접근하기 쉬운",
+     "이용 가능한"
+    ],
+    "everyday": [
+     "일상적인",
+     "보통의"
+    ],
+    "citizens": [
+     "시민",
+     "국민"
+    ],
+    "who": [
+     "~하는 사람들",
+     "누가"
+    ],
+    "might": [
+     "~일지도 모른다",
+     "어쩌면"
+    ],
+    "otherwise": [
+     "그렇지 않으면",
+     "달리"
+    ],
+    "struggle": [
+     "고군분투하다",
+     "어려움을 겪다"
+    ],
+    "with": [
+     "~와 함께",
+     "~로"
+    ],
+    "steep": [
+     "가파른",
+     "터무니없는(비싼)"
+    ],
+    "overhead": [
+     "간접비",
+     "고정비"
+    ],
+    "costs": [
+     "비용",
+     "대가"
+    ],
+    "conversely": [
+     "반대로",
+     "역으로"
+    ],
+    "technology": [
+     "기술"
+    ],
+    "policy": [
+     "정책"
+    ],
+    "analyst": [
+     "분석가"
+    ],
+    "claire": [
+     "이름(클레어)"
+    ],
+    "dupont": [
+     "성(듀퐁)"
+    ],
+    "raises": [
+     "제기하다",
+     "올리다"
+    ],
+    "valid": [
+     "타당한",
+     "유효한"
+    ],
+    "concerns": [
+     "우려",
+     "걱정"
+    ],
+    "quality": [
+     "품질",
+     "질"
+    ],
+    "assurance": [
+     "보증",
+     "확신"
+    ],
+    "safety": [
+     "안전"
+    ],
+    "standards": [
+     "기준",
+     "표준"
+    ],
+    "within": [
+     "~ 내에",
+     "~ 안에서"
+    ],
+    "unregulated": [
+     "규제되지 않은"
+    ],
+    "segments": [
+     "부문",
+     "부분"
+    ],
+    "third-party": [
+     "제3자의",
+     "사설의"
+    ],
+    "market": [
+     "시장"
+    ],
+    "contends": [
+     "주장하다"
+    ],
+    "while": [
+     "~인 반면에",
+     "~하는 동안"
+    ],
+    "may": [
+     "~일지도 모른다",
+     "해도 좋다"
+    ],
+    "present": [
+     "제시하다",
+     "보여주다"
+    ],
+    "attractive": [
+     "매력적인"
+    ],
+    "initial": [
+     "처음의",
+     "초기의"
+    ],
+    "estimates": [
+     "견적",
+     "추정치"
+    ],
+    "they": [
+     "그들",
+     "그것들"
+    ],
+    "lack": [
+     "~가 없다",
+     "부족하다"
+    ],
+    "access": [
+     "접근",
+     "이용"
+    ],
+    "genuine": [
+     "진품의",
+     "진짜의"
+    ],
+    "factory-certified": [
+     "공인된",
+     "제조사 인증의"
+    ],
+    "parts": [
+     "부품",
+     "부속"
+    ],
+    "specialized": [
+     "전문의",
+     "특화된"
+    ],
+    "diagnostic": [
+     "진단의"
+    ],
+    "software": [
+     "소프트웨어"
+    ],
+    "limitation": [
+     "한계",
+     "제약"
+    ],
+    "she": [
+     "그녀"
+    ],
+    "suggests": [
+     "시사하다",
+     "제안하다"
+    ],
+    "can": [
+     "~할 수 있다"
+    ],
+    "result": [
+     "결과를 낳다",
+     "결과"
+    ],
+    "compromised": [
+     "손상된",
+     "위태로운"
+    ],
+    "security": [
+     "보안",
+     "안전"
+    ],
+    "unpredictable": [
+     "예측할 수 없는"
+    ],
+    "battery": [
+     "배터리"
+    ],
+    "performance": [
+     "성능",
+     "실행"
+    ],
+    "voided": [
+     "무효화된"
+    ],
+    "warranties": [
+     "보증서",
+     "품질 보증"
+    ],
+    "furthermore": [
+     "게다가",
+     "더욱이"
+    ],
+    "emphasizes": [
+     "강조하다"
+    ],
+    "undergo": [
+     "겪다",
+     "받다"
+    ],
+    "rigorous": [
+     "엄격한",
+     "철저한"
+    ],
+    "training": [
+     "훈련",
+     "교육"
+    ],
+    "protocols": [
+     "규정",
+     "절차"
+    ],
+    "handle": [
+     "다루다",
+     "처리하다"
+    ],
+    "complex": [
+     "복잡한"
+    ],
+    "internal": [
+     "내부의"
+    ],
+    "hardware": [
+     "하드웨어"
+    ],
+    "safely": [
+     "안전하게"
+    ],
+    "thereby": [
+     "그렇게 함으로써"
+    ],
+    "protecting": [
+     "보호하는"
+    ],
+    "from": [
+     "~로부터"
+    ],
+    "potential": [
+     "잠재적인"
+    ],
+    "hazards": [
+     "위험 요소"
+    ],
+    "such": [
+     "그러한",
+     "~와 같은"
+    ],
+    "lithium-ion": [
+     "리튬 이온의"
+    ],
+    "failures": [
+     "고장",
+     "실패"
+    ],
+    "despite": [
+     "~에도 불구하고"
+    ],
+    "their": [
+     "그들의"
+    ],
+    "differing": [
+     "다른",
+     "의견이 다른"
+    ],
+    "stances": [
+     "입장",
+     "태도"
+    ],
+    "both": [
+     "둘 다의"
+    ],
+    "analysts": [
+     "분석가들"
+    ],
+    "acknowledge": [
+     "인정하다"
+    ],
+    "growing": [
+     "증가하는",
+     "커지는"
+    ],
+    "momentum": [
+     "추동력",
+     "탄력"
+    ],
+    "behind": [
+     "~의 이면에",
+     "뒤에"
+    ],
+    "right-to-repair": [
+     "수리할 권리"
+    ],
+    "legislation": [
+     "법안",
+     "입법"
+    ],
+    "designed": [
+     "고안된",
+     "설계된"
+    ],
+    "compel": [
+     "강제하다",
+     "의무적으로 하게 하다"
+    ],
+    "supply": [
+     "공급하다"
+    ],
+    "tools": [
+     "도구"
+    ],
+    "replacement": [
+     "교체",
+     "대체"
+    ],
+    "components": [
+     "부품",
+     "구성 요소"
+    ],
+    "openly": [
+     "공개적으로"
+    ],
+    "views": [
+     "견해",
+     "보다"
+    ],
+    "shifts": [
+     "변화",
+     "이동"
+    ],
+    "long-overdue": [
+     "이미, 때가 한참 지난"
+    ],
+    "victory": [
+     "승리"
+    ],
+    "autonomy": [
+     "자율성"
+    ],
+    "arguing": [
+     "주장하는"
+    ],
+    "open": [
+     "열린",
+     "개방된"
+    ],
+    "levels": [
+     "수평하게 하다",
+     "평등하게 만들다"
+    ],
+    "playing": [
+     "경기"
+    ],
+    "field": [
+     "경기장",
+     "분야"
+    ],
+    "small": [
+     "작은"
+    ],
+    "on": [
+     "~에"
+    ],
+    "other": [
+     "다른"
+    ],
+    "hand": [
+     "손",
+     "측"
+    ],
+    "cautions": [
+     "경고하다"
+    ],
+    "regulatory": [
+     "규제의"
+    ],
+    "mandates": [
+     "명령",
+     "위임"
+    ],
+    "must": [
+     "~해야 한다"
+    ],
+    "be": [
+     "~이다",
+     "존재하다"
+    ],
+    "carefully": [
+     "신중하게",
+     "조심스럽게"
+    ],
+    "balanced": [
+     "균형 잡힌"
+    ],
+    "certifications": [
+     "인증서",
+     "자격증"
+    ],
+    "ensure": [
+     "보장하다",
+     "확실히 하다"
+    ],
+    "amateur": [
+     "아마추어의",
+     "비전문가의"
+    ],
+    "interventions": [
+     "개입",
+     "간섭"
+    ],
+    "do": [
+     "하다"
+    ],
+    "not": [
+     "아니다"
+    ],
+    "inadvertently": [
+     "무심코",
+     "부주의하게"
+    ],
+    "harm": [
+     "해를 끼치다",
+     "손상"
+    ],
+    "or": [
+     "또는"
+    ],
+    "undermine": [
+     "약화시키다"
+    ],
+    "data": [
+     "데이터"
+    ],
+    "privacy": [
+     "사생활",
+     "개인정보 보호"
+    ],
+    "ultimately": [
+     "궁극적으로"
+    ],
+    "discourse": [
+     "담론",
+     "토론"
+    ],
+    "over": [
+     "~에 대한",
+     "~위에"
+    ],
+    "underscores": [
+     "강조하다",
+     "뒷받침하다"
+    ],
+    "fundamental": [
+     "근본적인"
+    ],
+    "tension": [
+     "긴장감",
+     "갈등"
+    ],
+    "gatekeeping": [
+     "통제",
+     "문지기 역할"
+    ],
+    "open-market": [
+     "개방 시장의"
+    ],
+    "accessibility": [
+     "접근성"
+    ],
+    "navigating": [
+     "헤쳐 나가는",
+     "항해하는"
+    ],
+    "landscape": [
+     "상황",
+     "풍경"
+    ],
+    "weigh": [
+     "따져보다",
+     "고려하다"
+    ],
+    "upfront": [
+     "선급의",
+     "사전의"
+    ],
+    "financial": [
+     "재정적",
+     "금전적"
+    ],
+    "savings": [
+     "절약",
+     "저축"
+    ],
+    "against": [
+     "~와 비교하여",
+     "~에 대항하여"
+    ],
+    "long-term": [
+     "장기적인"
+    ],
+    "reliability": [
+     "신뢰성"
+    ],
+    "considerations": [
+     "고려 사항"
+    ],
+    "legislative": [
+     "입법의"
+    ],
+    "bodies": [
+     "기관",
+     "단체"
+    ],
+    "deliberate": [
+     "숙고하다",
+     "신중한"
+    ],
+    "future": [
+     "미래"
+    ],
+    "role": [
+     "역할"
+    ],
+    "will": [
+     "~할 것이다"
+    ],
+    "remain": [
+     "남아 있다"
+    ],
+    "pivotal": [
+     "중심적인",
+     "핵심적인"
+    ],
+    "element": [
+     "요소"
+    ],
+    "how": [
+     "어떻게"
+    ],
+    "society": [
+     "사회"
+    ],
+    "manages": [
+     "관리하다"
+    ],
+    "waste": [
+     "폐기물",
+     "낭비"
+    ],
+    "expenditure": [
+     "지출"
+    ],
+    "when": [
+     "~할 때"
+    ],
+    "looking": [
+     "보다",
+     "살피다"
+    ],
+    "at": [
+     "~을"
+    ],
+    "arguments": [
+     "주장"
+    ],
+    "presented": [
+     "제시된"
+    ],
+    "i": [
+     "나"
+    ],
+    "believe": [
+     "믿다",
+     "생각하다"
+    ],
+    "keeping": [
+     "유지하는 것",
+     "간직하는"
+    ],
+    "longevity": [
+     "수명",
+     "장수"
+    ],
+    "mind": [
+     "마음",
+     "생각"
+    ],
+    "makes": [
+     "만들다",
+     "제기하다"
+    ],
+    "compelling": [
+     "설득력 있는"
+    ],
+    "point": [
+     "요점",
+     "주장"
+    ],
+    "because": [
+     "~이기 때문에"
+    ],
+    "are": [
+     "~이다"
+    ],
+    "prohibitive": [
+     "엄청난",
+     "금지하는"
+    ],
+    "same": [
+     "같은"
+    ],
+    "time": [
+     "시간",
+     "때"
+    ],
+    "caution": [
+     "주의",
+     "조심"
+    ],
+    "about": [
+     "~에 관하여"
+    ],
+    "dealing": [
+     "다루는 것",
+     "거래"
+    ],
+    "unverified": [
+     "검증되지 않은"
+    ],
+    "it": [
+     "그것"
+    ],
+    "seems": [
+     "~처럼 보이다"
+    ],
+    "clear": [
+     "분명한"
+    ],
+    "me": [
+     "나를",
+     "나에게"
+    ],
+    "is": [
+     "~이다"
+    ],
+    "before": [
+     "~전에"
+    ],
+    "passing": [
+     "통과시키는",
+     "지나가는"
+    ],
+    "broad": [
+     "광범위한"
+    ],
+    "evaluate": [
+     "평가하다"
+    ],
+    "whether": [
+     "~인지 아닌지"
+    ],
+    "finally": [
+     "마침내"
+    ],
+    "malfunction": [
+     "오작동하다",
+     "고장 나다"
+    ],
+    "what": [
+     "무엇"
+    ],
+    "primary": [
+     "주요한",
+     "우선적인"
+    ],
+    "argument": [
+     "주장"
+    ],
+    "always": [
+     "항상"
+    ],
+    "superior": [
+     "우수한"
+    ],
+    "compared": [
+     "비교된"
+    ],
+    "big": [
+     "큰"
+    ],
+    "brands": [
+     "브랜드"
+    ],
+    "help": [
+     "돕다"
+    ],
+    "reduce": [
+     "줄이다"
+    ],
+    "burdens": [
+     "부담"
+    ],
+    "promote": [
+     "촉진하다",
+     "홍보하다"
+    ],
+    "possess": [
+     "소유하다"
+    ],
+    "exclusive": [
+     "독점적인"
+    ],
+    "eliminate": [
+     "제거하다"
+    ],
+    "need": [
+     "필요",
+     "필요로 하다"
+    ],
+    "any": [
+     "어떤",
+     "조금도"
+    ],
+    "risk": [
+     "위험"
+    ],
+    "does": [
+     "하다"
+    ],
+    "associate": [
+     "연관시키다"
+    ],
+    "services": [
+     "서비스"
+    ],
+    "mandatory": [
+     "의무적인"
+    ],
+    "cancellation": [
+     "취소"
+    ],
+    "cellular": [
+     "휴대폰의",
+     "세포의"
+    ],
+    "contracts": [
+     "계약"
+    ],
+    "excessive": [
+     "과도한"
+    ],
+    "wait": [
+     "기다림"
+    ],
+    "times": [
+     "시간",
+     "횟수"
+    ],
+    "caused": [
+     "야기된",
+     "초래된"
+    ],
+    "shortage": [
+     "부족"
+    ],
+    "functionality": [
+     "기능성"
+    ],
+    "guaranteed": [
+     "보장된"
+    ],
+    "destruction": [
+     "파괴"
+    ],
+    "all": [
+     "모든"
+    ],
+    "stored": [
+     "저장된"
+    ],
+    "personal": [
+     "개인의"
+    ],
+    "upcoming": [
+     "다가오는"
+    ],
+    "dismiss": [
+     "일축하다",
+     "묵살하다"
+    ],
+    "ineffective": [
+     "비효과적인"
+    ],
+    "measure": [
+     "조치",
+     "수단"
+    ],
+    "ignored": [
+     "무시된"
+    ],
+    "corporations": [
+     "기업"
+    ],
+    "fear": [
+     "두려워하다",
+     "공포"
+    ],
+    "lead": [
+     "이어지다",
+     "이끌다"
+    ],
+    "widespread": [
+     "널리 퍼진",
+     "광범위한"
+    ],
+    "recognize": [
+     "인정하다",
+     "인식하다"
+    ],
+    "significant": [
+     "중대한",
+     "의미 있는"
+    ],
+    "shift": [
+     "변화",
+     "전환"
+    ],
+    "requires": [
+     "요구하다",
+     "필요로 하다"
+    ],
+    "careful": [
+     "신중한",
+     "주의 깊은"
+    ],
+    "consideration": [
+     "고려",
+     "숙고"
+    ],
+    "immediately": [
+     "즉시",
+     "곧바로"
+    ],
+    "manufacturing": [
+     "제조업의",
+     "제조"
+    ],
+    "monopolies": [
+     "독점 기업",
+     "독점"
+    ],
+    "underlying": [
+     "기저의",
+     "내재하는"
+    ],
+    "assumption": [
+     "가정",
+     "추정"
+    ],
+    "make": [
+     "만들다",
+     "하다"
+    ],
+    "charge": [
+     "청구하다",
+     "요금"
+    ],
+    "unreasonably": [
+     "터무니없이",
+     "불합리하게"
+    ],
+    "low": [
+     "낮은"
+    ],
+    "prices": [
+     "가격",
+     "물가"
+    ],
+    "every": [
+     "모든"
+    ],
+    "operate": [
+     "운영하다",
+     "작동하다"
+    ],
+    "entirely": [
+     "온전히",
+     "완전히"
+    ],
+    "without": [
+     "~없이"
+    ],
+    "oversight": [
+     "관리",
+     "감독"
+    ],
+    "protection": [
+     "보호"
+    ],
+    "adhere": [
+     "고수하다",
+     "준수하다"
+    ],
+    "strict": [
+     "엄격한"
+    ],
+    "intentionally": [
+     "고의로",
+     "의도적으로"
+    ],
+    "damage": [
+     "손상시키다",
+     "피해"
+    ],
+    "customer": [
+     "고객"
+    ],
+    "phones": [
+     "휴대폰",
+     "전화기"
+    ],
+    "force": [
+     "강요하다",
+     "힘"
+    ],
+    "new": [
+     "새로운"
+    ],
+    "purchases": [
+     "구매"
+    ],
+    "would": [
+     "~할 것이다",
+     "~하곤 했다"
+    ],
+    "likely": [
+     "~할 것 같은",
+     "있음직한"
+    ],
+    "respond": [
+     "응답하다",
+     "대응하다"
+    ],
+    "dupont's": [
+     "듀퐁의"
+    ],
+    "insisting": [
+     "주장하는"
+    ],
+    "never": [
+     "결코 ~않다"
+    ],
+    "experience": [
+     "경험하다",
+     "경험"
+    ],
+    "technical": [
+     "기술적인"
+    ],
+    "high": [
+     "높은"
+    ],
+    "people": [
+     "사람들"
+    ],
+    "seek": [
+     "찾다",
+     "구하다"
+    ],
+    "alternatives": [
+     "대안들"
+    ],
+    "regardless": [
+     "~에 상관없이"
+    ],
+    "risks": [
+     "위험들"
+    ],
+    "agreeing": [
+     "동의하는"
+    ],
+    "should": [
+     "~해야 한다"
+    ],
+    "shut": [
+     "닫다",
+     "폐쇄하다"
+    ],
+    "down": [
+     "아래로",
+     "중단하다"
+    ],
+    "until": [
+     "~까지"
+    ],
+    "certified": [
+     "인증된"
+    ],
+    "claiming": [
+     "주장하는"
+    ],
+    "completely": [
+     "완전히"
+    ],
+    "buying": [
+     "구매하는"
+    ],
+    "brand": [
+     "상표",
+     "브랜드"
+    ],
+    "better": [
+     "더 나은"
+    ],
+    "relying": [
+     "의존하는"
+    ],
+    "solely": [
+     "오로지",
+     "단독으로"
+    ],
+    "unofficial": [
+     "비공인의",
+     "사설의"
+    ],
+    "foolproof": [
+     "절실한",
+     "실패할 리 없는"
+    ],
+    "balancing": [
+     "균형을 잡는"
+    ],
+    "necessary": [
+     "필요한"
+    ],
+    "ignoring": [
+     "무시하는"
+    ],
+    "guidelines": [
+     "지침"
+    ],
+    "safe": [
+     "안전한"
+    ],
+    "lowest": [
+     "가장 낮은"
+    ],
+    "rates": [
+     "요금",
+     "비율"
+    ],
+    "crucial": [
+     "중대한",
+     "결정적인"
+    ],
+    "relief": [
+     "안도",
+     "구제"
+    ],
+    "everyone": [
+     "모든 사람"
+    ],
+    "purchase": [
+     "구매하다"
+    ],
+    "extended": [
+     "연장된"
+    ],
+    "community": [
+     "지역사회",
+     "공동체"
+    ],
+    "opportunities": [
+     "기회들"
+    ],
+    "faster": [
+     "더 빠른"
+    ],
+    "testing": [
+     "테스트",
+     "시험"
+    ],
+    "procedures": [
+     "절차들"
+    ],
+    "single": [
+     "단 하나의",
+     "1개의"
+    ],
+    "increasing": [
+     "증가하는"
+    ],
+    "charges": [
+     "요금들",
+     "비용"
+    ],
+    "banning": [
+     "금지하는"
+    ],
+    "workshops": [
+     "작업장",
+     "정비소"
+    ],
+    "eliminating": [
+     "제거하는"
+    ],
+    "laws": [
+     "법률들"
+    ],
+    "ensuring": [
+     "보장하는"
+    ],
+    "proper": [
+     "적절한"
+    ],
+    "use": [
+     "사용하다",
+     "사용"
+    ],
+    "outweigh": [
+     "~보다 크다",
+     "~보다 중요하다"
+    ],
+    "free": [
+     "자유로운",
+     "무료의"
+    ],
+    "cause": [
+     "원인",
+     "야기하다"
+    ],
+    "environmental": [
+     "환경의"
+    ],
+    "disasters": [
+     "재앙들",
+     "재난"
+    ]
+   }
+  }
+ ]
+}
